@@ -29,7 +29,7 @@
 ### references
 - .engineWithFake() `EXTRACTED`
 - [NativeGenerationResult](NativeGenerationResult.md) `EXTRACTED`
-- [GenerationParams](GenerationParams.md) `EXTRACTED`
+- GenerationParams `EXTRACTED`
 - LlmTokenSink `EXTRACTED`
 - Long `EXTRACTED`
 - String `EXTRACTED`

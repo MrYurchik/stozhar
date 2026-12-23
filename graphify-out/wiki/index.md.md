@@ -7,11 +7,11 @@
 - **index.md** (14 connections) — `docs/wiki/index.md`
 - **architecture.md** (11 connections) — `docs/wiki/architecture.md`
 - **data-sources.md** (9 connections) — `docs/wiki/data-sources.md`
+- **AGENTS.md** (8 connections) — `AGENTS.md`
 - **workflow.md** (8 connections) — `docs/wiki/workflow.md`
-- **AGENTS.md** (7 connections) — `AGENTS.md`
 - **decisions.md** (7 connections) — `docs/wiki/decisions.md`
 - **domain-model.md** (6 connections) — `docs/wiki/domain-model.md`
-- **guides-policy.md** (5 connections) — `docs/wiki/guides-policy.md`
+- **guides-policy.md** (6 connections) — `docs/wiki/guides-policy.md`
 - **owner-build.md** (5 connections) — `docs/wiki/owner-build.md`
 - **shelters.md** (5 connections) — `docs/wiki/shelters.md`
 - **STATUS.md** (4 connections) — `docs/STATUS.md`
@@ -22,6 +22,7 @@
 
 ## Relationships
 
+- [Emergency Guides Content](Emergency_Guides_Content.md) (2 shared connections)
 - [NNNN. Short decision title](NNNN._Short_decision_title.md) (2 shared connections)
 - [Agent Manual: Roles and Process](Agent_Manual-_Roles_and_Process.md) (1 shared connections)
 - [Stozhar Shelter Data Sources — Verification Report (APP-304)](Stozhar_Shelter_Data_Sources_%E2%80%94_Verification_Report_%28APP-304%29.md) (1 shared connections)
@@ -33,7 +34,6 @@
 - [Device Capability Profiler](Device_Capability_Profiler.md) (1 shared connections)
 - [Shared Domain Contracts](Shared_Domain_Contracts.md) (1 shared connections)
 - [Graphify and the Knowledge Graph](Graphify_and_the_Knowledge_Graph.md) (1 shared connections)
-- [Emergency Guide Policy](Emergency_Guide_Policy.md) (1 shared connections)
 
 ## Source Files
 
@@ -55,7 +55,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 96 (100%)
+- EXTRACTED: 98 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

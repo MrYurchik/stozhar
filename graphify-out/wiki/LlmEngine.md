@@ -1,10 +1,11 @@
 # LlmEngine
 
-> 41 nodes · cohesion 0.10
+> 43 nodes · cohesion 0.10
 
 ## Key Concepts
 
 - **LlmEngine** (22 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **GenerationParams** (14 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **LlmEngineInstrumentedTest** (12 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **.generate()** (12 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 - **.requireModel()** (8 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
@@ -28,24 +29,24 @@
 - **GenerationEvent** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **Long** (3 connections)
 - **.isCancelled()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **Boolean** (3 connections)
-- *... and 16 more nodes in this community*
+- *... and 18 more nodes in this community*
 
 ## Relationships
 
-- [LlmEngineTest](LlmEngineTest.md) (13 shared connections)
-- [JniLlmBridge](JniLlmBridge.md) (3 shared connections)
+- [LlmEngineTest](LlmEngineTest.md) (10 shared connections)
+- [JniLlmBridge](JniLlmBridge.md) (6 shared connections)
 
 ## Source Files
 
 - `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 - `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 156 (88%)
-- INFERRED: 22 (12%)
+- EXTRACTED: 167 (86%)
+- INFERRED: 27 (14%)
 - AMBIGUOUS: 0 (0%)
 
 ---

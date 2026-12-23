@@ -297,20 +297,17 @@
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_completed",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_generationevent",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_generationparams",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_llmexception",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_stopreason",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_token",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_generationparamsrejectinvalidvalues",
       "flow",
       "runtimeexception"
     ],
     "21": [
       "class",
-      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_generationparams",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_llmnativeexception",
-      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge",
-      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_generate",
-      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_generate",
-      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmtokensink",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_nativegenerationresult",
       "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest",
       "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge",
@@ -340,7 +337,6 @@
       "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_generatebeforeloadfails",
       "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_generatestreamstokensandcompletes",
       "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_generationfailurepropagatesandresetsstate",
-      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_generationparamsrejectinvalidvalues",
       "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_loadandunloadtracknativehandle",
       "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_loadfailureresetsbusyflag",
       "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_loadrejectsmissingmodelfile",
@@ -428,9 +424,15 @@
       "core_download_build_gradle"
     ],
     "37": [
+      "bytearray",
+      "core_llm_build_gradle",
+      "core_llm_build_gradle_kts_string",
+      "core_llm_build_gradle_sha256",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_llmconfig",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_cancel",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_generate",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_load",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_nativecancel",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_nativegenerate",
@@ -448,11 +450,14 @@
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_kt_string",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_cancel",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_generate",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_load",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_resetcancel",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_trimheap",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_unload",
       "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_version",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmtokensink",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmtokensink_ontoken",
       "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_configrejectsinvalidvalues",
       "float"
     ],
@@ -523,7 +528,14 @@
       "feature_assistant_build_gradle"
     ],
     "60": [
-      "feature_guides_build_gradle"
+      "defaulttask",
+      "directoryproperty",
+      "feature_guides_build_gradle",
+      "feature_guides_build_gradle_generateguideassetstask",
+      "feature_guides_build_gradle_generateguideassetstask_generate",
+      "feature_guides_build_gradle_kts_string",
+      "property",
+      "regularfileproperty"
     ],
     "61": [
       "feature_library_build_gradle"
@@ -703,7 +715,9 @@
     "76": [
       "docs_wiki_guides_policy_ai_behavior",
       "docs_wiki_guides_policy_allowed_sources",
+      "docs_wiki_guides_policy_build_behavior",
       "docs_wiki_guides_policy_emergency_guide_policy",
+      "docs_wiki_guides_policy_format_and_stored_originals_app_403",
       "docs_wiki_guides_policy_guide_metadata_and_statuses",
       "docs_wiki_guides_policy_see_also",
       "docs_wiki_guides_policy_topics_in_scope",
@@ -884,17 +898,142 @@
       "docs_wiki_shelters_verified_machine_readable_sources_2026_12_23"
     ],
     "91": [
-      "bytearray",
-      "core_llm_build_gradle",
-      "core_llm_build_gradle_kts_string",
-      "core_llm_build_gradle_sha256",
-      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmtokensink_ontoken"
+      "content_guides_tools_tests_test_verify_guides",
+      "content_guides_tools_tests_test_verify_guides_coremodelconsistencytest",
+      "content_guides_tools_tests_test_verify_guides_coremodelconsistencytest_test_domains_match_core_model_guide_domain",
+      "content_guides_tools_tests_test_verify_guides_default_meta",
+      "content_guides_tools_tests_test_verify_guides_load_module",
+      "content_guides_tools_tests_test_verify_guides_metadatavalidationtest",
+      "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_duplicate_frontmatter_field",
+      "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_empty_body_fails",
+      "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_file_name_must_be_kebab_case",
+      "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_id_must_match_file_name",
+      "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_invalid_field_values",
+      "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_malformed_frontmatter_line",
+      "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_missing_frontmatter_delimiters",
+      "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_missing_required_field",
+      "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_unknown_field",
+      "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_unterminated_quoted_value",
+      "content_guides_tools_tests_test_verify_guides_originalintegritytest",
+      "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_checksum_mismatch_fails",
+      "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_dotfiles_are_ignored",
+      "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_empty_original_fails",
+      "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_missing_directories_fail",
+      "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_missing_original_fails",
+      "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_non_utf8_original_fails",
+      "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_orphan_original_fails",
+      "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_unexpected_entries_fail",
+      "content_guides_tools_tests_test_verify_guides_py_path",
+      "content_guides_tools_tests_test_verify_guides_render_guide",
+      "content_guides_tools_tests_test_verify_guides_run_cli",
+      "content_guides_tools_tests_test_verify_guides_sha256_text",
+      "content_guides_tools_tests_test_verify_guides_statusandmodetest",
+      "content_guides_tools_tests_test_verify_guides_statusandmodetest_add_two_guides",
+      "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_alpha_fails_on_verbatim_mismatch_even_for_draft",
+      "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_alpha_hides_unverified_guides",
+      "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_debug_emits_all_guides",
+      "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_draft_and_blocked_warn_in_ci_but_pass",
+      "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_emit_flag_is_rejected_in_ci_mode",
+      "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_emit_flag_is_required_for_bundle_modes",
+      "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_release_fails_if_any_guide_not_verified",
+      "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_release_fails_on_verbatim_mismatch",
+      "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_release_passes_and_emits_verified_guides",
+      "content_guides_tools_tests_test_verify_guides_validguidetest",
+      "content_guides_tools_tests_test_verify_guides_validguidetest_test_date_only_retrieved_at_is_accepted",
+      "content_guides_tools_tests_test_verify_guides_validguidetest_test_escaped_markdown_character_matches_literal",
+      "content_guides_tools_tests_test_verify_guides_validguidetest_test_formatting_differences_are_allowed",
+      "content_guides_tools_tests_test_verify_guides_validguidetest_test_line_wrapping_and_crlf_are_allowed",
+      "content_guides_tools_tests_test_verify_guides_validguidetest_test_link_text_is_compared_without_url",
+      "content_guides_tools_tests_test_verify_guides_validguidetest_test_non_http_link_destination_fails",
+      "content_guides_tools_tests_test_verify_guides_validguidetest_test_quoted_frontmatter_values_and_utf8",
+      "content_guides_tools_tests_test_verify_guides_validguidetest_test_valid_guide_passes_ci",
+      "content_guides_tools_tests_test_verify_guides_validguidetest_test_zero_guides_emits_empty_index",
+      "content_guides_tools_tests_test_verify_guides_validguidetest_test_zero_guides_passes_with_warning",
+      "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest",
+      "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_added_word_fails",
+      "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_case_change_fails",
+      "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_changed_word_fails",
+      "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_missing_word_fails",
+      "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_number_change_fails",
+      "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_punctuation_change_fails",
+      "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_reordered_words_fail",
+      "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest",
+      "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_bare_code_fence_passes",
+      "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_bullet_style_may_change",
+      "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_changed_step_number_fails",
+      "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_fence_info_string_text_fails",
+      "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_guide_may_add_markdown_numbering_to_plain_original",
+      "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_leading_bom_is_normalized_symmetrically",
+      "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_numbered_list_with_markdown_formatting_passes",
+      "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_removed_step_number_fails",
+      "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_verbatim_bullet_list_passes",
+      "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_verbatim_numbered_list_passes",
+      "content_guides_tools_tests_test_verify_guides_verifiertestcase",
+      "content_guides_tools_tests_test_verify_guides_verifiertestcase_assertfails",
+      "content_guides_tools_tests_test_verify_guides_verifiertestcase_setup",
+      "content_guides_tools_tests_test_verify_guides_verifiertestcase_teardown",
+      "content_guides_tools_tests_test_verify_guides_write_guide"
     ],
     "92": [
       "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter",
       "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_kt_string",
       "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_sensitivedatafilter",
       "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_sensitivedatafilter_redact"
+    ],
+    "93": [
+      "content_guides_tools_verify_guides",
+      "content_guides_tools_verify_guides_collapse_whitespace",
+      "content_guides_tools_verify_guides_describe_difference",
+      "content_guides_tools_verify_guides_emit_assets",
+      "content_guides_tools_verify_guides_guide",
+      "content_guides_tools_verify_guides_main",
+      "content_guides_tools_verify_guides_normalize_markdown",
+      "content_guides_tools_verify_guides_normalize_newlines",
+      "content_guides_tools_verify_guides_normalize_original",
+      "content_guides_tools_verify_guides_ordered_list_numbers",
+      "content_guides_tools_verify_guides_parse_args",
+      "content_guides_tools_verify_guides_parse_frontmatter_value",
+      "content_guides_tools_verify_guides_parse_guide_text",
+      "content_guides_tools_verify_guides_protect_escapes",
+      "content_guides_tools_verify_guides_py_path",
+      "content_guides_tools_verify_guides_rationale_100",
+      "content_guides_tools_verify_guides_rationale_111",
+      "content_guides_tools_verify_guides_rationale_119",
+      "content_guides_tools_verify_guides_rationale_124",
+      "content_guides_tools_verify_guides_rationale_143",
+      "content_guides_tools_verify_guides_rationale_154",
+      "content_guides_tools_verify_guides_rationale_175",
+      "content_guides_tools_verify_guides_rationale_207",
+      "content_guides_tools_verify_guides_rationale_222",
+      "content_guides_tools_verify_guides_rationale_266",
+      "content_guides_tools_verify_guides_rationale_325",
+      "content_guides_tools_verify_guides_rationale_371",
+      "content_guides_tools_verify_guides_rationale_386",
+      "content_guides_tools_verify_guides_rationale_413",
+      "content_guides_tools_verify_guides_rationale_518",
+      "content_guides_tools_verify_guides_rationale_540",
+      "content_guides_tools_verify_guides_report",
+      "content_guides_tools_verify_guides_restore_escapes",
+      "content_guides_tools_verify_guides_run_mode",
+      "content_guides_tools_verify_guides_strip_block_prefixes",
+      "content_guides_tools_verify_guides_validate_date",
+      "content_guides_tools_verify_guides_validate_links",
+      "content_guides_tools_verify_guides_validate_metadata",
+      "content_guides_tools_verify_guides_verify_guides_directory",
+      "namespace"
+    ],
+    "94": [
+      "content_guides_readme",
+      "content_guides_readme_adding_a_guide_app_404_workflow",
+      "content_guides_readme_build_and_ci_behavior",
+      "content_guides_readme_emergency_guides_content",
+      "content_guides_readme_guide_format",
+      "content_guides_readme_layout",
+      "content_guides_readme_running_the_verifier",
+      "content_guides_readme_stored_originals_and_verbatim_comparison"
+    ],
+    "95": [
+      "content_guides_tools_tests_init"
     ]
   },
   "cohesion": {
@@ -918,8 +1057,8 @@
     "17": 0.2,
     "18": 0.2857142857142857,
     "19": 0.06896551724137931,
-    "20": 0.09878048780487805,
-    "21": 0.12669683257918551,
+    "20": 0.09856035437430787,
+    "21": 0.1468599033816425,
     "22": 0.2222222222222222,
     "23": 0.3333333333333333,
     "24": 0.3333333333333333,
@@ -935,7 +1074,7 @@
     "34": 1.0,
     "35": 1.0,
     "36": 1.0,
-    "37": 0.14814814814814814,
+    "37": 0.1111111111111111,
     "38": 1.0,
     "39": 1.0,
     "40": 1.0,
@@ -958,7 +1097,7 @@
     "57": 1.0,
     "58": 1.0,
     "59": 1.0,
-    "60": 1.0,
+    "60": 0.25,
     "61": 1.0,
     "62": 1.0,
     "63": 1.0,
@@ -974,7 +1113,7 @@
     "73": 1.0,
     "74": 0.16666666666666666,
     "75": 0.2857142857142857,
-    "76": 0.2857142857142857,
+    "76": 0.2222222222222222,
     "77": 0.10344827586206896,
     "78": 0.3333333333333333,
     "79": 0.4,
@@ -989,10 +1128,28 @@
     "88": 0.2857142857142857,
     "89": 0.42857142857142855,
     "90": 0.3333333333333333,
-    "91": 0.4,
-    "92": 0.5
+    "91": 0.07963963963963964,
+    "92": 0.5,
+    "93": 0.08974358974358974,
+    "94": 0.25,
+    "95": 1.0
   },
   "gods": [
+    {
+      "id": "content_guides_tools_tests_test_verify_guides_write_guide",
+      "label": "write_guide()",
+      "degree": 52
+    },
+    {
+      "id": "content_guides_tools_tests_test_verify_guides_default_meta",
+      "label": "default_meta()",
+      "degree": 29
+    },
+    {
+      "id": "content_guides_tools_tests_test_verify_guides_run_cli",
+      "label": "run_cli()",
+      "degree": 27
+    },
     {
       "id": "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine",
       "label": "LlmEngine",
@@ -1027,38 +1184,23 @@
       "id": "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_nativegenerationresult",
       "label": "NativeGenerationResult",
       "degree": 15
-    },
-    {
-      "id": "scripts_setup_main",
-      "label": "main()",
-      "degree": 15
-    },
-    {
-      "id": "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_generationparams",
-      "label": "GenerationParams",
-      "degree": 14
-    },
-    {
-      "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packversion_packversion",
-      "label": "PackVersion",
-      "degree": 14
     }
   ],
   "questions": [
     {
       "type": "bridge_node",
       "question": "Why does `Stozhar Shelter Data Sources — Verification Report (APP-304)` connect `Stozhar Shelter Data Sources — Verification Report (APP-304)` to `index.md`?",
-      "why": "High betweenness centrality (0.015) - this node is a cross-community bridge."
-    },
-    {
-      "type": "bridge_node",
-      "question": "Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?",
       "why": "High betweenness centrality (0.011) - this node is a cross-community bridge."
     },
     {
       "type": "bridge_node",
+      "question": "Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?",
+      "why": "High betweenness centrality (0.008) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
       "question": "Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?",
-      "why": "High betweenness centrality (0.009) - this node is a cross-community bridge."
+      "why": "High betweenness centrality (0.006) - this node is a cross-community bridge."
     },
     {
       "type": "verify_inferred",
@@ -1067,8 +1209,8 @@
     },
     {
       "type": "isolated_nodes",
-      "question": "What connects `model`, `ctx`, `vocab` to the rest of the system?",
-      "why": "203 weakly-connected nodes found - possible documentation gaps or missing edges."
+      "question": "What connects `A parsed guide file and its metadata.`, `Result of a verification run.`, `Normalize CRLF and CR line endings to LF.` to the rest of the system?",
+      "why": "226 weakly-connected nodes found - possible documentation gaps or missing edges."
     },
     {
       "type": "low_cohesion",
@@ -1095,6 +1237,28 @@
     },
     {
       "source": "FakeNativeBridge",
+      "target": "GenerationParams",
+      "source_files": [
+        "core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt",
+        "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "FakeNativeBridge",
+      "target": "LlmTokenSink",
+      "source_files": [
+        "core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt",
+        "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "FakeNativeBridge",
       "target": "LlmNativeBridge",
       "source_files": [
         "core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt",
@@ -1110,28 +1274,6 @@
       "source_files": [
         "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
         "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "references",
-      "why": "cross-file semantic connection"
-    },
-    {
-      "source": "AndroidDeviceProbe",
-      "target": "DeviceProbe",
-      "source_files": [
-        "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
-        "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "implements",
-      "why": "cross-file semantic connection"
-    },
-    {
-      "source": "FakeNativeBridge",
-      "target": "GenerationParams",
-      "source_files": [
-        "core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt",
-        "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt"
       ],
       "confidence": "EXTRACTED",
       "relation": "references",

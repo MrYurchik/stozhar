@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "docs/STATUS.md": {
-    "mtime": 1798053153.1634727,
-    "ast_hash": "fa3be460f3e0f5fbe85d1a5e9107c0f7",
+    "mtime": 1798053857.1170094,
+    "ast_hash": "a526ebfc3deeb67b18d535599a9d3c02",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -30,8 +30,8 @@
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798053153.1620781,
-    "ast_hash": "51e801a5a80ea2f7e0275a841756e569",
+    "mtime": 1798053857.12744,
+    "ast_hash": "02c32171bd7a6add05e6dd3a236e6415",
     "semantic_hash": ""
   },
   "docs/wiki/data-sources.md": {
@@ -50,13 +50,13 @@
     "semantic_hash": "3ef3f10fc1188d381e3a26ede9bced84"
   },
   "docs/wiki/guides-policy.md": {
-    "mtime": 1798050048.8136365,
-    "ast_hash": "af1ec3519c939a8e4f4e01386ee7973f",
-    "semantic_hash": "af1ec3519c939a8e4f4e01386ee7973f"
+    "mtime": 1798053847.366047,
+    "ast_hash": "2c9574ef96dce63aec23c0f202d970a6",
+    "semantic_hash": ""
   },
   "docs/wiki/index.md": {
-    "mtime": 1798053136.2609553,
-    "ast_hash": "25945352eec0071bf562dbb55f7fddbd",
+    "mtime": 1798053847.367047,
+    "ast_hash": "94fcbdd7afe2e263e14941ce213e9272",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
@@ -65,9 +65,9 @@
     "semantic_hash": "1fecea5518da2c3625586c46318a519e"
   },
   "AGENTS.md": {
-    "mtime": 1798050048.8051145,
-    "ast_hash": "af18693b2233db2aaa9efad52e654e73",
-    "semantic_hash": "af18693b2233db2aaa9efad52e654e73"
+    "mtime": 1798053847.355047,
+    "ast_hash": "3ec6107a0067b7cd1e3a49955b4b9da3",
+    "semantic_hash": ""
   },
   "app/build.gradle.kts": {
     "mtime": 1798053136.227955,
@@ -145,8 +145,8 @@
     "semantic_hash": ""
   },
   "feature/guides/build.gradle.kts": {
-    "mtime": 1798050048.8146837,
-    "ast_hash": "04e6e65d576e5fca5f866755e8fc11c9",
+    "mtime": 1798053847.368047,
+    "ast_hash": "360dca4b1051c43bd80e138a72cfb70b",
     "semantic_hash": ""
   },
   "feature/library/build.gradle.kts": {
@@ -175,8 +175,8 @@
     "semantic_hash": ""
   },
   "scripts/check.sh": {
-    "mtime": 1798050048.8235443,
-    "ast_hash": "1ea78191e5fae64404074bdac1f95fb7",
+    "mtime": 1798053847.390047,
+    "ast_hash": "51ca7de85cf9db564a07321977ff8cbb",
     "semantic_hash": ""
   },
   "scripts/deploy-local.sh": {
@@ -442,6 +442,26 @@
   "docs/wiki/shelters.md": {
     "mtime": 1798053136.2629554,
     "ast_hash": "f01c5026ac5926dc54a98b7dab85e2fc",
+    "semantic_hash": ""
+  },
+  "content/guides/tools/tests/__init__.py": {
+    "mtime": 1798053847.3568938,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "content/guides/tools/tests/test_verify_guides.py": {
+    "mtime": 1798053847.359047,
+    "ast_hash": "b9fe02fd07044a9773e21c97311cbd05",
+    "semantic_hash": ""
+  },
+  "content/guides/tools/verify_guides.py": {
+    "mtime": 1798053847.361047,
+    "ast_hash": "b58709941d8c6c4e9d5ab84106e05ce3",
+    "semantic_hash": ""
+  },
+  "content/guides/README.md": {
+    "mtime": 1798053847.3561385,
+    "ast_hash": "b65df90acefe930ceac681103b7c5c2a",
     "semantic_hash": ""
   }
 }
