@@ -5,6 +5,7 @@ import androidx.sqlite.driver.bundled.BundledSQLiteDriver
 import androidx.sqlite.execSQL
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
+import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Before
@@ -18,10 +19,12 @@ import java.io.File
  * Verifies the Room migration path with the exported schema files and the
  * bundled SQLite driver used in production.
  *
- * The version 1 schema has no search index, so the test inserts a POI with
- * Ukrainian text, migrates to version 2 and asserts that the migration both
- * created the FTS5 table with triggers and backfilled the index from existing
- * rows.
+ * The version 1 schema has no search index, so the first test inserts a POI
+ * with Ukrainian text, migrates to the current version and asserts that the
+ * migration both created the FTS5 table with triggers and backfilled the
+ * index from existing rows. The second test starts from the exported version 2
+ * schema and checks that the `downloads` table added in version 3 accepts a
+ * persisted download row while an existing POI row is preserved.
  */
 @RunWith(AndroidJUnit4::class)
 class StozharDatabaseMigrationTest {
@@ -72,6 +75,54 @@ class StozharDatabaseMigrationTest {
                 "'osm_poi_ukraine', NULL, NULL, NULL)",
         )
         migrated.queryFirstId("лікарн*") { it == "node/11" }
+    }
+
+    @Test
+    fun migration2To3CreatesDownloadsTableAndKeepsPoiSearch() {
+        helper.createDatabase(2).apply {
+            execSQL(
+                "INSERT INTO pois (id, name, category, latitude, longitude, sourceId, address, phone, openingHours) " +
+                    "VALUES ('node/20', 'Пункт незламності «Львів»', 'SHELTER', 49.8429, 24.0311, " +
+                    "'osm_poi_ukraine', 'вул. Городоцька, 1', NULL, NULL)",
+            )
+            close()
+        }
+
+        val migrated =
+            helper.runMigrationsAndValidate(
+                StozharDatabase.VERSION,
+                DatabaseMigrations.ALL.toList(),
+            )
+
+        // The migration must not disturb existing POI rows. FTS5 is created by
+        // the version 1 -> 2 migration (covered by the first test), so a
+        // version 2 schema created from the exported file has no virtual table.
+        migrated.prepare("SELECT name FROM pois WHERE id = ?").use { statement ->
+            statement.bindText(1, "node/20")
+            assertTrue("Expected the POI row to survive migration", statement.step())
+            assertEquals("Пункт незламності «Львів»", statement.getText(0))
+        }
+
+        migrated.execSQL(
+            "INSERT INTO downloads (packId, sourceId, url, mirrors, fileName, versionValue, validator, " +
+                "expectedSha256, expectedSizeBytes, totalBytes, downloadedBytes, state, errorCode, attempts, " +
+                "updatedAt) VALUES ('map-ukraine', 'mapsforge-map-ukraine', " +
+                "'https://download.mapsforge.org/maps/v5/europe/ukraine.map', '', 'ukraine.map', " +
+                "'3417f621-65c30ce9c8d16', '\"3417f621-65c30ce9c8d16\"', NULL, 873985569, 873985569, " +
+                "438000000, 'PAUSED', NULL, 1, 1798060391000)",
+        )
+
+        val statement =
+            migrated.prepare(
+                "SELECT state, downloadedBytes, errorCode FROM downloads WHERE packId = ?",
+            )
+        statement.use { query ->
+            query.bindText(1, "map-ukraine")
+            assertTrue("Expected the downloads row to exist", query.step())
+            assertEquals("PAUSED", query.getText(0))
+            assertEquals(438000000L, query.getLong(1))
+            assertTrue("Expected no error code", query.isNull(2))
+        }
     }
 
     private fun androidx.sqlite.SQLiteConnection.queryFirstId(

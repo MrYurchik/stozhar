@@ -1,6 +1,6 @@
 # StozharNavHost
 
-> 12 nodes · cohesion 0.19
+> 13 nodes · cohesion 0.19
 
 ## Key Concepts
 
@@ -13,6 +13,7 @@
 - **StozharApp.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **Modifier** (2 connections)
 - **MainActivity.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **Bundle** (1 connections)
 - **ComponentActivity** (1 connections)
 - **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 - **NavHostController** (1 connections)
@@ -34,8 +35,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 22 (65%)
-- INFERRED: 12 (35%)
+- EXTRACTED: 23 (66%)
+- INFERRED: 12 (34%)
 - AMBIGUOUS: 0 (0%)
 
 ---

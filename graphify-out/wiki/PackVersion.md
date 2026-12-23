@@ -1,10 +1,10 @@
 # PackVersion
 
-> 29 nodes · cohesion 0.12
+> 27 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **PackVersion** (29 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+- **PackVersion** (31 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 - **DataPackTest** (11 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **.pack()** (10 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **DataPack** (6 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
@@ -17,7 +17,6 @@
 - **.`installed pack with same version is up to date`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **.`not installed pack has no installed version and no update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **DataPack.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
-- **PackState** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
 - **.differsFrom()** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 - **.`failed update keeps installed version and requires error message`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **.`stores a valid local path`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
@@ -27,33 +26,34 @@
 - **.`differsFrom compares version identity`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 - **.`rejects blank value negative size and malformed checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 - **Boolean** (1 connections)
-- **PackState.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
 - **PackVersion.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
-- *... and 4 more nodes in this community*
+- **Boolean** (1 connections)
+- **DataPackTest.kt** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- *... and 2 more nodes in this community*
 
 ## Relationships
 
-- [.fetchRange](fetchRange.md) (6 shared connections)
-- [BenchmarkActivity](BenchmarkActivity.md) (2 shared connections)
-- [SourceVersion](SourceVersion.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (7 shared connections)
+- [DownloadSpec](DownloadSpec.md) (2 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
-- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (1 shared connections)
-- [SourceCheckException](SourceCheckException.md) (1 shared connections)
-- [BenchmarkRunner](BenchmarkRunner.md) (1 shared connections)
+- [DataSource](DataSource.md) (1 shared connections)
+- [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
+- [PackState](PackState.md) (1 shared connections)
 
 ## Source Files
 
 - `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
-- `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
 - `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 - `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 106 (91%)
-- INFERRED: 10 (9%)
+- EXTRACTED: 104 (90%)
+- INFERRED: 11 (10%)
 - AMBIGUOUS: 0 (0%)
 
 ---
