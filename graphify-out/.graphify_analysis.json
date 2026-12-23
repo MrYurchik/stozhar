@@ -162,10 +162,10 @@
     },
     {
       "source": "Stozhar Agent Manual",
-      "target": "Architecture Documentation",
+      "target": "Fixed Decisions and ADR Process",
       "source_files": [
         "AGENTS.md",
-        "docs/wiki/architecture.md"
+        "docs/wiki/decisions.md"
       ],
       "confidence": "EXTRACTED",
       "relation": "references",
@@ -173,10 +173,10 @@
     },
     {
       "source": "Stozhar Agent Manual",
-      "target": "Fixed Decisions and ADR Process",
+      "target": "Stozhar LLM Wiki Index",
       "source_files": [
         "AGENTS.md",
-        "docs/wiki/decisions.md"
+        "docs/wiki/index.md"
       ],
       "confidence": "EXTRACTED",
       "relation": "references",
@@ -206,7 +206,7 @@
     },
     {
       "type": "isolated_nodes",
-      "question": "What connects `Offline-First Architecture`, `Bug Report Template`, `:core:model Module` to the rest of the system?",
+      "question": "What connects `Offline-First Architecture`, `Bug Report Template`, `Atomic Pack Download (.part + SHA-256)` to the rest of the system?",
       "why": "13 weakly-connected nodes found - possible documentation gaps or missing edges."
     }
   ]

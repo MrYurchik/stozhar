@@ -1,71 +1,71 @@
 {
   ".github/ISSUE_TEMPLATE/bug_report.yml": {
-    "mtime": 1798035289.9491746,
+    "mtime": 1798036132.640413,
     "ast_hash": "3bf9711ebb31decf0fb8b30abc5e0672",
     "semantic_hash": "3bf9711ebb31decf0fb8b30abc5e0672"
   },
   ".github/PULL_REQUEST_TEMPLATE.md": {
-    "mtime": 1798035289.9491746,
+    "mtime": 1798036132.640413,
     "ast_hash": "4f17b2f30e48bb3ddea34e44846ea870",
     "semantic_hash": "4f17b2f30e48bb3ddea34e44846ea870"
   },
   "README.md": {
-    "mtime": 1798035289.9501748,
+    "mtime": 1798036132.640413,
     "ast_hash": "8ba7ca1637f97dbdc6428c6101a5edc4",
     "semantic_hash": "8ba7ca1637f97dbdc6428c6101a5edc4"
   },
   "docs/STATUS.md": {
-    "mtime": 1798035842.1253262,
+    "mtime": 1798036153.4484515,
     "ast_hash": "806600e3e7bf27f53f65640fc05ee3c4",
     "semantic_hash": "806600e3e7bf27f53f65640fc05ee3c4"
   },
   "docs/adr/README.md": {
-    "mtime": 1798035443.37509,
+    "mtime": 1798036153.4484515,
     "ast_hash": "fbb03825d56bf8c3ef9c5b40ff451b25",
     "semantic_hash": "fbb03825d56bf8c3ef9c5b40ff451b25"
   },
   "docs/adr/template.md": {
-    "mtime": 1798035443.3868265,
+    "mtime": 1798036153.4494824,
     "ast_hash": "6b414987e6ac415de0055a79af564cf5",
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798035443.2462533,
-    "ast_hash": "0049997e38880d1f6f11955fdb4c2bcd",
-    "semantic_hash": "0049997e38880d1f6f11955fdb4c2bcd"
+    "mtime": 1798036198.2145555,
+    "ast_hash": "3e85495141f474f1182d30ae429a6a8b",
+    "semantic_hash": "3e85495141f474f1182d30ae429a6a8b"
   },
   "docs/wiki/data-sources.md": {
-    "mtime": 1798035443.250947,
+    "mtime": 1798036153.449732,
     "ast_hash": "4d32cd7c9bf777ae33f8ccc1af1ce042",
     "semantic_hash": "4d32cd7c9bf777ae33f8ccc1af1ce042"
   },
   "docs/wiki/decisions.md": {
-    "mtime": 1798035443.2157595,
+    "mtime": 1798036153.449732,
     "ast_hash": "66bf9a2dc6db9fec4d31f9f28a3c7bc3",
     "semantic_hash": "66bf9a2dc6db9fec4d31f9f28a3c7bc3"
   },
   "docs/wiki/graphify.md": {
-    "mtime": 1798035443.364091,
-    "ast_hash": "2154bc9bc0cb741b0a2a7fb152aff7f0",
-    "semantic_hash": "2154bc9bc0cb741b0a2a7fb152aff7f0"
+    "mtime": 1798036198.225259,
+    "ast_hash": "3ef3f10fc1188d381e3a26ede9bced84",
+    "semantic_hash": "3ef3f10fc1188d381e3a26ede9bced84"
   },
   "docs/wiki/guides-policy.md": {
-    "mtime": 1798035443.2296174,
-    "ast_hash": "32804063590c94444960bc711b98ae8a",
-    "semantic_hash": "32804063590c94444960bc711b98ae8a"
+    "mtime": 1798036198.23499,
+    "ast_hash": "af1ec3519c939a8e4f4e01386ee7973f",
+    "semantic_hash": "af1ec3519c939a8e4f4e01386ee7973f"
   },
   "docs/wiki/index.md": {
-    "mtime": 1798035443.1808834,
+    "mtime": 1798036153.449732,
     "ast_hash": "3fd2d0e9f72330ee42e22329e3c1edd6",
     "semantic_hash": "3fd2d0e9f72330ee42e22329e3c1edd6"
   },
   "docs/wiki/workflow.md": {
-    "mtime": 1798035443.1804667,
+    "mtime": 1798036153.449732,
     "ast_hash": "1fecea5518da2c3625586c46318a519e",
     "semantic_hash": "1fecea5518da2c3625586c46318a519e"
   },
   "AGENTS.md": {
-    "mtime": 1798035767.7044218,
+    "mtime": 1798036153.4474516,
     "ast_hash": "af18693b2233db2aaa9efad52e654e73",
     "semantic_hash": "af18693b2233db2aaa9efad52e654e73"
   }

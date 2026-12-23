@@ -11,8 +11,8 @@
 - [Development Workflow](Development_Workflow.md) `EXTRACTED`
 - [Fixed Decisions and ADR Process](Fixed_Decisions_and_ADR_Process.md) `EXTRACTED`
 - [Emergency Guide Policy](Emergency_Guide_Policy.md) `EXTRACTED`
-- [Architecture Documentation](Architecture_Documentation.md) `EXTRACTED`
 - [Graphify Knowledge Graph Documentation](Graphify_Knowledge_Graph_Documentation.md) `EXTRACTED`
+- [Architecture Documentation](Architecture_Documentation.md) `EXTRACTED`
 - [ADR Index](ADR_Index.md) `EXTRACTED`
 - Stozhar Status Board `EXTRACTED`
 - Data Sources Documentation `EXTRACTED`

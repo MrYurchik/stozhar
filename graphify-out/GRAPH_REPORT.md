@@ -1,7 +1,7 @@
-# Graph Report - /home/yurii/Projects/stozhar/.worktrees/t_d9f9d31c  (2026-12-23)
+# Graph Report - .  (2026-12-23)
 
 ## Corpus Check
-- incremental update mode — file stats not available
+- Corpus is ~7,037 words - fits in a single context window. You may not need a graph.
 
 ## Summary
 - 38 nodes · 56 edges · 11 communities (6 shown, 5 thin omitted)
@@ -9,7 +9,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ef684459`
+- Built from commit: `c1eccbc4`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -45,18 +45,18 @@
   AGENTS.md → README.md
 - `Stozhar Agent Manual` --references--> `ADR Index`  [EXTRACTED]
   AGENTS.md → docs/adr/README.md
-- `Stozhar Agent Manual` --references--> `Architecture Documentation`  [EXTRACTED]
-  AGENTS.md → docs/wiki/architecture.md
 - `Stozhar Agent Manual` --references--> `Fixed Decisions and ADR Process`  [EXTRACTED]
   AGENTS.md → docs/wiki/decisions.md
+- `Stozhar Agent Manual` --references--> `Stozhar LLM Wiki Index`  [EXTRACTED]
+  AGENTS.md → docs/wiki/index.md
 
 ## Import Cycles
 - None detected.
 
 ## Hyperedges (group relationships)
-- **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **Stozhar Feature Modules** — docs_wiki_architecture_feature_map, docs_wiki_architecture_feature_library, docs_wiki_architecture_feature_guides, docs_wiki_architecture_feature_tools, docs_wiki_architecture_feature_assistant, docs_wiki_architecture_feature_packs [EXTRACTED 0.95]
 - **Stozhar Core Modules** — docs_wiki_architecture_core_model, docs_wiki_architecture_core_database, docs_wiki_architecture_core_download, docs_wiki_architecture_core_llm, docs_wiki_architecture_core_rag [EXTRACTED 0.95]
+- **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **ADR Governance Process** — docs_adr_readme_adr_index, docs_adr_template_adr_template, docs_wiki_decisions_decisions_doc [EXTRACTED 0.95]
 
 ## Communities (11 total, 5 thin omitted)
@@ -86,7 +86,7 @@ Cohesion: 0.40
 Nodes (5): Emergency Guide Content Rules, English-Only Repository Documentation Policy, :feature:guides Module, Emergency Guide Policy, source_verified Guide Status
 
 ## Knowledge Gaps
-- **13 isolated node(s):** `Offline-First Architecture`, `Bug Report Template`, `:core:model Module`, `:core:database Module`, `:core:llm Module` (+8 more)
+- **13 isolated node(s):** `Offline-First Architecture`, `Bug Report Template`, `Atomic Pack Download (.part + SHA-256)`, `Pack Sets (Minimal, Recommended, Full)`, `scripts/deploy-local.sh` (+8 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -101,5 +101,5 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.068) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `Emergency Guide Policy` (e.g. with `Emergency Guide Content Rules` and `English-Only Repository Documentation Policy`) actually correct?**
   _`Emergency Guide Policy` has 2 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Offline-First Architecture`, `Bug Report Template`, `:core:model Module` to the rest of the system?**
+- **What connects `Offline-First Architecture`, `Bug Report Template`, `Atomic Pack Download (.part + SHA-256)` to the rest of the system?**
   _13 weakly-connected nodes found - possible documentation gaps or missing edges._

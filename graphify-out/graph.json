@@ -4,20 +4,6 @@
   "graph": {
     "hyperedges": [
       {
-        "id": "agents_operating_rules",
-        "label": "Agent Operating Rules",
-        "nodes": [
-          "agents_agent_manual",
-          "docs_wiki_workflow_workflow_doc",
-          "docs_wiki_guides_policy_guides_policy_doc",
-          "docs_wiki_graphify_graphify_doc"
-        ],
-        "relation": "participate_in",
-        "confidence": "INFERRED",
-        "confidence_score": 0.75,
-        "source_file": "AGENTS.md"
-      },
-      {
         "id": "stozhar_feature_modules",
         "label": "Stozhar Feature Modules",
         "nodes": [
@@ -47,6 +33,20 @@
         "confidence": "EXTRACTED",
         "confidence_score": 0.95,
         "source_file": "docs/wiki/architecture.md"
+      },
+      {
+        "id": "agents_operating_rules",
+        "label": "Agent Operating Rules",
+        "nodes": [
+          "agents_agent_manual",
+          "docs_wiki_workflow_workflow_doc",
+          "docs_wiki_guides_policy_guides_policy_doc",
+          "docs_wiki_graphify_graphify_doc"
+        ],
+        "relation": "participate_in",
+        "confidence": "INFERRED",
+        "confidence_score": 0.75,
+        "source_file": "AGENTS.md"
       },
       {
         "id": "adr_governance_flow",
@@ -149,188 +149,6 @@
       "id": "docs_adr_template_adr_template"
     },
     {
-      "label": "Architecture Documentation",
-      "file_type": "document",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 0,
-      "norm_label": "architecture documentation",
-      "community_name": "Project Docs, Decisions and ADRs",
-      "id": "docs_wiki_architecture_architecture_doc"
-    },
-    {
-      "label": ":core:model Module",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 7,
-      "norm_label": ":core:model module",
-      "community_name": "Core Data Models",
-      "id": "docs_wiki_architecture_core_model"
-    },
-    {
-      "label": ":core:database Module",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 3,
-      "norm_label": ":core:database module",
-      "community_name": "AI Assistant Core Modules",
-      "id": "docs_wiki_architecture_core_database"
-    },
-    {
-      "label": ":core:download Module",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 4,
-      "norm_label": ":core:download module",
-      "community_name": "Content Pack Download System",
-      "id": "docs_wiki_architecture_core_download"
-    },
-    {
-      "label": ":core:llm Module",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 3,
-      "norm_label": ":core:llm module",
-      "community_name": "AI Assistant Core Modules",
-      "id": "docs_wiki_architecture_core_llm"
-    },
-    {
-      "label": ":core:rag Module",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 3,
-      "norm_label": ":core:rag module",
-      "community_name": "AI Assistant Core Modules",
-      "id": "docs_wiki_architecture_core_rag"
-    },
-    {
-      "label": ":feature:map Module",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 6,
-      "norm_label": ":feature:map module",
-      "community_name": "Map Feature and Engine",
-      "id": "docs_wiki_architecture_feature_map"
-    },
-    {
-      "label": ":feature:library Module",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 8,
-      "norm_label": ":feature:library module",
-      "community_name": "Library Feature Module",
-      "id": "docs_wiki_architecture_feature_library"
-    },
-    {
-      "label": ":feature:guides Module",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 5,
-      "norm_label": ":feature:guides module",
-      "community_name": "Emergency Guides and Content Policy",
-      "id": "docs_wiki_architecture_feature_guides"
-    },
-    {
-      "label": ":feature:tools Module",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 9,
-      "norm_label": ":feature:tools module",
-      "community_name": "Tools Feature Module",
-      "id": "docs_wiki_architecture_feature_tools"
-    },
-    {
-      "label": ":feature:assistant Module",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 3,
-      "norm_label": ":feature:assistant module",
-      "community_name": "AI Assistant Core Modules",
-      "id": "docs_wiki_architecture_feature_assistant"
-    },
-    {
-      "label": ":feature:packs Module",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 4,
-      "norm_label": ":feature:packs module",
-      "community_name": "Content Pack Download System",
-      "id": "docs_wiki_architecture_feature_packs"
-    },
-    {
-      "label": "MapEngine Interface",
-      "file_type": "concept",
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 6,
-      "norm_label": "mapengine interface",
-      "community_name": "Map Feature and Engine",
-      "id": "docs_wiki_architecture_map_engine"
-    },
-    {
       "label": "Data Sources Documentation",
       "file_type": "document",
       "source_file": "docs/wiki/data-sources.md",
@@ -399,48 +217,6 @@
       "norm_label": "gplv3 license requirement",
       "community_name": "Project Standards and Onboarding",
       "id": "docs_wiki_decisions_gplv3_license"
-    },
-    {
-      "label": "Graphify Knowledge Graph Documentation",
-      "file_type": "document",
-      "source_file": "docs/wiki/graphify.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 1,
-      "norm_label": "graphify knowledge graph documentation",
-      "community_name": "Agent Manual and Delivery Workflow",
-      "id": "docs_wiki_graphify_graphify_doc"
-    },
-    {
-      "label": "Emergency Guide Policy",
-      "file_type": "rationale",
-      "source_file": "docs/wiki/guides-policy.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 5,
-      "norm_label": "emergency guide policy",
-      "community_name": "Emergency Guides and Content Policy",
-      "id": "docs_wiki_guides_policy_guides_policy_doc"
-    },
-    {
-      "label": "source_verified Guide Status",
-      "file_type": "concept",
-      "source_file": "docs/wiki/guides-policy.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 5,
-      "norm_label": "source_verified guide status",
-      "community_name": "Emergency Guides and Content Policy",
-      "id": "docs_wiki_guides_policy_source_verified_status"
     },
     {
       "label": "Stozhar LLM Wiki Index",
@@ -595,6 +371,230 @@
       "community_name": "Agent Manual and Delivery Workflow",
       "norm_label": "owner checkpoints (cp-0 to cp-6)",
       "id": "docs_status_owner_checkpoints"
+    },
+    {
+      "label": "Architecture Documentation",
+      "file_type": "document",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_architecture_doc",
+      "community": 0,
+      "community_name": "Project Docs, Decisions and ADRs",
+      "norm_label": "architecture documentation"
+    },
+    {
+      "label": ":core:model Module",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_core_model",
+      "community": 7,
+      "community_name": "Core Data Models",
+      "norm_label": ":core:model module"
+    },
+    {
+      "label": ":core:database Module",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_core_database",
+      "community": 3,
+      "community_name": "AI Assistant Core Modules",
+      "norm_label": ":core:database module"
+    },
+    {
+      "label": ":core:download Module",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_core_download",
+      "community": 4,
+      "community_name": "Content Pack Download System",
+      "norm_label": ":core:download module"
+    },
+    {
+      "label": ":core:llm Module",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_core_llm",
+      "community": 3,
+      "community_name": "AI Assistant Core Modules",
+      "norm_label": ":core:llm module"
+    },
+    {
+      "label": ":core:rag Module",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_core_rag",
+      "community": 3,
+      "community_name": "AI Assistant Core Modules",
+      "norm_label": ":core:rag module"
+    },
+    {
+      "label": ":feature:map Module",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_feature_map",
+      "community": 6,
+      "community_name": "Map Feature and Engine",
+      "norm_label": ":feature:map module"
+    },
+    {
+      "label": ":feature:library Module",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_feature_library",
+      "community": 8,
+      "community_name": "Library Feature Module",
+      "norm_label": ":feature:library module"
+    },
+    {
+      "label": ":feature:guides Module",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_feature_guides",
+      "community": 5,
+      "community_name": "Emergency Guides and Content Policy",
+      "norm_label": ":feature:guides module"
+    },
+    {
+      "label": ":feature:tools Module",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_feature_tools",
+      "community": 9,
+      "community_name": "Tools Feature Module",
+      "norm_label": ":feature:tools module"
+    },
+    {
+      "label": ":feature:assistant Module",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_feature_assistant",
+      "community": 3,
+      "community_name": "AI Assistant Core Modules",
+      "norm_label": ":feature:assistant module"
+    },
+    {
+      "label": ":feature:packs Module",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_feature_packs",
+      "community": 4,
+      "community_name": "Content Pack Download System",
+      "norm_label": ":feature:packs module"
+    },
+    {
+      "label": "MapEngine Interface",
+      "file_type": "concept",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_architecture_map_engine",
+      "community": 6,
+      "community_name": "Map Feature and Engine",
+      "norm_label": "mapengine interface"
+    },
+    {
+      "label": "Graphify Knowledge Graph Documentation",
+      "file_type": "document",
+      "source_file": "docs/wiki/graphify.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_graphify_graphify_doc",
+      "community": 1,
+      "community_name": "Agent Manual and Delivery Workflow",
+      "norm_label": "graphify knowledge graph documentation"
+    },
+    {
+      "label": "Emergency Guide Policy",
+      "file_type": "rationale",
+      "source_file": "docs/wiki/guides-policy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_guides_policy_guides_policy_doc",
+      "community": 5,
+      "community_name": "Emergency Guides and Content Policy",
+      "norm_label": "emergency guide policy"
+    },
+    {
+      "label": "source_verified Guide Status",
+      "file_type": "concept",
+      "source_file": "docs/wiki/guides-policy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "docs_wiki_guides_policy_source_verified_status",
+      "community": 5,
+      "community_name": "Emergency Guides and Content Policy",
+      "norm_label": "source_verified guide status"
     }
   ],
   "links": [
@@ -712,131 +712,11 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "AGENTS.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "agents_agent_manual",
-      "target": "docs_wiki_architecture_architecture_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
       "source_file": "docs/wiki/architecture.md",
       "source_location": null,
       "weight": 1.0,
       "source": "docs_wiki_architecture_architecture_doc",
       "target": "docs_wiki_data_sources_data_sources_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_architecture_architecture_doc",
-      "target": "docs_wiki_decisions_decisions_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_architecture_architecture_doc",
-      "target": "docs_wiki_workflow_workflow_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/wiki/index.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_index_wiki_index",
-      "target": "docs_wiki_architecture_architecture_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_architecture_core_rag",
-      "target": "docs_wiki_architecture_core_database"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.9,
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_architecture_core_download",
-      "target": "docs_wiki_data_sources_atomic_pack_download"
-    },
-    {
-      "relation": "references",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_architecture_feature_packs",
-      "target": "docs_wiki_architecture_core_download"
-    },
-    {
-      "relation": "references",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_architecture_feature_assistant",
-      "target": "docs_wiki_architecture_core_llm"
-    },
-    {
-      "relation": "references",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_architecture_feature_assistant",
-      "target": "docs_wiki_architecture_core_rag"
-    },
-    {
-      "relation": "references",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_architecture_feature_map",
-      "target": "docs_wiki_architecture_map_engine"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "docs/wiki/guides-policy.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_architecture_feature_guides",
-      "target": "docs_wiki_guides_policy_source_verified_status"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.9,
-      "source_file": "docs/wiki/architecture.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_architecture_feature_packs",
-      "target": "docs_wiki_data_sources_pack_sets"
     },
     {
       "relation": "references",
@@ -859,6 +739,26 @@
       "target": "docs_wiki_data_sources_data_sources_doc"
     },
     {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_architecture_core_download",
+      "target": "docs_wiki_data_sources_atomic_pack_download"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_architecture_feature_packs",
+      "target": "docs_wiki_data_sources_pack_sets"
+    },
+    {
       "relation": "references",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
@@ -866,6 +766,16 @@
       "source_location": null,
       "weight": 1.0,
       "source": "agents_agent_manual",
+      "target": "docs_wiki_decisions_decisions_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_architecture_architecture_doc",
       "target": "docs_wiki_decisions_decisions_doc"
     },
     {
@@ -896,27 +806,7 @@
       "source_location": null,
       "weight": 1.0,
       "source": "agents_agent_manual",
-      "target": "docs_wiki_graphify_graphify_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "AGENTS.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "agents_task_pickup_checklist",
-      "target": "docs_wiki_graphify_graphify_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/STATUS.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_status_status_board",
-      "target": "docs_wiki_graphify_graphify_doc"
+      "target": "docs_wiki_index_wiki_index"
     },
     {
       "relation": "references",
@@ -932,91 +822,31 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/wiki/workflow.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_workflow_workflow_doc",
-      "target": "docs_wiki_graphify_graphify_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "AGENTS.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "agents_agent_manual",
-      "target": "docs_wiki_guides_policy_guides_policy_doc"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "AGENTS.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "agents_emergency_guide_rules",
-      "target": "docs_wiki_guides_policy_guides_policy_doc"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "AGENTS.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "agents_language_policy",
-      "target": "docs_wiki_guides_policy_guides_policy_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/wiki/guides-policy.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_guides_policy_guides_policy_doc",
-      "target": "docs_wiki_workflow_workflow_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/wiki/index.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_index_wiki_index",
-      "target": "docs_wiki_guides_policy_guides_policy_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "AGENTS.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "agents_emergency_guide_rules",
-      "target": "docs_wiki_guides_policy_source_verified_status"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "AGENTS.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "agents_agent_manual",
-      "target": "docs_wiki_index_wiki_index"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
       "source_file": "docs/wiki/index.md",
       "source_location": null,
       "weight": 1.0,
       "source": "docs_wiki_index_wiki_index",
       "target": "docs_status_status_board"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/wiki/index.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_index_wiki_index",
+      "target": "docs_wiki_architecture_architecture_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/wiki/index.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_index_wiki_index",
+      "target": "docs_wiki_guides_policy_guides_policy_doc"
     },
     {
       "relation": "references",
@@ -1062,11 +892,41 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_architecture_architecture_doc",
+      "target": "docs_wiki_workflow_workflow_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/wiki/guides-policy.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_guides_policy_guides_policy_doc",
+      "target": "docs_wiki_workflow_workflow_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
       "source_file": "docs/wiki/workflow.md",
       "source_location": null,
       "weight": 1.0,
       "source": "docs_wiki_workflow_workflow_doc",
       "target": "docs_status_status_board"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/wiki/workflow.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_workflow_workflow_doc",
+      "target": "docs_wiki_graphify_graphify_doc"
     },
     {
       "relation": "references",
@@ -1157,23 +1017,149 @@
       "weight": 1.0,
       "source": "agents_agent_manual",
       "target": "docs_status_status_board"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "docs_wiki_architecture_architecture_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "docs_wiki_graphify_graphify_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "docs_wiki_guides_policy_guides_policy_doc"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_language_policy",
+      "target": "docs_wiki_guides_policy_guides_policy_doc"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_emergency_guide_rules",
+      "target": "docs_wiki_guides_policy_guides_policy_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_emergency_guide_rules",
+      "target": "docs_wiki_guides_policy_source_verified_status"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_task_pickup_checklist",
+      "target": "docs_wiki_graphify_graphify_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/STATUS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_status_status_board",
+      "target": "docs_wiki_graphify_graphify_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_architecture_core_rag",
+      "target": "docs_wiki_architecture_core_database"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_architecture_feature_packs",
+      "target": "docs_wiki_architecture_core_download"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_architecture_feature_assistant",
+      "target": "docs_wiki_architecture_core_llm"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_architecture_feature_assistant",
+      "target": "docs_wiki_architecture_core_rag"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_architecture_feature_map",
+      "target": "docs_wiki_architecture_map_engine"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/wiki/guides-policy.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_architecture_feature_guides",
+      "target": "docs_wiki_guides_policy_source_verified_status"
     }
   ],
   "hyperedges": [
-    {
-      "id": "agents_operating_rules",
-      "label": "Agent Operating Rules",
-      "nodes": [
-        "agents_agent_manual",
-        "docs_wiki_workflow_workflow_doc",
-        "docs_wiki_guides_policy_guides_policy_doc",
-        "docs_wiki_graphify_graphify_doc"
-      ],
-      "relation": "participate_in",
-      "confidence": "INFERRED",
-      "confidence_score": 0.75,
-      "source_file": "AGENTS.md"
-    },
     {
       "id": "stozhar_feature_modules",
       "label": "Stozhar Feature Modules",
@@ -1206,6 +1192,20 @@
       "source_file": "docs/wiki/architecture.md"
     },
     {
+      "id": "agents_operating_rules",
+      "label": "Agent Operating Rules",
+      "nodes": [
+        "agents_agent_manual",
+        "docs_wiki_workflow_workflow_doc",
+        "docs_wiki_guides_policy_guides_policy_doc",
+        "docs_wiki_graphify_graphify_doc"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "AGENTS.md"
+    },
+    {
       "id": "adr_governance_flow",
       "label": "ADR Governance Process",
       "nodes": [
@@ -1219,5 +1219,5 @@
       "source_file": "docs/wiki/decisions.md"
     }
   ],
-  "built_at_commit": "ef6844594d4f2c174451f8b60834d20d15473c13"
+  "built_at_commit": "c1eccbc4c7b274ef2f1a7e00756de9f37810ea47"
 }
