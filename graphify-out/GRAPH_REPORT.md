@@ -4,12 +4,12 @@
 - cluster-only mode — file stats not available
 
 ## Summary
-- 843 nodes · 1416 edges · 96 communities (54 shown, 42 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 52 edges (avg confidence: 0.8)
+- 1096 nodes · 2025 edges · 105 communities (62 shown, 43 thin omitted)
+- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 95 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `fea77b91`
+- Built from commit: `cba1ef1d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -33,8 +33,8 @@
 - [[_COMMUNITY_Development Workflow|Development Workflow]]
 - [[_COMMUNITY_Architecture Overview|Architecture Overview]]
 - [[_COMMUNITY_stozhar_llm_jni.cpp|stozhar_llm_jni.cpp]]
+- [[_COMMUNITY_HuggingFaceAdapterTest|HuggingFaceAdapterTest]]
 - [[_COMMUNITY_LlmEngine|LlmEngine]]
-- [[_COMMUNITY_LlmEngineTest|LlmEngineTest]]
 - [[_COMMUNITY_Local AI Engine (`corellm`)|Local AI Engine (`:core:llm`)]]
 - [[_COMMUNITY_Pull Request Template|Pull Request Template]]
 - [[_COMMUNITY_Shared Domain Contracts|Shared Domain Contracts]]
@@ -70,7 +70,7 @@
 - [[_COMMUNITY_PackVersion|PackVersion]]
 - [[_COMMUNITY_GeoPoint|GeoPoint]]
 - [[_COMMUNITY_DeviceCapabilityProfilerTest|DeviceCapabilityProfilerTest]]
-- [[_COMMUNITY_DataSourceTest|DataSourceTest]]
+- [[_COMMUNITY_SourceEntry|SourceEntry]]
 - [[_COMMUNITY_GuideDomainTest|GuideDomainTest]]
 - [[_COMMUNITY_GuideDomain.kt|GuideDomain.kt]]
 - [[_COMMUNITY_NNNN. Short decision title|NNNN. Short decision title]]
@@ -94,30 +94,39 @@
 - [[_COMMUNITY_SensitiveDataFilter|SensitiveDataFilter]]
 - [[_COMMUNITY_verify_guides.py|verify_guides.py]]
 - [[_COMMUNITY_Emergency Guides Content|Emergency Guides Content]]
+- [[_COMMUNITY_KiwixCatalogAdapter|KiwixCatalogAdapter]]
+- [[_COMMUNITY_KiwixCatalogAdapterTest|KiwixCatalogAdapterTest]]
+- [[_COMMUNITY_SourceRegistryTest|SourceRegistryTest]]
+- [[_COMMUNITY_SourceCheckException|SourceCheckException]]
+- [[_COMMUNITY_HttpFileSourceAdapterTest|HttpFileSourceAdapterTest]]
+- [[_COMMUNITY_SourceVersion|SourceVersion]]
+- [[_COMMUNITY_OverpassAdapterTest|OverpassAdapterTest]]
+- [[_COMMUNITY_Sources Module (`coresources`)|Sources Module (`:core:sources`)]]
+- [[_COMMUNITY_create|create]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `write_guide()` - 52 edges
 2. `default_meta()` - 29 edges
-3. `run_cli()` - 27 edges
-4. `LlmEngine` - 22 edges
-5. `LlmEngineTest` - 22 edges
-6. `FakeNativeBridge` - 20 edges
-7. `Session` - 18 edges
-8. `Java_ua_stozhar_core_llm_JniLlmBridge_nativeGenerate()` - 16 edges
-9. `JniLlmBridge` - 16 edges
-10. `NativeGenerationResult` - 15 edges
+3. `PackVersion` - 29 edges
+4. `run_cli()` - 27 edges
+5. `LlmEngine` - 22 edges
+6. `LlmEngineTest` - 22 edges
+7. `SourceRegistryTest` - 22 edges
+8. `FakeNativeBridge` - 20 edges
+9. `KiwixCatalogAdapterTest` - 19 edges
+10. `Session` - 18 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `exportReport()` --calls--> `ReportExporter`  [INFERRED]
   app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt → app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt
-- `FakeNativeBridge` --references--> `GenerationParams`  [EXTRACTED]
-  core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt → core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt
-- `FakeNativeBridge` --references--> `LlmTokenSink`  [EXTRACTED]
-  core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt → core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt
-- `FakeNativeBridge` --implements--> `LlmNativeBridge`  [EXTRACTED]
-  core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt → core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt
-- `AppLog` --references--> `RollingLogFile`  [EXTRACTED]
-  app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt → app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt
+- `create()` --calls--> `BundledSourceAdapter`  [INFERRED]
+  core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt → core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt
+- `create()` --calls--> `HttpFileSourceAdapter`  [INFERRED]
+  core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt → core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt
+- `create()` --calls--> `HuggingFaceAdapter`  [INFERRED]
+  core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt → core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt
+- `create()` --calls--> `KiwixCatalogAdapter`  [INFERRED]
+  core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt → core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt
 
 ## Import Cycles
 - None detected.
@@ -128,7 +137,7 @@
 - **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **ADR Governance Process** — docs_adr_readme_adr_index, docs_adr_template_adr_template, docs_wiki_decisions_decisions_doc [EXTRACTED 0.95]
 
-## Communities (96 total, 42 thin omitted)
+## Communities (105 total, 43 thin omitted)
 
 ### Community 1 - "Status Board and Task Tracking"
 Cohesion: 0.14
@@ -170,13 +179,13 @@ Nodes (7): Architecture, Dependency rules, Module layout, Offline and data model
 Cohesion: 0.07
 Nodes (50): atomic, build_sampler(), string, ensure_backend_initialized(), GeneratingGuard, session, Java_ua_stozhar_core_llm_JniLlmBridge_nativeCancel(), Java_ua_stozhar_core_llm_JniLlmBridge_nativeGenerate() (+42 more)
 
-### Community 20 - "LlmEngine"
-Cohesion: 0.10
-Nodes (18): File, Long, String, LlmEngineInstrumentedTest, Generation, Boolean, Int, Long (+10 more)
+### Community 20 - "HuggingFaceAdapterTest"
+Cohesion: 0.13
+Nodes (12): HuggingFaceAdapter, HttpUrl, Instant, String, LfsDto, RevisionDto, TreeItemDto, HuggingFaceEntry (+4 more)
 
-### Community 21 - "LlmEngineTest"
-Cohesion: 0.15
-Nodes (15): Class, LlmNativeException, NativeGenerationResult, FakeNativeBridge, Boolean, Long, Pair, String (+7 more)
+### Community 21 - "LlmEngine"
+Cohesion: 0.06
+Nodes (34): Class, File, Long, String, LlmEngineInstrumentedTest, Generation, Boolean, Int (+26 more)
 
 ### Community 22 - "Local AI Engine (`:core:llm`)"
 Cohesion: 0.22
@@ -191,8 +200,8 @@ Cohesion: 0.33
 Nodes (6): Device and guides, Packs and versions, See also, Shared Domain Contracts, Sources and POI, Tests and boundaries
 
 ### Community 37 - "JniLlmBridge"
-Cohesion: 0.11
-Nodes (11): ByteArray, String, sha256(), LlmConfig, JniLlmBridge, Int, Long, String (+3 more)
+Cohesion: 0.12
+Nodes (10): ByteArray, String, sha256(), JniLlmBridge, Int, Long, String, LlmNativeBridge (+2 more)
 
 ### Community 60 - "GenerateGuideAssetsTask"
 Cohesion: 0.25
@@ -200,7 +209,7 @@ Nodes (6): DefaultTask, DirectoryProperty, GenerateGuideAssetsTask, String, Prop
 
 ### Community 68 - "PackVersion"
 Cohesion: 0.12
-Nodes (10): DataPack, Boolean, PackType, PackState, Boolean, PackVersion, DataPackTest, Long (+2 more)
+Nodes (9): DataPack, Boolean, PackState, Boolean, PackVersion, DataPackTest, Long, String (+1 more)
 
 ### Community 69 - "GeoPoint"
 Cohesion: 0.14
@@ -210,9 +219,9 @@ Nodes (10): GeoPoint, isValidLatitude(), isValidLongitude(), Boolean, ofOrNull()
 Cohesion: 0.07
 Nodes (19): ActivityManager, AndroidDeviceProbe, Long, Pair, Set, String, DeviceCapabilityProfiler, List (+11 more)
 
-### Community 71 - "DataSourceTest"
-Cohesion: 0.24
-Nodes (4): DataSource, SourceType, UpdateSignal, DataSourceTest
+### Community 71 - "SourceEntry"
+Cohesion: 0.07
+Nodes (30): AssetManager, PackType, DataSource, SourceType, UpdateSignal, DataSourceTest, BundledSourceAdapter, BundledEntry (+22 more)
 
 ### Community 74 - "NNNN. Short decision title"
 Cohesion: 0.17
@@ -231,8 +240,8 @@ Cohesion: 0.10
 Nodes (11): AppLog, Context, Int, List, String, Int, List, String (+3 more)
 
 ### Community 78 - "Data Sources"
-Cohesion: 0.33
-Nodes (6): Corrections and caveats found by APP-201, Data Sources, Device and packs, Rules, See also, Verified sources
+Cohesion: 0.29
+Nodes (7): Corrections and caveats found by APP-201, Data Sources, Device and packs, Registry and adapters, Rules, See also, Verified sources
 
 ### Community 79 - "Fixed Decisions and ADR Process"
 Cohesion: 0.40
@@ -282,24 +291,56 @@ Nodes (39): collapse_whitespace(), describe_difference(), emit_assets(), Guide, 
 Cohesion: 0.25
 Nodes (7): Adding a guide (APP-404 workflow), Build and CI behavior, Emergency Guides Content, Guide format, Layout, Running the verifier, Stored originals and verbatim comparison
 
+### Community 96 - "KiwixCatalogAdapter"
+Cohesion: 0.20
+Nodes (12): CatalogItem, childElements(), childText(), elementName(), KiwixCatalogAdapter, Boolean, Instant, List (+4 more)
+
+### Community 97 - "KiwixCatalogAdapterTest"
+Cohesion: 0.23
+Nodes (5): CatalogFixture, KiwixCatalogAdapterTest, Boolean, MockWebServer, String
+
+### Community 99 - "SourceCheckException"
+Cohesion: 0.24
+Nodes (13): contentRangeTotal(), HttpFileSourceAdapter, HttpUrl, Instant, List, Long, Pair, String (+5 more)
+
+### Community 100 - "HttpFileSourceAdapterTest"
+Cohesion: 0.17
+Nodes (4): HttpFileSourceAdapterTest, List, MockWebServer, String
+
+### Community 101 - "SourceVersion"
+Cohesion: 0.22
+Nodes (11): EndpointFailure, Instant, String, Osm3sDto, OverpassAdapter, OverpassResponseDto, E, SourceAdapter (+3 more)
+
+### Community 102 - "OverpassAdapterTest"
+Cohesion: 0.27
+Nodes (3): MockWebServer, String, OverpassAdapterTest
+
+### Community 103 - "Sources Module (`:core:sources`)"
+Cohesion: 0.15
+Nodes (13): Adapter contract, Bundled, Dependencies, HTTP file, Hugging Face, Kiwix catalogue, Overpass, See also (+5 more)
+
+### Community 104 - "create"
+Cohesion: 0.40
+Nodes (4): create(), String, SourceAdapters, OkHttpClient
+
 ## Knowledge Gaps
-- **207 isolated node(s):** `model`, `ctx`, `vocab`, `batch`, `n_ctx` (+202 more)
+- **220 isolated node(s):** `model`, `ctx`, `vocab`, `batch`, `n_ctx` (+215 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **42 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **43 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Stozhar Shelter Data Sources — Verification Report (APP-304)` connect `Stozhar Shelter Data Sources — Verification Report (APP-304)` to `index.md`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
-- **Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?**
-  _High betweenness centrality (0.008) - this node is a cross-community bridge._
-- **Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?**
-  _High betweenness centrality (0.006) - this node is a cross-community bridge._
+- **Why does `SourceRegistryException` connect `SourceEntry` to `LlmEngine`?**
+  _High betweenness centrality (0.056) - this node is a cross-community bridge._
+- **Why does `SourceEntry` connect `SourceEntry` to `create`, `SourceCheckException`, `HuggingFaceAdapterTest`, `SourceVersion`?**
+  _High betweenness centrality (0.038) - this node is a cross-community bridge._
+- **Are the 6 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?**
+  _`PackVersion` has 6 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 5 inferred relationships involving `LlmEngine` (e.g. with `.cancelStopsActiveGeneration()` and `.chunkedPromptAndContextLimit()`) actually correct?**
   _`LlmEngine` has 5 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `A parsed guide file and its metadata.`, `Result of a verification run.`, `Normalize CRLF and CR line endings to LF.` to the rest of the system?**
-  _226 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _239 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?**

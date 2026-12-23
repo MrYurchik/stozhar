@@ -22,8 +22,8 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [SourceVersion](SourceVersion.md) (3 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 

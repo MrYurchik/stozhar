@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "docs/STATUS.md": {
-    "mtime": 1798053857.1170094,
-    "ast_hash": "a526ebfc3deeb67b18d535599a9d3c02",
+    "mtime": 1798055441.035316,
+    "ast_hash": "954627f906c91d56a7eeb0069941a9aa",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -30,13 +30,13 @@
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798053857.12744,
-    "ast_hash": "02c32171bd7a6add05e6dd3a236e6415",
+    "mtime": 1798055441.031553,
+    "ast_hash": "2e706f5755a36959f955e18bfeeadebf",
     "semantic_hash": ""
   },
   "docs/wiki/data-sources.md": {
-    "mtime": 1798053136.2589555,
-    "ast_hash": "d499ca07d724f766b6145ea5496695a2",
+    "mtime": 1798055429.3646417,
+    "ast_hash": "f11a554bfe765667eeb8fbb63465bd21",
     "semantic_hash": ""
   },
   "docs/wiki/decisions.md": {
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/index.md": {
-    "mtime": 1798053847.367047,
-    "ast_hash": "94fcbdd7afe2e263e14941ce213e9272",
+    "mtime": 1798055429.3666418,
+    "ast_hash": "b90c0a7a36454cbb460213e7054e4c60",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
@@ -90,8 +90,8 @@
     "semantic_hash": ""
   },
   "build.gradle.kts": {
-    "mtime": 1798050048.8084848,
-    "ast_hash": "c283c0f260c08edf31b3115f75102775",
+    "mtime": 1798055429.3066413,
+    "ast_hash": "0f5d51d3c271c0fea623cca396c5216d",
     "semantic_hash": ""
   },
   "core/database/build.gradle.kts": {
@@ -125,8 +125,8 @@
     "semantic_hash": ""
   },
   "core/sources/build.gradle.kts": {
-    "mtime": 1798050048.811556,
-    "ast_hash": "3174d80bbf4690eb7106a2af8e07d0d2",
+    "mtime": 1798055429.3066413,
+    "ast_hash": "b3837fb3009b07fed5a05106b1af6b88",
     "semantic_hash": ""
   },
   "core/ui/build.gradle.kts": {
@@ -462,6 +462,101 @@
   "content/guides/README.md": {
     "mtime": 1798053847.3561385,
     "ast_hash": "b65df90acefe930ceac681103b7c5c2a",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/assets/sources.json": {
+    "mtime": 1798055429.3076413,
+    "ast_hash": "57fc04f850a880dcd42c42df4142f91d",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt": {
+    "mtime": 1798055429.3106413,
+    "ast_hash": "afc2711e65002b7094d6f77d93265adc",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt": {
+    "mtime": 1798055429.3116415,
+    "ast_hash": "842e71319050a4a2d3b44c2241c996b5",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt": {
+    "mtime": 1798055429.3126414,
+    "ast_hash": "f7edde599167c6b79364d439269e1570",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt": {
+    "mtime": 1798055429.3206415,
+    "ast_hash": "2009543688f32a270b054a3e3beaca76",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt": {
+    "mtime": 1798055429.3236415,
+    "ast_hash": "cb96466bb75326f7db6525497f750a36",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt": {
+    "mtime": 1798055429.3236415,
+    "ast_hash": "5115c97d46f93c1e271a0c849dc9ec21",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt": {
+    "mtime": 1798055429.3246415,
+    "ast_hash": "e02388dc64c01e0030cce4a8d3ecde70",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt": {
+    "mtime": 1798055429.3366416,
+    "ast_hash": "5006d3862a274554a446404612f61faf",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt": {
+    "mtime": 1798055429.3366416,
+    "ast_hash": "5ab9d6a37f4396b098aaf508ef686c5b",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt": {
+    "mtime": 1798055429.3436415,
+    "ast_hash": "b826ab927fc326a7c80e8df325c078b3",
+    "semantic_hash": ""
+  },
+  "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt": {
+    "mtime": 1798055429.3446417,
+    "ast_hash": "46b4f14c7b2c860d4c5653c487c0254e",
+    "semantic_hash": ""
+  },
+  "core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt": {
+    "mtime": 1798055429.3486416,
+    "ast_hash": "babcb5691b6f740387e89b3bc009155f",
+    "semantic_hash": ""
+  },
+  "core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt": {
+    "mtime": 1798055429.3536417,
+    "ast_hash": "356c08dc2605cdef6fffa511c2986416",
+    "semantic_hash": ""
+  },
+  "core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt": {
+    "mtime": 1798055429.3566418,
+    "ast_hash": "7a263e1277062210ae382c854fdd2202",
+    "semantic_hash": ""
+  },
+  "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt": {
+    "mtime": 1798055429.3566418,
+    "ast_hash": "f58fc9b92bd348008dd48a2e02fe0d72",
+    "semantic_hash": ""
+  },
+  "core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt": {
+    "mtime": 1798055429.3566418,
+    "ast_hash": "f19c3d6f7c5b03e41c97479ce567dd56",
+    "semantic_hash": ""
+  },
+  "core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt": {
+    "mtime": 1798055429.3576417,
+    "ast_hash": "e310e3b935a629626b30a20904d01348",
+    "semantic_hash": ""
+  },
+  "docs/wiki/sources-module.md": {
+    "mtime": 1798055429.3666418,
+    "ast_hash": "dab0b54a104e08d01a8f0b40602e03b9",
     "semantic_hash": ""
   }
 }

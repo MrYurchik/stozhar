@@ -2,7 +2,7 @@
 
 > God node · 20 connections · `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 
-**Community:** [LlmEngineTest](LlmEngineTest.md)
+**Community:** [LlmEngine](LlmEngine.md)
 
 ## Connections by Relation
 
@@ -28,7 +28,7 @@
 
 ### references
 - .engineWithFake() `EXTRACTED`
-- [NativeGenerationResult](NativeGenerationResult.md) `EXTRACTED`
+- NativeGenerationResult `EXTRACTED`
 - GenerationParams `EXTRACTED`
 - LlmTokenSink `EXTRACTED`
 - Long `EXTRACTED`

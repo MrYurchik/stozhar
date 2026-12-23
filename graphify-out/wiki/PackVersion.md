@@ -27,17 +27,19 @@
 - **.`differsFrom compares version identity`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 - **.`rejects blank value negative size and malformed checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 - **Boolean** (1 connections)
-- **PackType** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
 - **PackState.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
 - **PackVersion.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 - *... and 4 more nodes in this community*
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (12 shared connections)
+- [SourceCheckException](SourceCheckException.md) (6 shared connections)
+- [SourceVersion](SourceVersion.md) (3 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
+- [create](create.md) (1 shared connections)
 
 ## Source Files
 

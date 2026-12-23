@@ -1,19 +1,20 @@
 # index.md
 
-> 15 nodes · cohesion 0.37
+> 16 nodes · cohesion 0.36
 
 ## Key Concepts
 
-- **index.md** (14 connections) — `docs/wiki/index.md`
-- **architecture.md** (11 connections) — `docs/wiki/architecture.md`
-- **data-sources.md** (9 connections) — `docs/wiki/data-sources.md`
+- **index.md** (15 connections) — `docs/wiki/index.md`
+- **architecture.md** (12 connections) — `docs/wiki/architecture.md`
+- **data-sources.md** (10 connections) — `docs/wiki/data-sources.md`
 - **AGENTS.md** (8 connections) — `AGENTS.md`
 - **workflow.md** (8 connections) — `docs/wiki/workflow.md`
 - **decisions.md** (7 connections) — `docs/wiki/decisions.md`
-- **domain-model.md** (6 connections) — `docs/wiki/domain-model.md`
+- **domain-model.md** (7 connections) — `docs/wiki/domain-model.md`
 - **guides-policy.md** (6 connections) — `docs/wiki/guides-policy.md`
 - **owner-build.md** (5 connections) — `docs/wiki/owner-build.md`
 - **shelters.md** (5 connections) — `docs/wiki/shelters.md`
+- **sources-module.md** (5 connections) — `docs/wiki/sources-module.md`
 - **STATUS.md** (4 connections) — `docs/STATUS.md`
 - **device-profile.md** (4 connections) — `docs/wiki/device-profile.md`
 - **graphify.md** (4 connections) — `docs/wiki/graphify.md`
@@ -51,11 +52,12 @@
 - `docs/wiki/local-ai.md`
 - `docs/wiki/owner-build.md`
 - `docs/wiki/shelters.md`
+- `docs/wiki/sources-module.md`
 - `docs/wiki/workflow.md`
 
 ## Audit Trail
 
-- EXTRACTED: 98 (100%)
+- EXTRACTED: 107 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
