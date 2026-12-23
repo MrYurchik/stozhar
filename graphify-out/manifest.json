@@ -1,72 +1,222 @@
 {
   ".github/ISSUE_TEMPLATE/bug_report.yml": {
-    "mtime": 1798036132.640413,
+    "mtime": 1798046065.104494,
     "ast_hash": "3bf9711ebb31decf0fb8b30abc5e0672",
     "semantic_hash": "3bf9711ebb31decf0fb8b30abc5e0672"
   },
   ".github/PULL_REQUEST_TEMPLATE.md": {
-    "mtime": 1798036132.640413,
+    "mtime": 1798046065.104494,
     "ast_hash": "4f17b2f30e48bb3ddea34e44846ea870",
     "semantic_hash": "4f17b2f30e48bb3ddea34e44846ea870"
   },
   "README.md": {
-    "mtime": 1798036132.640413,
-    "ast_hash": "8ba7ca1637f97dbdc6428c6101a5edc4",
-    "semantic_hash": "8ba7ca1637f97dbdc6428c6101a5edc4"
+    "mtime": 1798046065.104494,
+    "ast_hash": "287a9766da3c4b2fd5d3f22c6f57f9e6",
+    "semantic_hash": ""
   },
   "docs/STATUS.md": {
-    "mtime": 1798036153.4484515,
-    "ast_hash": "806600e3e7bf27f53f65640fc05ee3c4",
-    "semantic_hash": "806600e3e7bf27f53f65640fc05ee3c4"
+    "mtime": 1798046359.4047003,
+    "ast_hash": "971690e9f32ae9a82196f66bef813581",
+    "semantic_hash": ""
   },
   "docs/adr/README.md": {
-    "mtime": 1798036153.4484515,
+    "mtime": 1798046065.107416,
     "ast_hash": "fbb03825d56bf8c3ef9c5b40ff451b25",
     "semantic_hash": "fbb03825d56bf8c3ef9c5b40ff451b25"
   },
   "docs/adr/template.md": {
-    "mtime": 1798036153.4494824,
+    "mtime": 1798046065.1075664,
     "ast_hash": "6b414987e6ac415de0055a79af564cf5",
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798036198.2145555,
+    "mtime": 1798046065.1075664,
     "ast_hash": "3e85495141f474f1182d30ae429a6a8b",
     "semantic_hash": "3e85495141f474f1182d30ae429a6a8b"
   },
   "docs/wiki/data-sources.md": {
-    "mtime": 1798036153.449732,
-    "ast_hash": "4d32cd7c9bf777ae33f8ccc1af1ce042",
-    "semantic_hash": "4d32cd7c9bf777ae33f8ccc1af1ce042"
+    "mtime": 1798046359.267338,
+    "ast_hash": "51c3e6ad3f5248c3d115573e0b16c6d5",
+    "semantic_hash": ""
   },
   "docs/wiki/decisions.md": {
-    "mtime": 1798036153.449732,
+    "mtime": 1798046065.107754,
     "ast_hash": "66bf9a2dc6db9fec4d31f9f28a3c7bc3",
     "semantic_hash": "66bf9a2dc6db9fec4d31f9f28a3c7bc3"
   },
   "docs/wiki/graphify.md": {
-    "mtime": 1798036198.225259,
+    "mtime": 1798046065.107754,
     "ast_hash": "3ef3f10fc1188d381e3a26ede9bced84",
     "semantic_hash": "3ef3f10fc1188d381e3a26ede9bced84"
   },
   "docs/wiki/guides-policy.md": {
-    "mtime": 1798036198.23499,
+    "mtime": 1798046065.107754,
     "ast_hash": "af1ec3519c939a8e4f4e01386ee7973f",
     "semantic_hash": "af1ec3519c939a8e4f4e01386ee7973f"
   },
   "docs/wiki/index.md": {
-    "mtime": 1798036153.449732,
-    "ast_hash": "3fd2d0e9f72330ee42e22329e3c1edd6",
-    "semantic_hash": "3fd2d0e9f72330ee42e22329e3c1edd6"
+    "mtime": 1798046359.4075458,
+    "ast_hash": "e5cddd3b37b8c6d9e0039fee99664c6e",
+    "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
-    "mtime": 1798036153.449732,
+    "mtime": 1798046065.107754,
     "ast_hash": "1fecea5518da2c3625586c46318a519e",
     "semantic_hash": "1fecea5518da2c3625586c46318a519e"
   },
   "AGENTS.md": {
-    "mtime": 1798036153.4474516,
+    "mtime": 1798046065.104494,
     "ast_hash": "af18693b2233db2aaa9efad52e654e73",
     "semantic_hash": "af18693b2233db2aaa9efad52e654e73"
+  },
+  "app/build.gradle.kts": {
+    "mtime": 1798046065.104494,
+    "ast_hash": "8ff6eb04e6e679d9e1e175911b8aee91",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt": {
+    "mtime": 1798046065.1053584,
+    "ast_hash": "7f64e54a1f43b686c7d1a25cdd07adee",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt": {
+    "mtime": 1798046065.1054564,
+    "ast_hash": "bb520862c119a53020df21d25439d2b9",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt": {
+    "mtime": 1798046065.1054564,
+    "ast_hash": "bd687324c44c6efbe742e2148349061e",
+    "semantic_hash": ""
+  },
+  "build.gradle.kts": {
+    "mtime": 1798046065.1056285,
+    "ast_hash": "c283c0f260c08edf31b3115f75102775",
+    "semantic_hash": ""
+  },
+  "core/database/build.gradle.kts": {
+    "mtime": 1798046065.105897,
+    "ast_hash": "cd759ad03f39ddb6de87a357841c0a86",
+    "semantic_hash": ""
+  },
+  "core/device/build.gradle.kts": {
+    "mtime": 1798046065.1059654,
+    "ast_hash": "5456aa1337d8c03ca93fa50d96cb2048",
+    "semantic_hash": ""
+  },
+  "core/download/build.gradle.kts": {
+    "mtime": 1798046065.1061451,
+    "ast_hash": "4e394cba94ee66f6978892e6afcc77e7",
+    "semantic_hash": ""
+  },
+  "core/llm/build.gradle.kts": {
+    "mtime": 1798046065.1063352,
+    "ast_hash": "379429df83ee6e0fdc2568d1cb0afe10",
+    "semantic_hash": ""
+  },
+  "core/model/build.gradle.kts": {
+    "mtime": 1798046065.1064894,
+    "ast_hash": "b6b62b852f1a8c5df8a8827d5184f6ed",
+    "semantic_hash": ""
+  },
+  "core/rag/build.gradle.kts": {
+    "mtime": 1798046065.1064894,
+    "ast_hash": "18f5acc58b36c8a7e03b38095ea4c162",
+    "semantic_hash": ""
+  },
+  "core/sources/build.gradle.kts": {
+    "mtime": 1798046065.1067162,
+    "ast_hash": "3174d80bbf4690eb7106a2af8e07d0d2",
+    "semantic_hash": ""
+  },
+  "core/ui/build.gradle.kts": {
+    "mtime": 1798046065.1068583,
+    "ast_hash": "56f0902cde5c532a0cc84f69aaf10000",
+    "semantic_hash": ""
+  },
+  "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt": {
+    "mtime": 1798046065.1071794,
+    "ast_hash": "c25a653490dd7deaf842a1be9f854588",
+    "semantic_hash": ""
+  },
+  "feature/assistant/build.gradle.kts": {
+    "mtime": 1798046065.1080487,
+    "ast_hash": "4b45fb8017a979ba7a06cd6a4439f9e8",
+    "semantic_hash": ""
+  },
+  "feature/guides/build.gradle.kts": {
+    "mtime": 1798046065.1081243,
+    "ast_hash": "04e6e65d576e5fca5f866755e8fc11c9",
+    "semantic_hash": ""
+  },
+  "feature/library/build.gradle.kts": {
+    "mtime": 1798046065.1083188,
+    "ast_hash": "7f7a7feb24d8c5e9fc92c5c0d70d5732",
+    "semantic_hash": ""
+  },
+  "feature/map/build.gradle.kts": {
+    "mtime": 1798046065.1084607,
+    "ast_hash": "fe2385e29268ff0f34cf1b9dbf490fcb",
+    "semantic_hash": ""
+  },
+  "feature/packs/build.gradle.kts": {
+    "mtime": 1798046065.1086013,
+    "ast_hash": "ed1257ab6b13d0d8fd0cf82a840c0564",
+    "semantic_hash": ""
+  },
+  "feature/tools/build.gradle.kts": {
+    "mtime": 1798046065.1087444,
+    "ast_hash": "632e665e17b93d877a6f3e4841cdc9df",
+    "semantic_hash": ""
+  },
+  "gradlew": {
+    "mtime": 1798046065.1093287,
+    "ast_hash": "a43be8432bac3ffd05b3769aa42fe996",
+    "semantic_hash": ""
+  },
+  "scripts/check.sh": {
+    "mtime": 1798046065.1109788,
+    "ast_hash": "1ea78191e5fae64404074bdac1f95fb7",
+    "semantic_hash": ""
+  },
+  "scripts/deploy-local.sh": {
+    "mtime": 1798046065.1121008,
+    "ast_hash": "e658103adf7404fdf08d21fe36747c8c",
+    "semantic_hash": ""
+  },
+  "scripts/env.sh": {
+    "mtime": 1798046065.1121008,
+    "ast_hash": "333922f51b51d9bc1e6a10fb6d33812e",
+    "semantic_hash": ""
+  },
+  "scripts/setup.sh": {
+    "mtime": 1798046065.1121008,
+    "ast_hash": "6e74bba56dcd483804254adbc146f946",
+    "semantic_hash": ""
+  },
+  "settings.gradle.kts": {
+    "mtime": 1798046065.1121008,
+    "ast_hash": "5cfe004c9bc5bb9f38a061f366163824",
+    "semantic_hash": ""
+  },
+  ".github/workflows/ci.yml": {
+    "mtime": 1798046065.104494,
+    "ast_hash": "22785b4fa223d265db8bab06d7d3df58",
+    "semantic_hash": ""
+  },
+  ".maestro/smoke.yaml": {
+    "mtime": 1798046065.104494,
+    "ast_hash": "e9282e478384e7251378bb5db8d56a92",
+    "semantic_hash": ""
+  },
+  "config/detekt/detekt.yml": {
+    "mtime": 1798046065.1057487,
+    "ast_hash": "e2bac0dc32d01dcbca7677d477a5199e",
+    "semantic_hash": ""
+  },
+  "docs/SOURCES.md": {
+    "mtime": 1798046352.4396896,
+    "ast_hash": "c11f12b9091d0b4f801a343880b01aee",
+    "semantic_hash": ""
   }
 }

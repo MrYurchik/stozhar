@@ -1,52 +1,50 @@
 {
   "communities": {
     "0": [
-      "docs_adr_readme_adr_index",
-      "docs_adr_template_adr_template",
-      "docs_wiki_architecture_architecture_doc",
-      "docs_wiki_data_sources_data_sources_doc",
-      "docs_wiki_decisions_decisions_doc",
-      "docs_wiki_index_wiki_index"
+      "docs_adr_readme_adr_index"
     ],
     "1": [
-      "agents_agent_manual",
-      "agents_task_pickup_checklist",
+      "docs_status_stozhar_status_board",
+      "docs_status_status_legend",
+      "docs_status_task_statuses",
+      "docs_status_e0_infrastructure",
+      "docs_status_e1_foundation",
+      "docs_status_e2_packs_and_updates",
+      "docs_status_e3_map",
+      "docs_status_e4_knowledge",
+      "docs_status_e5_tools",
+      "docs_status_e6_local_ai",
+      "docs_status_e7_release",
+      "docs_status_e8_post_mvp",
       "docs_status_owner_checkpoints",
-      "docs_status_status_board",
-      "docs_wiki_graphify_graphify_doc",
-      "docs_wiki_workflow_deploy_local_script",
-      "docs_wiki_workflow_workflow_doc"
+      "docs_status_notes"
     ],
     "2": [
-      "agents_definition_of_done",
-      "docs_wiki_decisions_gplv3_license",
-      "docs_wiki_workflow_check_script",
-      "github_pull_request_template_pr_template",
-      "readme_offline_first_architecture",
-      "readme_stozhar"
+      "readme",
+      "readme_stozhar",
+      "readme_status",
+      "readme_planned_features",
+      "readme_tech_stack",
+      "readme_building",
+      "readme_development_environment",
+      "readme_building_the_app",
+      "readme_local_deploy_and_smoke_test",
+      "readme_checks_and_ci",
+      "readme_project_layout",
+      "readme_contributing",
+      "readme_license"
     ],
     "3": [
-      "docs_wiki_architecture_core_database",
-      "docs_wiki_architecture_core_llm",
-      "docs_wiki_architecture_core_rag",
-      "docs_wiki_architecture_feature_assistant"
+      "docs_wiki_architecture_core_database"
     ],
     "4": [
-      "docs_wiki_architecture_core_download",
-      "docs_wiki_architecture_feature_packs",
-      "docs_wiki_data_sources_atomic_pack_download",
-      "docs_wiki_data_sources_pack_sets"
+      "docs_wiki_architecture_core_download"
     ],
     "5": [
-      "agents_emergency_guide_rules",
-      "agents_language_policy",
-      "docs_wiki_architecture_feature_guides",
-      "docs_wiki_guides_policy_guides_policy_doc",
-      "docs_wiki_guides_policy_source_verified_status"
+      "agents_emergency_guide_rules"
     ],
     "6": [
-      "docs_wiki_architecture_feature_map",
-      "docs_wiki_architecture_map_engine"
+      "docs_wiki_architecture_feature_map"
     ],
     "7": [
       "docs_wiki_architecture_core_model"
@@ -59,155 +57,479 @@
     ],
     "10": [
       "github_issue_template_bug_report_bug_report_template"
+    ],
+    "11": [
+      "scripts_setup",
+      "scripts_setup_sh__entry",
+      "scripts_setup_info",
+      "scripts_setup_warn",
+      "scripts_setup_die",
+      "scripts_setup_usage",
+      "scripts_setup_cleanup",
+      "scripts_setup_sha256_of",
+      "scripts_setup_download_verified",
+      "scripts_setup_set_ini_value",
+      "scripts_setup_assert_contains",
+      "scripts_setup_preflight",
+      "scripts_setup_install_jdk",
+      "scripts_setup_install_cmdline_tools",
+      "scripts_setup_android_sdk_install",
+      "scripts_setup_install_android_sdk_packages",
+      "scripts_setup_verify_android_sdk_pins",
+      "scripts_setup_create_avd",
+      "scripts_setup_pick_emulator_port",
+      "scripts_setup_verify_emulator_boot",
+      "scripts_setup_write_env_file",
+      "scripts_setup_write_local_properties",
+      "scripts_setup_print_summary",
+      "scripts_setup_parse_args",
+      "scripts_setup_main"
+    ],
+    "12": [
+      "agents",
+      "docs_status",
+      "docs_adr_readme",
+      "docs_adr_readme_architecture_decision_records",
+      "docs_adr_readme_naming_and_format",
+      "docs_adr_readme_process",
+      "docs_adr_readme_index",
+      "docs_adr_template",
+      "docs_wiki_architecture",
+      "docs_wiki_data_sources",
+      "docs_wiki_decisions",
+      "docs_wiki_graphify",
+      "docs_wiki_guides_policy",
+      "docs_wiki_index",
+      "docs_wiki_index_stozhar_llm_wiki_index",
+      "docs_wiki_index_articles",
+      "docs_wiki_index_graph_entry_points",
+      "docs_wiki_index_source_of_truth",
+      "docs_wiki_workflow"
+    ],
+    "13": [
+      "scripts_deploy_local",
+      "scripts_deploy_local_sh__entry",
+      "scripts_deploy_local_usage",
+      "scripts_deploy_local_record_step",
+      "scripts_deploy_local_fail",
+      "scripts_deploy_local_write_report",
+      "scripts_deploy_local_on_exit",
+      "scripts_deploy_local_app_pids",
+      "scripts_deploy_local_app_activity_records",
+      "scripts_deploy_local_wait_for_process_exit",
+      "scripts_deploy_local_activity_is_focused",
+      "scripts_deploy_local_wait_for_app_focus",
+      "scripts_deploy_local_app_has_drawn",
+      "scripts_deploy_local_wait_for_app_drawn",
+      "scripts_deploy_local_parse_launch_field",
+      "scripts_deploy_local_launch_metadata_ok",
+      "scripts_deploy_local_install_maestro",
+      "scripts_deploy_local_resolve_maestro"
+    ],
+    "14": [
+      "agents_agents_md_stozhar_agent_manual",
+      "agents_1_immutable_decisions",
+      "agents_module_boundaries",
+      "agents_2_language_policy",
+      "agents_3_roles",
+      "agents_4_development_process",
+      "agents_parallel_work",
+      "agents_licensing_and_dependencies",
+      "agents_forbidden",
+      "agents_5_definition_of_done",
+      "agents_6_guide_content_rules",
+      "agents_7_owner_checkpoints",
+      "agents_8_graphify_llm_wiki_workflow",
+      "agents_query_before_coding",
+      "agents_updating_the_graph_and_wiki",
+      "agents_9_picking_up_a_task",
+      "agents_10_repository_layout"
+    ],
+    "15": [
+      "docs_sources",
+      "docs_sources_stozhar_data_sources_verification_report_app_201",
+      "docs_sources_summary",
+      "docs_sources_1_map_mapsforge_ukraine_map",
+      "docs_sources_2_poi_mapsforge_ukraine_poi",
+      "docs_sources_3_additional_poi_overpass_api_per_oblast",
+      "docs_sources_4_settlements_geonames_ua_zip",
+      "docs_sources_5_routes_brouter_segments",
+      "docs_sources_6_wikipedia_kiwix_catalogue_and_zim_files",
+      "docs_sources_7_ai_models_hugging_face",
+      "docs_sources_8_guides_content_guides_in_the_apk",
+      "docs_sources_cross_source_findings_and_recommendations",
+      "docs_sources_verification_commands_reproducible",
+      "docs_sources_references"
+    ],
+    "16": [
+      "app_src_main_kotlin_ua_stozhar_app_mainactivity",
+      "app_src_main_kotlin_ua_stozhar_app_mainactivity_mainactivity",
+      "componentactivity",
+      "app_src_main_kotlin_ua_stozhar_app_mainactivity_mainactivity_oncreate",
+      "bundle",
+      "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
+      "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_skeletonscreen",
+      "modifier",
+      "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhartheme",
+      "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhartheme_stozhartheme"
+    ],
+    "17": [
+      "docs_wiki_workflow_development_workflow",
+      "docs_wiki_workflow_roles",
+      "docs_wiki_workflow_task_lifecycle",
+      "docs_wiki_workflow_branch_and_commit_rules",
+      "docs_wiki_workflow_pull_request_flow",
+      "docs_wiki_workflow_parallel_work_constraints",
+      "docs_wiki_workflow_definition_of_done",
+      "docs_wiki_workflow_forbidden",
+      "docs_wiki_workflow_dependencies_and_releases",
+      "docs_wiki_workflow_see_also"
+    ],
+    "18": [
+      "docs_wiki_architecture_architecture",
+      "docs_wiki_architecture_module_layout",
+      "docs_wiki_architecture_dependency_rules",
+      "docs_wiki_architecture_technology_stack",
+      "docs_wiki_architecture_offline_and_data_model",
+      "docs_wiki_architecture_repository_state",
+      "docs_wiki_architecture_see_also"
+    ],
+    "19": [
+      "docs_wiki_graphify_graphify_and_the_knowledge_graph",
+      "docs_wiki_graphify_artifacts",
+      "docs_wiki_graphify_before_coding",
+      "docs_wiki_graphify_after_changing_code_or_docs",
+      "docs_wiki_graphify_how_the_wiki_export_works",
+      "docs_wiki_graphify_troubleshooting",
+      "docs_wiki_graphify_see_also"
+    ],
+    "20": [
+      "docs_wiki_guides_policy_emergency_guide_policy",
+      "docs_wiki_guides_policy_allowed_sources",
+      "docs_wiki_guides_policy_verbatim_requirement",
+      "docs_wiki_guides_policy_guide_metadata_and_statuses",
+      "docs_wiki_guides_policy_topics_in_scope",
+      "docs_wiki_guides_policy_ai_behavior",
+      "docs_wiki_guides_policy_see_also"
+    ],
+    "21": [
+      "docs_adr_template_nnnn_short_decision_title",
+      "docs_adr_template_context",
+      "docs_adr_template_decision",
+      "docs_adr_template_alternatives_considered",
+      "docs_adr_template_consequences",
+      "docs_adr_template_links"
+    ],
+    "22": [
+      "docs_wiki_data_sources_data_sources",
+      "docs_wiki_data_sources_verified_sources",
+      "docs_wiki_data_sources_corrections_and_caveats_found_by_app_201",
+      "docs_wiki_data_sources_rules",
+      "docs_wiki_data_sources_device_and_packs",
+      "docs_wiki_data_sources_see_also"
+    ],
+    "23": [
+      "github_pull_request_template",
+      "github_pull_request_template_what_changed",
+      "github_pull_request_template_related_task",
+      "github_pull_request_template_how_to_verify",
+      "github_pull_request_template_screenshots_screen_recording",
+      "github_pull_request_template_checklist"
+    ],
+    "24": [
+      "docs_wiki_decisions_fixed_decisions_and_adr_process",
+      "docs_wiki_decisions_product_and_platform",
+      "docs_wiki_decisions_technology",
+      "docs_wiki_decisions_safety_and_content",
+      "docs_wiki_decisions_adr_process"
+    ],
+    "25": [
+      "app_src_main_kotlin_ua_stozhar_app_stozharapplication",
+      "app_src_main_kotlin_ua_stozhar_app_stozharapplication_stozharapplication",
+      "application"
+    ],
+    "26": [
+      "scripts_check",
+      "scripts_check_sh__entry"
+    ],
+    "27": [
+      "scripts_env",
+      "scripts_env_sh__entry"
+    ],
+    "28": [
+      "agents_agent_manual"
+    ],
+    "29": [
+      "agents_definition_of_done"
+    ],
+    "30": [
+      "agents_language_policy"
+    ],
+    "31": [
+      "agents_task_pickup_checklist"
+    ],
+    "32": [
+      "app_build_gradle"
+    ],
+    "33": [
+      "build_gradle"
+    ],
+    "34": [
+      "core_database_build_gradle"
+    ],
+    "35": [
+      "core_device_build_gradle"
+    ],
+    "36": [
+      "core_download_build_gradle"
+    ],
+    "37": [
+      "core_llm_build_gradle"
+    ],
+    "38": [
+      "core_model_build_gradle"
+    ],
+    "39": [
+      "core_rag_build_gradle"
+    ],
+    "40": [
+      "core_sources_build_gradle"
+    ],
+    "41": [
+      "core_ui_build_gradle"
+    ],
+    "42": [
+      "docs_adr_template_adr_template"
+    ],
+    "43": [
+      "docs_wiki_architecture_architecture_doc"
+    ],
+    "44": [
+      "docs_wiki_architecture_core_llm"
+    ],
+    "45": [
+      "docs_wiki_architecture_core_rag"
+    ],
+    "46": [
+      "docs_wiki_architecture_feature_assistant"
+    ],
+    "47": [
+      "docs_wiki_architecture_feature_guides"
+    ],
+    "48": [
+      "docs_wiki_architecture_feature_packs"
+    ],
+    "49": [
+      "docs_wiki_architecture_map_engine"
+    ],
+    "50": [
+      "docs_wiki_data_sources_atomic_pack_download"
+    ],
+    "51": [
+      "docs_wiki_data_sources_data_sources_doc"
+    ],
+    "52": [
+      "docs_wiki_data_sources_pack_sets"
+    ],
+    "53": [
+      "docs_wiki_decisions_gplv3_license"
+    ],
+    "54": [
+      "docs_wiki_graphify_graphify_doc"
+    ],
+    "55": [
+      "docs_wiki_guides_policy_source_verified_status"
+    ],
+    "56": [
+      "docs_wiki_index_wiki_index"
+    ],
+    "57": [
+      "docs_wiki_workflow_check_script"
+    ],
+    "58": [
+      "docs_wiki_workflow_deploy_local_script"
+    ],
+    "59": [
+      "feature_assistant_build_gradle"
+    ],
+    "60": [
+      "feature_guides_build_gradle"
+    ],
+    "61": [
+      "feature_library_build_gradle"
+    ],
+    "62": [
+      "feature_map_build_gradle"
+    ],
+    "63": [
+      "feature_packs_build_gradle"
+    ],
+    "64": [
+      "feature_tools_build_gradle"
+    ],
+    "65": [
+      "github_pull_request_template_pr_template"
+    ],
+    "66": [
+      "readme_offline_first_architecture"
+    ],
+    "67": [
+      "settings_gradle"
     ]
   },
   "cohesion": {
-    "0": 0.6666666666666666,
-    "1": 0.5714285714285714,
-    "2": 0.4,
-    "3": 0.5,
-    "4": 0.5,
-    "5": 0.4,
+    "0": 1.0,
+    "1": 0.14285714285714285,
+    "2": 0.15384615384615385,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
     "6": 1.0,
     "7": 1.0,
     "8": 1.0,
     "9": 1.0,
-    "10": 1.0
+    "10": 1.0,
+    "11": 0.22666666666666666,
+    "12": 0.18128654970760233,
+    "13": 0.19607843137254902,
+    "14": 0.11764705882352941,
+    "15": 0.14285714285714285,
+    "16": 0.2,
+    "17": 0.2,
+    "18": 0.2857142857142857,
+    "19": 0.2857142857142857,
+    "20": 0.2857142857142857,
+    "21": 0.3333333333333333,
+    "22": 0.3333333333333333,
+    "23": 0.3333333333333333,
+    "24": 0.4,
+    "25": 0.6666666666666666,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0,
+    "45": 1.0,
+    "46": 1.0,
+    "47": 1.0,
+    "48": 1.0,
+    "49": 1.0,
+    "50": 1.0,
+    "51": 1.0,
+    "52": 1.0,
+    "53": 1.0,
+    "54": 1.0,
+    "55": 1.0,
+    "56": 1.0,
+    "57": 1.0,
+    "58": 1.0,
+    "59": 1.0,
+    "60": 1.0,
+    "61": 1.0,
+    "62": 1.0,
+    "63": 1.0,
+    "64": 1.0,
+    "65": 1.0,
+    "66": 1.0,
+    "67": 1.0
   },
   "gods": [
     {
-      "id": "agents_agent_manual",
-      "label": "Stozhar Agent Manual",
-      "degree": 14
+      "id": "scripts_setup_main",
+      "label": "main()",
+      "degree": 15
     },
     {
-      "id": "docs_wiki_workflow_workflow_doc",
+      "id": "docs_sources_stozhar_data_sources_verification_report_app_201",
+      "label": "Stozhar Data Sources — Verification Report (APP-201)",
+      "degree": 13
+    },
+    {
+      "id": "scripts_setup_info",
+      "label": "info()",
+      "degree": 12
+    },
+    {
+      "id": "scripts_setup_die",
+      "label": "die()",
+      "degree": 12
+    },
+    {
+      "id": "agents_agents_md_stozhar_agent_manual",
+      "label": "AGENTS.md — Stozhar Agent Manual",
+      "degree": 11
+    },
+    {
+      "id": "docs_status_task_statuses",
+      "label": "Task statuses",
+      "degree": 10
+    },
+    {
+      "id": "docs_wiki_workflow_development_workflow",
       "label": "Development Workflow",
       "degree": 10
     },
     {
-      "id": "docs_wiki_index_wiki_index",
-      "label": "Stozhar LLM Wiki Index",
+      "id": "scripts_deploy_local_sh__entry",
+      "label": "deploy-local.sh script",
       "degree": 9
-    },
-    {
-      "id": "docs_wiki_decisions_decisions_doc",
-      "label": "Fixed Decisions and ADR Process",
-      "degree": 7
-    },
-    {
-      "id": "docs_wiki_guides_policy_guides_policy_doc",
-      "label": "Emergency Guide Policy",
-      "degree": 6
-    },
-    {
-      "id": "docs_wiki_architecture_architecture_doc",
-      "label": "Architecture Documentation",
-      "degree": 5
-    },
-    {
-      "id": "docs_wiki_graphify_graphify_doc",
-      "label": "Graphify Knowledge Graph Documentation",
-      "degree": 5
     },
     {
       "id": "readme_stozhar",
       "label": "Stozhar",
-      "degree": 4
+      "degree": 7
     },
     {
-      "id": "docs_adr_readme_adr_index",
-      "label": "ADR Index",
-      "degree": 4
-    },
-    {
-      "id": "docs_wiki_workflow_check_script",
-      "label": "scripts/check.sh",
-      "degree": 4
+      "id": "docs_wiki_graphify_graphify_and_the_knowledge_graph",
+      "label": "Graphify and the Knowledge Graph",
+      "degree": 7
     }
   ],
-  "surprises": [
-    {
-      "source": "English-Only Repository Documentation Policy",
-      "target": "Emergency Guide Policy",
-      "source_files": [
-        "AGENTS.md",
-        "docs/wiki/guides-policy.md"
-      ],
-      "confidence": "INFERRED",
-      "relation": "conceptually_related_to",
-      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `English-Only Repository Documentation Policy` unexpectedly reaches hub `Emergency Guide Policy`"
-    },
-    {
-      "source": "Stozhar Agent Manual",
-      "target": "Stozhar",
-      "source_files": [
-        "AGENTS.md",
-        "README.md"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "references",
-      "why": "connects across different repos/directories; bridges separate communities"
-    },
-    {
-      "source": "Stozhar Agent Manual",
-      "target": "ADR Index",
-      "source_files": [
-        "AGENTS.md",
-        "docs/adr/README.md"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "references",
-      "why": "connects across different repos/directories; bridges separate communities"
-    },
-    {
-      "source": "Stozhar Agent Manual",
-      "target": "Fixed Decisions and ADR Process",
-      "source_files": [
-        "AGENTS.md",
-        "docs/wiki/decisions.md"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "references",
-      "why": "connects across different repos/directories; bridges separate communities"
-    },
-    {
-      "source": "Stozhar Agent Manual",
-      "target": "Stozhar LLM Wiki Index",
-      "source_files": [
-        "AGENTS.md",
-        "docs/wiki/index.md"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "references",
-      "why": "connects across different repos/directories; bridges separate communities"
-    }
-  ],
+  "surprises": [],
   "questions": [
     {
       "type": "bridge_node",
-      "question": "Why does `Stozhar Agent Manual` connect `Agent Manual and Delivery Workflow` to `Project Docs, Decisions and ADRs`, `Project Standards and Onboarding`, `Emergency Guides and Content Policy`?",
-      "why": "High betweenness centrality (0.199) - this node is a cross-community bridge."
+      "question": "Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `Docs Index and References`?",
+      "why": "High betweenness centrality (0.057) - this node is a cross-community bridge."
     },
     {
       "type": "bridge_node",
-      "question": "Why does `Development Workflow` connect `Agent Manual and Delivery Workflow` to `Project Docs, Decisions and ADRs`, `Project Standards and Onboarding`, `Emergency Guides and Content Policy`?",
-      "why": "High betweenness centrality (0.079) - this node is a cross-community bridge."
-    },
-    {
-      "type": "bridge_node",
-      "question": "Why does `Stozhar` connect `Project Standards and Onboarding` to `Agent Manual and Delivery Workflow`?",
-      "why": "High betweenness centrality (0.068) - this node is a cross-community bridge."
-    },
-    {
-      "type": "verify_inferred",
-      "question": "Are the 2 inferred relationships involving `Emergency Guide Policy` (e.g. with `Emergency Guide Content Rules` and `English-Only Repository Documentation Policy`) actually correct?",
-      "why": "`Emergency Guide Policy` has 2 INFERRED edges - model-reasoned connections that need verification."
+      "question": "Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `Docs Index and References`?",
+      "why": "High betweenness centrality (0.046) - this node is a cross-community bridge."
     },
     {
       "type": "isolated_nodes",
-      "question": "What connects `Offline-First Architecture`, `Bug Report Template`, `Atomic Pack Download (.part + SHA-256)` to the rest of the system?",
-      "why": "13 weakly-connected nodes found - possible documentation gaps or missing edges."
+      "question": "What connects `check.sh script`, `env.sh script`, `What changed` to the rest of the system?",
+      "why": "132 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Status Board and Task Tracking` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `APP-201 Data Sources Verification` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected."
     }
   ]
 }
