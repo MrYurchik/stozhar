@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-23 (APP-102).
+Last updated: 2026-12-23 (APP-103).
 
 ### E0. Infrastructure
 
@@ -34,8 +34,8 @@ Last updated: 2026-12-23 (APP-102).
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
 | APP-101 | Theme and navigation | APP-003 | TODO | Tabs, OLED dark theme, About screen |
-| APP-102 | Shared contracts | APP-003 | REVIEW | Branch `feat/APP-102-core-model`; `:core:model` contracts and unit tests, PR open |
-| APP-103 | Database | APP-102 | TODO | Room + BundledSQLiteDriver, FTS5, migrations |
+| APP-102 | Shared contracts | APP-003 | DONE | `:core:model` contracts and 30 unit tests merged (`a39e826`) |
+| APP-103 | Database | APP-102 | REVIEW | Branch `feat/APP-103-database-fts5`; Room + BundledSQLiteDriver, FTS5 search, migrations and instrumented tests, PR open |
 | APP-104 | Device profile | APP-102 | TODO | RAM, ABI, CPU features, storage, Android version |
 
 ### E2. Packs and updates

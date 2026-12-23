@@ -1,15 +1,16 @@
-# Graph Report - .  (2026-12-23)
+# Graph Report - t_f44f4613  (2026-12-23)
 
 ## Corpus Check
-- cluster-only mode — file stats not available
+- 71 files · ~27,311 words
+- Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 327 nodes · 375 edges · 74 communities (37 shown, 37 thin omitted)
-- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 21 edges (avg confidence: 0.8)
+- 436 nodes · 536 edges · 83 communities (44 shown, 39 thin omitted)
+- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 26 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `56c4f888`
+- Built from commit: `a39e8269`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -36,9 +37,9 @@
 - [[_COMMUNITY_Graphify Knowledge Graph Docs|Graphify Knowledge Graph Docs]]
 - [[_COMMUNITY_Emergency Guide Policy|Emergency Guide Policy]]
 - [[_COMMUNITY_ADR Template Sections|ADR Template Sections]]
-- [[_COMMUNITY_Data Sources Wiki|Data Sources Wiki]]
+- [[_COMMUNITY_PoiFts5SearchTest|PoiFts5SearchTest]]
 - [[_COMMUNITY_Pull Request Template|Pull Request Template]]
-- [[_COMMUNITY_Fixed Decisions and ADR Process|Fixed Decisions and ADR Process]]
+- [[_COMMUNITY_PoiDao|PoiDao]]
 - [[_COMMUNITY_Application Entry Point|Application Entry Point]]
 - [[_COMMUNITY_check.sh Quality Gate|check.sh Quality Gate]]
 - [[_COMMUNITY_env.sh Toolchain Environment|env.sh Toolchain Environment]]
@@ -71,21 +72,37 @@
 - [[_COMMUNITY_DataSourceTest|DataSourceTest]]
 - [[_COMMUNITY_GuideDomainTest|GuideDomainTest]]
 - [[_COMMUNITY_GuideDomain.kt|GuideDomain.kt]]
+- [[_COMMUNITY_StozharDatabase|StozharDatabase]]
+- [[_COMMUNITY_FtsQueryTest|FtsQueryTest]]
+- [[_COMMUNITY_Database (`coredatabase`)|Database (`:core:database`)]]
+- [[_COMMUNITY_StozharDatabaseMigrationTest|StozharDatabaseMigrationTest]]
+- [[_COMMUNITY_StozharTypeConverters|StozharTypeConverters]]
+- [[_COMMUNITY_.query|.query]]
+- [[_COMMUNITY_Shared Domain Contracts|Shared Domain Contracts]]
+- [[_COMMUNITY_DatabaseMigrations|DatabaseMigrations]]
+- [[_COMMUNITY_FtsQuery|FtsQuery]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `main()` - 15 edges
-2. `PackVersion` - 14 edges
-3. `Stozhar Data Sources — Verification Report (APP-201)` - 13 edges
-4. `info()` - 12 edges
-5. `die()` - 12 edges
-6. `DataPackTest` - 11 edges
-7. `AGENTS.md — Stozhar Agent Manual` - 11 edges
-8. `Task statuses` - 10 edges
-9. `Development Workflow` - 10 edges
-10. `deploy-local.sh script` - 9 edges
+1. `PoiFts5SearchTest` - 19 edges
+2. `main()` - 15 edges
+3. `PackVersion` - 14 edges
+4. `Stozhar Data Sources — Verification Report (APP-201)` - 13 edges
+5. `PoiDao` - 12 edges
+6. `info()` - 12 edges
+7. `die()` - 12 edges
+8. `PoiEntity` - 11 edges
+9. `GeoPoint` - 11 edges
+10. `DataPackTest` - 11 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `PoiFts5SearchTest` --references--> `PoiDao`  [EXTRACTED]
+  core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt → core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt
+- `PoiFts5SearchTest` --references--> `StozharDatabase`  [EXTRACTED]
+  core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt → core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt
+- `toModel()` --calls--> `GeoPoint`  [INFERRED]
+  core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt → core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt
+- `toModel()` --references--> `Poi`  [EXTRACTED]
+  core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt → core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt
 
 ## Import Cycles
 - None detected.
@@ -96,7 +113,7 @@
 - **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **ADR Governance Process** — docs_adr_readme_adr_index, docs_adr_template_adr_template, docs_wiki_decisions_decisions_doc [EXTRACTED 0.95]
 
-## Communities (74 total, 37 thin omitted)
+## Communities (83 total, 39 thin omitted)
 
 ### Community 1 - "Status Board and Task Tracking"
 Cohesion: 0.14
@@ -111,8 +128,8 @@ Cohesion: 0.23
 Nodes (21): android_sdk_install(), assert_contains(), create_avd(), die(), download_verified(), info(), install_android_sdk_packages(), install_cmdline_tools() (+13 more)
 
 ### Community 12 - "index.md"
-Cohesion: 0.13
-Nodes (14): Architecture Decision Records, Index, Naming and format, Process, Device and guides, Packs and versions, See also, Shared Domain Contracts (+6 more)
+Cohesion: 0.10
+Nodes (19): Architecture Decision Records, Index, Naming and format, Process, Corrections and caveats found by APP-201, Data Sources, Device and packs, Rules (+11 more)
 
 ### Community 13 - "deploy-local.sh Smoke Script"
 Cohesion: 0.20
@@ -150,25 +167,25 @@ Nodes (7): AI behavior, Allowed sources, Emergency Guide Policy, Guide metadata 
 Cohesion: 0.33
 Nodes (6): Alternatives considered, Consequences, Context, Decision, Links, NNNN. Short decision title
 
-### Community 22 - "Data Sources Wiki"
-Cohesion: 0.33
-Nodes (6): Corrections and caveats found by APP-201, Data Sources, Device and packs, Rules, See also, Verified sources
+### Community 22 - "PoiFts5SearchTest"
+Cohesion: 0.21
+Nodes (5): Context, List, String, SupportSQLiteQuery, PoiFts5SearchTest
 
 ### Community 23 - "Pull Request Template"
 Cohesion: 0.33
 Nodes (5): Checklist, How to verify, Related task, Screenshots / screen recording, What changed
 
-### Community 24 - "Fixed Decisions and ADR Process"
-Cohesion: 0.40
-Nodes (5): ADR process, Fixed Decisions and ADR Process, Product and platform, Safety and content, Technology
+### Community 24 - "PoiDao"
+Cohesion: 0.16
+Nodes (8): Int, List, String, SupportSQLiteQuery, PoiDao, PoiEntity, toEntity(), Flow
 
 ### Community 68 - "PackVersion"
 Cohesion: 0.12
 Nodes (10): DataPack, Boolean, PackType, PackState, Boolean, PackVersion, DataPackTest, Long (+2 more)
 
 ### Community 69 - "GeoPoint"
-Cohesion: 0.14
-Nodes (10): GeoPoint, isValidLatitude(), isValidLongitude(), Boolean, ofOrNull(), Poi, PoiCategory, GeoPointTest (+2 more)
+Cohesion: 0.13
+Nodes (11): toModel(), PoiEntityTest, GeoPoint, isValidLatitude(), isValidLongitude(), Boolean, ofOrNull(), Poi (+3 more)
 
 ### Community 70 - "DeviceProfileTest"
 Cohesion: 0.24
@@ -178,25 +195,53 @@ Nodes (4): Abi, DeviceProfile, DeviceProfileTest, Long
 Cohesion: 0.24
 Nodes (4): DataSource, SourceType, UpdateSignal, DataSourceTest
 
+### Community 74 - "StozharDatabase"
+Cohesion: 0.19
+Nodes (12): List, String, PoiFts5Callback, PoiFts5Schema, builder(), create(), Context, String (+4 more)
+
+### Community 76 - "Database (`:core:database`)"
+Cohesion: 0.22
+Nodes (9): Consumers, Database (`:core:database`), FTS5 table and triggers, Migrations, Schema, Search, Stack, Tests (+1 more)
+
+### Community 77 - "StozharDatabaseMigrationTest"
+Cohesion: 0.33
+Nodes (3): String, StozharDatabaseMigrationTest, MigrationTestHelper
+
+### Community 78 - "StozharTypeConverters"
+Cohesion: 0.38
+Nodes (3): String, StozharTypeConverters, PoiCategory
+
+### Community 79 - ".query"
+Cohesion: 0.33
+Nodes (4): Int, String, SupportSQLiteQuery, PoiSearch
+
+### Community 80 - "Shared Domain Contracts"
+Cohesion: 0.33
+Nodes (6): Device and guides, Packs and versions, See also, Shared Domain Contracts, Sources and POI, Tests and boundaries
+
+### Community 81 - "DatabaseMigrations"
+Cohesion: 0.50
+Nodes (3): Array, DatabaseMigrations, Migration
+
 ## Knowledge Gaps
-- **140 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+135 more)
+- **145 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+140 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **37 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **39 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `PoiEntity` connect `PoiDao` to `PoiFts5SearchTest`?**
+  _High betweenness centrality (0.021) - this node is a cross-community bridge._
 - **Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
-- **Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?**
-  _High betweenness centrality (0.026) - this node is a cross-community bridge._
+  _High betweenness centrality (0.020) - this node is a cross-community bridge._
+- **Why does `toModel()` connect `GeoPoint` to `PoiDao`?**
+  _High betweenness centrality (0.019) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?**
   _`PackVersion` has 4 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PackType`, `SourceType`, `UpdateSignal` to the rest of the system?**
-  _143 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _148 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `index.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.12615384615384614 - nodes in this community are weakly interconnected._
-- **Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?**
-  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0967741935483871 - nodes in this community are weakly interconnected._
