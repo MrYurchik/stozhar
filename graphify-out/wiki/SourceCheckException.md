@@ -1,6 +1,6 @@
 # SourceCheckException
 
-> 70 nodes · cohesion 0.07
+> 83 nodes · cohesion 0.06
 
 ## Key Concepts
 
@@ -12,32 +12,34 @@
 - **String** (11 connections)
 - **OverpassAdapter** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **HttpFileEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **OverpassEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **HttpFileSourceAdapter** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.versionFrom()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.notModified()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.toCatalogItem()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
 - **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **.conditionalHeaders()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **KiwixEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **String** (8 connections)
-- **childElements()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **.conditionalHeaders()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.check()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
 - **.parseCatalog()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **childElements()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **BundledEntry** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **.queryEndpoint()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **.executeQuery()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **.parseResponse()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.queryEndpoint()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **SourceAdapter** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
-- **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
-- **.parseDocument()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **.parseXml()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- *... and 45 more nodes in this community*
+- *... and 58 more nodes in this community*
 
 ## Relationships
 
 - [SourceEntry](SourceEntry.md) (15 shared connections)
 - [PackVersion](PackVersion.md) (12 shared connections)
-- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (5 shared connections)
-- [OverpassAdapterTest](OverpassAdapterTest.md) (2 shared connections)
+- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (6 shared connections)
+- [OverpassAdapterTest](OverpassAdapterTest.md) (3 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
+- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
+- [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)
 
 ## Source Files
 
@@ -49,11 +51,13 @@
 - `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
 - `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 326 (89%)
-- INFERRED: 40 (11%)
+- EXTRACTED: 381 (89%)
+- INFERRED: 49 (11%)
 - AMBIGUOUS: 0 (0%)
 
 ---

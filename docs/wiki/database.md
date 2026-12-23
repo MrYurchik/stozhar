@@ -1,0 +1,137 @@
+# Database (`:core:database`)
+
+Offline storage for Stozhar: Room on top of the bundled SQLite driver, with
+FTS5 full-text search and versioned migrations. The module depends only on
+`:core:model`, so feature modules can use the DAOs without pulling in each
+other.
+
+## Stack
+
+- **Room 2.8.5** (runtime, KTX, compiler via KSP).
+- **`androidx.sqlite:sqlite-bundled`** (`BundledSQLiteDriver`): the database
+  always opens through the SQLite build packaged with the app.
+- **Exported schemas** in `core/database/schemas/` for migration tests and
+  future upgrades.
+
+### Why the bundled driver is mandatory
+
+FTS5 is not compiled into the platform SQLite of every Android release: on the
+API 37 emulator the framework SQLite fails `CREATE VIRTUAL TABLE ... USING fts5`
+with `no such module: fts5`. `BundledSQLiteDriver` ships SQLite with FTS5
+enabled for every ABI, so search works identically offline on every supported
+device.
+
+## Schema
+
+`StozharDatabase` is the root `RoomDatabase`; `StozharDatabase.create(context)`
+wires the driver, migrations and FTS callback; `StozharDatabase.builder(...)`
+exposes the same configuration for callers that need a custom file name.
+
+| Object | Kind | Purpose |
+|---|---|---|
+| `pois` | Room entity (`PoiEntity`) | Points of interest: `id`, `name`, `category`, `latitude`, `longitude`, `sourceId`, `address`, `phone`, `openingHours` |
+| `pois_fts` | FTS5 virtual table | External content index over `pois.name` and `pois.address` |
+| `pois_fts_after_insert`, `pois_fts_after_delete`, `pois_fts_after_update` | SQLite triggers | Keep `pois_fts` in sync with `pois` |
+
+`PoiEntity` mirrors the shared `Poi` contract from `:core:model`; `toEntity()`
+and `toModel()` convert between the two. `PoiCategory` is stored by enum name
+through `StozharTypeConverters`; unknown values read from newer data fall back
+to `PoiCategory.OTHER` instead of failing.
+
+### FTS5 table and triggers
+
+Room has no FTS5 entity annotation, so `pois_fts` and its triggers are created
+with raw SQL from `PoiFts5Schema`:
+
+```sql
+CREATE VIRTUAL TABLE IF NOT EXISTS pois_fts USING fts5(
+    name,
+    address,
+    content='pois',
+    content_rowid='rowid',
+    tokenize='unicode61 remove_diacritics 1'
+)
+```
+
+- `content='pois'` makes it an **external content** table: only the inverted
+  index lives in `pois_fts`, while text is read from `pois` via `rowid`.
+- `unicode61` tokenizes Cyrillic and Ukrainian text; `remove_diacritics 1`
+  keeps Ukrainian-specific letters distinct instead of folding them into
+  Russian equivalents.
+- The triggers mirror inserts, updates and deletes into the index. Row updates
+  must go through `PoiDao.upsert` (`@Upsert` issues an `UPDATE`), which fires
+  the update trigger.
+
+The same DDL runs in two places:
+
+1. `PoiFts5Callback.onCreate` on a fresh database file.
+2. `DatabaseMigrations.MIGRATION_1_2` on upgrade, followed by an FTS5
+   `'rebuild'` command that indexes rows written before the trigger existed.
+
+## Search
+
+- `PoiDao` provides CRUD and two raw-query methods (`search`, `observeSearch`)
+  because Room cannot validate FTS5 tables at compile time.
+- `PoiSearch.query(text, limit)` builds the SQL. Results are joined back to
+  `pois` and ordered by `bm25(pois_fts)`, then `name` and `id`.
+- `FtsQuery.match(input)` quotes every term, drops terms without letters or
+  digits, combines terms with implicit `AND` and turns the last term into a
+  prefix query. User input cannot inject FTS5 operators or syntax errors.
+- Blank or punctuation-only input returns `null` from `PoiSearch.query`; callers
+  show an empty result instead of running SQL.
+
+## Migrations
+
+Schema history:
+
+| Version | Changes |
+|---|---|
+| 1 | `pois` table |
+| 2 | `pois_fts` FTS5 virtual table, sync triggers, index rebuild |
+
+Migrations are defined in `DatabaseMigrations` and passed to Room through
+`DatabaseMigrations.ALL`. Exported versions are committed under
+`core/database/schemas/ua.stozhar.core.database.StozharDatabase/<version>.json`
+and packaged as `androidTest` assets for `MigrationTestHelper`.
+
+To change the schema:
+
+1. Update entities/DAOs.
+2. Bump `StozharDatabase.VERSION`.
+3. Add a `Migration` to `DatabaseMigrations` (create or alter Room tables, and
+   create/rebuild any FTS5 tables with `PoiFts5Schema`-style SQL).
+4. Add the new schema JSON by building the module
+   (`./gradlew :core:database:kspDebugKotlin`).
+5. Extend `StozharDatabaseMigrationTest` to run the new migration and assert
+   data and FTS5 search survive the upgrade.
+
+## Tests
+
+```bash
+# JVM unit tests: FTS5 query escaping, entity/model mapping
+./gradlew :core:database:testDebugUnitTest
+
+# Instrumented tests on a running emulator or device
+ANDROID_SERIAL=emulator-5554 ./gradlew :core:database:connectedDebugAndroidTest
+```
+
+- `PoiFts5SearchTest` opens a real database file through
+  `StozharDatabase.create` (production path) and checks Ukrainian POI search
+  by name and address, prefix and case-insensitive matching, multi-term AND,
+  BM25 results, operator/injection escaping, update/delete trigger sync,
+  persistence across reopen and the `observeSearch` Flow.
+- `StozharDatabaseMigrationTest` creates a version 1 database from the exported
+  schema with `BundledSQLiteDriver`, inserts a Ukrainian POI, runs all
+  migrations and checks that FTS5 search finds both backfilled and newly
+  inserted rows.
+- `FtsQueryTest` and `PoiEntityTest` cover the same logic on the JVM.
+
+`./scripts/check.sh` stays JVM-only (no emulator in CI); run the instrumented
+tests locally or on a connected device before opening a PR that touches the
+database.
+
+## Consumers
+
+- APP-303 (POIs) and APP-306 (place search) use `PoiDao` and `PoiSearch`.
+- Later features (guides, markers, radio, RAG) add their own entities and FTS5
+  tables following the same external-content + triggers + migration pattern.

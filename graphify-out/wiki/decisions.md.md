@@ -9,13 +9,13 @@
 - **Architecture Decision Records** (4 connections) — `docs/adr/README.md`
 - **README.md** (3 connections) — `docs/adr/README.md`
 - **template.md** (3 connections) — `docs/adr/template.md`
-- **Index** (1 connections) — `docs/adr/README.md`
 - **Naming and format** (1 connections) — `docs/adr/README.md`
 - **Process** (1 connections) — `docs/adr/README.md`
-- **ADR process** (1 connections) — `docs/wiki/decisions.md`
+- **Index** (1 connections) — `docs/adr/README.md`
 - **Product and platform** (1 connections) — `docs/wiki/decisions.md`
-- **Safety and content** (1 connections) — `docs/wiki/decisions.md`
 - **Technology** (1 connections) — `docs/wiki/decisions.md`
+- **Safety and content** (1 connections) — `docs/wiki/decisions.md`
+- **ADR process** (1 connections) — `docs/wiki/decisions.md`
 
 ## Relationships
 

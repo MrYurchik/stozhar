@@ -17,7 +17,7 @@
 - BundledEntry `EXTRACTED`
 
 ### references
-- [DataSource](DataSource.md) `EXTRACTED`
+- DataSource `EXTRACTED`
 - SourceRegistry `EXTRACTED`
 - .toEntry() `EXTRACTED`
 - PackType `EXTRACTED`
