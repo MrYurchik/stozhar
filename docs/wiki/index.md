@@ -24,6 +24,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 | [data-sources.md](data-sources.md) | Planned external data sources, update signals and licensing checks | Working on downloads, maps, Wikipedia, models or packs |
 | [guides-policy.md](guides-policy.md) | Verified emergency guide rules, metadata and statuses | Touching guide content, guide format, AI answers about critical topics |
 | [graphify.md](graphify.md) | Graph artifacts, queries, update and export commands | Before coding and after changing code/docs |
+| [local-ai.md](local-ai.md) | `:core:llm` llama.cpp pin, JNI bridge, engine API, 16 KB pages and tests | Working on local inference, assistant or model tasks |
 
 ## Graph entry points
 

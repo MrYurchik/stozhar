@@ -36,8 +36,13 @@ jobs:
           # Same command-line tools build as scripts/setup.sh (version 24.0).
           cmdline-tools-version: '17093898'
 
-      - name: Install Android platform and build tools
-        run: sdkmanager --install "platforms;android-37.2" "build-tools;37.0.0"
+      - name: Install Android platform, build tools, NDK and CMake
+        run: >-
+          sdkmanager --install
+          "platforms;android-37.2"
+          "build-tools;37.0.0"
+          "ndk;30.0.16248370"
+          "cmake;3.31.6"
 
       - name: Run checks
         run: ./scripts/check.sh

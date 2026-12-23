@@ -15,7 +15,7 @@ packs are downloaded.
 | `:core:sources` | Source registry and version checks |
 | `:core:download` | Download engine and integrity verification |
 | `:core:device` | Device characteristics and model recommendations |
-| `:core:llm` | llama.cpp integration and JNI bridge |
+| `:core:llm` | llama.cpp integration and JNI bridge (see [local-ai.md](local-ai.md)) |
 | `:core:rag` | Retrieval index, search and topic routing |
 | `:feature:map` | Offline map, geolocation, POI, routes, markers |
 | `:feature:library` | Offline Wikipedia (Kiwix ZIM) reader |
@@ -66,12 +66,15 @@ packs are downloaded.
 
 ## Repository state
 
-At the time of writing the code modules and Gradle build do not exist yet;
-they are created by APP-002 (environment) and APP-003 (skeleton). This wiki is
-updated alongside each module as it lands.
+The multi-module Gradle skeleton, static checks, CI, local deploy scripts and
+the `:core:model` shared contracts are in place (APP-003, APP-004, APP-005,
+APP-102). APP-601 adds the `:core:llm` llama.cpp JNI engine. Feature and
+remaining core modules land task by task; this wiki is updated alongside each
+module.
 
 ## See also
 
 - [decisions.md](decisions.md) — fixed decisions and ADR process
 - [data-sources.md](data-sources.md) — planned sources and update signals
+- [local-ai.md](local-ai.md) — llama.cpp engine details
 - [workflow.md](workflow.md) — how changes are built, reviewed and merged
