@@ -6,10 +6,10 @@
 
 - **ReportExporter** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **.export()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
-- **.writeReport()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **.openReportStream()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
-- **.appVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.writeReport()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **String** (4 connections)
+- **.appVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **.writeToDownloads()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **ReportExporter.kt** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **.packageInfo()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
@@ -19,12 +19,12 @@
 - **AppVersion** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **ExportedReport** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **ReportFormatter** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
-- **PackageInfo** (1 connections)
-- **Uri** (1 connections)
-- **OutputStream** (1 connections)
 - **ReportFormatter.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
 - **String** (1 connections)
 - **ReportSnapshot.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
+- **OutputStream** (1 connections)
+- **PackageInfo** (1 connections)
+- **Uri** (1 connections)
 
 ## Relationships
 
