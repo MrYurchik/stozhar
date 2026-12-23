@@ -5,12 +5,12 @@
 ## Key Concepts
 
 - **Emergency Guides Content** (7 connections) — `content/guides/README.md`
-- **Layout** (1 connections) — `content/guides/README.md`
-- **Guide format** (1 connections) — `content/guides/README.md`
-- **Stored originals and verbatim comparison** (1 connections) — `content/guides/README.md`
-- **Build and CI behavior** (1 connections) — `content/guides/README.md`
-- **Running the verifier** (1 connections) — `content/guides/README.md`
 - **Adding a guide (APP-404 workflow)** (1 connections) — `content/guides/README.md`
+- **Build and CI behavior** (1 connections) — `content/guides/README.md`
+- **Guide format** (1 connections) — `content/guides/README.md`
+- **Layout** (1 connections) — `content/guides/README.md`
+- **Running the verifier** (1 connections) — `content/guides/README.md`
+- **Stored originals and verbatim comparison** (1 connections) — `content/guides/README.md`
 
 ## Relationships
 
