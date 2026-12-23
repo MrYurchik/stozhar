@@ -1,36 +1,25 @@
 # Stozhar Data Sources — Verification Report (APP-201)
 
-> 13 nodes · cohesion 0.15
+> God node · 13 connections · `docs/SOURCES.md`
 
-## Key Concepts
+**Community:** [APP-201 Data Sources Verification](APP-201_Data_Sources_Verification.md)
 
-- **Stozhar Data Sources — Verification Report (APP-201)** (13 connections) — `docs/SOURCES.md`
-- **1. Map — Mapsforge `ukraine.map`** (1 connections) — `docs/SOURCES.md`
-- **2. POI — Mapsforge `ukraine.poi`** (1 connections) — `docs/SOURCES.md`
-- **3. Additional POI — Overpass API (per oblast)** (1 connections) — `docs/SOURCES.md`
-- **4. Settlements — GeoNames `UA.zip`** (1 connections) — `docs/SOURCES.md`
-- **5. Routes — BRouter segments** (1 connections) — `docs/SOURCES.md`
-- **6. Wikipedia — Kiwix catalogue and ZIM files** (1 connections) — `docs/SOURCES.md`
-- **7. AI models — Hugging Face** (1 connections) — `docs/SOURCES.md`
-- **8. Guides — `content/guides/` in the APK** (1 connections) — `docs/SOURCES.md`
-- **Cross-source findings and recommendations** (1 connections) — `docs/SOURCES.md`
-- **References** (1 connections) — `docs/SOURCES.md`
-- **Summary** (1 connections) — `docs/SOURCES.md`
-- **Verification commands (reproducible)** (1 connections) — `docs/SOURCES.md`
+## Connections by Relation
 
-## Relationships
-
-- [index.md](index.md.md) (1 shared connections)
-
-## Source Files
-
-- `docs/SOURCES.md`
-
-## Audit Trail
-
-- EXTRACTED: 25 (100%)
-- INFERRED: 0 (0%)
-- AMBIGUOUS: 0 (0%)
+### contains
+- SOURCES.md `EXTRACTED`
+- 1. Map — Mapsforge `ukraine.map` `EXTRACTED`
+- 2. POI — Mapsforge `ukraine.poi` `EXTRACTED`
+- 3. Additional POI — Overpass API (per oblast) `EXTRACTED`
+- 4. Settlements — GeoNames `UA.zip` `EXTRACTED`
+- 5. Routes — BRouter segments `EXTRACTED`
+- 6. Wikipedia — Kiwix catalogue and ZIM files `EXTRACTED`
+- 7. AI models — Hugging Face `EXTRACTED`
+- 8. Guides — `content/guides/` in the APK `EXTRACTED`
+- Cross-source findings and recommendations `EXTRACTED`
+- References `EXTRACTED`
+- Summary `EXTRACTED`
+- Verification commands (reproducible) `EXTRACTED`
 
 ---
 
