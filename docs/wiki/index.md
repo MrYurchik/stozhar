@@ -1,0 +1,47 @@
+# Stozhar LLM Wiki — Index
+
+Curated project knowledge for agents and contributors. This wiki is the
+human-and-agent-readable companion to the machine-generated knowledge graph in
+`graphify-out/`. Everything here is in English.
+
+**How to use this wiki**
+
+1. Start with the article that matches your task area (table below).
+2. Query the knowledge graph for code-level or cross-cutting questions:
+   `graphify query "<topic>" --graph graphify-out/graph.json`.
+3. Follow the graph-generated community wiki at
+   [`graphify-out/wiki/index.md`](../../graphify-out/wiki/index.md) for
+   relationship-level detail.
+4. Update the relevant article in the same PR that changes behavior or design.
+
+## Articles
+
+| Article | What it covers | Read it when |
+|---|---|---|
+| [architecture.md](architecture.md) | Module layout, dependencies, stack, storage and AI direction | Planning a change, adding a module or dependency |
+| [workflow.md](workflow.md) | Roles, branch/PR lifecycle, checks, definition of done, forbidden actions | Starting or handing off any task |
+| [decisions.md](decisions.md) | Immutable project decisions and the ADR process | Proposing a change to the stack, storage, licensing or product shape |
+| [data-sources.md](data-sources.md) | Planned external data sources, update signals and licensing checks | Working on downloads, maps, Wikipedia, models or packs |
+| [guides-policy.md](guides-policy.md) | Verified emergency guide rules, metadata and statuses | Touching guide content, guide format, AI answers about critical topics |
+| [graphify.md](graphify.md) | Graph artifacts, queries, update and export commands | Before coding and after changing code/docs |
+
+## Graph entry points
+
+| Path | Purpose |
+|---|---|
+| `graphify-out/graph.json` | Queryable knowledge graph (nodes, edges, communities) |
+| `graphify-out/GRAPH_REPORT.md` | Human-readable architecture report |
+| `graphify-out/graph.html` | Interactive graph visualization |
+| `graphify-out/wiki/index.md` | Graph-generated community and god-node wiki |
+| `graphify-out/.graphify_analysis.json` | Community structure, cohesion, god nodes |
+| `graphify-out/.graphify_labels.json` | Community display names |
+| `graphify-out/manifest.json` | File hashes for incremental updates |
+
+## Source of truth
+
+- Task acceptance criteria and architecture decisions live in the project
+  plan (`PLAN.md`) and are summarized here for day-to-day work.
+- Task and checkpoint state lives in [`../STATUS.md`](../STATUS.md).
+- Agent operating rules live in [`../../AGENTS.md`](../../AGENTS.md).
+- Architecture decisions that change a fixed rule are recorded in
+  [`../adr/`](../adr/).

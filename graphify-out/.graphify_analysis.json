@@ -1,0 +1,213 @@
+{
+  "communities": {
+    "0": [
+      "docs_adr_readme_adr_index",
+      "docs_adr_template_adr_template",
+      "docs_wiki_architecture_architecture_doc",
+      "docs_wiki_data_sources_data_sources_doc",
+      "docs_wiki_decisions_decisions_doc",
+      "docs_wiki_index_wiki_index"
+    ],
+    "1": [
+      "agents_agent_manual",
+      "agents_task_pickup_checklist",
+      "docs_status_owner_checkpoints",
+      "docs_status_status_board",
+      "docs_wiki_graphify_graphify_doc",
+      "docs_wiki_workflow_deploy_local_script",
+      "docs_wiki_workflow_workflow_doc"
+    ],
+    "2": [
+      "agents_definition_of_done",
+      "docs_wiki_decisions_gplv3_license",
+      "docs_wiki_workflow_check_script",
+      "github_pull_request_template_pr_template",
+      "readme_offline_first_architecture",
+      "readme_stozhar"
+    ],
+    "3": [
+      "docs_wiki_architecture_core_database",
+      "docs_wiki_architecture_core_llm",
+      "docs_wiki_architecture_core_rag",
+      "docs_wiki_architecture_feature_assistant"
+    ],
+    "4": [
+      "docs_wiki_architecture_core_download",
+      "docs_wiki_architecture_feature_packs",
+      "docs_wiki_data_sources_atomic_pack_download",
+      "docs_wiki_data_sources_pack_sets"
+    ],
+    "5": [
+      "agents_emergency_guide_rules",
+      "agents_language_policy",
+      "docs_wiki_architecture_feature_guides",
+      "docs_wiki_guides_policy_guides_policy_doc",
+      "docs_wiki_guides_policy_source_verified_status"
+    ],
+    "6": [
+      "docs_wiki_architecture_feature_map",
+      "docs_wiki_architecture_map_engine"
+    ],
+    "7": [
+      "docs_wiki_architecture_core_model"
+    ],
+    "8": [
+      "docs_wiki_architecture_feature_library"
+    ],
+    "9": [
+      "docs_wiki_architecture_feature_tools"
+    ],
+    "10": [
+      "github_issue_template_bug_report_bug_report_template"
+    ]
+  },
+  "cohesion": {
+    "0": 0.6666666666666666,
+    "1": 0.5714285714285714,
+    "2": 0.4,
+    "3": 0.5,
+    "4": 0.5,
+    "5": 0.4,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0
+  },
+  "gods": [
+    {
+      "id": "agents_agent_manual",
+      "label": "Stozhar Agent Manual",
+      "degree": 14
+    },
+    {
+      "id": "docs_wiki_workflow_workflow_doc",
+      "label": "Development Workflow",
+      "degree": 10
+    },
+    {
+      "id": "docs_wiki_index_wiki_index",
+      "label": "Stozhar LLM Wiki Index",
+      "degree": 9
+    },
+    {
+      "id": "docs_wiki_decisions_decisions_doc",
+      "label": "Fixed Decisions and ADR Process",
+      "degree": 7
+    },
+    {
+      "id": "docs_wiki_guides_policy_guides_policy_doc",
+      "label": "Emergency Guide Policy",
+      "degree": 6
+    },
+    {
+      "id": "docs_wiki_architecture_architecture_doc",
+      "label": "Architecture Documentation",
+      "degree": 5
+    },
+    {
+      "id": "docs_wiki_graphify_graphify_doc",
+      "label": "Graphify Knowledge Graph Documentation",
+      "degree": 5
+    },
+    {
+      "id": "readme_stozhar",
+      "label": "Stozhar",
+      "degree": 4
+    },
+    {
+      "id": "docs_adr_readme_adr_index",
+      "label": "ADR Index",
+      "degree": 4
+    },
+    {
+      "id": "docs_wiki_workflow_check_script",
+      "label": "scripts/check.sh",
+      "degree": 4
+    }
+  ],
+  "surprises": [
+    {
+      "source": "English-Only Repository Documentation Policy",
+      "target": "Emergency Guide Policy",
+      "source_files": [
+        "AGENTS.md",
+        "docs/wiki/guides-policy.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `English-Only Repository Documentation Policy` unexpectedly reaches hub `Emergency Guide Policy`"
+    },
+    {
+      "source": "Stozhar Agent Manual",
+      "target": "Stozhar",
+      "source_files": [
+        "AGENTS.md",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Stozhar Agent Manual",
+      "target": "ADR Index",
+      "source_files": [
+        "AGENTS.md",
+        "docs/adr/README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Stozhar Agent Manual",
+      "target": "Fixed Decisions and ADR Process",
+      "source_files": [
+        "AGENTS.md",
+        "docs/wiki/decisions.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Stozhar Agent Manual",
+      "target": "Stozhar LLM Wiki Index",
+      "source_files": [
+        "AGENTS.md",
+        "docs/wiki/index.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Stozhar Agent Manual` connect `Agent Manual and Delivery Workflow` to `Project Docs, Decisions and ADRs`, `Project Standards and Onboarding`, `Emergency Guides and Content Policy`?",
+      "why": "High betweenness centrality (0.199) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Development Workflow` connect `Agent Manual and Delivery Workflow` to `Project Docs, Decisions and ADRs`, `Project Standards and Onboarding`, `Emergency Guides and Content Policy`?",
+      "why": "High betweenness centrality (0.079) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Stozhar` connect `Project Standards and Onboarding` to `Agent Manual and Delivery Workflow`?",
+      "why": "High betweenness centrality (0.068) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `Emergency Guide Policy` (e.g. with `Emergency Guide Content Rules` and `English-Only Repository Documentation Policy`) actually correct?",
+      "why": "`Emergency Guide Policy` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Offline-First Architecture`, `Bug Report Template`, `Atomic Pack Download (.part + SHA-256)` to the rest of the system?",
+      "why": "13 weakly-connected nodes found - possible documentation gaps or missing edges."
+    }
+  ]
+}

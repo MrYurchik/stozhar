@@ -46,3 +46,14 @@ Thumbs.db
 # Logs and temporary files
 *.log
 *.tmp
+
+# Graphify local state (graphify-out/ itself is committed)
+graphify-out/.graphify_python
+graphify-out/.graphify_root
+graphify-out/.graphify_detect.json
+graphify-out/.graphify_extract.json
+graphify-out/.graphify_ast.json
+graphify-out/.graphify_semantic.json
+graphify-out/.graphify_uncached.txt
+graphify-out/cache/stat-index.json
+graphify-out/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
