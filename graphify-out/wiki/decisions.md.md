@@ -8,14 +8,15 @@
 - **Architecture Decision Records** (4 connections) — `docs/adr/README.md`
 - **README.md** (3 connections) — `docs/adr/README.md`
 - **template.md** (3 connections) — `docs/adr/template.md`
-- **Index** (1 connections) — `docs/adr/README.md`
 - **Naming and format** (1 connections) — `docs/adr/README.md`
 - **Process** (1 connections) — `docs/adr/README.md`
+- **Index** (1 connections) — `docs/adr/README.md`
 
 ## Relationships
 
-- [index.md](index.md.md) (4 shared connections)
+- [index.md](index.md.md) (3 shared connections)
 - [NNNN. Short decision title](NNNN._Short_decision_title.md) (1 shared connections)
+- [data-sources.md](data-sources.md.md) (1 shared connections)
 - [Fixed Decisions and ADR Process](Fixed_Decisions_and_ADR_Process.md) (1 shared connections)
 
 ## Source Files

@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "docs/STATUS.md": {
-    "mtime": 1798051245.8691983,
-    "ast_hash": "c8c3720beed2a4a4c1dd4b7dac3b8393",
+    "mtime": 1798052957.9055026,
+    "ast_hash": "1def9e460885d5b0bf628e4b91d860f1",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -30,8 +30,8 @@
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798051245.9129422,
-    "ast_hash": "21ce6cd5e0a09808c1986d9deefc4e77",
+    "mtime": 1798052957.9335039,
+    "ast_hash": "b052316406f2f5068b1ed85a7704788f",
     "semantic_hash": ""
   },
   "docs/wiki/data-sources.md": {
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/index.md": {
-    "mtime": 1798051238.0824423,
-    "ast_hash": "f5cef8b26dcc3a40a33f6cae7c54e754",
+    "mtime": 1798052942.1645336,
+    "ast_hash": "30b45ee39ac40072f503e4076620607a",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
@@ -100,8 +100,8 @@
     "semantic_hash": ""
   },
   "core/device/build.gradle.kts": {
-    "mtime": 1798049145.381175,
-    "ast_hash": "5456aa1337d8c03ca93fa50d96cb2048",
+    "mtime": 1798052942.1485336,
+    "ast_hash": "6b44af7ad7431fe2c20c9d7bc444059d",
     "semantic_hash": ""
   },
   "core/download/build.gradle.kts": {
@@ -295,8 +295,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/domain-model.md": {
-    "mtime": 1798049145.3949876,
-    "ast_hash": "7cce074a2b62f71dc36a9b2747115467",
+    "mtime": 1798052942.1605337,
+    "ast_hash": "1cf62dde69d01892f0db576ac3a0dc73",
     "semantic_hash": ""
   },
   "docs/SHELTERS.md": {
@@ -362,6 +362,46 @@
   "docs/wiki/owner-build.md": {
     "mtime": 1798051238.0824423,
     "ast_hash": "2624bb40fdcbac26fe68bd529fc3954f",
+    "semantic_hash": ""
+  },
+  "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt": {
+    "mtime": 1798052942.1503532,
+    "ast_hash": "929fb0f384687b43164a0a6a2c259df0",
+    "semantic_hash": ""
+  },
+  "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt": {
+    "mtime": 1798052942.1507797,
+    "ast_hash": "3e514bba63b586ed7cbcba9bd7b944ea",
+    "semantic_hash": ""
+  },
+  "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt": {
+    "mtime": 1798052942.1507797,
+    "ast_hash": "ac4ac167a214caff2437c43ce2733222",
+    "semantic_hash": ""
+  },
+  "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt": {
+    "mtime": 1798052942.1507797,
+    "ast_hash": "70e2f9b769f692b0266ae3de03d4aae8",
+    "semantic_hash": ""
+  },
+  "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt": {
+    "mtime": 1798052942.1507797,
+    "ast_hash": "1d1607d114751b11d74c93d1dbf57b6d",
+    "semantic_hash": ""
+  },
+  "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt": {
+    "mtime": 1798052942.1515734,
+    "ast_hash": "fa58f5f35a0d76ec3332f39166e86c3c",
+    "semantic_hash": ""
+  },
+  "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt": {
+    "mtime": 1798052942.151917,
+    "ast_hash": "45ddeb5d5893077b8cb9bdf4130710bd",
+    "semantic_hash": ""
+  },
+  "docs/wiki/device-profile.md": {
+    "mtime": 1798052942.1565337,
+    "ast_hash": "6ca74bac5a188001dea3bd9c34d2f750",
     "semantic_hash": ""
   },
   "content/guides/tools/tests/__init__.py": {
