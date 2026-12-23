@@ -28,6 +28,48 @@ and AI behavior around guides.
 Each guide carries: `id, title, domain, critical, source_url, source_date,
 retrieved_at, source_sha256, status`.
 
+### Format and stored originals (APP-403)
+
+Guides live in `content/guides/`:
+
+- `guides/<id>.md` — Markdown body with YAML frontmatter carrying the metadata
+  fields above. `id` is the lowercase kebab-case file stem; `domain` is one of
+  the `GuideDomain` keys (`medicine`, `survival`, `safety`, `general`);
+  `critical` is `true` or `false`; `source_date` is `YYYY-MM-DD`;
+  `retrieved_at` is an ISO 8601 date or timestamp; `source_sha256` is the
+  SHA-256 of the stored original.
+- `originals/<id>.txt` — verbatim UTF-8 copy of the original source text
+  (plain text, no edits). `source_sha256` locks these bytes.
+- The full authoring specification is in
+  [`content/guides/README.md`](../../content/guides/README.md).
+
+The verifier `content/guides/tools/verify_guides.py` enforces the schema,
+checksums and verbatim comparison. Only formatting may differ between a guide
+body and its stored original (whitespace, line wrapping, Markdown headings,
+lists, quotes, emphasis, bare code fences and links); any changed, added,
+removed or reordered word, number, punctuation mark or letter case fails the
+check and reports the first differing word. Ordered-list numbers present in
+the original must be preserved, code-fence delimiter lines must not carry
+trailing text (no info strings), and Markdown link destinations must be
+`http(s)` URLs and are flagged as warnings for the APP-404 dual-agent review
+because URLs are not compared with the plain-text original.
+
+### Build behavior
+
+| Build / mode | Unverified guide (`draft`, `blocked`) | Schema, checksum or verbatim error |
+|---|---|---|
+| CI (`scripts/check.sh`, `--mode ci`) | warning, passes | fails the check |
+| Debug (`--mode debug`) | present in assets for development | fails the build |
+| Alpha (`--mode alpha`) | hidden (omitted from assets) | fails the build |
+| Release (`--mode release`) | fails the build | fails the build |
+
+`:feature:guides` generates `assets/guides/index.json` and
+`assets/guides/<id>.md` per variant; the asset merge runs the verifier for the
+variant mode, so alpha APKs contain only `source_verified` guides and any
+release build fails if a guide is not `source_verified` or differs by even one
+word. Release builds without any guides emit an empty index and a warning
+until APP-404 adds content.
+
 Allowed statuses:
 
 | Status | Meaning |
@@ -40,6 +82,9 @@ Allowed statuses:
   unverified guides.
 - Release builds fail if a guide is not `source_verified` or its text differs
   from the stored original.
+- The verifier runs on every `scripts/check.sh` run (GitHub Actions CI), and
+  the `:feature:guides` variant asset generation applies the alpha/release
+  rules during Gradle builds.
 - The app shows the source, source date and a link to the original.
 
 ## Topics in scope

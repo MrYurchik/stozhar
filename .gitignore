@@ -33,6 +33,10 @@ keystore.properties
 *.onnx
 *.safetensors
 
+# Python
+__pycache__/
+*.pyc
+
 # IDE
 .idea/
 *.iml

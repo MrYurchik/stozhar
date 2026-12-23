@@ -1,14 +1,12 @@
 # PackVersion
 
-> God node · 29 connections · `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+> God node · 14 connections · `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 
 **Community:** [PackVersion](PackVersion.md)
 
 ## Connections by Relation
 
 ### calls
-- .versionFrom() `EXTRACTED`
-- .parseResponse() `EXTRACTED`
 - .installedPack() `EXTRACTED`
 - .failedPack() `EXTRACTED`
 - .`rejects invalid invariants`() `EXTRACTED`
@@ -16,8 +14,6 @@
 - .`installed pack with different available version exposes update`() `EXTRACTED`
 - .`installed pack with same version is up to date`() `EXTRACTED`
 - .`not installed pack has no installed version and no update`() `EXTRACTED`
-- .`sends if-modified-since for the last-modified signal`() `INFERRED`
-- .`sends if-none-match and returns the installed version on 304`() `INFERRED`
 - .`accepts a full version descriptor`() `INFERRED`
 - .`accepts optional fields and uppercase checksum`() `INFERRED`
 - .`differsFrom compares version identity`() `INFERRED`
@@ -27,18 +23,7 @@
 - PackVersion.kt `EXTRACTED`
 
 ### references
-- .fetchRange() `EXTRACTED`
-- .fetch() `EXTRACTED`
 - .pack() `EXTRACTED`
-- .check() `EXTRACTED`
-- .notModified() `EXTRACTED`
-- .conditionalHeaders() `EXTRACTED`
-- .check() `EXTRACTED`
-- .check() `EXTRACTED`
-- .check() `EXTRACTED`
-- .check() `EXTRACTED`
-- .check() `EXTRACTED`
-- .check() `EXTRACTED`
 - .differsFrom() `EXTRACTED`
 
 ---

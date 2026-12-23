@@ -72,10 +72,13 @@ described in [domain-model.md](domain-model.md), `:core:device` detects device
 capabilities for pack and model selection
 (see [device-profile.md](device-profile.md)), and `:core:sources` bundles the
 verified `sources.json` registry plus the version-check adapters described in
-[sources-module.md](sources-module.md). `:app` also provides the
-minified `alpha` owner build type, external owner signing and the diagnostic
-report export described in [owner-build.md](owner-build.md). This wiki is
-updated alongside each module as it lands.
+[sources-module.md](sources-module.md). `content/guides/` defines the emergency
+guide format and the verbatim verification gate; `:feature:guides` generates
+variant guide assets (alpha hides unverified guides, release fails on
+unverified or edited text). `:app` also provides the minified `alpha` owner
+build type, external owner signing and the diagnostic report export described
+in [owner-build.md](owner-build.md). This wiki is updated alongside each
+module as it lands.
 
 ## See also
 

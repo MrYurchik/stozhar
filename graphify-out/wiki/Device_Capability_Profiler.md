@@ -5,13 +5,13 @@
 ## Key Concepts
 
 - **Device Capability Profiler** (8 connections) — `docs/wiki/device-profile.md`
-- **Components** (1 connections) — `docs/wiki/device-profile.md`
 - **Detected characteristics** (1 connections) — `docs/wiki/device-profile.md`
-- **Module dependencies** (1 connections) — `docs/wiki/device-profile.md`
+- **Components** (1 connections) — `docs/wiki/device-profile.md`
 - **Normalization rules** (1 connections) — `docs/wiki/device-profile.md`
-- **See also** (1 connections) — `docs/wiki/device-profile.md`
-- **Tests** (1 connections) — `docs/wiki/device-profile.md`
 - **Usage** (1 connections) — `docs/wiki/device-profile.md`
+- **Tests** (1 connections) — `docs/wiki/device-profile.md`
+- **Module dependencies** (1 connections) — `docs/wiki/device-profile.md`
+- **See also** (1 connections) — `docs/wiki/device-profile.md`
 
 ## Relationships
 
