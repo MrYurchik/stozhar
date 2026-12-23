@@ -67,25 +67,28 @@ packs are downloaded.
 ## Repository state
 
 The multi-module Gradle skeleton, static checks and CI are in place
-(APP-003, APP-004). `:core:model` defines the shared domain contracts
-described in [domain-model.md](domain-model.md), `:core:database` provides
-Room + BundledSQLiteDriver with FTS5 search and migrations (see
-[database.md](database.md)), `:core:device` detects device capabilities for
-pack and model selection (see [device-profile.md](device-profile.md)),
-`:core:sources` bundles the verified `sources.json` registry plus the
-version-check adapters described in [sources-module.md](sources-module.md), and
-`:core:llm` adds the llama.cpp JNI engine described in
-[local-ai.md](local-ai.md). `content/guides/` defines the emergency guide format
-and the verbatim verification gate; `:feature:guides` generates variant guide
-assets (alpha hides unverified guides, release fails on unverified or edited
-text). `:app` also provides the minified `alpha` owner build type, external
-owner signing and the diagnostic report export described in
-[owner-build.md](owner-build.md). This wiki is updated alongside each module as
-it lands.
+(APP-003, APP-004). `:core:ui` provides the pure-black OLED theme and large
+touch targets, and `:app` provides the five-tab bottom navigation and About
+screen (see [ui-shell.md](ui-shell.md)). `:core:model` defines the shared
+domain contracts described in [domain-model.md](domain-model.md),
+`:core:database` provides Room + BundledSQLiteDriver with FTS5 search and
+migrations (see [database.md](database.md)), `:core:device` detects device
+capabilities for pack and model selection (see
+[device-profile.md](device-profile.md)), `:core:sources` bundles the verified
+`sources.json` registry plus the version-check adapters described in
+[sources-module.md](sources-module.md), and `:core:llm` adds the llama.cpp JNI
+engine described in [local-ai.md](local-ai.md). `content/guides/` defines the
+emergency guide format and the verbatim verification gate;
+`:feature:guides` generates variant guide assets (alpha hides unverified
+guides, release fails on unverified or edited text). `:app` also provides the
+minified `alpha` owner build type, external owner signing and the diagnostic
+report export described in [owner-build.md](owner-build.md). This wiki is
+updated alongside each module as it lands.
 
 ## See also
 
 - [decisions.md](decisions.md) — fixed decisions and ADR process
+- [ui-shell.md](ui-shell.md) — OLED theme, bottom navigation and About screen
 - [domain-model.md](domain-model.md) — shared `:core:model` contracts
 - [database.md](database.md) — Room, FTS5 search and migrations
 - [device-profile.md](device-profile.md) — device capability profiler

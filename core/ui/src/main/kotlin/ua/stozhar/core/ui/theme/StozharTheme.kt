@@ -1,17 +1,17 @@
 package ua.stozhar.core.ui.theme
 
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 
-// The OLED dark palette and typography land in APP-101; the skeleton pins a
-// dark Material 3 scheme so the placeholder screen renders on a black window.
-private val StozharDarkColorScheme = darkColorScheme()
-
+/**
+ * Stozhar Material 3 theme: pure-black OLED color scheme and large-type
+ * typography. All screens are wrapped in this theme once, at the activity root.
+ */
 @Composable
 fun StozharTheme(content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = StozharDarkColorScheme,
+        colorScheme = StozharOledColorScheme,
+        typography = StozharTypography,
         content = content,
     )
 }

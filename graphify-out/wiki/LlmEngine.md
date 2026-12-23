@@ -33,8 +33,8 @@
 
 ## Relationships
 
-- [LlmEngineTest](LlmEngineTest.md) (13 shared connections)
-- [JniLlmBridge](JniLlmBridge.md) (3 shared connections)
+- [LlmEngineTest](LlmEngineTest.md) (10 shared connections)
+- [JniLlmBridge](JniLlmBridge.md) (6 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
