@@ -1,6 +1,6 @@
 # PackVersion
 
-> God node · 29 connections · `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+> God node · 31 connections · `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 
 **Community:** [PackVersion](PackVersion.md)
 
@@ -18,6 +18,7 @@
 - .`not installed pack has no installed version and no update`() `EXTRACTED`
 - .`sends if-modified-since for the last-modified signal`() `INFERRED`
 - .`sends if-none-match and returns the installed version on 304`() `INFERRED`
+- .`builds spec from a source version`() `INFERRED`
 - .`accepts a full version descriptor`() `INFERRED`
 - .`accepts optional fields and uppercase checksum`() `INFERRED`
 - .`differsFrom compares version identity`() `INFERRED`
@@ -36,6 +37,7 @@
 - .check() `EXTRACTED`
 - .check() `EXTRACTED`
 - .check() `EXTRACTED`
+- fromVersion() `EXTRACTED`
 - .check() `EXTRACTED`
 - .check() `EXTRACTED`
 - .check() `EXTRACTED`

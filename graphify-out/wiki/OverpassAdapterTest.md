@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (3 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (3 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files

@@ -42,7 +42,7 @@ ksp {
 dependencies {
     implementation(project(":core:model"))
     implementation(libs.kotlinx.coroutines.android)
-    implementation(libs.androidx.room.runtime)
+    api(libs.androidx.room.runtime)
     implementation(libs.androidx.room.ktx)
     implementation(libs.androidx.sqlite.bundled)
     ksp(libs.androidx.room.compiler)

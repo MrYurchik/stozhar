@@ -28,7 +28,7 @@
 
 ## Relationships
 
-- [SkeletonScreen.kt](SkeletonScreen.kt.md) (1 shared connections)
+- [TransferSession](TransferSession.md) (1 shared connections)
 
 ## Source Files
 

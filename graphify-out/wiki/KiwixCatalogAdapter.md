@@ -1,6 +1,6 @@
-# SourceCheckException
+# KiwixCatalogAdapter
 
-> 83 nodes · cohesion 0.06
+> 82 nodes · cohesion 0.06
 
 ## Key Concepts
 
@@ -29,7 +29,7 @@
 - **.executeQuery()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **.parseResponse()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **SourceAdapter** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
-- *... and 58 more nodes in this community*
+- *... and 57 more nodes in this community*
 
 ## Relationships
 
@@ -56,8 +56,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 381 (89%)
-- INFERRED: 49 (11%)
+- EXTRACTED: 379 (88%)
+- INFERRED: 50 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

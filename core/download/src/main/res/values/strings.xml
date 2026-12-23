@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Download notifications (Ukrainian UI text lives only in string resources). -->
+    <string name="download_channel_name">Завантаження даних</string>
+    <string name="download_channel_description">Завантаження та оновлення офлайн-пакетів</string>
+    <string name="download_notification_title">Завантаження: %1$s</string>
+    <string name="download_notification_progress">%1$s з %2$s</string>
+    <string name="download_notification_progress_unknown">Завантажено %1$s</string>
+    <string name="download_notification_verifying">Перевірка цілісності: %1$s</string>
+    <string name="download_notification_paused">Завантаження призупинено</string>
+    <string name="download_notification_installed">Завантаження завершено: %1$s</string>
+    <string name="download_notification_failed">Не вдалося завантажити: %1$s</string>
+</resources>

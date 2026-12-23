@@ -1,6 +1,7 @@
 package ua.stozhar.core.database
 
 import androidx.room.TypeConverter
+import ua.stozhar.core.model.PackState
 import ua.stozhar.core.model.PoiCategory
 
 /**
@@ -17,4 +18,10 @@ internal class StozharTypeConverters {
     @TypeConverter
     fun toPoiCategory(value: String): PoiCategory =
         PoiCategory.entries.firstOrNull { it.name == value } ?: PoiCategory.OTHER
+
+    @TypeConverter
+    fun fromPackState(state: PackState): String = state.name
+
+    @TypeConverter
+    fun toPackState(value: String): PackState = PackState.entries.firstOrNull { it.name == value } ?: PackState.FAILED
 }

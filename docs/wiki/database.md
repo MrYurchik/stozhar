@@ -32,11 +32,29 @@ exposes the same configuration for callers that need a custom file name.
 | `pois` | Room entity (`PoiEntity`) | Points of interest: `id`, `name`, `category`, `latitude`, `longitude`, `sourceId`, `address`, `phone`, `openingHours` |
 | `pois_fts` | FTS5 virtual table | External content index over `pois.name` and `pois.address` |
 | `pois_fts_after_insert`, `pois_fts_after_delete`, `pois_fts_after_update` | SQLite triggers | Keep `pois_fts` in sync with `pois` |
+| `downloads` | Room entity (`DownloadEntity`) | Durable state of pack downloads: `packId` (PK), `sourceId`, `url`, `mirrors` (newline-separated), `fileName`, `versionValue`, `validator`, `expectedSha256`, `expectedSizeBytes`, `totalBytes`, `downloadedBytes`, `state` (`PackState`), `errorCode`, `attempts`, `updatedAt` |
 
 `PoiEntity` mirrors the shared `Poi` contract from `:core:model`; `toEntity()`
 and `toModel()` convert between the two. `PoiCategory` is stored by enum name
 through `StozharTypeConverters`; unknown values read from newer data fall back
-to `PoiCategory.OTHER` instead of failing.
+to `PoiCategory.OTHER` instead of failing. `PackState` is stored the same way
+(unknown values fall back to `FAILED`), and `DownloadDao` exposes targeted
+`UPDATE` queries (`updateState`, `updateProgress`, `updateAttempts`) so the
+download worker and UI can observe the same row concurrently.
+
+### Downloads table
+
+`downloads` is the source of truth for the resumable downloader
+(`:core:download`, see [downloads-module.md](downloads-module.md)). One row per
+pack holds the resolved URL and mirrors, file name, version identity, optional
+HTTP `If-Range` validator, expected checksum/size, byte counters, `PackState`
+and the last machine-readable failure code. The row is rewritten by the worker
+across process death; on restart the downloader combines the row with the size
+of the `.part` file to continue with an HTTP `Range` request. The previously
+installed file is not referenced by the row, so a paused or failed update
+leaves it intact. `errorCode` is a stable code (`insufficient_space`,
+`wifi_required`, `http_503`, `integrity_failed`, ...) rather than UI text; the
+UI layer maps it to Ukrainian strings.
 
 ### FTS5 table and triggers
 
@@ -88,6 +106,7 @@ Schema history:
 |---|---|
 | 1 | `pois` table |
 | 2 | `pois_fts` FTS5 virtual table, sync triggers, index rebuild |
+| 3 | `downloads` table for the resumable downloader (`DownloadEntity`, `DownloadDao`) |
 
 Migrations are defined in `DatabaseMigrations` and passed to Room through
 `DatabaseMigrations.ALL`. Exported versions are committed under
@@ -123,7 +142,9 @@ ANDROID_SERIAL=emulator-5554 ./gradlew :core:database:connectedDebugAndroidTest
 - `StozharDatabaseMigrationTest` creates a version 1 database from the exported
   schema with `BundledSQLiteDriver`, inserts a Ukrainian POI, runs all
   migrations and checks that FTS5 search finds both backfilled and newly
-  inserted rows.
+  inserted rows. A second case upgrades from the exported version 2 schema to
+  the current version, asserts an existing POI row is preserved and
+  round-trips a paused `downloads` row.
 - `FtsQueryTest` and `PoiEntityTest` cover the same logic on the JVM.
 
 `./scripts/check.sh` stays JVM-only (no emulator in CI); run the instrumented
@@ -133,5 +154,7 @@ database.
 ## Consumers
 
 - APP-303 (POIs) and APP-306 (place search) use `PoiDao` and `PoiSearch`.
+- `:core:download` (APP-203) uses `DownloadDao` through `RoomDownloadStore` to
+  persist resumable download state.
 - Later features (guides, markers, radio, RAG) add their own entities and FTS5
   tables following the same external-content + triggers + migration pattern.

@@ -21,10 +21,10 @@
 - **Path** (4 connections)
 - **parse_args()** (4 connections) — `content/guides/tools/verify_guides.py`
 - **Report** (3 connections) — `content/guides/tools/verify_guides.py`
+- **_protect_escapes()** (3 connections) — `content/guides/tools/verify_guides.py`
 - **_parse_frontmatter_value()** (3 connections) — `content/guides/tools/verify_guides.py`
 - **describe_difference()** (3 connections) — `content/guides/tools/verify_guides.py`
 - **main()** (3 connections) — `content/guides/tools/verify_guides.py`
-- **_protect_escapes()** (2 connections) — `content/guides/tools/verify_guides.py`
 - **_restore_escapes()** (2 connections) — `content/guides/tools/verify_guides.py`
 - **_validate_date()** (2 connections) — `content/guides/tools/verify_guides.py`
 - **Namespace** (1 connections)
@@ -41,8 +41,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 140 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 140 (99%)
+- INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

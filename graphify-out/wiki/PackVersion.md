@@ -4,7 +4,8 @@
 
 ## Key Concepts
 
-- **PackVersion** (29 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+- **PackVersion** (31 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+- **PackState** (18 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
 - **DataPackTest** (11 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **.pack()** (10 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **DataPack** (6 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
@@ -17,7 +18,6 @@
 - **.`installed pack with different available version exposes update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **.`download over an installed version keeps old version and reports update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **DataPack.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
-- **PackState** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
 - **.differsFrom()** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 - **String** (2 connections)
 - **.`failed update keeps installed version and requires error message`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (12 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (12 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
@@ -48,8 +48,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 106 (91%)
-- INFERRED: 10 (9%)
+- EXTRACTED: 123 (92%)
+- INFERRED: 11 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

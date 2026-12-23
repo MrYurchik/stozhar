@@ -1,6 +1,6 @@
 # PoiFts5SearchTest
 
-> 45 nodes · cohesion 0.09
+> 44 nodes · cohesion 0.09
 
 ## Key Concepts
 
@@ -9,7 +9,7 @@
 - **.samplePois()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **PoiDao** (12 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
 - **PoiEntity** (11 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
-- **StozharDatabase** (6 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **StozharDatabase** (8 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
 - **.requireQuery()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **.pharmacy()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **builder()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
@@ -29,12 +29,12 @@
 - **String** (3 connections)
 - **StozharDatabase.kt** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
 - **.upsertAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- *... and 20 more nodes in this community*
+- *... and 19 more nodes in this community*
 
 ## Relationships
 
 - [GeoPoint](GeoPoint.md) (2 shared connections)
-- [PoiFts5Schema](PoiFts5Schema.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (1 shared connections)
 
 ## Source Files
 
@@ -45,7 +45,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 177 (100%)
+- EXTRACTED: 178 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

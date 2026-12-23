@@ -1,6 +1,6 @@
 # RollingLogFile
 
-> 29 nodes · cohesion 0.10
+> 28 nodes · cohesion 0.10
 
 ## Key Concepts
 
@@ -29,7 +29,7 @@
 - **List** (1 connections)
 - **RollingLogFile.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
 - **Int** (1 connections)
-- *... and 4 more nodes in this community*
+- *... and 3 more nodes in this community*
 
 ## Relationships
 
@@ -43,7 +43,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 72 (85%)
+- EXTRACTED: 71 (85%)
 - INFERRED: 13 (15%)
 - AMBIGUOUS: 0 (0%)
 
