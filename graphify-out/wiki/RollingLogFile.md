@@ -7,22 +7,22 @@
 - **RollingLogFile** (11 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
 - **RollingLogFileTest** (9 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
 - **AppLog** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
-- **String** (5 connections)
 - **.append()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **String** (5 connections)
 - **.error()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
 - **.recentLines()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
 - **.tail()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
-- **.init()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
 - **.info()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.init()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
 - **.warn()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
-- **.append()** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
 - **String** (2 connections)
-- **.appendWritesTimestampedSanitizedLine()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.append()** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
 - **.appendKeepsOnlyNewestLines()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.appendTruncatesLongMessages()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.appendWritesTimestampedSanitizedLine()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.rejectsNonPositiveMaxLines()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
 - **.tailHonoursLimit()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
 - **.tailReturnsEmptyForMissingFile()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
-- **.appendTruncatesLongMessages()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
-- **.rejectsNonPositiveMaxLines()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
 - **AppLog.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
 - **Context** (1 connections)
 - **Int** (1 connections)
@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [AndroidDeviceProbe](AndroidDeviceProbe.md) (1 shared connections)
+- [DeviceCapabilityProfilerTest](DeviceCapabilityProfilerTest.md) (1 shared connections)
 
 ## Source Files
 

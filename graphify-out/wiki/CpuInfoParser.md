@@ -5,12 +5,12 @@
 ## Key Concepts
 
 - **CpuInfoParser** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt`
-- **.parse()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt`
 - **.featureTokens()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt`
+- **.parse()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt`
 - **String** (3 connections)
 - **CpuInfoParser.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt`
-- **Set** (1 connections)
 - **List** (1 connections)
+- **Set** (1 connections)
 
 ## Relationships
 

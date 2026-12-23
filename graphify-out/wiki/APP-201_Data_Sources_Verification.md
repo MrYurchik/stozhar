@@ -6,7 +6,6 @@
 
 - **Stozhar Data Sources — Verification Report (APP-201)** (13 connections) — `docs/SOURCES.md`
 - **SOURCES.md** (2 connections) — `docs/SOURCES.md`
-- **Summary** (1 connections) — `docs/SOURCES.md`
 - **1. Map — Mapsforge `ukraine.map`** (1 connections) — `docs/SOURCES.md`
 - **2. POI — Mapsforge `ukraine.poi`** (1 connections) — `docs/SOURCES.md`
 - **3. Additional POI — Overpass API (per oblast)** (1 connections) — `docs/SOURCES.md`
@@ -16,12 +15,13 @@
 - **7. AI models — Hugging Face** (1 connections) — `docs/SOURCES.md`
 - **8. Guides — `content/guides/` in the APK** (1 connections) — `docs/SOURCES.md`
 - **Cross-source findings and recommendations** (1 connections) — `docs/SOURCES.md`
-- **Verification commands (reproducible)** (1 connections) — `docs/SOURCES.md`
 - **References** (1 connections) — `docs/SOURCES.md`
+- **Summary** (1 connections) — `docs/SOURCES.md`
+- **Verification commands (reproducible)** (1 connections) — `docs/SOURCES.md`
 
 ## Relationships
 
-- [data-sources.md](data-sources.md.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 

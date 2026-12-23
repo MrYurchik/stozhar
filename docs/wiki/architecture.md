@@ -68,11 +68,13 @@ packs are downloaded.
 
 The multi-module Gradle skeleton, static checks and CI are in place
 (APP-003, APP-004). `:core:model` defines the shared domain contracts
-described in [domain-model.md](domain-model.md), and `:core:device` detects
-device capabilities for pack and model selection
-(see [device-profile.md](device-profile.md)). `content/guides/` defines the
-emergency guide format and the verbatim verification gate; `:feature:guides`
-generates variant guide assets (alpha hides unverified guides, release fails on
+described in [domain-model.md](domain-model.md), `:core:device` detects device
+capabilities for pack and model selection
+(see [device-profile.md](device-profile.md)), and `:core:sources` bundles the
+verified `sources.json` registry plus the version-check adapters described in
+[sources-module.md](sources-module.md). `content/guides/` defines the emergency
+guide format and the verbatim verification gate; `:feature:guides` generates
+variant guide assets (alpha hides unverified guides, release fails on
 unverified or edited text). `:app` also provides the minified `alpha` owner
 build type, external owner signing and the diagnostic report export described
 in [owner-build.md](owner-build.md). This wiki is updated alongside each
@@ -82,6 +84,8 @@ module as it lands.
 
 - [decisions.md](decisions.md) — fixed decisions and ADR process
 - [domain-model.md](domain-model.md) — shared `:core:model` contracts
+- [device-profile.md](device-profile.md) — device capability profiler
+- [sources-module.md](sources-module.md) — bundled source registry and version-check adapters
 - [owner-build.md](owner-build.md) — alpha owner builds, signing and report export
 - [data-sources.md](data-sources.md) — planned sources and update signals
 - [workflow.md](workflow.md) — how changes are built, reviewed and merged
