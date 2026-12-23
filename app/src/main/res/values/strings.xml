@@ -1,4 +1,9 @@
 <resources>
     <string name="app_name">Стожар</string>
     <string name="skeleton_placeholder">Каркас застосунку</string>
+    <string name="export_report">Експортувати звіт</string>
+    <string name="export_report_in_progress">Експорт звіту…</string>
+    <string name="export_report_saved">Звіт збережено: %1$s</string>
+    <string name="export_report_failed">Не вдалося експортувати звіт: %1$s</string>
+    <string name="export_report_unknown_error">невідома помилка</string>
 </resources>
