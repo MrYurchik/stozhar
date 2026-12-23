@@ -73,6 +73,38 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 adb shell am start -n ua.stozhar.app.dev/ua.stozhar.app.MainActivity
 ```
 
+### Local deploy and smoke test
+
+With an emulator or device connected (`adb devices`), run everything in one
+command:
+
+```bash
+./scripts/deploy-local.sh <serial>
+```
+
+The script builds the debug APK, installs it on the given device (`-s <serial>`),
+cold-launches `ua.stozhar.app.dev/ua.stozhar.app.MainActivity`, captures a
+screenshot, runs the Maestro smoke flow in `.maestro/smoke.yaml` and dumps the
+app logcat and crash buffer.
+
+A report is written to `build/reports/smoke/` on both success and failure:
+
+| File | Contents |
+|---|---|
+| `report.md` | result, device info, commit, APK SHA-256 and per-step status |
+| `build.log`, `install.log`, `launch.log` | raw output of each step |
+| `screenshot.png` | screen captured after launch |
+| `maestro.log`, `maestro/` | Maestro output and per-run artifacts |
+| `logcat.txt`, `logcat-crash.txt` | app process logcat and crash buffer |
+
+The script finds the Maestro CLI on `PATH`, in `~/.maestro/bin` or in
+`$STOZHAR_TOOLS_DIR/maestro/bin` (override with `MAESTRO_BIN`). If none is
+present, it downloads a pinned Maestro CLI release (version `2.14.0`, verified
+by SHA-256) into `$STOZHAR_TOOLS_DIR/maestro`. Set `MAESTRO_VERSION` and
+`MAESTRO_SHA256` together to use a different release. The script exits non-zero
+when any step fails, when the app crashes, or when the smoke flow fails, and
+still writes the report.
+
 ### Project layout
 
 | Module | Responsibility |

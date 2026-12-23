@@ -1,0 +1,9 @@
+appId: ua.stozhar.app.dev
+---
+# Smoke flow: the app cold-starts and renders its centered placeholder screen.
+- launchApp:
+    clearState: false
+- extendedWaitUntil:
+    visible: "Каркас застосунку"
+    timeout: 15000
+- assertVisible: "Каркас застосунку"
