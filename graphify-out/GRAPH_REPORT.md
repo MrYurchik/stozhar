@@ -4,12 +4,12 @@
 - cluster-only mode — file stats not available
 
 ## Summary
-- 1013 nodes · 1720 edges · 107 communities (62 shown, 45 thin omitted)
+- 1096 nodes · 1797 edges · 115 communities (70 shown, 45 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 82 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7f2bdfad`
+- Built from commit: `2beaf297`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -66,16 +66,16 @@
 - [[_COMMUNITY_GenerateGuideAssetsTask|GenerateGuideAssetsTask]]
 - [[_COMMUNITY_Pull Request Template Node|Pull Request Template Node]]
 - [[_COMMUNITY_Offline-First Architecture|Offline-First Architecture]]
-- [[_COMMUNITY_PackVersion|PackVersion]]
+- [[_COMMUNITY_KiwixCatalogAdapter|KiwixCatalogAdapter]]
 - [[_COMMUNITY_GeoPoint|GeoPoint]]
 - [[_COMMUNITY_DeviceCapabilityProfilerTest|DeviceCapabilityProfilerTest]]
-- [[_COMMUNITY_SourceEntry|SourceEntry]]
+- [[_COMMUNITY_DataSource|DataSource]]
 - [[_COMMUNITY_GuideDomainTest|GuideDomainTest]]
 - [[_COMMUNITY_GuideDomain.kt|GuideDomain.kt]]
 - [[_COMMUNITY_Stozhar Shelter Data Sources — Verification Report (APP-304)|Stozhar Shelter Data Sources — Verification Report (APP-304)]]
 - [[_COMMUNITY_Shared Domain Contracts|Shared Domain Contracts]]
 - [[_COMMUNITY_ReportFormatterTest|ReportFormatterTest]]
-- [[_COMMUNITY_SourceCheckException|SourceCheckException]]
+- [[_COMMUNITY_PackVersion|PackVersion]]
 - [[_COMMUNITY_owner-build.sh|owner-build.sh]]
 - [[_COMMUNITY_Device Capability Profiler|Device Capability Profiler]]
 - [[_COMMUNITY_SensitiveDataFilter|SensitiveDataFilter]]
@@ -87,7 +87,7 @@
 - [[_COMMUNITY_Emergency Guides Content|Emergency Guides Content]]
 - [[_COMMUNITY_decisions|decisions.md]]
 - [[_COMMUNITY_Owner Builds and Report Export|Owner Builds and Report Export]]
-- [[_COMMUNITY_NNNN. Short decision title|NNNN. Short decision title]]
+- [[_COMMUNITY_cbrn-radiation-chemical|cbrn-radiation-chemical.md]]
 - [[_COMMUNITY_Shelter Data Sources|Shelter Data Sources]]
 - [[_COMMUNITY_HuggingFaceAdapterTest|HuggingFaceAdapterTest]]
 - [[_COMMUNITY_Stozhar LLM Wiki — Index|Stozhar LLM Wiki — Index]]
@@ -104,6 +104,12 @@
 - [[_COMMUNITY_.query|.query]]
 - [[_COMMUNITY_DatabaseMigrations|DatabaseMigrations]]
 - [[_COMMUNITY_FtsQuery|FtsQuery]]
+- [[_COMMUNITY_blackout-safety|blackout-safety.md]]
+- [[_COMMUNITY_Загальні правила мінної безпеки|Загальні правила мінної безпеки]]
+- [[_COMMUNITY_Гіпотермія ознаки переохолодження|Гіпотермія: ознаки переохолодження]]
+- [[_COMMUNITY_Алгоритм дій під час обстрілів|Алгоритм дій під час обстрілів]]
+- [[_COMMUNITY_Emergency Guide Content and Dual Verification (APP-404)|Emergency Guide Content and Dual Verification (APP-404)]]
+- [[_COMMUNITY_Fixed Decisions and ADR Process|Fixed Decisions and ADR Process]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `write_guide()` - 52 edges
@@ -122,12 +128,12 @@
   app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt → app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt
 - `create()` --calls--> `HuggingFaceAdapter`  [INFERRED]
   core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt → core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt
+- `create()` --calls--> `KiwixCatalogAdapter`  [INFERRED]
+  core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt → core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt
 - `toModel()` --calls--> `GeoPoint`  [INFERRED]
   core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt → core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt
-- `create()` --calls--> `BundledSourceAdapter`  [INFERRED]
-  core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt → core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt
-- `create()` --calls--> `HttpFileSourceAdapter`  [INFERRED]
-  core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt → core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt
+- `SourceEntry` --references--> `PackType`  [EXTRACTED]
+  core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt → core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt
 
 ## Import Cycles
 - None detected.
@@ -138,7 +144,7 @@
 - **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **ADR Governance Process** — docs_adr_readme_adr_index, docs_adr_template_adr_template, docs_wiki_decisions_decisions_doc [EXTRACTED 0.95]
 
-## Communities (107 total, 45 thin omitted)
+## Communities (115 total, 45 thin omitted)
 
 ### Community 1 - "Status Board and Task Tracking"
 Cohesion: 0.14
@@ -181,8 +187,8 @@ Cohesion: 0.29
 Nodes (7): After changing code or docs, Artifacts, Before coding, Graphify and the Knowledge Graph, How the wiki export works, See also, Troubleshooting
 
 ### Community 20 - "Emergency Guide Policy"
-Cohesion: 0.22
-Nodes (9): AI behavior, Allowed sources, Build behavior, Emergency Guide Policy, Format and stored originals (APP-403), Guide metadata and statuses, See also, Topics in scope (+1 more)
+Cohesion: 0.20
+Nodes (10): AI behavior, Allowed sources, Build behavior, Emergency Guide Policy, Format and stored originals (APP-403), Guide metadata and statuses, See also, Topics in scope (+2 more)
 
 ### Community 21 - "RollingLogFile"
 Cohesion: 0.10
@@ -200,9 +206,9 @@ Nodes (5): Checklist, How to verify, Related task, Screenshots / screen recordin
 Cohesion: 0.25
 Nodes (6): DefaultTask, DirectoryProperty, GenerateGuideAssetsTask, String, Property, RegularFileProperty
 
-### Community 68 - "PackVersion"
-Cohesion: 0.12
-Nodes (9): DataPack, Boolean, PackState, Boolean, PackVersion, DataPackTest, Long, String (+1 more)
+### Community 68 - "KiwixCatalogAdapter"
+Cohesion: 0.20
+Nodes (12): CatalogItem, childElements(), childText(), elementName(), KiwixCatalogAdapter, Boolean, Instant, List (+4 more)
 
 ### Community 69 - "GeoPoint"
 Cohesion: 0.09
@@ -212,9 +218,9 @@ Nodes (15): toEntity(), toModel(), String, StozharTypeConverters, PoiEntityTest,
 Cohesion: 0.07
 Nodes (19): ActivityManager, AndroidDeviceProbe, Long, Pair, Set, String, DeviceCapabilityProfiler, List (+11 more)
 
-### Community 71 - "SourceEntry"
+### Community 71 - "DataSource"
 Cohesion: 0.09
-Nodes (25): AssetManager, PackType, DataSource, SourceType, UpdateSignal, DataSourceTest, SourceEntry, Boolean (+17 more)
+Nodes (24): AssetManager, PackType, DataSource, SourceType, UpdateSignal, DataSourceTest, Boolean, String (+16 more)
 
 ### Community 74 - "Stozhar Shelter Data Sources — Verification Report (APP-304)"
 Cohesion: 0.08
@@ -224,9 +230,9 @@ Nodes (24): 1. OSM tags, 2. Official DSNS protective-structures registry, 3. Nat
 Cohesion: 0.33
 Nodes (6): Device and guides, Packs and versions, See also, Shared Domain Contracts, Sources and POI, Tests and boundaries
 
-### Community 77 - "SourceCheckException"
-Cohesion: 0.06
-Nodes (46): BundledSourceAdapter, contentRangeTotal(), HttpFileSourceAdapter, HttpUrl, Instant, List, Long, Pair (+38 more)
+### Community 77 - "PackVersion"
+Cohesion: 0.05
+Nodes (44): DataPack, Boolean, PackState, Boolean, PackVersion, DataPackTest, Long, String (+36 more)
 
 ### Community 78 - "owner-build.sh"
 Cohesion: 0.43
@@ -253,20 +259,20 @@ Cohesion: 0.09
 Nodes (39): collapse_whitespace(), describe_difference(), emit_assets(), Guide, main(), normalize_markdown(), normalize_newlines(), normalize_original() (+31 more)
 
 ### Community 86 - "Emergency Guides Content"
-Cohesion: 0.29
+Cohesion: 0.22
 Nodes (7): Adding a guide (APP-404 workflow), Build and CI behavior, Emergency Guides Content, Guide format, Layout, Running the verifier, Stored originals and verbatim comparison
 
 ### Community 87 - "decisions.md"
-Cohesion: 0.18
-Nodes (9): Architecture Decision Records, Index, Naming and format, Process, ADR process, Fixed Decisions and ADR Process, Product and platform, Safety and content (+1 more)
+Cohesion: 0.17
+Nodes (10): Architecture Decision Records, Index, Naming and format, Process, Alternatives considered, Consequences, Context, Decision (+2 more)
 
 ### Community 88 - "Owner Builds and Report Export"
 Cohesion: 0.29
 Nodes (7): Alpha build type, Export report, Owner build script, Owner Builds and Report Export, Persistent external signing, See also, Verification
 
-### Community 89 - "NNNN. Short decision title"
-Cohesion: 0.33
-Nodes (6): Alternatives considered, Consequences, Context, Decision, Links, NNNN. Short decision title
+### Community 89 - "cbrn-radiation-chemical.md"
+Cohesion: 0.10
+Nodes (19): 1. Оповіщення населення, 2. Пункти збору та транспорт, 3. Етапність евакуації, 4. Розміщення на місці, Алгоритм евакуації, Вдома, На вулиці, Правила евакуації під час радіаційної небезпеки (+11 more)
 
 ### Community 90 - "Shelter Data Sources"
 Cohesion: 0.33
@@ -320,24 +326,48 @@ Nodes (4): Int, String, SupportSQLiteQuery, PoiSearch
 Cohesion: 0.50
 Nodes (3): Array, DatabaseMigrations, Migration
 
+### Community 107 - "blackout-safety.md"
+Cohesion: 0.13
+Nodes (14): Акумулятори, Безпечне користування, Бензинові та дизельні генератори, Газова настільна (туристична) плита, Джерела відкритого вогню, Зарядні станції, Заходи безпеки, Заходи безпеки (+6 more)
+
+### Community 108 - "Загальні правила мінної безпеки"
+Cohesion: 0.15
+Nodes (12): Види вибухонебезпечних предметів, Гранати., Де найчастіше трапляються вибухонебезпечні предмети, Загальні правила мінної безпеки, Касетні снаряди., Протипіхотні осколкові міни., Протипіхотні фугасні міни., Протитанкові міни. (+4 more)
+
+### Community 109 - "Гіпотермія: ознаки переохолодження"
+Cohesion: 0.15
+Nodes (12): II ступінь., III ступінь., IV ступінь., Важкий., Гіпотермія: ознаки переохолодження, Загроза гіпотермії для дітей, Легкий., Перша допомога при обмороженні та переохолодженні (+4 more)
+
+### Community 110 - "Алгоритм дій під час обстрілів"
+Cohesion: 0.22
+Nodes (8): Алгоритм дій під час обстрілів, Види обстрілів, Дії після обстрілів, На вулиці, Правила поведінки під час обстрілів, У приміщенні, У транспорті, Чого не можна робити під час обстрілів та бомбардувань
+
+### Community 111 - "Emergency Guide Content and Dual Verification (APP-404)"
+Cohesion: 0.22
+Nodes (9): 1. Sources and metadata, 2. How the text was captured, 3. What each guide contains, 4. Dual verification record, 5. Re-verifying, Emergency Guide Content and Dual Verification (APP-404), Findings recorded by the second pass (non-blocking), Pass 1 — author check (2026-12-23) (+1 more)
+
+### Community 112 - "Fixed Decisions and ADR Process"
+Cohesion: 0.40
+Nodes (5): ADR process, Fixed Decisions and ADR Process, Product and platform, Safety and content, Technology
+
 ## Knowledge Gaps
-- **204 isolated node(s):** `GuideDomain`, `RevisionDto`, `TreeItemDto`, `LfsDto`, `Osm3sDto` (+199 more)
+- **268 isolated node(s):** `GuideDomain`, `RevisionDto`, `TreeItemDto`, `LfsDto`, `Osm3sDto` (+263 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **45 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `DataSource` connect `SourceEntry` to `HttpFileSourceAdapterTest`, `OverpassAdapterTest`, `SourceCheckException`, `HuggingFaceAdapterTest`, `KiwixCatalogAdapterTest`?**
-  _High betweenness centrality (0.019) - this node is a cross-community bridge._
-- **Why does `PackVersion` connect `PackVersion` to `HttpFileSourceAdapterTest`, `HuggingFaceAdapterTest`, `SourceCheckException`?**
-  _High betweenness centrality (0.014) - this node is a cross-community bridge._
-- **Why does `SourceEntry` connect `SourceEntry` to `HuggingFaceAdapterTest`, `SourceCheckException`?**
-  _High betweenness centrality (0.013) - this node is a cross-community bridge._
+- **Why does `PackVersion` connect `PackVersion` to `HttpFileSourceAdapterTest`, `HuggingFaceAdapterTest`, `KiwixCatalogAdapter`?**
+  _High betweenness centrality (0.017) - this node is a cross-community bridge._
+- **Why does `DataSource` connect `DataSource` to `HttpFileSourceAdapterTest`, `OverpassAdapterTest`, `PackVersion`, `HuggingFaceAdapterTest`, `KiwixCatalogAdapterTest`, `SourceRegistryTest`?**
+  _High betweenness centrality (0.012) - this node is a cross-community bridge._
+- **Why does `SourceEntry` connect `PackVersion` to `HuggingFaceAdapterTest`, `DataSource`?**
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
 - **Are the 6 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?**
   _`PackVersion` has 6 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `A parsed guide file and its metadata.`, `Result of a verification run.`, `Normalize CRLF and CR line endings to LF.` to the rest of the system?**
-  _223 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _287 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?**

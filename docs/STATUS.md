@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-23 (APP-007, APP-102, APP-103, APP-104, APP-202, APP-304, APP-403).
+Last updated: 2026-12-23 (APP-007, APP-102, APP-103, APP-104, APP-202, APP-304, APP-403, APP-404).
 
 ### E0. Infrastructure
 
@@ -69,7 +69,7 @@ Last updated: 2026-12-23 (APP-007, APP-102, APP-103, APP-104, APP-202, APP-304, 
 | APP-401 | ZIM engine | APP-203 | TODO | libkiwix reading and search |
 | APP-402 | Library screen | APP-101, APP-401 | TODO | List, search, read, bookmarks |
 | APP-403 | Guides format | APP-004, APP-102 | REVIEW | Branch `feat/APP-403-guides-format`; `content/guides/` format, verbatim verifier and alpha/release asset gate, PR open |
-| APP-404 | Guide content | APP-403 | TODO | Verified emergency guides |
+| APP-404 | Guide content | APP-403 | REVIEW | Branch `feat/APP-404-guides-content`; 7 verbatim MoH/DSNS guides, dual verification recorded in `docs/guides-content.md`, PR open |
 | APP-405 | Guides screen | APP-101, APP-103, APP-403 | TODO | Cards, search, emergency numbers |
 
 ### E5. Tools

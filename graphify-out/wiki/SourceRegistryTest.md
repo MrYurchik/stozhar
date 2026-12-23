@@ -30,7 +30,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (1 shared connections)
+- [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files
 

@@ -1,55 +1,63 @@
 # PackVersion
 
-> 29 nodes · cohesion 0.12
+> 83 nodes · cohesion 0.06
 
 ## Key Concepts
 
-- **PackVersion** (29 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
-- **DataPackTest** (11 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.pack()** (10 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **DataPack** (6 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
-- **.installedPack()** (6 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.failedPack()** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.`rejects invalid invariants`()** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **PackVersionTest** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-- **.`not installed pack has no installed version and no update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.`installed pack with same version is up to date`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.`installed pack with different available version exposes update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.`download over an installed version keeps old version and reports update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **DataPack.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
-- **PackState** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
-- **.differsFrom()** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
-- **String** (2 connections)
-- **.`failed update keeps installed version and requires error message`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.`stores a valid local path`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.`accepts a full version descriptor`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-- **.`accepts optional fields and uppercase checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-- **.`rejects blank value negative size and malformed checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-- **.`differsFrom compares version identity`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-- **Boolean** (1 connections)
-- **PackState.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
-- **PackVersion.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
-- *... and 4 more nodes in this community*
+- **SourceCheckException** (16 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **SourceVersion** (15 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **KiwixCatalogAdapter** (14 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **.fetchRange()** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.fetch()** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **String** (11 connections)
+- **OverpassAdapter** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **HttpFileEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **OverpassEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **HttpFileSourceAdapter** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.versionFrom()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.notModified()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.toCatalogItem()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **KiwixEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **String** (8 connections)
+- **.conditionalHeaders()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.check()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **.parseCatalog()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **childElements()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **BundledEntry** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **.queryEndpoint()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **.executeQuery()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **.parseResponse()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **SourceAdapter** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- *... and 58 more nodes in this community*
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (12 shared connections)
+- [DataSource](DataSource.md) (15 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (12 shared connections)
+- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (6 shared connections)
+- [OverpassAdapterTest](OverpassAdapterTest.md) (3 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
-- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
+- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
+- [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)
 
 ## Source Files
 
-- `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
-- `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
-- `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
-- `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 106 (91%)
-- INFERRED: 10 (9%)
+- EXTRACTED: 381 (89%)
+- INFERRED: 49 (11%)
 - AMBIGUOUS: 0 (0%)
 
 ---

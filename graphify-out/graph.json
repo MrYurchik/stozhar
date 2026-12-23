@@ -4107,7 +4107,7 @@
       "source_file": "core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "datapack.kt",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_datapack",
       "community_name": "PackVersion"
@@ -4121,7 +4121,7 @@
       "community": 71,
       "norm_label": "packtype",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_datapack_packtype",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "DataPack",
@@ -4129,7 +4129,7 @@
       "source_file": "core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt",
       "source_location": "L22",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "datapack",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_datapack_datapack",
       "community_name": "PackVersion"
@@ -4140,7 +4140,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "boolean",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_datapack_kt_boolean",
       "community_name": "PackVersion"
@@ -4154,7 +4154,7 @@
       "community": 71,
       "norm_label": "datasource.kt",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_datasource",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "SourceType",
@@ -4165,7 +4165,7 @@
       "community": 71,
       "norm_label": "sourcetype",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_datasource_sourcetype",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "UpdateSignal",
@@ -4176,7 +4176,7 @@
       "community": 71,
       "norm_label": "updatesignal",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_datasource_updatesignal",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "DataSource",
@@ -4187,7 +4187,7 @@
       "community": 71,
       "norm_label": "datasource",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_datasource_datasource",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "DeviceProfile.kt",
@@ -4327,7 +4327,7 @@
       "source_file": "core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "packstate.kt",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packstate",
       "community_name": "PackVersion"
@@ -4338,7 +4338,7 @@
       "source_file": "core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt",
       "source_location": "L11",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "packstate",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packstate_packstate",
       "community_name": "PackVersion"
@@ -4349,7 +4349,7 @@
       "source_file": "core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "packversion.kt",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packversion",
       "community_name": "PackVersion"
@@ -4360,7 +4360,7 @@
       "source_file": "core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "packversion",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packversion_packversion",
       "community_name": "PackVersion"
@@ -4371,7 +4371,7 @@
       "source_file": "core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt",
       "source_location": "L28",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".differsfrom()",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packversion_packversion_differsfrom",
       "community_name": "PackVersion"
@@ -4382,7 +4382,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "boolean",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packversion_kt_boolean",
       "community_name": "PackVersion"
@@ -4426,7 +4426,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "datapacktest.kt",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest",
       "community_name": "PackVersion"
@@ -4437,7 +4437,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L10",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "datapacktest",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest",
       "community_name": "PackVersion"
@@ -4448,7 +4448,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L19",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".pack()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_pack",
       "community_name": "PackVersion"
@@ -4459,7 +4459,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "long",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_kt_long",
       "community_name": "PackVersion"
@@ -4470,7 +4470,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L36",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".installedpack()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_installedpack",
       "community_name": "PackVersion"
@@ -4481,7 +4481,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "string",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_kt_string",
       "community_name": "PackVersion"
@@ -4492,7 +4492,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L47",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".failedpack()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_failedpack",
       "community_name": "PackVersion"
@@ -4503,7 +4503,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L58",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".`not installed pack has no installed version and no update`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_not_installed_pack_has_no_installed_version_and_no_update",
       "community_name": "PackVersion"
@@ -4514,7 +4514,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L65",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".`installed pack with same version is up to date`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_installed_pack_with_same_version_is_up_to_date",
       "community_name": "PackVersion"
@@ -4525,7 +4525,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L80",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".`installed pack with different available version exposes update`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_installed_pack_with_different_available_version_exposes_update",
       "community_name": "PackVersion"
@@ -4536,7 +4536,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L91",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".`download over an installed version keeps old version and reports update`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_download_over_an_installed_version_keeps_old_version_and_reports_update",
       "community_name": "PackVersion"
@@ -4547,7 +4547,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L105",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".`failed update keeps installed version and requires error message`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_failed_update_keeps_installed_version_and_requires_error_message",
       "community_name": "PackVersion"
@@ -4558,7 +4558,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L115",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".`stores a valid local path`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_stores_a_valid_local_path",
       "community_name": "PackVersion"
@@ -4569,7 +4569,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt",
       "source_location": "L121",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".`rejects invalid invariants`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_rejects_invalid_invariants",
       "community_name": "PackVersion"
@@ -4583,7 +4583,7 @@
       "community": 71,
       "norm_label": "datasourcetest.kt",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datasourcetest",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "DataSourceTest",
@@ -4594,7 +4594,7 @@
       "community": 71,
       "norm_label": "datasourcetest",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datasourcetest_datasourcetest",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".`accepts remote sources with URL and metadata`()",
@@ -4605,7 +4605,7 @@
       "community": 71,
       "norm_label": ".`accepts remote sources with url and metadata`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datasourcetest_datasourcetest_accepts_remote_sources_with_url_and_metadata",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".`allows bundled source without URL`()",
@@ -4616,7 +4616,7 @@
       "community": 71,
       "norm_label": ".`allows bundled source without url`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datasourcetest_datasourcetest_allows_bundled_source_without_url",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".`rejects blank id and missing remote URL`()",
@@ -4627,7 +4627,7 @@
       "community": 71,
       "norm_label": ".`rejects blank id and missing remote url`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datasourcetest_datasourcetest_rejects_blank_id_and_missing_remote_url",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".`covers all source types and update signals`()",
@@ -4638,7 +4638,7 @@
       "community": 71,
       "norm_label": ".`covers all source types and update signals`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datasourcetest_datasourcetest_covers_all_source_types_and_update_signals",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "DeviceProfileTest.kt",
@@ -4855,7 +4855,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "packversiontest.kt",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest",
       "community_name": "PackVersion"
@@ -4866,7 +4866,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt",
       "source_location": "L10",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": "packversiontest",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest",
       "community_name": "PackVersion"
@@ -4877,7 +4877,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".`accepts a full version descriptor`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_accepts_a_full_version_descriptor",
       "community_name": "PackVersion"
@@ -4888,7 +4888,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt",
       "source_location": "L27",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".`accepts optional fields and uppercase checksum`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_accepts_optional_fields_and_uppercase_checksum",
       "community_name": "PackVersion"
@@ -4899,7 +4899,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt",
       "source_location": "L34",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".`rejects blank value negative size and malformed checksum`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_rejects_blank_value_negative_size_and_malformed_checksum",
       "community_name": "PackVersion"
@@ -4910,7 +4910,7 @@
       "source_file": "core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt",
       "source_location": "L42",
       "_origin": "ast",
-      "community": 68,
+      "community": 77,
       "norm_label": ".`differsfrom compares version identity`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_differsfrom_compares_version_identity",
       "community_name": "PackVersion"
@@ -5012,7 +5012,7 @@
       "community": 77,
       "norm_label": "bundledsourceadapter.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_bundledsourceadapter",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "BundledSourceAdapter",
@@ -5023,7 +5023,7 @@
       "community": 77,
       "norm_label": "bundledsourceadapter",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_bundledsourceadapter_bundledsourceadapter",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".check()",
@@ -5034,7 +5034,7 @@
       "community": 77,
       "norm_label": ".check()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_bundledsourceadapter_bundledsourceadapter_check",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "HttpFileSourceAdapter.kt",
@@ -5045,7 +5045,7 @@
       "community": 77,
       "norm_label": "httpfilesourceadapter.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "HttpFileSourceAdapter",
@@ -5056,7 +5056,7 @@
       "community": 77,
       "norm_label": "httpfilesourceadapter",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".check()",
@@ -5067,7 +5067,7 @@
       "community": 77,
       "norm_label": ".check()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_check",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".fetch()",
@@ -5078,7 +5078,7 @@
       "community": 77,
       "norm_label": ".fetch()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_fetch",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "String",
@@ -5089,7 +5089,7 @@
       "community": 77,
       "norm_label": "string",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_string",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".fetchRange()",
@@ -5100,7 +5100,7 @@
       "community": 77,
       "norm_label": ".fetchrange()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_fetchrange",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "HttpUrl",
@@ -5111,7 +5111,7 @@
       "community": 77,
       "norm_label": "httpurl",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_httpurl",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "List",
@@ -5122,7 +5122,7 @@
       "community": 77,
       "norm_label": "list",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_list",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "Pair",
@@ -5133,7 +5133,7 @@
       "community": 77,
       "norm_label": "pair",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_pair",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".notModified()",
@@ -5144,7 +5144,7 @@
       "community": 77,
       "norm_label": ".notmodified()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_notmodified",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "Response",
@@ -5155,7 +5155,7 @@
       "community": 77,
       "norm_label": "response",
       "id": "response",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".versionFrom()",
@@ -5166,7 +5166,7 @@
       "community": 77,
       "norm_label": ".versionfrom()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_versionfrom",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "Long",
@@ -5177,7 +5177,7 @@
       "community": 77,
       "norm_label": "long",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_long",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".conditionalHeaders()",
@@ -5188,7 +5188,7 @@
       "community": 77,
       "norm_label": ".conditionalheaders()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_conditionalheaders",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "normalizeEtag()",
@@ -5199,7 +5199,7 @@
       "community": 77,
       "norm_label": "normalizeetag()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_normalizeetag",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "parseHttpDate()",
@@ -5210,7 +5210,7 @@
       "community": 77,
       "norm_label": "parsehttpdate()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_parsehttpdate",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "Instant",
@@ -5221,7 +5221,7 @@
       "community": 77,
       "norm_label": "instant",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_instant",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "contentRangeTotal()",
@@ -5232,7 +5232,7 @@
       "community": 77,
       "norm_label": "contentrangetotal()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_contentrangetotal",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "HuggingFaceAdapter.kt",
@@ -5405,10 +5405,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "kiwixcatalogadapter.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "KiwixCatalogAdapter",
@@ -5416,10 +5416,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L37",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "kiwixcatalogadapter",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": ".check()",
@@ -5427,10 +5427,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L42",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": ".check()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_check",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": ".fetchText()",
@@ -5438,10 +5438,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L84",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": ".fetchtext()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_fetchtext",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "String",
@@ -5449,10 +5449,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "string",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kt_string",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": ".parseCatalog()",
@@ -5460,10 +5460,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L107",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": ".parsecatalog()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_parsecatalog",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "List",
@@ -5471,10 +5471,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "list",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kt_list",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": ".parseXml()",
@@ -5482,10 +5482,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L120",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": ".parsexml()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_parsexml",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "Document",
@@ -5493,10 +5493,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "document",
       "id": "document",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": ".parseDocument()",
@@ -5504,10 +5504,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L148",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": ".parsedocument()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_parsedocument",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "DocumentBuilder",
@@ -5515,10 +5515,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "documentbuilder",
       "id": "documentbuilder",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": ".toCatalogItem()",
@@ -5526,10 +5526,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L161",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": ".tocatalogitem()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_tocatalogitem",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "Element",
@@ -5537,10 +5537,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "element",
       "id": "element",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": ".isAcquisitionLink()",
@@ -5548,10 +5548,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L182",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": ".isacquisitionlink()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_isacquisitionlink",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "Boolean",
@@ -5559,10 +5559,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "boolean",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kt_boolean",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": ".resolveUrl()",
@@ -5570,10 +5570,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L189",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": ".resolveurl()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_resolveurl",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": ".fetchChecksum()",
@@ -5581,10 +5581,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L199",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": ".fetchchecksum()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_fetchchecksum",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": ".parseIsoInstant()",
@@ -5592,10 +5592,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L225",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": ".parseisoinstant()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_parseisoinstant",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "Instant",
@@ -5603,10 +5603,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "instant",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kt_instant",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "CatalogItem",
@@ -5614,10 +5614,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L228",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "catalogitem",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_catalogitem",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "childElements()",
@@ -5625,10 +5625,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L255",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "childelements()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_childelements",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "elementName()",
@@ -5636,10 +5636,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L267",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "elementname()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_elementname",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "childText()",
@@ -5647,10 +5647,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt",
       "source_location": "L269",
       "_origin": "ast",
-      "community": 77,
+      "community": 68,
       "norm_label": "childtext()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_childtext",
-      "community_name": "SourceCheckException"
+      "community_name": "KiwixCatalogAdapter"
     },
     {
       "label": "OverpassAdapter.kt",
@@ -5661,7 +5661,7 @@
       "community": 77,
       "norm_label": "overpassadapter.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "OverpassAdapter",
@@ -5672,7 +5672,7 @@
       "community": 77,
       "norm_label": "overpassadapter",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".check()",
@@ -5683,7 +5683,7 @@
       "community": 77,
       "norm_label": ".check()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_check",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".queryEndpoint()",
@@ -5694,7 +5694,7 @@
       "community": 77,
       "norm_label": ".queryendpoint()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_queryendpoint",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "String",
@@ -5705,7 +5705,7 @@
       "community": 77,
       "norm_label": "string",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_kt_string",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".executeQuery()",
@@ -5716,7 +5716,7 @@
       "community": 77,
       "norm_label": ".executequery()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_executequery",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".parseResponse()",
@@ -5727,7 +5727,7 @@
       "community": 77,
       "norm_label": ".parseresponse()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_parseresponse",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".parseTimestamp()",
@@ -5738,7 +5738,7 @@
       "community": 77,
       "norm_label": ".parsetimestamp()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_parsetimestamp",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "Instant",
@@ -5749,7 +5749,7 @@
       "community": 77,
       "norm_label": "instant",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_kt_instant",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "EndpointFailure",
@@ -5760,7 +5760,7 @@
       "community": 77,
       "norm_label": "endpointfailure",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_endpointfailure",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "IOException",
@@ -5771,7 +5771,7 @@
       "community": 77,
       "norm_label": "ioexception",
       "id": "ioexception",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "OverpassResponseDto",
@@ -5782,7 +5782,7 @@
       "community": 77,
       "norm_label": "overpassresponsedto",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassresponsedto",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "Osm3sDto",
@@ -5793,7 +5793,7 @@
       "community": 77,
       "norm_label": "osm3sdto",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_osm3sdto",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "SourceAdapter.kt",
@@ -5804,7 +5804,7 @@
       "community": 77,
       "norm_label": "sourceadapter.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "SourceVersion",
@@ -5815,7 +5815,7 @@
       "community": 77,
       "norm_label": "sourceversion",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_sourceversion",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "SourceCheckException",
@@ -5826,7 +5826,7 @@
       "community": 77,
       "norm_label": "sourcecheckexception",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_sourcecheckexception",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "SourceAdapter",
@@ -5837,7 +5837,7 @@
       "community": 77,
       "norm_label": "sourceadapter",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_sourceadapter",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".check()",
@@ -5848,7 +5848,7 @@
       "community": 77,
       "norm_label": ".check()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_sourceadapter_check",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "E",
@@ -5859,7 +5859,7 @@
       "community": 77,
       "norm_label": "e",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_kt_e",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "SourceAdapters.kt",
@@ -5870,7 +5870,7 @@
       "community": 77,
       "norm_label": "sourceadapters.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "SourceAdapters",
@@ -5881,7 +5881,7 @@
       "community": 77,
       "norm_label": "sourceadapters",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_sourceadapters",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".check()",
@@ -5892,7 +5892,7 @@
       "community": 77,
       "norm_label": ".check()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_sourceadapters_check",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "create()",
@@ -5903,7 +5903,7 @@
       "community": 77,
       "norm_label": "create()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_create",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "OkHttpClient",
@@ -5914,7 +5914,7 @@
       "community": 77,
       "norm_label": "okhttpclient",
       "id": "okhttpclient",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "String",
@@ -5925,7 +5925,7 @@
       "community": 77,
       "norm_label": "string",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_kt_string",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "SourceEntry.kt",
@@ -5936,7 +5936,7 @@
       "community": 77,
       "norm_label": "sourceentry.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "SourceEntry",
@@ -5944,10 +5944,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt",
       "source_location": "L15",
       "_origin": "ast",
-      "community": 71,
+      "community": 77,
       "norm_label": "sourceentry",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_sourceentry",
-      "community_name": "SourceEntry"
+      "community_name": "PackVersion"
     },
     {
       "label": "String",
@@ -5958,7 +5958,7 @@
       "community": 77,
       "norm_label": "string",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_kt_string",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "Long",
@@ -5969,7 +5969,7 @@
       "community": 77,
       "norm_label": "long",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_kt_long",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "HttpFileEntry",
@@ -5980,7 +5980,7 @@
       "community": 77,
       "norm_label": "httpfileentry",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_httpfileentry",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "KiwixEntry",
@@ -5991,7 +5991,7 @@
       "community": 77,
       "norm_label": "kiwixentry",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_kiwixentry",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "HuggingFaceEntry",
@@ -6013,7 +6013,7 @@
       "community": 77,
       "norm_label": "overpassentry",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_overpassentry",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "BundledEntry",
@@ -6024,7 +6024,7 @@
       "community": 77,
       "norm_label": "bundledentry",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_bundledentry",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "SourceEntryFactory.kt",
@@ -6035,7 +6035,7 @@
       "community": 71,
       "norm_label": "sourceentryfactory.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "SourceEntryFactory",
@@ -6046,7 +6046,7 @@
       "community": 71,
       "norm_label": "sourceentryfactory",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".toEntry()",
@@ -6057,7 +6057,7 @@
       "community": 71,
       "norm_label": ".toentry()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_toentry",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".httpFileEntry()",
@@ -6068,7 +6068,7 @@
       "community": 71,
       "norm_label": ".httpfileentry()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_httpfileentry",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".kiwixEntry()",
@@ -6079,7 +6079,7 @@
       "community": 71,
       "norm_label": ".kiwixentry()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_kiwixentry",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".huggingFaceEntry()",
@@ -6090,7 +6090,7 @@
       "community": 71,
       "norm_label": ".huggingfaceentry()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_huggingfaceentry",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".overpassEntry()",
@@ -6101,7 +6101,7 @@
       "community": 71,
       "norm_label": ".overpassentry()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_overpassentry",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".bundledEntry()",
@@ -6112,7 +6112,7 @@
       "community": 71,
       "norm_label": ".bundledentry()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_bundledentry",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".requireText()",
@@ -6123,7 +6123,7 @@
       "community": 71,
       "norm_label": ".requiretext()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_requiretext",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "String",
@@ -6134,7 +6134,7 @@
       "community": 71,
       "norm_label": "string",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_kt_string",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".optionalText()",
@@ -6145,7 +6145,7 @@
       "community": 71,
       "norm_label": ".optionaltext()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_optionaltext",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".requireHttpUrl()",
@@ -6156,7 +6156,7 @@
       "community": 71,
       "norm_label": ".requirehttpurl()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_requirehttpurl",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".typeFieldsAbsent()",
@@ -6167,7 +6167,7 @@
       "community": 71,
       "norm_label": ".typefieldsabsent()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_typefieldsabsent",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "Boolean",
@@ -6178,7 +6178,7 @@
       "community": 71,
       "norm_label": "boolean",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_kt_boolean",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "SourceRegistry.kt",
@@ -6189,7 +6189,7 @@
       "community": 71,
       "norm_label": "sourceregistry.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "SourceRegistryException",
@@ -6200,7 +6200,7 @@
       "community": 71,
       "norm_label": "sourceregistryexception",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistryexception",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "RuntimeException",
@@ -6211,7 +6211,7 @@
       "community": 71,
       "norm_label": "runtimeexception",
       "id": "runtimeexception",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "SourceRegistry",
@@ -6222,7 +6222,7 @@
       "community": 71,
       "norm_label": "sourceregistry",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistry",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "Map",
@@ -6233,7 +6233,7 @@
       "community": 71,
       "norm_label": "map",
       "id": "map",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "String",
@@ -6244,7 +6244,7 @@
       "community": 71,
       "norm_label": "string",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_kt_string",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".byId()",
@@ -6255,7 +6255,7 @@
       "community": 71,
       "norm_label": ".byid()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistry_byid",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".byPackId()",
@@ -6266,7 +6266,7 @@
       "community": 71,
       "norm_label": ".bypackid()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistry_bypackid",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".byType()",
@@ -6277,7 +6277,7 @@
       "community": 71,
       "norm_label": ".bytype()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistry_bytype",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "List",
@@ -6288,7 +6288,7 @@
       "community": 71,
       "norm_label": "list",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_kt_list",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".byPackType()",
@@ -6299,7 +6299,7 @@
       "community": 71,
       "norm_label": ".bypacktype()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistry_bypacktype",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "parse()",
@@ -6310,7 +6310,7 @@
       "community": 71,
       "norm_label": "parse()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_parse",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "load()",
@@ -6321,7 +6321,7 @@
       "community": 71,
       "norm_label": "load()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_load",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "InputStream",
@@ -6332,7 +6332,7 @@
       "community": 71,
       "norm_label": "inputstream",
       "id": "inputstream",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "AssetManager",
@@ -6343,7 +6343,7 @@
       "community": 71,
       "norm_label": "assetmanager",
       "id": "assetmanager",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "SourceRegistryParser.kt",
@@ -6354,7 +6354,7 @@
       "community": 71,
       "norm_label": "sourceregistryparser.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "SourceRegistryParser",
@@ -6365,7 +6365,7 @@
       "community": 71,
       "norm_label": "sourceregistryparser",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourceregistryparser",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".parse()",
@@ -6376,7 +6376,7 @@
       "community": 71,
       "norm_label": ".parse()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourceregistryparser_parse",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "String",
@@ -6387,7 +6387,7 @@
       "community": 71,
       "norm_label": "string",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_kt_string",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".parseEnum()",
@@ -6398,7 +6398,7 @@
       "community": 71,
       "norm_label": ".parseenum()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourceregistryparser_parseenum",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "E",
@@ -6409,7 +6409,7 @@
       "community": 71,
       "norm_label": "e",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_kt_e",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".decode()",
@@ -6420,7 +6420,7 @@
       "community": 71,
       "norm_label": ".decode()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourceregistryparser_decode",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": ".requireUnique()",
@@ -6431,7 +6431,7 @@
       "community": 71,
       "norm_label": ".requireunique()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourceregistryparser_requireunique",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "List",
@@ -6442,7 +6442,7 @@
       "community": 71,
       "norm_label": "list",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_kt_list",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "RegistryDto",
@@ -6453,7 +6453,7 @@
       "community": 71,
       "norm_label": "registrydto",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_registrydto",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "SourceDto",
@@ -6464,7 +6464,7 @@
       "community": 71,
       "norm_label": "sourcedto",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourcedto",
-      "community_name": "SourceEntry"
+      "community_name": "DataSource"
     },
     {
       "label": "HttpFileSourceAdapterTest.kt",
@@ -6695,7 +6695,7 @@
       "community": 77,
       "norm_label": ".`normalizes etags and parses http dates`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_normalizes_etags_and_parses_http_dates",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "HuggingFaceAdapterTest.kt",
@@ -7322,7 +7322,7 @@
       "community": 77,
       "norm_label": "sourceadapterstest.kt",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceadapterstest",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "SourceAdaptersTest",
@@ -7333,7 +7333,7 @@
       "community": 77,
       "norm_label": "sourceadapterstest",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceadapterstest_sourceadapterstest",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".bundledEntry()",
@@ -7344,7 +7344,7 @@
       "community": 77,
       "norm_label": ".bundledentry()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceadapterstest_sourceadapterstest_bundledentry",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".`dispatches bundled entries to the app version adapter`()",
@@ -7355,7 +7355,7 @@
       "community": 77,
       "norm_label": ".`dispatches bundled entries to the app version adapter`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceadapterstest_sourceadapterstest_dispatches_bundled_entries_to_the_app_version_adapter",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": ".`rejects a blank app version for bundled entries`()",
@@ -7366,7 +7366,7 @@
       "community": 77,
       "norm_label": ".`rejects a blank app version for bundled entries`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceadapterstest_sourceadapterstest_rejects_a_blank_app_version_for_bundled_entries",
-      "community_name": "SourceCheckException"
+      "community_name": "PackVersion"
     },
     {
       "label": "SourceRegistryTest.kt",
@@ -7627,10 +7627,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt",
       "source_location": "L427",
       "_origin": "ast",
-      "community": 77,
+      "community": 95,
       "norm_label": ".`keeps entry invariants when constructed directly`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_keeps_entry_invariants_when_constructed_directly",
-      "community_name": "SourceCheckException"
+      "community_name": "SourceRegistryTest"
     },
     {
       "label": "build.gradle.kts",
@@ -9042,10 +9042,10 @@
       "source_file": "content/guides/README.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "readme.md",
       "id": "content_guides_readme",
-      "community_name": "index.md"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "Emergency Guides Content",
@@ -9062,7 +9062,7 @@
       "label": "Layout",
       "file_type": "document",
       "source_file": "content/guides/README.md",
-      "source_location": "L10",
+      "source_location": "L12",
       "_origin": "ast",
       "community": 86,
       "norm_label": "layout",
@@ -9073,7 +9073,7 @@
       "label": "Guide format",
       "file_type": "document",
       "source_file": "content/guides/README.md",
-      "source_location": "L25",
+      "source_location": "L27",
       "_origin": "ast",
       "community": 86,
       "norm_label": "guide format",
@@ -9084,7 +9084,7 @@
       "label": "Stored originals and verbatim comparison",
       "file_type": "document",
       "source_file": "content/guides/README.md",
-      "source_location": "L66",
+      "source_location": "L68",
       "_origin": "ast",
       "community": 86,
       "norm_label": "stored originals and verbatim comparison",
@@ -9095,7 +9095,7 @@
       "label": "Build and CI behavior",
       "file_type": "document",
       "source_file": "content/guides/README.md",
-      "source_location": "L95",
+      "source_location": "L97",
       "_origin": "ast",
       "community": 86,
       "norm_label": "build and ci behavior",
@@ -9106,7 +9106,7 @@
       "label": "Running the verifier",
       "file_type": "document",
       "source_file": "content/guides/README.md",
-      "source_location": "L114",
+      "source_location": "L117",
       "_origin": "ast",
       "community": 86,
       "norm_label": "running the verifier",
@@ -9117,12 +9117,804 @@
       "label": "Adding a guide (APP-404 workflow)",
       "file_type": "document",
       "source_file": "content/guides/README.md",
-      "source_location": "L134",
+      "source_location": "L137",
       "_origin": "ast",
       "community": 86,
       "norm_label": "adding a guide (app-404 workflow)",
       "id": "content_guides_readme_adding_a_guide_app_404_workflow",
       "community_name": "Emergency Guides Content"
+    },
+    {
+      "label": "blackout-safety.md",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "blackout-safety.md",
+      "id": "content_guides_guides_blackout_safety",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u042f\u043a \u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e \u0433\u043e\u0442\u0443\u0432\u0430\u0442\u0438 \u0457\u0436\u0443 \u043f\u0456\u0434 \u0447\u0430\u0441 \u0432\u0456\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u044c \u0441\u0432\u0456\u0442\u043b\u0430",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u044f\u043a \u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e \u0433\u043e\u0442\u0443\u0432\u0430\u0442\u0438 \u0456\u0436\u0443 \u043f\u0456\u0434 \u0447\u0430\u0441 \u0432\u0456\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u044c \u0441\u0432\u0456\u0442\u043b\u0430",
+      "id": "content_guides_guides_blackout_safety_\u044f\u043a_\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e_\u0433\u043e\u0442\u0443\u0432\u0430\u0442\u0438_\u0457\u0436\u0443_\u043f\u0456\u0434_\u0447\u0430\u0441_\u0432\u0456\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u044c_\u0441\u0432\u0456\u0442\u043b\u0430",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u041f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u0456 \u0433\u0430\u0437\u043e\u0432\u0456 \u043f\u0440\u0438\u043b\u0430\u0434\u0438",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u0456 \u0433\u0430\u0437\u043e\u0432\u0456 \u043f\u0440\u0438\u043b\u0430\u0434\u0438",
+      "id": "content_guides_guides_blackout_safety_\u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u0456_\u0433\u0430\u0437\u043e\u0432\u0456_\u043f\u0440\u0438\u043b\u0430\u0434\u0438",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u0417\u0430\u0445\u043e\u0434\u0438 \u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u0437\u0430\u0445\u043e\u0434\u0438 \u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "id": "content_guides_guides_blackout_safety_\u0437\u0430\u0445\u043e\u0434\u0438_\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u042f\u043a \u0437\u0440\u043e\u0437\u0443\u043c\u0456\u0442\u0438, \u0449\u043e \u0437 \u0442\u0443\u0440\u0438\u0441\u0442\u0438\u0447\u043d\u0438\u043c \u043f\u0430\u043b\u044c\u043d\u0438\u043a\u043e\u043c \u0449\u043e\u0441\u044c \u043d\u0435 \u0442\u0430\u043a?",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L42",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u044f\u043a \u0437\u0440\u043e\u0437\u0443\u043c\u0456\u0442\u0438, \u0449\u043e \u0437 \u0442\u0443\u0440\u0438\u0441\u0442\u0438\u0447\u043d\u0438\u043c \u043f\u0430\u043b\u044c\u043d\u0438\u043a\u043e\u043c \u0449\u043e\u0441\u044c \u043d\u0435 \u0442\u0430\u043a?",
+      "id": "content_guides_guides_blackout_safety_\u044f\u043a_\u0437\u0440\u043e\u0437\u0443\u043c\u0456\u0442\u0438_\u0449\u043e_\u0437_\u0442\u0443\u0440\u0438\u0441\u0442\u0438\u0447\u043d\u0438\u043c_\u043f\u0430\u043b\u044c\u043d\u0438\u043a\u043e\u043c_\u0449\u043e\u0441\u044c_\u043d\u0435_\u0442\u0430\u043a",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u0413\u0430\u0437\u043e\u0432\u0430 \u043d\u0430\u0441\u0442\u0456\u043b\u044c\u043d\u0430 (\u0442\u0443\u0440\u0438\u0441\u0442\u0438\u0447\u043d\u0430) \u043f\u043b\u0438\u0442\u0430",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L56",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u0433\u0430\u0437\u043e\u0432\u0430 \u043d\u0430\u0441\u0442\u0456\u043b\u044c\u043d\u0430 (\u0442\u0443\u0440\u0438\u0441\u0442\u0438\u0447\u043d\u0430) \u043f\u043b\u0438\u0442\u0430",
+      "id": "content_guides_guides_blackout_safety_\u0433\u0430\u0437\u043e\u0432\u0430_\u043d\u0430\u0441\u0442\u0456\u043b\u044c\u043d\u0430_\u0442\u0443\u0440\u0438\u0441\u0442\u0438\u0447\u043d\u0430_\u043f\u043b\u0438\u0442\u0430",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u0417\u0430\u0445\u043e\u0434\u0438 \u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u0437\u0430\u0445\u043e\u0434\u0438 \u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "id": "content_guides_guides_blackout_safety_\u0437\u0430\u0445\u043e\u0434\u0438_\u0431\u0435\u0437\u043f\u0435\u043a\u0438_60",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u0414\u0436\u0435\u0440\u0435\u043b\u0430 \u0432\u0456\u0434\u043a\u0440\u0438\u0442\u043e\u0433\u043e \u0432\u043e\u0433\u043d\u044e",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L74",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u0434\u0436\u0435\u0440\u0435\u043b\u0430 \u0432\u0456\u0434\u043a\u0440\u0438\u0442\u043e\u0433\u043e \u0432\u043e\u0433\u043d\u044e",
+      "id": "content_guides_guides_blackout_safety_\u0434\u0436\u0435\u0440\u0435\u043b\u0430_\u0432\u0456\u0434\u043a\u0440\u0438\u0442\u043e\u0433\u043e_\u0432\u043e\u0433\u043d\u044e",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u0411\u0435\u0437\u043f\u0435\u0447\u043d\u0435 \u043a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u043d\u043d\u044f",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L78",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0435 \u043a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u043d\u043d\u044f",
+      "id": "content_guides_guides_blackout_safety_\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0435_\u043a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u043d\u043d\u044f",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u0417\u0430\u0445\u043e\u0434\u0438 \u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L90",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u0437\u0430\u0445\u043e\u0434\u0438 \u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "id": "content_guides_guides_blackout_safety_\u0437\u0430\u0445\u043e\u0434\u0438_\u0431\u0435\u0437\u043f\u0435\u043a\u0438_90",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u041f\u043e\u0440\u0430\u0434\u0438 \u0437\u0456 \u0437\u0431\u0435\u0440\u0456\u0433\u0430\u043d\u043d\u044f \u0457\u0436\u0456",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L104",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u043f\u043e\u0440\u0430\u0434\u0438 \u0437\u0456 \u0437\u0431\u0435\u0440\u0456\u0433\u0430\u043d\u043d\u044f \u0456\u0436\u0456",
+      "id": "content_guides_guides_blackout_safety_\u043f\u043e\u0440\u0430\u0434\u0438_\u0437\u0456_\u0437\u0431\u0435\u0440\u0456\u0433\u0430\u043d\u043d\u044f_\u0457\u0436\u0456",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u041f\u0440\u0430\u0432\u0438\u043b\u0430 \u0431\u0435\u0437\u043f\u0435\u043a\u0438 \u043f\u0456\u0434 \u0447\u0430\u0441 \u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u0430\u043d\u043d\u044f \u0430\u043b\u044c\u0442\u0435\u0440\u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0445 \u0434\u0436\u0435\u0440\u0435\u043b \u0436\u0438\u0432\u043b\u0435\u043d\u043d\u044f",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L138",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u0431\u0435\u0437\u043f\u0435\u043a\u0438 \u043f\u0456\u0434 \u0447\u0430\u0441 \u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u0430\u043d\u043d\u044f \u0430\u043b\u044c\u0442\u0435\u0440\u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0445 \u0434\u0436\u0435\u0440\u0435\u043b \u0436\u0438\u0432\u043b\u0435\u043d\u043d\u044f",
+      "id": "content_guides_guides_blackout_safety_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u0431\u0435\u0437\u043f\u0435\u043a\u0438_\u043f\u0456\u0434_\u0447\u0430\u0441_\u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u0430\u043d\u043d\u044f_\u0430\u043b\u044c\u0442\u0435\u0440\u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0445_\u0434\u0436\u0435\u0440\u0435\u043b_\u0436\u0438\u0432\u043b\u0435\u043d\u043d\u044f",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u0411\u0435\u043d\u0437\u0438\u043d\u043e\u0432\u0456 \u0442\u0430 \u0434\u0438\u0437\u0435\u043b\u044c\u043d\u0456 \u0433\u0435\u043d\u0435\u0440\u0430\u0442\u043e\u0440\u0438",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L140",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u0431\u0435\u043d\u0437\u0438\u043d\u043e\u0432\u0456 \u0442\u0430 \u0434\u0438\u0437\u0435\u043b\u044c\u043d\u0456 \u0433\u0435\u043d\u0435\u0440\u0430\u0442\u043e\u0440\u0438",
+      "id": "content_guides_guides_blackout_safety_\u0431\u0435\u043d\u0437\u0438\u043d\u043e\u0432\u0456_\u0442\u0430_\u0434\u0438\u0437\u0435\u043b\u044c\u043d\u0456_\u0433\u0435\u043d\u0435\u0440\u0430\u0442\u043e\u0440\u0438",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u0417\u0430\u0440\u044f\u0434\u043d\u0456 \u0441\u0442\u0430\u043d\u0446\u0456\u0457",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L160",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u0437\u0430\u0440\u044f\u0434\u043d\u0456 \u0441\u0442\u0430\u043d\u0446\u0456\u0456",
+      "id": "content_guides_guides_blackout_safety_\u0437\u0430\u0440\u044f\u0434\u043d\u0456_\u0441\u0442\u0430\u043d\u0446\u0456\u0457",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "\u0410\u043a\u0443\u043c\u0443\u043b\u044f\u0442\u043e\u0440\u0438",
+      "file_type": "document",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L180",
+      "_origin": "ast",
+      "community": 107,
+      "norm_label": "\u0430\u043a\u0443\u043c\u0443\u043b\u044f\u0442\u043e\u0440\u0438",
+      "id": "content_guides_guides_blackout_safety_\u0430\u043a\u0443\u043c\u0443\u043b\u044f\u0442\u043e\u0440\u0438",
+      "community_name": "blackout-safety.md"
+    },
+    {
+      "label": "cbrn-radiation-chemical.md",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "cbrn-radiation-chemical.md",
+      "id": "content_guides_guides_cbrn_radiation_chemical",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u0420\u0430\u0434\u0456\u0430\u0446\u0456\u0439\u043d\u0430 \u043d\u0435\u0431\u0435\u0437\u043f\u0435\u043a\u0430: \u0449\u043e \u0440\u043e\u0431\u0438\u0442\u0438",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u0440\u0430\u0434\u0456\u0430\u0446\u0456\u0438\u043d\u0430 \u043d\u0435\u0431\u0435\u0437\u043f\u0435\u043a\u0430: \u0449\u043e \u0440\u043e\u0431\u0438\u0442\u0438",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u0440\u0430\u0434\u0456\u0430\u0446\u0456\u0439\u043d\u0430_\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u043a\u0430_\u0449\u043e_\u0440\u043e\u0431\u0438\u0442\u0438",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u0428\u043b\u044f\u0445\u0438 \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457 \u043f\u0440\u0438 \u0440\u0430\u0434\u0456\u0430\u0446\u0456\u0439\u043d\u0456\u0439 \u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0446\u0456",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u0448\u043b\u044f\u0445\u0438 \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0456 \u043f\u0440\u0438 \u0440\u0430\u0434\u0456\u0430\u0446\u0456\u0438\u043d\u0456\u0438 \u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0446\u0456",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u0448\u043b\u044f\u0445\u0438_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457_\u043f\u0440\u0438_\u0440\u0430\u0434\u0456\u0430\u0446\u0456\u0439\u043d\u0456\u0439_\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0446\u0456",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u041f\u0440\u0430\u0432\u0438\u043b\u0430 \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457 \u043f\u0456\u0434 \u0447\u0430\u0441 \u0440\u0430\u0434\u0456\u0430\u0446\u0456\u0439\u043d\u043e\u0457 \u043d\u0435\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L38",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0456 \u043f\u0456\u0434 \u0447\u0430\u0441 \u0440\u0430\u0434\u0456\u0430\u0446\u0456\u0438\u043d\u043e\u0456 \u043d\u0435\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457_\u043f\u0456\u0434_\u0447\u0430\u0441_\u0440\u0430\u0434\u0456\u0430\u0446\u0456\u0439\u043d\u043e\u0457_\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u042f\u043a \u0432\u0456\u0434\u0431\u0443\u0432\u0430\u0454\u0442\u044c\u0441\u044f \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u044f",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L52",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u044f\u043a \u0432\u0456\u0434\u0431\u0443\u0432\u0430\u0454\u0442\u044c\u0441\u044f \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u044f",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a_\u0432\u0456\u0434\u0431\u0443\u0432\u0430\u0454\u0442\u044c\u0441\u044f_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u044f",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u042f\u043a \u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e \u0434\u0456\u0441\u0442\u0430\u0442\u0438\u0441\u044f \u043f\u0443\u043d\u043a\u0442\u0443 \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L64",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u044f\u043a \u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e \u0434\u0456\u0441\u0442\u0430\u0442\u0438\u0441\u044f \u043f\u0443\u043d\u043a\u0442\u0443 \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0456",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a_\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e_\u0434\u0456\u0441\u0442\u0430\u0442\u0438\u0441\u044f_\u043f\u0443\u043d\u043a\u0442\u0443_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u042f\u043a\u0449\u043e \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u044f \u043d\u0435\u043c\u043e\u0436\u043b\u0438\u0432\u0430",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L78",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u044f\u043a\u0449\u043e \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u044f \u043d\u0435\u043c\u043e\u0436\u043b\u0438\u0432\u0430",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a\u0449\u043e_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u044f_\u043d\u0435\u043c\u043e\u0436\u043b\u0438\u0432\u0430",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u0425\u0456\u043c\u0456\u0447\u043d\u0430 \u0437\u0430\u0433\u0440\u043e\u0437\u0430: \u0449\u043e \u0440\u043e\u0431\u0438\u0442\u0438 \u0442\u0430 \u044f\u043a \u0435\u0432\u0430\u043a\u0443\u044e\u0432\u0430\u0442\u0438\u0441\u044f",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L82",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u0445\u0456\u043c\u0456\u0447\u043d\u0430 \u0437\u0430\u0433\u0440\u043e\u0437\u0430: \u0449\u043e \u0440\u043e\u0431\u0438\u0442\u0438 \u0442\u0430 \u044f\u043a \u0435\u0432\u0430\u043a\u0443\u044e\u0432\u0430\u0442\u0438\u0441\u044f",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u0445\u0456\u043c\u0456\u0447\u043d\u0430_\u0437\u0430\u0433\u0440\u043e\u0437\u0430_\u0449\u043e_\u0440\u043e\u0431\u0438\u0442\u0438_\u0442\u0430_\u044f\u043a_\u0435\u0432\u0430\u043a\u0443\u044e\u0432\u0430\u0442\u0438\u0441\u044f",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u042f\u043a\u0449\u043e \u0432\u0438 \u043e\u043f\u0438\u043d\u0438\u043b\u0438\u0441\u044f \u0431\u0435\u0437\u043f\u043e\u0441\u0435\u0440\u0435\u0434\u043d\u044c\u043e \u0432 \u0437\u043e\u043d\u0456 \u0437\u0430\u0440\u0430\u0436\u0435\u043d\u043d\u044f",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L98",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u044f\u043a\u0449\u043e \u0432\u0438 \u043e\u043f\u0438\u043d\u0438\u043b\u0438\u0441\u044f \u0431\u0435\u0437\u043f\u043e\u0441\u0435\u0440\u0435\u0434\u043d\u044c\u043e \u0432 \u0437\u043e\u043d\u0456 \u0437\u0430\u0440\u0430\u0436\u0435\u043d\u043d\u044f",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a\u0449\u043e_\u0432\u0438_\u043e\u043f\u0438\u043d\u0438\u043b\u0438\u0441\u044f_\u0431\u0435\u0437\u043f\u043e\u0441\u0435\u0440\u0435\u0434\u043d\u044c\u043e_\u0432_\u0437\u043e\u043d\u0456_\u0437\u0430\u0440\u0430\u0436\u0435\u043d\u043d\u044f",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u0412\u0434\u043e\u043c\u0430",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L106",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u0432\u0434\u043e\u043c\u0430",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u0432\u0434\u043e\u043c\u0430",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u041d\u0430 \u0432\u0443\u043b\u0438\u0446\u0456",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L120",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u043d\u0430 \u0432\u0443\u043b\u0438\u0446\u0456",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u043d\u0430_\u0432\u0443\u043b\u0438\u0446\u0456",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u0423 \u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u0456",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L140",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u0443 \u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u0456",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u0443_\u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u0456",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u0423 \u0433\u0440\u043e\u043c\u0430\u0434\u0441\u044c\u043a\u043e\u043c\u0443 \u043c\u0456\u0441\u0446\u0456",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L152",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u0443 \u0433\u0440\u043e\u043c\u0430\u0434\u0441\u044c\u043a\u043e\u043c\u0443 \u043c\u0456\u0441\u0446\u0456",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u0443_\u0433\u0440\u043e\u043c\u0430\u0434\u0441\u044c\u043a\u043e\u043c\u0443_\u043c\u0456\u0441\u0446\u0456",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u042f\u043a\u0449\u043e \u0432\u0438 \u043f\u0435\u0440\u0435\u0431\u0443\u0432\u0430\u0454\u0442\u0435 \u0432 \u0437\u043e\u043d\u0456 \u043c\u043e\u0436\u043b\u0438\u0432\u043e\u0433\u043e \u0437\u0430\u0431\u0440\u0443\u0434\u043d\u0435\u043d\u043d\u044f",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L168",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u044f\u043a\u0449\u043e \u0432\u0438 \u043f\u0435\u0440\u0435\u0431\u0443\u0432\u0430\u0454\u0442\u0435 \u0432 \u0437\u043e\u043d\u0456 \u043c\u043e\u0436\u043b\u0438\u0432\u043e\u0433\u043e \u0437\u0430\u0431\u0440\u0443\u0434\u043d\u0435\u043d\u043d\u044f",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a\u0449\u043e_\u0432\u0438_\u043f\u0435\u0440\u0435\u0431\u0443\u0432\u0430\u0454\u0442\u0435_\u0432_\u0437\u043e\u043d\u0456_\u043c\u043e\u0436\u043b\u0438\u0432\u043e\u0433\u043e_\u0437\u0430\u0431\u0440\u0443\u0434\u043d\u0435\u043d\u043d\u044f",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L172",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0456",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "1. \u041e\u043f\u043e\u0432\u0456\u0449\u0435\u043d\u043d\u044f \u043d\u0430\u0441\u0435\u043b\u0435\u043d\u043d\u044f",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L174",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "1. \u043e\u043f\u043e\u0432\u0456\u0449\u0435\u043d\u043d\u044f \u043d\u0430\u0441\u0435\u043b\u0435\u043d\u043d\u044f",
+      "id": "content_guides_guides_cbrn_radiation_chemical_1_\u043e\u043f\u043e\u0432\u0456\u0449\u0435\u043d\u043d\u044f_\u043d\u0430\u0441\u0435\u043b\u0435\u043d\u043d\u044f",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "2. \u041f\u0443\u043d\u043a\u0442\u0438 \u0437\u0431\u043e\u0440\u0443 \u0442\u0430 \u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L178",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "2. \u043f\u0443\u043d\u043a\u0442\u0438 \u0437\u0431\u043e\u0440\u0443 \u0442\u0430 \u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442",
+      "id": "content_guides_guides_cbrn_radiation_chemical_2_\u043f\u0443\u043d\u043a\u0442\u0438_\u0437\u0431\u043e\u0440\u0443_\u0442\u0430_\u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "3. \u0415\u0442\u0430\u043f\u043d\u0456\u0441\u0442\u044c \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L182",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "3. \u0435\u0442\u0430\u043f\u043d\u0456\u0441\u0442\u044c \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0456",
+      "id": "content_guides_guides_cbrn_radiation_chemical_3_\u0435\u0442\u0430\u043f\u043d\u0456\u0441\u0442\u044c_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "4. \u0420\u043e\u0437\u043c\u0456\u0449\u0435\u043d\u043d\u044f \u043d\u0430 \u043c\u0456\u0441\u0446\u0456",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L188",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "4. \u0440\u043e\u0437\u043c\u0456\u0449\u0435\u043d\u043d\u044f \u043d\u0430 \u043c\u0456\u0441\u0446\u0456",
+      "id": "content_guides_guides_cbrn_radiation_chemical_4_\u0440\u043e\u0437\u043c\u0456\u0449\u0435\u043d\u043d\u044f_\u043d\u0430_\u043c\u0456\u0441\u0446\u0456",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "\u042f\u043a \u0434\u0456\u044f\u0442\u0438 \u043f\u0456\u0441\u043b\u044f \u0445\u0456\u043c\u0456\u0447\u043d\u043e\u0457 \u0437\u0430\u0433\u0440\u043e\u0437\u0438",
+      "file_type": "document",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L192",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "\u044f\u043a \u0434\u0456\u044f\u0442\u0438 \u043f\u0456\u0441\u043b\u044f \u0445\u0456\u043c\u0456\u0447\u043d\u043e\u0456 \u0437\u0430\u0433\u0440\u043e\u0437\u0438",
+      "id": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a_\u0434\u0456\u044f\u0442\u0438_\u043f\u0456\u0441\u043b\u044f_\u0445\u0456\u043c\u0456\u0447\u043d\u043e\u0457_\u0437\u0430\u0433\u0440\u043e\u0437\u0438",
+      "community_name": "cbrn-radiation-chemical.md"
+    },
+    {
+      "label": "first-aid-basic.md",
+      "file_type": "document",
+      "source_file": "content/guides/guides/first-aid-basic.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 113,
+      "norm_label": "first-aid-basic.md",
+      "id": "content_guides_guides_first_aid_basic",
+      "community_name": "first-aid-basic.md"
+    },
+    {
+      "label": "mine-safety.md",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "mine-safety.md",
+      "id": "content_guides_guides_mine_safety",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u0437\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0456 \u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "id": "content_guides_guides_mine_safety_\u0437\u0430\u0433\u0430\u043b\u044c\u043d\u0456_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u043c\u0456\u043d\u043d\u043e\u0457_\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u0412\u0438\u0434\u0438 \u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0438\u0445 \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0456\u0432",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L40",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u0432\u0438\u0434\u0438 \u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0438\u0445 \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0456\u0432",
+      "id": "content_guides_guides_mine_safety_\u0432\u0438\u0434\u0438_\u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0438\u0445_\u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0456\u0432",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u041f\u0440\u043e\u0442\u0438\u043f\u0456\u0445\u043e\u0442\u043d\u0456 \u0444\u0443\u0433\u0430\u0441\u043d\u0456 \u043c\u0456\u043d\u0438.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u043f\u0440\u043e\u0442\u0438\u043f\u0456\u0445\u043e\u0442\u043d\u0456 \u0444\u0443\u0433\u0430\u0441\u043d\u0456 \u043c\u0456\u043d\u0438.",
+      "id": "content_guides_guides_mine_safety_\u043f\u0440\u043e\u0442\u0438\u043f\u0456\u0445\u043e\u0442\u043d\u0456_\u0444\u0443\u0433\u0430\u0441\u043d\u0456_\u043c\u0456\u043d\u0438",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u041f\u0440\u043e\u0442\u0438\u043f\u0456\u0445\u043e\u0442\u043d\u0456 \u043e\u0441\u043a\u043e\u043b\u043a\u043e\u0432\u0456 \u043c\u0456\u043d\u0438.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u043f\u0440\u043e\u0442\u0438\u043f\u0456\u0445\u043e\u0442\u043d\u0456 \u043e\u0441\u043a\u043e\u043b\u043a\u043e\u0432\u0456 \u043c\u0456\u043d\u0438.",
+      "id": "content_guides_guides_mine_safety_\u043f\u0440\u043e\u0442\u0438\u043f\u0456\u0445\u043e\u0442\u043d\u0456_\u043e\u0441\u043a\u043e\u043b\u043a\u043e\u0432\u0456_\u043c\u0456\u043d\u0438",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u041f\u0440\u043e\u0442\u0438\u0442\u0430\u043d\u043a\u043e\u0432\u0456 \u043c\u0456\u043d\u0438.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L52",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u043f\u0440\u043e\u0442\u0438\u0442\u0430\u043d\u043a\u043e\u0432\u0456 \u043c\u0456\u043d\u0438.",
+      "id": "content_guides_guides_mine_safety_\u043f\u0440\u043e\u0442\u0438\u0442\u0430\u043d\u043a\u043e\u0432\u0456_\u043c\u0456\u043d\u0438",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u041a\u0430\u0441\u0435\u0442\u043d\u0456 \u0441\u043d\u0430\u0440\u044f\u0434\u0438.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L56",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u043a\u0430\u0441\u0435\u0442\u043d\u0456 \u0441\u043d\u0430\u0440\u044f\u0434\u0438.",
+      "id": "content_guides_guides_mine_safety_\u043a\u0430\u0441\u0435\u0442\u043d\u0456_\u0441\u043d\u0430\u0440\u044f\u0434\u0438",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u0413\u0440\u0430\u043d\u0430\u0442\u0438.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u0433\u0440\u0430\u043d\u0430\u0442\u0438.",
+      "id": "content_guides_guides_mine_safety_\u0433\u0440\u0430\u043d\u0430\u0442\u0438",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u0421\u0430\u043c\u043e\u0440\u043e\u0431\u043d\u0456 \u0432\u0438\u0431\u0443\u0445\u043e\u0432\u0456 \u043f\u0440\u0438\u0441\u0442\u0440\u043e\u0457.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L64",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u0441\u0430\u043c\u043e\u0440\u043e\u0431\u043d\u0456 \u0432\u0438\u0431\u0443\u0445\u043e\u0432\u0456 \u043f\u0440\u0438\u0441\u0442\u0440\u043e\u0456.",
+      "id": "content_guides_guides_mine_safety_\u0441\u0430\u043c\u043e\u0440\u043e\u0431\u043d\u0456_\u0432\u0438\u0431\u0443\u0445\u043e\u0432\u0456_\u043f\u0440\u0438\u0441\u0442\u0440\u043e\u0457",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u0414\u0435 \u043d\u0430\u0439\u0447\u0430\u0441\u0442\u0456\u0448\u0435 \u0442\u0440\u0430\u043f\u043b\u044f\u044e\u0442\u044c\u0441\u044f \u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0456 \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0438",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L68",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u0434\u0435 \u043d\u0430\u0438\u0447\u0430\u0441\u0442\u0456\u0448\u0435 \u0442\u0440\u0430\u043f\u043b\u044f\u044e\u0442\u044c\u0441\u044f \u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0456 \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0438",
+      "id": "content_guides_guides_mine_safety_\u0434\u0435_\u043d\u0430\u0439\u0447\u0430\u0441\u0442\u0456\u0448\u0435_\u0442\u0440\u0430\u043f\u043b\u044f\u044e\u0442\u044c\u0441\u044f_\u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0456_\u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0438",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u042f\u043a \u0440\u043e\u0437\u043f\u0456\u0437\u043d\u0430\u0442\u0438 \u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0438\u0439 \u043f\u0440\u0435\u0434\u043c\u0435\u0442",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L90",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u044f\u043a \u0440\u043e\u0437\u043f\u0456\u0437\u043d\u0430\u0442\u0438 \u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0438\u0438 \u043f\u0440\u0435\u0434\u043c\u0435\u0442",
+      "id": "content_guides_guides_mine_safety_\u044f\u043a_\u0440\u043e\u0437\u043f\u0456\u0437\u043d\u0430\u0442\u0438_\u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0438\u0439_\u043f\u0440\u0435\u0434\u043c\u0435\u0442",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u0429\u043e \u0440\u043e\u0431\u0438\u0442\u0438 \u043f\u0440\u0438 \u0432\u0438\u044f\u0432\u043b\u0435\u043d\u043d\u0456 \u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e\u0433\u043e \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0430",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L108",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u0449\u043e \u0440\u043e\u0431\u0438\u0442\u0438 \u043f\u0440\u0438 \u0432\u0438\u044f\u0432\u043b\u0435\u043d\u043d\u0456 \u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e\u0433\u043e \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0430",
+      "id": "content_guides_guides_mine_safety_\u0449\u043e_\u0440\u043e\u0431\u0438\u0442\u0438_\u043f\u0440\u0438_\u0432\u0438\u044f\u0432\u043b\u0435\u043d\u043d\u0456_\u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e\u0433\u043e_\u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0430",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "\u042f\u043a \u0433\u043e\u0432\u043e\u0440\u0438\u0442\u0438 \u0437 \u0434\u0456\u0442\u044c\u043c\u0438 \u043f\u0440\u043e \u043c\u0456\u043d\u043d\u0443 \u0431\u0435\u0437\u043f\u0435\u043a\u0443",
+      "file_type": "document",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L122",
+      "_origin": "ast",
+      "community": 108,
+      "norm_label": "\u044f\u043a \u0433\u043e\u0432\u043e\u0440\u0438\u0442\u0438 \u0437 \u0434\u0456\u0442\u044c\u043c\u0438 \u043f\u0440\u043e \u043c\u0456\u043d\u043d\u0443 \u0431\u0435\u0437\u043f\u0435\u043a\u0443",
+      "id": "content_guides_guides_mine_safety_\u044f\u043a_\u0433\u043e\u0432\u043e\u0440\u0438\u0442\u0438_\u0437_\u0434\u0456\u0442\u044c\u043c\u0438_\u043f\u0440\u043e_\u043c\u0456\u043d\u043d\u0443_\u0431\u0435\u0437\u043f\u0435\u043a\u0443",
+      "community_name": "\u0417\u0430\u0433\u0430\u043b\u044c\u043d\u0456 \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043c\u0456\u043d\u043d\u043e\u0457 \u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "label": "shelling-safety.md",
+      "file_type": "document",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 110,
+      "norm_label": "shelling-safety.md",
+      "id": "content_guides_guides_shelling_safety",
+      "community_name": "\u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0434\u0456\u0439 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "label": "\u0412\u0438\u0434\u0438 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "file_type": "document",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 110,
+      "norm_label": "\u0432\u0438\u0434\u0438 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "id": "content_guides_guides_shelling_safety_\u0432\u0438\u0434\u0438_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "community_name": "\u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0434\u0456\u0439 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "label": "\u041f\u0440\u0430\u0432\u0438\u043b\u0430 \u043f\u043e\u0432\u0435\u0434\u0456\u043d\u043a\u0438 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "file_type": "document",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 110,
+      "norm_label": "\u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u043f\u043e\u0432\u0435\u0434\u0456\u043d\u043a\u0438 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "id": "content_guides_guides_shelling_safety_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u043f\u043e\u0432\u0435\u0434\u0456\u043d\u043a\u0438_\u043f\u0456\u0434_\u0447\u0430\u0441_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "community_name": "\u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0434\u0456\u0439 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "label": "\u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0434\u0456\u0439 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "file_type": "document",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L40",
+      "_origin": "ast",
+      "community": 110,
+      "norm_label": "\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0434\u0456\u0438 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "id": "content_guides_guides_shelling_safety_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0434\u0456\u0439_\u043f\u0456\u0434_\u0447\u0430\u0441_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "community_name": "\u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0434\u0456\u0439 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "label": "\u0423 \u043f\u0440\u0438\u043c\u0456\u0449\u0435\u043d\u043d\u0456",
+      "file_type": "document",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "community": 110,
+      "norm_label": "\u0443 \u043f\u0440\u0438\u043c\u0456\u0449\u0435\u043d\u043d\u0456",
+      "id": "content_guides_guides_shelling_safety_\u0443_\u043f\u0440\u0438\u043c\u0456\u0449\u0435\u043d\u043d\u0456",
+      "community_name": "\u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0434\u0456\u0439 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "label": "\u0423 \u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u0456",
+      "file_type": "document",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L54",
+      "_origin": "ast",
+      "community": 110,
+      "norm_label": "\u0443 \u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u0456",
+      "id": "content_guides_guides_shelling_safety_\u0443_\u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u0456",
+      "community_name": "\u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0434\u0456\u0439 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "label": "\u041d\u0430 \u0432\u0443\u043b\u0438\u0446\u0456",
+      "file_type": "document",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L82",
+      "_origin": "ast",
+      "community": 110,
+      "norm_label": "\u043d\u0430 \u0432\u0443\u043b\u0438\u0446\u0456",
+      "id": "content_guides_guides_shelling_safety_\u043d\u0430_\u0432\u0443\u043b\u0438\u0446\u0456",
+      "community_name": "\u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0434\u0456\u0439 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "label": "\u0414\u0456\u0457 \u043f\u0456\u0441\u043b\u044f \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "file_type": "document",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L92",
+      "_origin": "ast",
+      "community": 110,
+      "norm_label": "\u0434\u0456\u0456 \u043f\u0456\u0441\u043b\u044f \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "id": "content_guides_guides_shelling_safety_\u0434\u0456\u0457_\u043f\u0456\u0441\u043b\u044f_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "community_name": "\u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0434\u0456\u0439 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "label": "\u0427\u043e\u0433\u043e \u043d\u0435 \u043c\u043e\u0436\u043d\u0430 \u0440\u043e\u0431\u0438\u0442\u0438 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432 \u0442\u0430 \u0431\u043e\u043c\u0431\u0430\u0440\u0434\u0443\u0432\u0430\u043d\u044c",
+      "file_type": "document",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L110",
+      "_origin": "ast",
+      "community": 110,
+      "norm_label": "\u0447\u043e\u0433\u043e \u043d\u0435 \u043c\u043e\u0436\u043d\u0430 \u0440\u043e\u0431\u0438\u0442\u0438 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432 \u0442\u0430 \u0431\u043e\u043c\u0431\u0430\u0440\u0434\u0443\u0432\u0430\u043d\u044c",
+      "id": "content_guides_guides_shelling_safety_\u0447\u043e\u0433\u043e_\u043d\u0435_\u043c\u043e\u0436\u043d\u0430_\u0440\u043e\u0431\u0438\u0442\u0438_\u043f\u0456\u0434_\u0447\u0430\u0441_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432_\u0442\u0430_\u0431\u043e\u043c\u0431\u0430\u0440\u0434\u0443\u0432\u0430\u043d\u044c",
+      "community_name": "\u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u0434\u0456\u0439 \u043f\u0456\u0434 \u0447\u0430\u0441 \u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "label": "warmth-hypothermia.md",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "warmth-hypothermia.md",
+      "id": "content_guides_guides_warmth_hypothermia",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "\u0429\u043e \u0442\u0430\u043a\u0435 \u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "\u0449\u043e \u0442\u0430\u043a\u0435 \u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f",
+      "id": "content_guides_guides_warmth_hypothermia_\u0449\u043e_\u0442\u0430\u043a\u0435_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f",
+      "id": "content_guides_guides_warmth_hypothermia_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f_\u043e\u0437\u043d\u0430\u043a\u0438_\u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "\u041b\u0435\u0433\u043a\u0438\u0439.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "\u043b\u0435\u0433\u043a\u0438\u0438.",
+      "id": "content_guides_guides_warmth_hypothermia_\u043b\u0435\u0433\u043a\u0438\u0439",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "\u0421\u0435\u0440\u0435\u0434\u043d\u0456\u0439.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "\u0441\u0435\u0440\u0435\u0434\u043d\u0456\u0438.",
+      "id": "content_guides_guides_warmth_hypothermia_\u0441\u0435\u0440\u0435\u0434\u043d\u0456\u0439",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "\u0412\u0430\u0436\u043a\u0438\u0439.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L38",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "\u0432\u0430\u0436\u043a\u0438\u0438.",
+      "id": "content_guides_guides_warmth_hypothermia_\u0432\u0430\u0436\u043a\u0438\u0439",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "\u0406 \u0441\u0442\u0443\u043f\u0456\u043d\u044c.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "\u0456 \u0441\u0442\u0443\u043f\u0456\u043d\u044c.",
+      "id": "content_guides_guides_warmth_hypothermia_\u0456_\u0441\u0442\u0443\u043f\u0456\u043d\u044c",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "II \u0441\u0442\u0443\u043f\u0456\u043d\u044c.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "ii \u0441\u0442\u0443\u043f\u0456\u043d\u044c.",
+      "id": "content_guides_guides_warmth_hypothermia_ii_\u0441\u0442\u0443\u043f\u0456\u043d\u044c",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "III \u0441\u0442\u0443\u043f\u0456\u043d\u044c.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L52",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "iii \u0441\u0442\u0443\u043f\u0456\u043d\u044c.",
+      "id": "content_guides_guides_warmth_hypothermia_iii_\u0441\u0442\u0443\u043f\u0456\u043d\u044c",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "IV \u0441\u0442\u0443\u043f\u0456\u043d\u044c.",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L56",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "iv \u0441\u0442\u0443\u043f\u0456\u043d\u044c.",
+      "id": "content_guides_guides_warmth_hypothermia_iv_\u0441\u0442\u0443\u043f\u0456\u043d\u044c",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "\u041f\u0435\u0440\u0448\u0430 \u0434\u043e\u043f\u043e\u043c\u043e\u0433\u0430 \u043f\u0440\u0438 \u043e\u0431\u043c\u043e\u0440\u043e\u0436\u0435\u043d\u043d\u0456 \u0442\u0430 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u0456",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "\u043f\u0435\u0440\u0448\u0430 \u0434\u043e\u043f\u043e\u043c\u043e\u0433\u0430 \u043f\u0440\u0438 \u043e\u0431\u043c\u043e\u0440\u043e\u0436\u0435\u043d\u043d\u0456 \u0442\u0430 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u0456",
+      "id": "content_guides_guides_warmth_hypothermia_\u043f\u0435\u0440\u0448\u0430_\u0434\u043e\u043f\u043e\u043c\u043e\u0433\u0430_\u043f\u0440\u0438_\u043e\u0431\u043c\u043e\u0440\u043e\u0436\u0435\u043d\u043d\u0456_\u0442\u0430_\u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u0456",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "\u041f\u0440\u043e\u0444\u0456\u043b\u0430\u043a\u0442\u0438\u043a\u0430 \u043e\u0431\u043c\u043e\u0440\u043e\u0436\u0435\u043d\u043d\u044f",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L106",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "\u043f\u0440\u043e\u0444\u0456\u043b\u0430\u043a\u0442\u0438\u043a\u0430 \u043e\u0431\u043c\u043e\u0440\u043e\u0436\u0435\u043d\u043d\u044f",
+      "id": "content_guides_guides_warmth_hypothermia_\u043f\u0440\u043e\u0444\u0456\u043b\u0430\u043a\u0442\u0438\u043a\u0430_\u043e\u0431\u043c\u043e\u0440\u043e\u0436\u0435\u043d\u043d\u044f",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "\u0417\u0430\u0433\u0440\u043e\u0437\u0430 \u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u0457 \u0434\u043b\u044f \u0434\u0456\u0442\u0435\u0439",
+      "file_type": "document",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L130",
+      "_origin": "ast",
+      "community": 109,
+      "norm_label": "\u0437\u0430\u0433\u0440\u043e\u0437\u0430 \u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u0456 \u0434\u043b\u044f \u0434\u0456\u0442\u0435\u0438",
+      "id": "content_guides_guides_warmth_hypothermia_\u0437\u0430\u0433\u0440\u043e\u0437\u0430_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u0457_\u0434\u043b\u044f_\u0434\u0456\u0442\u0435\u0439",
+      "community_name": "\u0413\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f: \u043e\u0437\u043d\u0430\u043a\u0438 \u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "label": "water-disinfection.md",
+      "file_type": "document",
+      "source_file": "content/guides/guides/water-disinfection.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 114,
+      "norm_label": "water-disinfection.md",
+      "id": "content_guides_guides_water_disinfection",
+      "community_name": "water-disinfection.md"
     },
     {
       "label": "SHELTERS.md",
@@ -9790,10 +10582,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "nnnn. short decision title",
       "id": "docs_adr_template_nnnn_short_decision_title",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Context",
@@ -9801,10 +10593,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "context",
       "id": "docs_adr_template_context",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Decision",
@@ -9812,10 +10604,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "decision",
       "id": "docs_adr_template_decision",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Alternatives considered",
@@ -9823,10 +10615,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "alternatives considered",
       "id": "docs_adr_template_alternatives_considered",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Consequences",
@@ -9834,10 +10626,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L21",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "consequences",
       "id": "docs_adr_template_consequences",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Links",
@@ -9845,10 +10637,120 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L26",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "links",
       "id": "docs_adr_template_links",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
+    },
+    {
+      "label": "guides-content.md",
+      "file_type": "document",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 86,
+      "norm_label": "guides-content.md",
+      "id": "docs_guides_content",
+      "community_name": "Emergency Guides Content"
+    },
+    {
+      "label": "Emergency Guide Content and Dual Verification (APP-404)",
+      "file_type": "document",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 111,
+      "norm_label": "emergency guide content and dual verification (app-404)",
+      "id": "docs_guides_content_emergency_guide_content_and_dual_verification_app_404",
+      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+    },
+    {
+      "label": "1. Sources and metadata",
+      "file_type": "document",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 111,
+      "norm_label": "1. sources and metadata",
+      "id": "docs_guides_content_1_sources_and_metadata",
+      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+    },
+    {
+      "label": "2. How the text was captured",
+      "file_type": "document",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L37",
+      "_origin": "ast",
+      "community": 111,
+      "norm_label": "2. how the text was captured",
+      "id": "docs_guides_content_2_how_the_text_was_captured",
+      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+    },
+    {
+      "label": "3. What each guide contains",
+      "file_type": "document",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L63",
+      "_origin": "ast",
+      "community": 111,
+      "norm_label": "3. what each guide contains",
+      "id": "docs_guides_content_3_what_each_guide_contains",
+      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+    },
+    {
+      "label": "4. Dual verification record",
+      "file_type": "document",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L81",
+      "_origin": "ast",
+      "community": 111,
+      "norm_label": "4. dual verification record",
+      "id": "docs_guides_content_4_dual_verification_record",
+      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+    },
+    {
+      "label": "Pass 1 \u2014 author check (2026-12-23)",
+      "file_type": "document",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L83",
+      "_origin": "ast",
+      "community": 111,
+      "norm_label": "pass 1 \u2014 author check (2026-12-23)",
+      "id": "docs_guides_content_pass_1_author_check_2026_12_23",
+      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+    },
+    {
+      "label": "Pass 2 \u2014 independent second-agent check (2026-12-23)",
+      "file_type": "document",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L97",
+      "_origin": "ast",
+      "community": 111,
+      "norm_label": "pass 2 \u2014 independent second-agent check (2026-12-23)",
+      "id": "docs_guides_content_pass_2_independent_second_agent_check_2026_12_23",
+      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+    },
+    {
+      "label": "Findings recorded by the second pass (non-blocking)",
+      "file_type": "document",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L121",
+      "_origin": "ast",
+      "community": 111,
+      "norm_label": "findings recorded by the second pass (non-blocking)",
+      "id": "docs_guides_content_findings_recorded_by_the_second_pass_non_blocking",
+      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+    },
+    {
+      "label": "5. Re-verifying",
+      "file_type": "document",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L139",
+      "_origin": "ast",
+      "community": 111,
+      "norm_label": "5. re-verifying",
+      "id": "docs_guides_content_5_re_verifying",
+      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
     },
     {
       "label": "architecture.md",
@@ -10153,10 +11055,10 @@
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 87,
+      "community": 112,
       "norm_label": "fixed decisions and adr process",
       "id": "docs_wiki_decisions_fixed_decisions_and_adr_process",
-      "community_name": "decisions.md"
+      "community_name": "Fixed Decisions and ADR Process"
     },
     {
       "label": "Product and platform",
@@ -10164,10 +11066,10 @@
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L6",
       "_origin": "ast",
-      "community": 87,
+      "community": 112,
       "norm_label": "product and platform",
       "id": "docs_wiki_decisions_product_and_platform",
-      "community_name": "decisions.md"
+      "community_name": "Fixed Decisions and ADR Process"
     },
     {
       "label": "Technology",
@@ -10175,10 +11077,10 @@
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 87,
+      "community": 112,
       "norm_label": "technology",
       "id": "docs_wiki_decisions_technology",
-      "community_name": "decisions.md"
+      "community_name": "Fixed Decisions and ADR Process"
     },
     {
       "label": "Safety and content",
@@ -10186,10 +11088,10 @@
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L28",
       "_origin": "ast",
-      "community": 87,
+      "community": 112,
       "norm_label": "safety and content",
       "id": "docs_wiki_decisions_safety_and_content",
-      "community_name": "decisions.md"
+      "community_name": "Fixed Decisions and ADR Process"
     },
     {
       "label": "ADR process",
@@ -10197,10 +11099,10 @@
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L38",
       "_origin": "ast",
-      "community": 87,
+      "community": 112,
       "norm_label": "adr process",
       "id": "docs_wiki_decisions_adr_process",
-      "community_name": "decisions.md"
+      "community_name": "Fixed Decisions and ADR Process"
     },
     {
       "label": "device-profile.md",
@@ -10472,10 +11374,10 @@
       "source_file": "docs/wiki/guides-policy.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "guides-policy.md",
       "id": "docs_wiki_guides_policy",
-      "community_name": "index.md"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "Emergency Guide Policy",
@@ -10544,10 +11446,21 @@
       "community_name": "Emergency Guide Policy"
     },
     {
-      "label": "Topics in scope",
+      "label": "Verified guide content (APP-404)",
       "file_type": "document",
       "source_file": "docs/wiki/guides-policy.md",
       "source_location": "L90",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "verified guide content (app-404)",
+      "id": "docs_wiki_guides_policy_verified_guide_content_app_404",
+      "community_name": "Emergency Guide Policy"
+    },
+    {
+      "label": "Topics in scope",
+      "file_type": "document",
+      "source_file": "docs/wiki/guides-policy.md",
+      "source_location": "L118",
       "_origin": "ast",
       "community": 20,
       "norm_label": "topics in scope",
@@ -10558,7 +11471,7 @@
       "label": "AI behavior",
       "file_type": "document",
       "source_file": "docs/wiki/guides-policy.md",
-      "source_location": "L96",
+      "source_location": "L124",
       "_origin": "ast",
       "community": 20,
       "norm_label": "ai behavior",
@@ -10569,7 +11482,7 @@
       "label": "See also",
       "file_type": "document",
       "source_file": "docs/wiki/guides-policy.md",
-      "source_location": "L105",
+      "source_location": "L133",
       "_origin": "ast",
       "community": 20,
       "norm_label": "see also",
@@ -27560,6 +28473,16 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "content/guides/README.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_readme",
+      "target": "docs_guides_content"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/README.md",
       "source_location": "L6",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -27570,7 +28493,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "content/guides/README.md",
-      "source_location": "L134",
+      "source_location": "L137",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "content_guides_readme_emergency_guides_content",
@@ -27580,7 +28503,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "content/guides/README.md",
-      "source_location": "L95",
+      "source_location": "L97",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "content_guides_readme_emergency_guides_content",
@@ -27590,7 +28513,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "content/guides/README.md",
-      "source_location": "L25",
+      "source_location": "L27",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "content_guides_readme_emergency_guides_content",
@@ -27600,7 +28523,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "content/guides/README.md",
-      "source_location": "L10",
+      "source_location": "L12",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "content_guides_readme_emergency_guides_content",
@@ -27610,7 +28533,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "content/guides/README.md",
-      "source_location": "L114",
+      "source_location": "L117",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "content_guides_readme_emergency_guides_content",
@@ -27620,11 +28543,661 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "content/guides/README.md",
-      "source_location": "L66",
+      "source_location": "L68",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "content_guides_readme_emergency_guides_content",
       "target": "content_guides_readme_stored_originals_and_verbatim_comparison"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety",
+      "target": "content_guides_guides_blackout_safety_\u0433\u0430\u0437\u043e\u0432\u0430_\u043d\u0430\u0441\u0442\u0456\u043b\u044c\u043d\u0430_\u0442\u0443\u0440\u0438\u0441\u0442\u0438\u0447\u043d\u0430_\u043f\u043b\u0438\u0442\u0430"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety",
+      "target": "content_guides_guides_blackout_safety_\u0434\u0436\u0435\u0440\u0435\u043b\u0430_\u0432\u0456\u0434\u043a\u0440\u0438\u0442\u043e\u0433\u043e_\u0432\u043e\u0433\u043d\u044e"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L104",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety",
+      "target": "content_guides_guides_blackout_safety_\u043f\u043e\u0440\u0430\u0434\u0438_\u0437\u0456_\u0437\u0431\u0435\u0440\u0456\u0433\u0430\u043d\u043d\u044f_\u0457\u0436\u0456"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety",
+      "target": "content_guides_guides_blackout_safety_\u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u0456_\u0433\u0430\u0437\u043e\u0432\u0456_\u043f\u0440\u0438\u043b\u0430\u0434\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L138",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety",
+      "target": "content_guides_guides_blackout_safety_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u0431\u0435\u0437\u043f\u0435\u043a\u0438_\u043f\u0456\u0434_\u0447\u0430\u0441_\u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u0430\u043d\u043d\u044f_\u0430\u043b\u044c\u0442\u0435\u0440\u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0445_\u0434\u0436\u0435\u0440\u0435\u043b_\u0436\u0438\u0432\u043b\u0435\u043d\u043d\u044f"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety",
+      "target": "content_guides_guides_blackout_safety_\u044f\u043a_\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e_\u0433\u043e\u0442\u0443\u0432\u0430\u0442\u0438_\u0457\u0436\u0443_\u043f\u0456\u0434_\u0447\u0430\u0441_\u0432\u0456\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u044c_\u0441\u0432\u0456\u0442\u043b\u0430"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety_\u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u0456_\u0433\u0430\u0437\u043e\u0432\u0456_\u043f\u0440\u0438\u043b\u0430\u0434\u0438",
+      "target": "content_guides_guides_blackout_safety_\u0437\u0430\u0445\u043e\u0434\u0438_\u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L42",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety_\u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u0456_\u0433\u0430\u0437\u043e\u0432\u0456_\u043f\u0440\u0438\u043b\u0430\u0434\u0438",
+      "target": "content_guides_guides_blackout_safety_\u044f\u043a_\u0437\u0440\u043e\u0437\u0443\u043c\u0456\u0442\u0438_\u0449\u043e_\u0437_\u0442\u0443\u0440\u0438\u0441\u0442\u0438\u0447\u043d\u0438\u043c_\u043f\u0430\u043b\u044c\u043d\u0438\u043a\u043e\u043c_\u0449\u043e\u0441\u044c_\u043d\u0435_\u0442\u0430\u043a"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety_\u0433\u0430\u0437\u043e\u0432\u0430_\u043d\u0430\u0441\u0442\u0456\u043b\u044c\u043d\u0430_\u0442\u0443\u0440\u0438\u0441\u0442\u0438\u0447\u043d\u0430_\u043f\u043b\u0438\u0442\u0430",
+      "target": "content_guides_guides_blackout_safety_\u0437\u0430\u0445\u043e\u0434\u0438_\u0431\u0435\u0437\u043f\u0435\u043a\u0438_60"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety_\u0434\u0436\u0435\u0440\u0435\u043b\u0430_\u0432\u0456\u0434\u043a\u0440\u0438\u0442\u043e\u0433\u043e_\u0432\u043e\u0433\u043d\u044e",
+      "target": "content_guides_guides_blackout_safety_\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0435_\u043a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u043d\u043d\u044f"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L90",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety_\u0434\u0436\u0435\u0440\u0435\u043b\u0430_\u0432\u0456\u0434\u043a\u0440\u0438\u0442\u043e\u0433\u043e_\u0432\u043e\u0433\u043d\u044e",
+      "target": "content_guides_guides_blackout_safety_\u0437\u0430\u0445\u043e\u0434\u0438_\u0431\u0435\u0437\u043f\u0435\u043a\u0438_90"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L180",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u0431\u0435\u0437\u043f\u0435\u043a\u0438_\u043f\u0456\u0434_\u0447\u0430\u0441_\u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u0430\u043d\u043d\u044f_\u0430\u043b\u044c\u0442\u0435\u0440\u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0445_\u0434\u0436\u0435\u0440\u0435\u043b_\u0436\u0438\u0432\u043b\u0435\u043d\u043d\u044f",
+      "target": "content_guides_guides_blackout_safety_\u0430\u043a\u0443\u043c\u0443\u043b\u044f\u0442\u043e\u0440\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L140",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u0431\u0435\u0437\u043f\u0435\u043a\u0438_\u043f\u0456\u0434_\u0447\u0430\u0441_\u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u0430\u043d\u043d\u044f_\u0430\u043b\u044c\u0442\u0435\u0440\u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0445_\u0434\u0436\u0435\u0440\u0435\u043b_\u0436\u0438\u0432\u043b\u0435\u043d\u043d\u044f",
+      "target": "content_guides_guides_blackout_safety_\u0431\u0435\u043d\u0437\u0438\u043d\u043e\u0432\u0456_\u0442\u0430_\u0434\u0438\u0437\u0435\u043b\u044c\u043d\u0456_\u0433\u0435\u043d\u0435\u0440\u0430\u0442\u043e\u0440\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/blackout-safety.md",
+      "source_location": "L160",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_blackout_safety_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u0431\u0435\u0437\u043f\u0435\u043a\u0438_\u043f\u0456\u0434_\u0447\u0430\u0441_\u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u0430\u043d\u043d\u044f_\u0430\u043b\u044c\u0442\u0435\u0440\u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0445_\u0434\u0436\u0435\u0440\u0435\u043b_\u0436\u0438\u0432\u043b\u0435\u043d\u043d\u044f",
+      "target": "content_guides_guides_blackout_safety_\u0437\u0430\u0440\u044f\u0434\u043d\u0456_\u0441\u0442\u0430\u043d\u0446\u0456\u0457"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L172",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457_\u043f\u0456\u0434_\u0447\u0430\u0441_\u0440\u0430\u0434\u0456\u0430\u0446\u0456\u0439\u043d\u043e\u0457_\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u0440\u0430\u0434\u0456\u0430\u0446\u0456\u0439\u043d\u0430_\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u043a\u0430_\u0449\u043e_\u0440\u043e\u0431\u0438\u0442\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u0445\u0456\u043c\u0456\u0447\u043d\u0430_\u0437\u0430\u0433\u0440\u043e\u0437\u0430_\u0449\u043e_\u0440\u043e\u0431\u0438\u0442\u0438_\u0442\u0430_\u044f\u043a_\u0435\u0432\u0430\u043a\u0443\u044e\u0432\u0430\u0442\u0438\u0441\u044f"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u0448\u043b\u044f\u0445\u0438_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457_\u043f\u0440\u0438_\u0440\u0430\u0434\u0456\u0430\u0446\u0456\u0439\u043d\u0456\u0439_\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0446\u0456"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a_\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e_\u0434\u0456\u0441\u0442\u0430\u0442\u0438\u0441\u044f_\u043f\u0443\u043d\u043a\u0442\u0443_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a_\u0432\u0456\u0434\u0431\u0443\u0432\u0430\u0454\u0442\u044c\u0441\u044f_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u044f"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L192",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a_\u0434\u0456\u044f\u0442\u0438_\u043f\u0456\u0441\u043b\u044f_\u0445\u0456\u043c\u0456\u0447\u043d\u043e\u0457_\u0437\u0430\u0433\u0440\u043e\u0437\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L168",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a\u0449\u043e_\u0432\u0438_\u043f\u0435\u0440\u0435\u0431\u0443\u0432\u0430\u0454\u0442\u0435_\u0432_\u0437\u043e\u043d\u0456_\u043c\u043e\u0436\u043b\u0438\u0432\u043e\u0433\u043e_\u0437\u0430\u0431\u0440\u0443\u0434\u043d\u0435\u043d\u043d\u044f"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a\u0449\u043e_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u044f_\u043d\u0435\u043c\u043e\u0436\u043b\u0438\u0432\u0430"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical_\u0445\u0456\u043c\u0456\u0447\u043d\u0430_\u0437\u0430\u0433\u0440\u043e\u0437\u0430_\u0449\u043e_\u0440\u043e\u0431\u0438\u0442\u0438_\u0442\u0430_\u044f\u043a_\u0435\u0432\u0430\u043a\u0443\u044e\u0432\u0430\u0442\u0438\u0441\u044f",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u0432\u0434\u043e\u043c\u0430"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical_\u0445\u0456\u043c\u0456\u0447\u043d\u0430_\u0437\u0430\u0433\u0440\u043e\u0437\u0430_\u0449\u043e_\u0440\u043e\u0431\u0438\u0442\u0438_\u0442\u0430_\u044f\u043a_\u0435\u0432\u0430\u043a\u0443\u044e\u0432\u0430\u0442\u0438\u0441\u044f",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u043d\u0430_\u0432\u0443\u043b\u0438\u0446\u0456"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L152",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical_\u0445\u0456\u043c\u0456\u0447\u043d\u0430_\u0437\u0430\u0433\u0440\u043e\u0437\u0430_\u0449\u043e_\u0440\u043e\u0431\u0438\u0442\u0438_\u0442\u0430_\u044f\u043a_\u0435\u0432\u0430\u043a\u0443\u044e\u0432\u0430\u0442\u0438\u0441\u044f",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u0443_\u0433\u0440\u043e\u043c\u0430\u0434\u0441\u044c\u043a\u043e\u043c\u0443_\u043c\u0456\u0441\u0446\u0456"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L140",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical_\u0445\u0456\u043c\u0456\u0447\u043d\u0430_\u0437\u0430\u0433\u0440\u043e\u0437\u0430_\u0449\u043e_\u0440\u043e\u0431\u0438\u0442\u0438_\u0442\u0430_\u044f\u043a_\u0435\u0432\u0430\u043a\u0443\u044e\u0432\u0430\u0442\u0438\u0441\u044f",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u0443_\u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u0456"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L98",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical_\u0445\u0456\u043c\u0456\u0447\u043d\u0430_\u0437\u0430\u0433\u0440\u043e\u0437\u0430_\u0449\u043e_\u0440\u043e\u0431\u0438\u0442\u0438_\u0442\u0430_\u044f\u043a_\u0435\u0432\u0430\u043a\u0443\u044e\u0432\u0430\u0442\u0438\u0441\u044f",
+      "target": "content_guides_guides_cbrn_radiation_chemical_\u044f\u043a\u0449\u043e_\u0432\u0438_\u043e\u043f\u0438\u043d\u0438\u043b\u0438\u0441\u044f_\u0431\u0435\u0437\u043f\u043e\u0441\u0435\u0440\u0435\u0434\u043d\u044c\u043e_\u0432_\u0437\u043e\u043d\u0456_\u0437\u0430\u0440\u0430\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L174",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457",
+      "target": "content_guides_guides_cbrn_radiation_chemical_1_\u043e\u043f\u043e\u0432\u0456\u0449\u0435\u043d\u043d\u044f_\u043d\u0430\u0441\u0435\u043b\u0435\u043d\u043d\u044f"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L178",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457",
+      "target": "content_guides_guides_cbrn_radiation_chemical_2_\u043f\u0443\u043d\u043a\u0442\u0438_\u0437\u0431\u043e\u0440\u0443_\u0442\u0430_\u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L182",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457",
+      "target": "content_guides_guides_cbrn_radiation_chemical_3_\u0435\u0442\u0430\u043f\u043d\u0456\u0441\u0442\u044c_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/cbrn-radiation-chemical.md",
+      "source_location": "L188",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_cbrn_radiation_chemical_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457",
+      "target": "content_guides_guides_cbrn_radiation_chemical_4_\u0440\u043e\u0437\u043c\u0456\u0449\u0435\u043d\u043d\u044f_\u043d\u0430_\u043c\u0456\u0441\u0446\u0456"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety",
+      "target": "content_guides_guides_mine_safety_\u0434\u0435_\u043d\u0430\u0439\u0447\u0430\u0441\u0442\u0456\u0448\u0435_\u0442\u0440\u0430\u043f\u043b\u044f\u044e\u0442\u044c\u0441\u044f_\u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0456_\u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety",
+      "target": "content_guides_guides_mine_safety_\u0437\u0430\u0433\u0430\u043b\u044c\u043d\u0456_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u043c\u0456\u043d\u043d\u043e\u0457_\u0431\u0435\u0437\u043f\u0435\u043a\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L108",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety",
+      "target": "content_guides_guides_mine_safety_\u0449\u043e_\u0440\u043e\u0431\u0438\u0442\u0438_\u043f\u0440\u0438_\u0432\u0438\u044f\u0432\u043b\u0435\u043d\u043d\u0456_\u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u043e\u0433\u043e_\u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0430"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L122",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety",
+      "target": "content_guides_guides_mine_safety_\u044f\u043a_\u0433\u043e\u0432\u043e\u0440\u0438\u0442\u0438_\u0437_\u0434\u0456\u0442\u044c\u043c\u0438_\u043f\u0440\u043e_\u043c\u0456\u043d\u043d\u0443_\u0431\u0435\u0437\u043f\u0435\u043a\u0443"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L90",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety",
+      "target": "content_guides_guides_mine_safety_\u044f\u043a_\u0440\u043e\u0437\u043f\u0456\u0437\u043d\u0430\u0442\u0438_\u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0438\u0439_\u043f\u0440\u0435\u0434\u043c\u0435\u0442"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety_\u0437\u0430\u0433\u0430\u043b\u044c\u043d\u0456_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u043c\u0456\u043d\u043d\u043e\u0457_\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "target": "content_guides_guides_mine_safety_\u0432\u0438\u0434\u0438_\u0432\u0438\u0431\u0443\u0445\u043e\u043d\u0435\u0431\u0435\u0437\u043f\u0435\u0447\u043d\u0438\u0445_\u043f\u0440\u0435\u0434\u043c\u0435\u0442\u0456\u0432"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety_\u0437\u0430\u0433\u0430\u043b\u044c\u043d\u0456_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u043c\u0456\u043d\u043d\u043e\u0457_\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "target": "content_guides_guides_mine_safety_\u0433\u0440\u0430\u043d\u0430\u0442\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety_\u0437\u0430\u0433\u0430\u043b\u044c\u043d\u0456_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u043c\u0456\u043d\u043d\u043e\u0457_\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "target": "content_guides_guides_mine_safety_\u043a\u0430\u0441\u0435\u0442\u043d\u0456_\u0441\u043d\u0430\u0440\u044f\u0434\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety_\u0437\u0430\u0433\u0430\u043b\u044c\u043d\u0456_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u043c\u0456\u043d\u043d\u043e\u0457_\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "target": "content_guides_guides_mine_safety_\u043f\u0440\u043e\u0442\u0438\u043f\u0456\u0445\u043e\u0442\u043d\u0456_\u043e\u0441\u043a\u043e\u043b\u043a\u043e\u0432\u0456_\u043c\u0456\u043d\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety_\u0437\u0430\u0433\u0430\u043b\u044c\u043d\u0456_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u043c\u0456\u043d\u043d\u043e\u0457_\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "target": "content_guides_guides_mine_safety_\u043f\u0440\u043e\u0442\u0438\u043f\u0456\u0445\u043e\u0442\u043d\u0456_\u0444\u0443\u0433\u0430\u0441\u043d\u0456_\u043c\u0456\u043d\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety_\u0437\u0430\u0433\u0430\u043b\u044c\u043d\u0456_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u043c\u0456\u043d\u043d\u043e\u0457_\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "target": "content_guides_guides_mine_safety_\u043f\u0440\u043e\u0442\u0438\u0442\u0430\u043d\u043a\u043e\u0432\u0456_\u043c\u0456\u043d\u0438"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/mine-safety.md",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_mine_safety_\u0437\u0430\u0433\u0430\u043b\u044c\u043d\u0456_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u043c\u0456\u043d\u043d\u043e\u0457_\u0431\u0435\u0437\u043f\u0435\u043a\u0438",
+      "target": "content_guides_guides_mine_safety_\u0441\u0430\u043c\u043e\u0440\u043e\u0431\u043d\u0456_\u0432\u0438\u0431\u0443\u0445\u043e\u0432\u0456_\u043f\u0440\u0438\u0441\u0442\u0440\u043e\u0457"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_shelling_safety",
+      "target": "content_guides_guides_shelling_safety_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0434\u0456\u0439_\u043f\u0456\u0434_\u0447\u0430\u0441_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_shelling_safety",
+      "target": "content_guides_guides_shelling_safety_\u0432\u0438\u0434\u0438_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_shelling_safety",
+      "target": "content_guides_guides_shelling_safety_\u043f\u0440\u0430\u0432\u0438\u043b\u0430_\u043f\u043e\u0432\u0435\u0434\u0456\u043d\u043a\u0438_\u043f\u0456\u0434_\u0447\u0430\u0441_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L110",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_shelling_safety",
+      "target": "content_guides_guides_shelling_safety_\u0447\u043e\u0433\u043e_\u043d\u0435_\u043c\u043e\u0436\u043d\u0430_\u0440\u043e\u0431\u0438\u0442\u0438_\u043f\u0456\u0434_\u0447\u0430\u0441_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432_\u0442\u0430_\u0431\u043e\u043c\u0431\u0430\u0440\u0434\u0443\u0432\u0430\u043d\u044c"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_shelling_safety_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0434\u0456\u0439_\u043f\u0456\u0434_\u0447\u0430\u0441_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "target": "content_guides_guides_shelling_safety_\u0434\u0456\u0457_\u043f\u0456\u0441\u043b\u044f_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_shelling_safety_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0434\u0456\u0439_\u043f\u0456\u0434_\u0447\u0430\u0441_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "target": "content_guides_guides_shelling_safety_\u043d\u0430_\u0432\u0443\u043b\u0438\u0446\u0456"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_shelling_safety_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0434\u0456\u0439_\u043f\u0456\u0434_\u0447\u0430\u0441_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "target": "content_guides_guides_shelling_safety_\u0443_\u043f\u0440\u0438\u043c\u0456\u0449\u0435\u043d\u043d\u0456"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/shelling-safety.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_shelling_safety_\u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c_\u0434\u0456\u0439_\u043f\u0456\u0434_\u0447\u0430\u0441_\u043e\u0431\u0441\u0442\u0440\u0456\u043b\u0456\u0432",
+      "target": "content_guides_guides_shelling_safety_\u0443_\u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u0456"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia",
+      "target": "content_guides_guides_warmth_hypothermia_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f_\u043e\u0437\u043d\u0430\u043a\u0438_\u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L130",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia",
+      "target": "content_guides_guides_warmth_hypothermia_\u0437\u0430\u0433\u0440\u043e\u0437\u0430_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u0457_\u0434\u043b\u044f_\u0434\u0456\u0442\u0435\u0439"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia",
+      "target": "content_guides_guides_warmth_hypothermia_\u043f\u0435\u0440\u0448\u0430_\u0434\u043e\u043f\u043e\u043c\u043e\u0433\u0430_\u043f\u0440\u0438_\u043e\u0431\u043c\u043e\u0440\u043e\u0436\u0435\u043d\u043d\u0456_\u0442\u0430_\u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u0456"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia",
+      "target": "content_guides_guides_warmth_hypothermia_\u043f\u0440\u043e\u0444\u0456\u043b\u0430\u043a\u0442\u0438\u043a\u0430_\u043e\u0431\u043c\u043e\u0440\u043e\u0436\u0435\u043d\u043d\u044f"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia",
+      "target": "content_guides_guides_warmth_hypothermia_\u0449\u043e_\u0442\u0430\u043a\u0435_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f_\u043e\u0437\u043d\u0430\u043a\u0438_\u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f",
+      "target": "content_guides_guides_warmth_hypothermia_ii_\u0441\u0442\u0443\u043f\u0456\u043d\u044c"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f_\u043e\u0437\u043d\u0430\u043a\u0438_\u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f",
+      "target": "content_guides_guides_warmth_hypothermia_iii_\u0441\u0442\u0443\u043f\u0456\u043d\u044c"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f_\u043e\u0437\u043d\u0430\u043a\u0438_\u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f",
+      "target": "content_guides_guides_warmth_hypothermia_iv_\u0441\u0442\u0443\u043f\u0456\u043d\u044c"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f_\u043e\u0437\u043d\u0430\u043a\u0438_\u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f",
+      "target": "content_guides_guides_warmth_hypothermia_\u0432\u0430\u0436\u043a\u0438\u0439"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f_\u043e\u0437\u043d\u0430\u043a\u0438_\u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f",
+      "target": "content_guides_guides_warmth_hypothermia_\u043b\u0435\u0433\u043a\u0438\u0439"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f_\u043e\u0437\u043d\u0430\u043a\u0438_\u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f",
+      "target": "content_guides_guides_warmth_hypothermia_\u0441\u0435\u0440\u0435\u0434\u043d\u0456\u0439"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "content/guides/guides/warmth-hypothermia.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "content_guides_guides_warmth_hypothermia_\u0433\u0456\u043f\u043e\u0442\u0435\u0440\u043c\u0456\u044f_\u043e\u0437\u043d\u0430\u043a\u0438_\u043f\u0435\u0440\u0435\u043e\u0445\u043e\u043b\u043e\u0434\u0436\u0435\u043d\u043d\u044f",
+      "target": "content_guides_guides_warmth_hypothermia_\u0456_\u0441\u0442\u0443\u043f\u0456\u043d\u044c"
     },
     {
       "relation": "contains",
@@ -28319,6 +29892,106 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_guides_content",
+      "target": "docs_guides_content_emergency_guide_content_and_dual_verification_app_404"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L156",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_guides_content",
+      "target": "docs_wiki_guides_policy"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_guides_content_emergency_guide_content_and_dual_verification_app_404",
+      "target": "docs_guides_content_1_sources_and_metadata"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_guides_content_emergency_guide_content_and_dual_verification_app_404",
+      "target": "docs_guides_content_2_how_the_text_was_captured"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L63",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_guides_content_emergency_guide_content_and_dual_verification_app_404",
+      "target": "docs_guides_content_3_what_each_guide_contains"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L81",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_guides_content_emergency_guide_content_and_dual_verification_app_404",
+      "target": "docs_guides_content_4_dual_verification_record"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L139",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_guides_content_emergency_guide_content_and_dual_verification_app_404",
+      "target": "docs_guides_content_5_re_verifying"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L121",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_guides_content_4_dual_verification_record",
+      "target": "docs_guides_content_findings_recorded_by_the_second_pass_non_blocking"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L83",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_guides_content_4_dual_verification_record",
+      "target": "docs_guides_content_pass_1_author_check_2026_12_23"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/guides-content.md",
+      "source_location": "L97",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_guides_content_4_dual_verification_record",
+      "target": "docs_guides_content_pass_2_independent_second_agent_check_2026_12_23"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -28720,7 +30393,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/guides-policy.md",
-      "source_location": "L107",
+      "source_location": "L135",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_guides_policy",
@@ -29070,7 +30743,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/guides-policy.md",
-      "source_location": "L108",
+      "source_location": "L136",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_guides_policy",
@@ -29090,7 +30763,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/guides-policy.md",
-      "source_location": "L96",
+      "source_location": "L124",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_guides_policy_emergency_guide_policy",
@@ -29120,7 +30793,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/guides-policy.md",
-      "source_location": "L105",
+      "source_location": "L133",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_guides_policy_emergency_guide_policy",
@@ -29130,7 +30803,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/guides-policy.md",
-      "source_location": "L90",
+      "source_location": "L118",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_guides_policy_emergency_guide_policy",
@@ -29165,6 +30838,16 @@
       "confidence_score": 1.0,
       "source": "docs_wiki_guides_policy_guide_metadata_and_statuses",
       "target": "docs_wiki_guides_policy_format_and_stored_originals_app_403"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/guides-policy.md",
+      "source_location": "L90",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_guides_policy_guide_metadata_and_statuses",
+      "target": "docs_wiki_guides_policy_verified_guide_content_app_404"
     },
     {
       "relation": "contains",
@@ -29677,5 +31360,5 @@
       "source_file": "docs/wiki/decisions.md"
     }
   ],
-  "built_at_commit": "7f2bdfad046fbd2244dd79889e582943f9240fdd"
+  "built_at_commit": "2beaf2978d87c647c787fd5af1c76f747eebcb33"
 }
