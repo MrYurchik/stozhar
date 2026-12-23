@@ -17,6 +17,7 @@ packs are downloaded.
 | `:core:device` | Device characteristics and model recommendations |
 | `:core:llm` | llama.cpp integration and JNI bridge (see [local-ai.md](local-ai.md)) |
 | `:core:rag` | Retrieval index, search and topic routing |
+| `:core:zim` | Offline ZIM reader and full-text search backed by libkiwix (see [zim-engine.md](zim-engine.md)) |
 | `:feature:map` | Offline map, geolocation, POI, routes, markers |
 | `:feature:library` | Offline Wikipedia (Kiwix ZIM) reader |
 | `:feature:guides` | Verified emergency guides |
@@ -97,6 +98,7 @@ as it lands.
 - [device-profile.md](device-profile.md) — device capability profiler
 - [sources-module.md](sources-module.md) — bundled source registry and version-check adapters
 - [downloads-module.md](downloads-module.md) — resumable downloader, atomic replace and verification
+- [zim-engine.md](zim-engine.md) — offline ZIM engine backed by libkiwix
 - [owner-build.md](owner-build.md) — alpha owner builds, signing and report export
 - [data-sources.md](data-sources.md) — planned sources and update signals
 - [local-ai.md](local-ai.md) — llama.cpp engine details

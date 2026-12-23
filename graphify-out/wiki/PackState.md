@@ -30,14 +30,14 @@
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (6 shared connections)
-- [resolveFailureMessage](resolveFailureMessage.md) (3 shared connections)
+- [DownloadStore](DownloadStore.md) (6 shared connections)
+- [ZimArchive](ZimArchive.md) (3 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)
 - [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
-- [.persistOutcome](persistOutcome.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [.runDownload](runDownload.md) (1 shared connections)
 - [InMemoryDownloadStore](InMemoryDownloadStore.md) (1 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)

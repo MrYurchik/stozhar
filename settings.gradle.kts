@@ -32,6 +32,7 @@ include(":core:download")
 include(":core:device")
 include(":core:llm")
 include(":core:rag")
+include(":core:zim")
 
 include(":feature:map")
 include(":feature:library")

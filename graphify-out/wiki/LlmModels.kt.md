@@ -10,11 +10,11 @@
 - **LlmException** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **GenerationEvent** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **LlmNativeException** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **RuntimeException** (3 connections)
 - **Completed** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **StopReason** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **Token** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **.configRejectsInvalidValues()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
-- **RuntimeException** (2 connections)
 - **Int** (1 connections)
 
 ## Relationships
@@ -23,7 +23,7 @@
 - [LlmEngineTest](LlmEngineTest.md) (5 shared connections)
 - [GenerationParams](GenerationParams.md) (2 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (2 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 
@@ -33,7 +33,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 39 (87%)
+- EXTRACTED: 40 (87%)
 - INFERRED: 6 (13%)
 - AMBIGUOUS: 0 (0%)
 

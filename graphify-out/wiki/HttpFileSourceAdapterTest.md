@@ -27,8 +27,8 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
-- [DataSource](DataSource.md) (2 shared connections)
+- [.fetchRange](fetchRange.md) (2 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
 
 ## Source Files

@@ -1,6 +1,6 @@
 # HuggingFaceAdapter
 
-> 16 nodes · cohesion 0.25
+> 15 nodes · cohesion 0.25
 
 ## Key Concepts
 
@@ -19,15 +19,14 @@
 - **LfsDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
 - **RevisionDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
 - **TreeItemDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **T** (1 connections)
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (4 shared connections)
-- [SourceEntry](SourceEntry.md) (3 shared connections)
+- [.fetchRange](fetchRange.md) (4 shared connections)
+- [SourceVersion](SourceVersion.md) (3 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 
@@ -36,7 +35,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 69 (96%)
+- EXTRACTED: 68 (96%)
 - INFERRED: 3 (4%)
 - AMBIGUOUS: 0 (0%)
 
