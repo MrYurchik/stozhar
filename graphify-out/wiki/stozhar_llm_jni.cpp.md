@@ -10,25 +10,25 @@
 - **TokenEmitter** (11 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
 - **JNIEnv** (10 connections)
 - **Java_ua_stozhar_core_llm_JniLlmBridge_nativeLoad()** (9 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
-- **jobject** (8 connections)
 - **JNIEXPORT** (8 connections)
-- **jstring_to_utf8()** (6 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **jobject** (8 connections)
 - **build_sampler()** (6 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
 - **Java_ua_stozhar_core_llm_JniLlmBridge_nativeUnload()** (6 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
-- **throw_native_exception()** (5 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **jstring_to_utf8()** (6 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
 - **string** (5 connections)
-- **token_to_piece()** (5 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
-- **jlong** (5 connections)
 - **Java_ua_stozhar_core_llm_JniLlmBridge_nativeCancel()** (5 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
 - **Java_ua_stozhar_core_llm_JniLlmBridge_nativeResetCancel()** (5 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **throw_native_exception()** (5 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **token_to_piece()** (5 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **jlong** (5 connections)
 - **GeneratingGuard** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
-- **SamplerGuard** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
-- **utf8_complete_prefix_len()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
-- **.append()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
-- **.flush()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
-- **process_chunk()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
 - **Java_ua_stozhar_core_llm_JniLlmBridge_nativeTrimHeap()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
 - **Java_ua_stozhar_core_llm_JniLlmBridge_nativeVersion()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **process_chunk()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **SamplerGuard** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **.append()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **.flush()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **utf8_complete_prefix_len()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
 - *... and 34 more nodes in this community*
 
 ## Relationships

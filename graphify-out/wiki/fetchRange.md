@@ -10,8 +10,8 @@
 - **HttpFileSourceAdapter** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.versionFrom()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.notModified()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
-- **String** (8 connections)
 - **.conditionalHeaders()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **String** (8 connections)
 - **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **parseHttpDate()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **HttpFileSourceAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
@@ -19,19 +19,18 @@
 - **normalizeEtag()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.`normalizes etags and parses http dates`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
 - **List** (2 connections)
+- **Long** (2 connections)
 - **Pair** (2 connections)
 - **Response** (2 connections)
-- **Long** (2 connections)
 - **HttpUrl** (1 connections)
 - **Instant** (1 connections)
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (6 shared connections)
+- [SourceVersion](SourceVersion.md) (7 shared connections)
 - [PackVersion](PackVersion.md) (6 shared connections)
 - [SourceCheckException](SourceCheckException.md) (5 shared connections)
-- [SourceEntry](SourceEntry.md) (4 shared connections)
-- [DataSource](DataSource.md) (2 shared connections)
+- [SourceEntry](SourceEntry.md) (5 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
 
 ## Source Files
