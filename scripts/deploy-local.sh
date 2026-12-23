@@ -349,10 +349,111 @@ fi
 record_step 'Build debug APK' 'passed' "${build_time}" 'assembleDebug'
 
 # ---------------------------------------------------------------------------
+# App lifecycle helpers
+# ---------------------------------------------------------------------------
+# `am force-stop` is asynchronous: the old process can still be alive and the
+# old activity record can still be tearing down after the command returns,
+# which makes an immediate `am start -W` report `LaunchState: UNKNOWN (0)` and
+# `TotalTime: 0` (or omit TotalTime) before the first frame is drawn. Every
+# launch therefore waits for the old process and activity record to disappear,
+# validates the launch metadata and requires the main activity to be the
+# focused, resumed window before the launch is treated as successful.
+FORCE_STOP_TIMEOUT=10
+FOCUS_TIMEOUT=15
+LAUNCH_ATTEMPTS=3
+DRAW_TIMEOUT=15
+ACTIVITY_PATTERN="${APP_ID}/ua\.stozhar\.app\.MainActivity"
+
+app_pids() {
+    adb -s "${SERIAL}" shell pidof "${APP_ID}" 2>/dev/null | tr -d '\r' || true
+}
+
+app_activity_records() {
+    adb -s "${SERIAL}" shell dumpsys activity activities 2>/dev/null | tr -d '\r' \
+        | grep -E "${ACTIVITY_PATTERN}" || true
+}
+
+wait_for_process_exit() {
+    local deadline=$((SECONDS + FORCE_STOP_TIMEOUT))
+    while :; do
+        if [[ -z "$(app_pids)" && -z "$(app_activity_records)" ]]; then
+            return 0
+        fi
+        if ((SECONDS >= deadline)); then
+            return 1
+        fi
+        sleep 0.25
+    done
+}
+
+activity_is_focused() {
+    local resumed focused
+    resumed="$(adb -s "${SERIAL}" shell dumpsys activity activities 2>/dev/null | tr -d '\r' \
+        | grep -E '^[[:space:]]*(ResumedActivity:|topResumedActivity=).*'"${ACTIVITY_PATTERN}"'([^A-Za-z0-9_.]|$)' || true)"
+    focused="$(adb -s "${SERIAL}" shell dumpsys window 2>/dev/null | tr -d '\r' \
+        | grep -E '^[[:space:]]*mCurrentFocus=.*'"${ACTIVITY_PATTERN}"'([^A-Za-z0-9_.]|$)' || true)"
+    [[ -n "${resumed}" && -n "${focused}" ]]
+}
+
+wait_for_app_focus() {
+    local deadline=$((SECONDS + FOCUS_TIMEOUT))
+    while :; do
+        if activity_is_focused; then
+            return 0
+        fi
+        if ((SECONDS >= deadline)); then
+            return 1
+        fi
+        sleep 0.5
+    done
+}
+
+app_has_drawn() {
+    # grep must consume all input (no -q) so pipefail never sees a SIGPIPE
+    # from adb after the first match.
+    local displayed
+    displayed="$(adb -s "${SERIAL}" logcat -d 2>/dev/null | tr -d '\r' \
+        | grep -F "Displayed ${APP_ID}/ua.stozhar.app.MainActivity" | tail -n 1 || true)"
+    [[ -n "${displayed}" ]]
+}
+
+wait_for_app_drawn() {
+    local deadline=$((SECONDS + DRAW_TIMEOUT))
+    while :; do
+        if activity_is_focused && app_has_drawn; then
+            return 0
+        fi
+        if ((SECONDS >= deadline)); then
+            return 1
+        fi
+        sleep 0.5
+    done
+}
+
+parse_launch_field() {
+    local field="$1"
+    sed -n "s/^[[:space:]]*${field}:[[:space:]]*//p" "${REPORT_DIR}/launch.log" \
+        | head -n 1 | tr -d '\r' || true
+}
+
+launch_metadata_ok() {
+    case "${launch_state}" in
+        COLD*|WARM*|HOT*) ;;
+        *) return 1 ;;
+    esac
+    [[ "${launch_total}" =~ ^[0-9]+$ ]] && ((launch_total > 0))
+}
+
+# ---------------------------------------------------------------------------
 # Install
 # ---------------------------------------------------------------------------
 echo "==> Installing APK on ${SERIAL}"
 install_start=${SECONDS}
+# Stop the app before installing: updating a running foreground app makes the
+# system show its own "Updating..." screen (PackageUpdateActivity) and relaunch
+# the app automatically, which can steal focus from the launch and screenshot.
+adb -s "${SERIAL}" shell am force-stop "${APP_ID}" >/dev/null 2>&1 || true
+wait_for_process_exit || true
 set +e
 adb -s "${SERIAL}" install -r "${APK_PATH}" > "${REPORT_DIR}/install.log" 2>&1
 install_rc=$?
@@ -370,36 +471,100 @@ record_step 'Install APK' 'passed' "${install_time}" 'adb install -r'
 echo "==> Launching ${MAIN_ACTIVITY} on ${SERIAL}"
 launch_start=${SECONDS}
 adb -s "${SERIAL}" shell am force-stop "${APP_ID}" >/dev/null 2>&1 || true
-adb -s "${SERIAL}" logcat -c >/dev/null 2>&1 || true
-set +e
-adb -s "${SERIAL}" shell am start -W -n "${MAIN_ACTIVITY}" > "${REPORT_DIR}/launch.log" 2>&1
-launch_rc=$?
-set -e
-launch_time="$((SECONDS - launch_start))s"
-if [[ "${launch_rc}" -ne 0 ]] || ! grep -q 'Status: ok' "${REPORT_DIR}/launch.log"; then
-    record_step 'Launch activity' 'failed' "${launch_time}" 'see launch.log'
-    fail "activity ${MAIN_ACTIVITY} did not launch (exit ${launch_rc}), see launch.log"
+if ! wait_for_process_exit; then
+    launch_time="$((SECONDS - launch_start))s"
+    record_step 'Launch activity' 'failed' "${launch_time}" \
+        "process or activity still present after force-stop (${FORCE_STOP_TIMEOUT}s)"
+    fail "process or activity ${APP_ID} did not exit within ${FORCE_STOP_TIMEOUT}s after am force-stop"
 fi
-total_time="$(grep -m1 'TotalTime:' "${REPORT_DIR}/launch.log" | sed 's/^[[:space:]]*//' || true)"
-record_step 'Launch activity' 'passed' "${launch_time}" "${total_time:-Status: ok}"
+
+launch_confirmed=0
+launch_state=''
+launch_total=''
+launch_note=''
+launch_attempt=1
+while ((launch_attempt <= LAUNCH_ATTEMPTS)); do
+    if ((launch_attempt > 1)); then
+        # Retry from a clean state: stop the app again and wait for it to die.
+        adb -s "${SERIAL}" shell am force-stop "${APP_ID}" >/dev/null 2>&1 || true
+        wait_for_process_exit || true
+        sleep 0.5
+    fi
+
+    # Clear logcat right before each launch so "Displayed" always refers to the
+    # current launch attempt.
+    adb -s "${SERIAL}" logcat -c >/dev/null 2>&1 || true
+    set +e
+    adb -s "${SERIAL}" shell am start -W -n "${MAIN_ACTIVITY}" > "${REPORT_DIR}/launch.log" 2>&1
+    launch_rc=$?
+    set -e
+    launch_state="$(parse_launch_field 'LaunchState')"
+    launch_total="$(parse_launch_field 'TotalTime')"
+
+    if [[ "${launch_rc}" -ne 0 ]] || ! grep -q 'Status: ok' "${REPORT_DIR}/launch.log"; then
+        launch_note="am start failed (exit ${launch_rc}), see launch.log"
+    elif ! launch_metadata_ok; then
+        launch_note="invalid launch metadata: LaunchState '${launch_state:-missing}', TotalTime '${launch_total:-missing}'"
+    elif ! wait_for_app_focus; then
+        launch_note="activity ${MAIN_ACTIVITY} did not become the focused/resumed window within ${FOCUS_TIMEOUT}s"
+    else
+        launch_confirmed=1
+        break
+    fi
+    launch_attempt=$((launch_attempt + 1))
+done
+
+launch_time="$((SECONDS - launch_start))s"
+if ((launch_confirmed == 0)); then
+    record_step 'Launch activity' 'failed' "${launch_time}" \
+        "${launch_note} (attempts: ${LAUNCH_ATTEMPTS})"
+    fail "could not confirm launch of ${MAIN_ACTIVITY}: ${launch_note}"
+fi
+launch_detail="LaunchState: ${launch_state}, TotalTime: ${launch_total}"
+if ((launch_attempt > 1)); then
+    launch_detail="${launch_detail} (attempt ${launch_attempt})"
+fi
+record_step 'Launch activity' 'passed' "${launch_time}" "${launch_detail}"
 
 # ---------------------------------------------------------------------------
 # Screenshot
 # ---------------------------------------------------------------------------
 echo "==> Capturing screenshot"
 shot_start=${SECONDS}
-sleep 1
-set +e
-adb -s "${SERIAL}" exec-out screencap -p > "${REPORT_DIR}/screenshot.png" 2>/dev/null
-shot_rc=$?
-set -e
-shot_time="$((SECONDS - shot_start))s"
-if [[ "${shot_rc}" -ne 0 || ! -s "${REPORT_DIR}/screenshot.png" ]]; then
-    record_step 'Screenshot' 'failed' "${shot_time}" 'screencap failed'
+# Gate the capture on the app being the focused, resumed window with a drawn
+# frame, so a black screen or a system dialog can never be saved as the app.
+if ! wait_for_app_drawn; then
+    shot_time="$((SECONDS - shot_start))s"
+    record_step 'Screenshot' 'failed' "${shot_time}" \
+        "app not confirmed focused/resumed and drawn within ${DRAW_TIMEOUT}s"
     FAILED=1
-    FATAL="${FATAL:-screencap failed}"
+    FATAL="${FATAL:-app screen was not ready for a screenshot}"
+elif ! activity_is_focused; then
+    shot_time="$((SECONDS - shot_start))s"
+    record_step 'Screenshot' 'failed' "${shot_time}" 'app lost focus before capture'
+    FAILED=1
+    FATAL="${FATAL:-app lost focus before screenshot}"
 else
-    record_step 'Screenshot' 'passed' "${shot_time}" 'screenshot.png'
+    sleep 1
+    if ! activity_is_focused; then
+        shot_time="$((SECONDS - shot_start))s"
+        record_step 'Screenshot' 'failed' "${shot_time}" 'app lost focus before capture'
+        FAILED=1
+        FATAL="${FATAL:-app lost focus before screenshot}"
+    else
+        set +e
+        adb -s "${SERIAL}" exec-out screencap -p > "${REPORT_DIR}/screenshot.png" 2>/dev/null
+        shot_rc=$?
+        set -e
+        shot_time="$((SECONDS - shot_start))s"
+        if [[ "${shot_rc}" -ne 0 || ! -s "${REPORT_DIR}/screenshot.png" ]]; then
+            record_step 'Screenshot' 'failed' "${shot_time}" 'screencap failed'
+            FAILED=1
+            FATAL="${FATAL:-screencap failed}"
+        else
+            record_step 'Screenshot' 'passed' "${shot_time}" 'screenshot.png'
+        fi
+    fi
 fi
 
 # ---------------------------------------------------------------------------
