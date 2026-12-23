@@ -55,8 +55,13 @@ agent-facing summary.
   `.part`, verify, then atomically replace; keep the old version intact on
   failure.
 - Shelter data requires a separate source decision (CP-3): OSM
-  `amenity=shelter` is not a bomb shelter; only approved sources may be shown
-  in APP-305.
+  `amenity=shelter` is not a bomb shelter (only 27 of 10,331 Ukrainian
+  `amenity=shelter` elements are `shelter_type=bomb_shelter`); only approved
+  sources may be shown in APP-305. APP-304 verified municipal open datasets
+  (Kyiv, Lviv, Chernivtsi, Odesa, Ternopil, Zakarpattia), the Ministry
+  barrier-free monitoring layer and the lack of public DSNS/Points of
+  Invincibility data; see [shelters.md](shelters.md) and
+  [`../SHELTERS.md`](../SHELTERS.md).
 - Never commit downloaded maps, ZIM files, routing segments or model files to
   git.
 
@@ -82,5 +87,6 @@ are documented in [sources-module.md](sources-module.md).
 
 - [SOURCES.md](../SOURCES.md) — full verification report with live headers
 - [sources-module.md](sources-module.md) — bundled registry and adapters
+- [shelters.md](shelters.md) — shelter data sources and CP-3 decision options
 - [architecture.md](architecture.md) — storage and download architecture
 - [decisions.md](decisions.md) — licensing and offline rules

@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-23 (APP-102).
+Last updated: 2026-12-23 (APP-202, APP-007, APP-304).
 
 ### E0. Infrastructure
 
@@ -27,7 +27,7 @@ Last updated: 2026-12-23 (APP-102).
 | APP-004 | Checks and CI | APP-003 | TODO | ktlint, detekt, Android Lint, unit tests, `scripts/check.sh`, GitHub Actions |
 | APP-005 | Local deploy | APP-003 | TODO | `scripts/deploy-local.sh <serial>` |
 | APP-006 | Agent rules, Graphify and LLM Wiki | APP-001 | REVIEW | Branch `feat/APP-006-agents-graphify-wiki`; `AGENTS.md`, `docs/wiki/`, ADRs and `graphify-out/` complete, PR open |
-| APP-007 | Owner build | APP-004 | TODO | `alpha` build type, `scripts/owner-build.sh`, export report |
+| APP-007 | Owner build | APP-004 | REVIEW | Branch `feat/APP-007-owner-build`; `alpha` build type, external signing, `scripts/owner-build.sh`, export report, PR open |
 
 ### E1. Foundation
 
@@ -43,7 +43,7 @@ Last updated: 2026-12-23 (APP-102).
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
 | APP-201 | Source research | APP-001 | REVIEW | Report `docs/SOURCES.md`; live verification done, PR open |
-| APP-202 | Source registry | APP-102, APP-201 | TODO | `sources.json` and adapters |
+| APP-202 | Source registry | APP-102, APP-201 | REVIEW | Branch `feat/APP-202-sources-registry`; `sources.json` registry and HTTP file, Kiwix, Hugging Face, Overpass adapters, PR open |
 | APP-203 | Downloader | APP-103, APP-202 | TODO | Pause, resume, retry, integrity, atomic replace |
 | APP-204 | Update check | APP-203 | TODO | Periodic and manual, ETag comparison |
 | APP-205 | Packs screen | APP-101, APP-203, APP-204 | TODO | Download, pause, update, delete |
@@ -56,7 +56,7 @@ Last updated: 2026-12-23 (APP-102).
 | APP-301 | Map rendering | APP-101, APP-203 | TODO | Mapsforge via `MapEngine` |
 | APP-302 | Geolocation | APP-301 | TODO | GPS without Google Play Services, manual position |
 | APP-303 | POI | APP-103, APP-301 | TODO | Hospitals, pharmacies, water, fuel, police, DSNS |
-| APP-304 | Shelter research | APP-201 | TODO | Source review report for CP-3 |
+| APP-304 | Shelter research | APP-201 | REVIEW | Report `docs/SHELTERS.md`; live source verification done, CP-3 options ready, PR open |
 | APP-305 | Shelter layer | APP-303, APP-304, CP-3 | TODO | Approved sources only |
 | APP-306 | Place search | APP-103, APP-301 | TODO | Settlements, POI names, coordinates |
 | APP-307 | Routes | APP-302 | TODO | Embedded BRouter, walking and driving |
