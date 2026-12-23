@@ -1,10 +1,12 @@
-# app Module Build
+# signingValue
 
-> 1 nodes · cohesion 1.00
+> 3 nodes · cohesion 0.67
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `app/build.gradle.kts`
+- **signingValue()** (2 connections) — `app/build.gradle.kts`
+- **build.gradle.kts** (1 connections) — `app/build.gradle.kts`
+- **String** (1 connections)
 
 ## Relationships
 
@@ -16,7 +18,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
+- EXTRACTED: 4 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
