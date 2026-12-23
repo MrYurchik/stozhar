@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-23 (APP-102).
+Last updated: 2026-12-23 (APP-304).
 
 ### E0. Infrastructure
 
@@ -56,7 +56,7 @@ Last updated: 2026-12-23 (APP-102).
 | APP-301 | Map rendering | APP-101, APP-203 | TODO | Mapsforge via `MapEngine` |
 | APP-302 | Geolocation | APP-301 | TODO | GPS without Google Play Services, manual position |
 | APP-303 | POI | APP-103, APP-301 | TODO | Hospitals, pharmacies, water, fuel, police, DSNS |
-| APP-304 | Shelter research | APP-201 | TODO | Source review report for CP-3 |
+| APP-304 | Shelter research | APP-201 | REVIEW | Report `docs/SHELTERS.md`; live source verification done, CP-3 options ready, PR open |
 | APP-305 | Shelter layer | APP-303, APP-304, CP-3 | TODO | Approved sources only |
 | APP-306 | Place search | APP-103, APP-301 | TODO | Settlements, POI names, coordinates |
 | APP-307 | Routes | APP-302 | TODO | Embedded BRouter, walking and driving |
