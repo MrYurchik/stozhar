@@ -15,9 +15,9 @@
     "semantic_hash": "8ba7ca1637f97dbdc6428c6101a5edc4"
   },
   "docs/STATUS.md": {
-    "mtime": 1798035443.231375,
-    "ast_hash": "8c4e0fbc909b090e7d1ed639fb261326",
-    "semantic_hash": "8c4e0fbc909b090e7d1ed639fb261326"
+    "mtime": 1798035842.1253262,
+    "ast_hash": "806600e3e7bf27f53f65640fc05ee3c4",
+    "semantic_hash": "806600e3e7bf27f53f65640fc05ee3c4"
   },
   "docs/adr/README.md": {
     "mtime": 1798035443.37509,
@@ -63,5 +63,10 @@
     "mtime": 1798035443.1804667,
     "ast_hash": "1fecea5518da2c3625586c46318a519e",
     "semantic_hash": "1fecea5518da2c3625586c46318a519e"
+  },
+  "AGENTS.md": {
+    "mtime": 1798035767.7044218,
+    "ast_hash": "af18693b2233db2aaa9efad52e654e73",
+    "semantic_hash": "af18693b2233db2aaa9efad52e654e73"
   }
 }

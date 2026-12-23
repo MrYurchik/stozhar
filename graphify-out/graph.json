@@ -4,6 +4,20 @@
   "graph": {
     "hyperedges": [
       {
+        "id": "agents_operating_rules",
+        "label": "Agent Operating Rules",
+        "nodes": [
+          "agents_agent_manual",
+          "docs_wiki_workflow_workflow_doc",
+          "docs_wiki_guides_policy_guides_policy_doc",
+          "docs_wiki_graphify_graphify_doc"
+        ],
+        "relation": "participate_in",
+        "confidence": "INFERRED",
+        "confidence_score": 0.75,
+        "source_file": "AGENTS.md"
+      },
+      {
         "id": "stozhar_feature_modules",
         "label": "Stozhar Feature Modules",
         "nodes": [
@@ -61,8 +75,8 @@
       "contributor": null,
       "community": 2,
       "norm_label": "stozhar",
-      "id": "readme_stozhar",
-      "community_name": "Project Standards and Offline Architecture"
+      "community_name": "Project Standards and Onboarding",
+      "id": "readme_stozhar"
     },
     {
       "label": "Offline-First Architecture",
@@ -75,8 +89,8 @@
       "contributor": null,
       "community": 2,
       "norm_label": "offline-first architecture",
-      "id": "readme_offline_first_architecture",
-      "community_name": "Project Standards and Offline Architecture"
+      "community_name": "Project Standards and Onboarding",
+      "id": "readme_offline_first_architecture"
     },
     {
       "label": "Pull Request Template",
@@ -89,8 +103,8 @@
       "contributor": null,
       "community": 2,
       "norm_label": "pull request template",
-      "id": "github_pull_request_template_pr_template",
-      "community_name": "Project Standards and Offline Architecture"
+      "community_name": "Project Standards and Onboarding",
+      "id": "github_pull_request_template_pr_template"
     },
     {
       "label": "Bug Report Template",
@@ -103,36 +117,8 @@
       "contributor": null,
       "community": 10,
       "norm_label": "bug report template",
-      "id": "github_issue_template_bug_report_bug_report_template",
-      "community_name": "Bug Reporting Template"
-    },
-    {
-      "label": "Stozhar Status Board",
-      "file_type": "document",
-      "source_file": "docs/STATUS.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 1,
-      "norm_label": "stozhar status board",
-      "id": "docs_status_status_board",
-      "community_name": "Development Workflow and Checkpoints"
-    },
-    {
-      "label": "Owner Checkpoints (CP-0 to CP-6)",
-      "file_type": "concept",
-      "source_file": "docs/STATUS.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "community": 1,
-      "norm_label": "owner checkpoints (cp-0 to cp-6)",
-      "id": "docs_status_owner_checkpoints",
-      "community_name": "Development Workflow and Checkpoints"
+      "community_name": "Bug Reporting Template",
+      "id": "github_issue_template_bug_report_bug_report_template"
     },
     {
       "label": "ADR Index",
@@ -145,8 +131,8 @@
       "contributor": null,
       "community": 0,
       "norm_label": "adr index",
-      "id": "docs_adr_readme_adr_index",
-      "community_name": "Architecture and ADR Documentation"
+      "community_name": "Project Docs, Decisions and ADRs",
+      "id": "docs_adr_readme_adr_index"
     },
     {
       "label": "ADR Template",
@@ -159,8 +145,8 @@
       "contributor": null,
       "community": 0,
       "norm_label": "adr template",
-      "id": "docs_adr_template_adr_template",
-      "community_name": "Architecture and ADR Documentation"
+      "community_name": "Project Docs, Decisions and ADRs",
+      "id": "docs_adr_template_adr_template"
     },
     {
       "label": "Architecture Documentation",
@@ -173,8 +159,8 @@
       "contributor": null,
       "community": 0,
       "norm_label": "architecture documentation",
-      "id": "docs_wiki_architecture_architecture_doc",
-      "community_name": "Architecture and ADR Documentation"
+      "community_name": "Project Docs, Decisions and ADRs",
+      "id": "docs_wiki_architecture_architecture_doc"
     },
     {
       "label": ":core:model Module",
@@ -187,8 +173,8 @@
       "contributor": null,
       "community": 7,
       "norm_label": ":core:model module",
-      "id": "docs_wiki_architecture_core_model",
-      "community_name": "Core Data Models"
+      "community_name": "Core Data Models",
+      "id": "docs_wiki_architecture_core_model"
     },
     {
       "label": ":core:database Module",
@@ -201,8 +187,8 @@
       "contributor": null,
       "community": 3,
       "norm_label": ":core:database module",
-      "id": "docs_wiki_architecture_core_database",
-      "community_name": "AI Assistant Core Modules"
+      "community_name": "AI Assistant Core Modules",
+      "id": "docs_wiki_architecture_core_database"
     },
     {
       "label": ":core:download Module",
@@ -215,8 +201,8 @@
       "contributor": null,
       "community": 4,
       "norm_label": ":core:download module",
-      "id": "docs_wiki_architecture_core_download",
-      "community_name": "Content Pack Download System"
+      "community_name": "Content Pack Download System",
+      "id": "docs_wiki_architecture_core_download"
     },
     {
       "label": ":core:llm Module",
@@ -229,8 +215,8 @@
       "contributor": null,
       "community": 3,
       "norm_label": ":core:llm module",
-      "id": "docs_wiki_architecture_core_llm",
-      "community_name": "AI Assistant Core Modules"
+      "community_name": "AI Assistant Core Modules",
+      "id": "docs_wiki_architecture_core_llm"
     },
     {
       "label": ":core:rag Module",
@@ -243,8 +229,8 @@
       "contributor": null,
       "community": 3,
       "norm_label": ":core:rag module",
-      "id": "docs_wiki_architecture_core_rag",
-      "community_name": "AI Assistant Core Modules"
+      "community_name": "AI Assistant Core Modules",
+      "id": "docs_wiki_architecture_core_rag"
     },
     {
       "label": ":feature:map Module",
@@ -257,8 +243,8 @@
       "contributor": null,
       "community": 6,
       "norm_label": ":feature:map module",
-      "id": "docs_wiki_architecture_feature_map",
-      "community_name": "Map Feature and Engine"
+      "community_name": "Map Feature and Engine",
+      "id": "docs_wiki_architecture_feature_map"
     },
     {
       "label": ":feature:library Module",
@@ -271,8 +257,8 @@
       "contributor": null,
       "community": 8,
       "norm_label": ":feature:library module",
-      "id": "docs_wiki_architecture_feature_library",
-      "community_name": "Library Feature Module"
+      "community_name": "Library Feature Module",
+      "id": "docs_wiki_architecture_feature_library"
     },
     {
       "label": ":feature:guides Module",
@@ -285,8 +271,8 @@
       "contributor": null,
       "community": 5,
       "norm_label": ":feature:guides module",
-      "id": "docs_wiki_architecture_feature_guides",
-      "community_name": "Verified Guides Feature Module"
+      "community_name": "Emergency Guides and Content Policy",
+      "id": "docs_wiki_architecture_feature_guides"
     },
     {
       "label": ":feature:tools Module",
@@ -299,8 +285,8 @@
       "contributor": null,
       "community": 9,
       "norm_label": ":feature:tools module",
-      "id": "docs_wiki_architecture_feature_tools",
-      "community_name": "Tools Feature Module"
+      "community_name": "Tools Feature Module",
+      "id": "docs_wiki_architecture_feature_tools"
     },
     {
       "label": ":feature:assistant Module",
@@ -313,8 +299,8 @@
       "contributor": null,
       "community": 3,
       "norm_label": ":feature:assistant module",
-      "id": "docs_wiki_architecture_feature_assistant",
-      "community_name": "AI Assistant Core Modules"
+      "community_name": "AI Assistant Core Modules",
+      "id": "docs_wiki_architecture_feature_assistant"
     },
     {
       "label": ":feature:packs Module",
@@ -327,8 +313,8 @@
       "contributor": null,
       "community": 4,
       "norm_label": ":feature:packs module",
-      "id": "docs_wiki_architecture_feature_packs",
-      "community_name": "Content Pack Download System"
+      "community_name": "Content Pack Download System",
+      "id": "docs_wiki_architecture_feature_packs"
     },
     {
       "label": "MapEngine Interface",
@@ -341,8 +327,8 @@
       "contributor": null,
       "community": 6,
       "norm_label": "mapengine interface",
-      "id": "docs_wiki_architecture_map_engine",
-      "community_name": "Map Feature and Engine"
+      "community_name": "Map Feature and Engine",
+      "id": "docs_wiki_architecture_map_engine"
     },
     {
       "label": "Data Sources Documentation",
@@ -355,8 +341,8 @@
       "contributor": null,
       "community": 0,
       "norm_label": "data sources documentation",
-      "id": "docs_wiki_data_sources_data_sources_doc",
-      "community_name": "Architecture and ADR Documentation"
+      "community_name": "Project Docs, Decisions and ADRs",
+      "id": "docs_wiki_data_sources_data_sources_doc"
     },
     {
       "label": "Atomic Pack Download (.part + SHA-256)",
@@ -369,8 +355,8 @@
       "contributor": null,
       "community": 4,
       "norm_label": "atomic pack download (.part + sha-256)",
-      "id": "docs_wiki_data_sources_atomic_pack_download",
-      "community_name": "Content Pack Download System"
+      "community_name": "Content Pack Download System",
+      "id": "docs_wiki_data_sources_atomic_pack_download"
     },
     {
       "label": "Pack Sets (Minimal, Recommended, Full)",
@@ -383,8 +369,8 @@
       "contributor": null,
       "community": 4,
       "norm_label": "pack sets (minimal, recommended, full)",
-      "id": "docs_wiki_data_sources_pack_sets",
-      "community_name": "Content Pack Download System"
+      "community_name": "Content Pack Download System",
+      "id": "docs_wiki_data_sources_pack_sets"
     },
     {
       "label": "Fixed Decisions and ADR Process",
@@ -397,8 +383,8 @@
       "contributor": null,
       "community": 0,
       "norm_label": "fixed decisions and adr process",
-      "id": "docs_wiki_decisions_decisions_doc",
-      "community_name": "Architecture and ADR Documentation"
+      "community_name": "Project Docs, Decisions and ADRs",
+      "id": "docs_wiki_decisions_decisions_doc"
     },
     {
       "label": "GPLv3 License Requirement",
@@ -411,8 +397,8 @@
       "contributor": null,
       "community": 2,
       "norm_label": "gplv3 license requirement",
-      "id": "docs_wiki_decisions_gplv3_license",
-      "community_name": "Project Standards and Offline Architecture"
+      "community_name": "Project Standards and Onboarding",
+      "id": "docs_wiki_decisions_gplv3_license"
     },
     {
       "label": "Graphify Knowledge Graph Documentation",
@@ -425,8 +411,8 @@
       "contributor": null,
       "community": 1,
       "norm_label": "graphify knowledge graph documentation",
-      "id": "docs_wiki_graphify_graphify_doc",
-      "community_name": "Development Workflow and Checkpoints"
+      "community_name": "Agent Manual and Delivery Workflow",
+      "id": "docs_wiki_graphify_graphify_doc"
     },
     {
       "label": "Emergency Guide Policy",
@@ -437,10 +423,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 0,
+      "community": 5,
       "norm_label": "emergency guide policy",
-      "id": "docs_wiki_guides_policy_guides_policy_doc",
-      "community_name": "Architecture and ADR Documentation"
+      "community_name": "Emergency Guides and Content Policy",
+      "id": "docs_wiki_guides_policy_guides_policy_doc"
     },
     {
       "label": "source_verified Guide Status",
@@ -453,8 +439,8 @@
       "contributor": null,
       "community": 5,
       "norm_label": "source_verified guide status",
-      "id": "docs_wiki_guides_policy_source_verified_status",
-      "community_name": "Verified Guides Feature Module"
+      "community_name": "Emergency Guides and Content Policy",
+      "id": "docs_wiki_guides_policy_source_verified_status"
     },
     {
       "label": "Stozhar LLM Wiki Index",
@@ -467,8 +453,8 @@
       "contributor": null,
       "community": 0,
       "norm_label": "stozhar llm wiki index",
-      "id": "docs_wiki_index_wiki_index",
-      "community_name": "Architecture and ADR Documentation"
+      "community_name": "Project Docs, Decisions and ADRs",
+      "id": "docs_wiki_index_wiki_index"
     },
     {
       "label": "Development Workflow",
@@ -481,8 +467,8 @@
       "contributor": null,
       "community": 1,
       "norm_label": "development workflow",
-      "id": "docs_wiki_workflow_workflow_doc",
-      "community_name": "Development Workflow and Checkpoints"
+      "community_name": "Agent Manual and Delivery Workflow",
+      "id": "docs_wiki_workflow_workflow_doc"
     },
     {
       "label": "scripts/check.sh",
@@ -495,8 +481,8 @@
       "contributor": null,
       "community": 2,
       "norm_label": "scripts/check.sh",
-      "id": "docs_wiki_workflow_check_script",
-      "community_name": "Project Standards and Offline Architecture"
+      "community_name": "Project Standards and Onboarding",
+      "id": "docs_wiki_workflow_check_script"
     },
     {
       "label": "scripts/deploy-local.sh",
@@ -509,11 +495,119 @@
       "contributor": null,
       "community": 1,
       "norm_label": "scripts/deploy-local.sh",
-      "id": "docs_wiki_workflow_deploy_local_script",
-      "community_name": "Development Workflow and Checkpoints"
+      "community_name": "Agent Manual and Delivery Workflow",
+      "id": "docs_wiki_workflow_deploy_local_script"
+    },
+    {
+      "label": "Stozhar Agent Manual",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 1,
+      "community_name": "Agent Manual and Delivery Workflow",
+      "norm_label": "stozhar agent manual",
+      "id": "agents_agent_manual"
+    },
+    {
+      "label": "English-Only Repository Documentation Policy",
+      "file_type": "rationale",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 5,
+      "community_name": "Emergency Guides and Content Policy",
+      "norm_label": "english-only repository documentation policy",
+      "id": "agents_language_policy"
+    },
+    {
+      "label": "Emergency Guide Content Rules",
+      "file_type": "rationale",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 5,
+      "community_name": "Emergency Guides and Content Policy",
+      "norm_label": "emergency guide content rules",
+      "id": "agents_emergency_guide_rules"
+    },
+    {
+      "label": "Definition of Done",
+      "file_type": "concept",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 2,
+      "community_name": "Project Standards and Onboarding",
+      "norm_label": "definition of done",
+      "id": "agents_definition_of_done"
+    },
+    {
+      "label": "Task Pickup Checklist",
+      "file_type": "concept",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 1,
+      "community_name": "Agent Manual and Delivery Workflow",
+      "norm_label": "task pickup checklist",
+      "id": "agents_task_pickup_checklist"
+    },
+    {
+      "label": "Stozhar Status Board",
+      "file_type": "document",
+      "source_file": "docs/STATUS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 1,
+      "community_name": "Agent Manual and Delivery Workflow",
+      "norm_label": "stozhar status board",
+      "id": "docs_status_status_board"
+    },
+    {
+      "label": "Owner Checkpoints (CP-0 to CP-6)",
+      "file_type": "concept",
+      "source_file": "docs/STATUS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 1,
+      "community_name": "Agent Manual and Delivery Workflow",
+      "norm_label": "owner checkpoints (cp-0 to cp-6)",
+      "id": "docs_status_owner_checkpoints"
     }
   ],
   "links": [
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "readme_stozhar"
+    },
     {
       "relation": "conceptually_related_to",
       "confidence": "EXTRACTED",
@@ -568,41 +662,11 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/STATUS.md",
+      "source_file": "AGENTS.md",
       "source_location": null,
       "weight": 1.0,
-      "source": "docs_status_status_board",
-      "target": "docs_wiki_graphify_graphify_doc"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/wiki/index.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_index_wiki_index",
-      "target": "docs_status_status_board"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/wiki/workflow.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_wiki_workflow_workflow_doc",
-      "target": "docs_status_status_board"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/wiki/workflow.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_status_owner_checkpoints",
-      "target": "docs_wiki_workflow_workflow_doc"
+      "source": "agents_agent_manual",
+      "target": "docs_adr_readme_adr_index"
     },
     {
       "relation": "references",
@@ -643,6 +707,16 @@
       "weight": 1.0,
       "source": "docs_wiki_decisions_decisions_doc",
       "target": "docs_adr_template_adr_template"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "docs_wiki_architecture_architecture_doc"
     },
     {
       "relation": "references",
@@ -788,6 +862,16 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "docs_wiki_decisions_decisions_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
       "source_file": "docs/wiki/guides-policy.md",
       "source_location": null,
       "weight": 1.0,
@@ -803,6 +887,36 @@
       "weight": 1.0,
       "source": "docs_wiki_index_wiki_index",
       "target": "docs_wiki_decisions_decisions_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "docs_wiki_graphify_graphify_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_task_pickup_checklist",
+      "target": "docs_wiki_graphify_graphify_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/STATUS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_status_status_board",
+      "target": "docs_wiki_graphify_graphify_doc"
     },
     {
       "relation": "references",
@@ -828,6 +942,36 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "docs_wiki_guides_policy_guides_policy_doc"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_emergency_guide_rules",
+      "target": "docs_wiki_guides_policy_guides_policy_doc"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_language_policy",
+      "target": "docs_wiki_guides_policy_guides_policy_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
       "source_file": "docs/wiki/guides-policy.md",
       "source_location": null,
       "weight": 1.0,
@@ -848,11 +992,81 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_emergency_guide_rules",
+      "target": "docs_wiki_guides_policy_source_verified_status"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "docs_wiki_index_wiki_index"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/wiki/index.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_index_wiki_index",
+      "target": "docs_status_status_board"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
       "source_file": "docs/wiki/index.md",
       "source_location": null,
       "weight": 1.0,
       "source": "docs_wiki_index_wiki_index",
       "target": "docs_wiki_workflow_workflow_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "docs_wiki_workflow_workflow_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_task_pickup_checklist",
+      "target": "docs_wiki_workflow_workflow_doc"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/wiki/workflow.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_status_owner_checkpoints",
+      "target": "docs_wiki_workflow_workflow_doc"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/wiki/workflow.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "docs_wiki_workflow_workflow_doc",
+      "target": "docs_status_status_board"
     },
     {
       "relation": "references",
@@ -873,9 +1087,93 @@
       "weight": 1.0,
       "source": "docs_wiki_workflow_workflow_doc",
       "target": "docs_wiki_workflow_deploy_local_script"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_definition_of_done",
+      "target": "docs_wiki_workflow_check_script"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "agents_definition_of_done"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "agents_emergency_guide_rules"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "agents_language_policy"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "agents_task_pickup_checklist"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "docs_status_owner_checkpoints"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "agents_agent_manual",
+      "target": "docs_status_status_board"
     }
   ],
   "hyperedges": [
+    {
+      "id": "agents_operating_rules",
+      "label": "Agent Operating Rules",
+      "nodes": [
+        "agents_agent_manual",
+        "docs_wiki_workflow_workflow_doc",
+        "docs_wiki_guides_policy_guides_policy_doc",
+        "docs_wiki_graphify_graphify_doc"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "AGENTS.md"
+    },
     {
       "id": "stozhar_feature_modules",
       "label": "Stozhar Feature Modules",
@@ -921,5 +1219,5 @@
       "source_file": "docs/wiki/decisions.md"
     }
   ],
-  "built_at_commit": "0e8d44aec3349ff9b947f62280188dea1bacbc9d"
+  "built_at_commit": "ef6844594d4f2c174451f8b60834d20d15473c13"
 }

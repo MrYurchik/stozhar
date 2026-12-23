@@ -1,16 +1,17 @@
 # Architecture Documentation
 
-> God node · 4 connections · `docs/wiki/architecture.md`
+> God node · 5 connections · `docs/wiki/architecture.md`
 
-**Community:** [Architecture and ADR Documentation](Architecture_and_ADR_Documentation.md)
+**Community:** [Project Docs, Decisions and ADRs](Project_Docs%2C_Decisions_and_ADRs.md)
 
 ## Connections by Relation
 
 ### references
+- [Stozhar Agent Manual](Stozhar_Agent_Manual.md) `EXTRACTED`
 - [Development Workflow](Development_Workflow.md) `EXTRACTED`
 - [Stozhar LLM Wiki Index](Stozhar_LLM_Wiki_Index.md) `EXTRACTED`
 - [Fixed Decisions and ADR Process](Fixed_Decisions_and_ADR_Process.md) `EXTRACTED`
-- [Data Sources Documentation](Data_Sources_Documentation.md) `EXTRACTED`
+- Data Sources Documentation `EXTRACTED`
 
 ---
 

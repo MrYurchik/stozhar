@@ -1,29 +1,31 @@
-# Project Standards and Offline Architecture
+# Project Standards and Onboarding
 
-> 5 nodes · cohesion 0.50
+> 6 nodes · cohesion 0.40
 
 ## Key Concepts
 
-- **scripts/check.sh** (3 connections) — `docs/wiki/workflow.md`
-- **Stozhar** (3 connections) — `README.md`
+- **scripts/check.sh** (4 connections) — `docs/wiki/workflow.md`
+- **Stozhar** (4 connections) — `README.md`
+- **Definition of Done** (2 connections) — `AGENTS.md`
 - **GPLv3 License Requirement** (2 connections) — `docs/wiki/decisions.md`
 - **Pull Request Template** (2 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
 - **Offline-First Architecture** (1 connections) — `README.md`
 
 ## Relationships
 
-- [Development Workflow and Checkpoints](Development_Workflow_and_Checkpoints.md) (1 shared connections)
+- [Agent Manual and Delivery Workflow](Agent_Manual_and_Delivery_Workflow.md) (3 shared connections)
 
 ## Source Files
 
 - `.github/PULL_REQUEST_TEMPLATE.md`
+- `AGENTS.md`
 - `README.md`
 - `docs/wiki/decisions.md`
 - `docs/wiki/workflow.md`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
+- EXTRACTED: 15 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

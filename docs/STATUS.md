@@ -26,7 +26,7 @@ Last updated: 2026-12-23 (APP-006).
 | APP-003 | Project skeleton | APP-002 | TODO | Modules, version catalog, Hilt, empty Compose screen |
 | APP-004 | Checks and CI | APP-003 | TODO | ktlint, detekt, Android Lint, unit tests, `scripts/check.sh`, GitHub Actions |
 | APP-005 | Local deploy | APP-003 | TODO | `scripts/deploy-local.sh <serial>` |
-| APP-006 | Agent rules, Graphify and LLM Wiki | APP-001 | IN_PROGRESS | Branch `feat/APP-006-agents-graphify-wiki`; wiki and graph landed, `AGENTS.md` pending |
+| APP-006 | Agent rules, Graphify and LLM Wiki | APP-001 | REVIEW | Branch `feat/APP-006-agents-graphify-wiki`; `AGENTS.md`, `docs/wiki/`, ADRs and `graphify-out/` complete, PR open |
 | APP-007 | Owner build | APP-004 | TODO | `alpha` build type, `scripts/owner-build.sh`, export report |
 
 ### E1. Foundation

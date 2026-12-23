@@ -1,8 +1,8 @@
 # Stozhar
 
-> God node · 3 connections · `README.md`
+> God node · 4 connections · `README.md`
 
-**Community:** [Project Standards and Offline Architecture](Project_Standards_and_Offline_Architecture.md)
+**Community:** [Project Standards and Onboarding](Project_Standards_and_Onboarding.md)
 
 ## Connections by Relation
 
@@ -11,7 +11,8 @@
 - Offline-First Architecture `EXTRACTED`
 
 ### references
-- scripts/check.sh `EXTRACTED`
+- [Stozhar Agent Manual](Stozhar_Agent_Manual.md) `EXTRACTED`
+- [scripts/check.sh](scripts-check.sh.md) `EXTRACTED`
 
 ---
 
