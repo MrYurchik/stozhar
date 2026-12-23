@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [DataSource](DataSource.md) (15 shared connections)
+- [SourceEntry](SourceEntry.md) (15 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (12 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (6 shared connections)
 - [OverpassAdapterTest](OverpassAdapterTest.md) (3 shared connections)

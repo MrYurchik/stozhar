@@ -28,7 +28,7 @@
 ## Relationships
 
 - [PackVersion](PackVersion.md) (2 shared connections)
-- [DataSource](DataSource.md) (2 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (2 shared connections)
 
 ## Source Files

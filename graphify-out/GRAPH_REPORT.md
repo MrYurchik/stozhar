@@ -4,12 +4,12 @@
 - cluster-only mode — file stats not available
 
 ## Summary
-- 1096 nodes · 1797 edges · 115 communities (70 shown, 45 thin omitted)
-- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 82 edges (avg confidence: 0.8)
+- 1183 nodes · 1917 edges · 133 communities (83 shown, 50 thin omitted)
+- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 99 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `2beaf297`
+- Built from commit: `ef4a6bdc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -29,7 +29,7 @@
 - [[_COMMUNITY_deploy-local.sh Smoke Script|deploy-local.sh Smoke Script]]
 - [[_COMMUNITY_Agent Manual Roles and Process|Agent Manual: Roles and Process]]
 - [[_COMMUNITY_APP-201 Data Sources Verification|APP-201 Data Sources Verification]]
-- [[_COMMUNITY_SkeletonScreen.kt|SkeletonScreen.kt]]
+- [[_COMMUNITY_StozharNavHost|StozharNavHost]]
 - [[_COMMUNITY_Development Workflow|Development Workflow]]
 - [[_COMMUNITY_Architecture Overview|Architecture Overview]]
 - [[_COMMUNITY_Graphify and the Knowledge Graph|Graphify and the Knowledge Graph]]
@@ -69,7 +69,7 @@
 - [[_COMMUNITY_KiwixCatalogAdapter|KiwixCatalogAdapter]]
 - [[_COMMUNITY_GeoPoint|GeoPoint]]
 - [[_COMMUNITY_DeviceCapabilityProfilerTest|DeviceCapabilityProfilerTest]]
-- [[_COMMUNITY_DataSource|DataSource]]
+- [[_COMMUNITY_SourceEntry|SourceEntry]]
 - [[_COMMUNITY_GuideDomainTest|GuideDomainTest]]
 - [[_COMMUNITY_GuideDomain.kt|GuideDomain.kt]]
 - [[_COMMUNITY_Stozhar Shelter Data Sources — Verification Report (APP-304)|Stozhar Shelter Data Sources — Verification Report (APP-304)]]
@@ -109,7 +109,24 @@
 - [[_COMMUNITY_Гіпотермія ознаки переохолодження|Гіпотермія: ознаки переохолодження]]
 - [[_COMMUNITY_Алгоритм дій під час обстрілів|Алгоритм дій під час обстрілів]]
 - [[_COMMUNITY_Emergency Guide Content and Dual Verification (APP-404)|Emergency Guide Content and Dual Verification (APP-404)]]
-- [[_COMMUNITY_Fixed Decisions and ADR Process|Fixed Decisions and ADR Process]]
+- [[_COMMUNITY_SourceCheckException|SourceCheckException]]
+- [[_COMMUNITY_OverpassAdapter|OverpassAdapter]]
+- [[_COMMUNITY_HomeScreen.kt|HomeScreen.kt]]
+- [[_COMMUNITY_HuggingFaceAdapter|HuggingFaceAdapter]]
+- [[_COMMUNITY_AboutScreen|AboutScreen]]
+- [[_COMMUNITY_create|create]]
+- [[_COMMUNITY_formatAppVersion|formatAppVersion]]
+- [[_COMMUNITY_StozharBottomBar|StozharBottomBar]]
+- [[_COMMUNITY_SectionPlaceholderScreen|SectionPlaceholderScreen]]
+- [[_COMMUNITY_StozharThemeTest|StozharThemeTest]]
+- [[_COMMUNITY_StozharNavigationTest|StozharNavigationTest]]
+- [[_COMMUNITY_UI Shell OLED Theme, Navigation and About Screen|UI Shell: OLED Theme, Navigation and About Screen]]
+- [[_COMMUNITY_openExternalLink|openExternalLink]]
+- [[_COMMUNITY_StozharDestinationTest|StozharDestinationTest]]
+- [[_COMMUNITY_StozharFontScaleTest|StozharFontScaleTest]]
+- [[_COMMUNITY_HuggingFaceAdapter.kt|HuggingFaceAdapter.kt]]
+- [[_COMMUNITY_StozharDimens.kt|StozharDimens.kt]]
+- [[_COMMUNITY_StozharOledPalette.kt|StozharOledPalette.kt]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `write_guide()` - 52 edges
@@ -124,16 +141,16 @@
 10. `HuggingFaceAdapterTest` - 17 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `exportReport()` --calls--> `ReportExporter`  [INFERRED]
-  app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt → app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt
-- `create()` --calls--> `HuggingFaceAdapter`  [INFERRED]
-  core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt → core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt
-- `create()` --calls--> `KiwixCatalogAdapter`  [INFERRED]
-  core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt → core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt
-- `toModel()` --calls--> `GeoPoint`  [INFERRED]
-  core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt → core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt
-- `SourceEntry` --references--> `PackType`  [EXTRACTED]
-  core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt → core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt
+- `AboutScreen()` --calls--> `openExternalLink()`  [INFERRED]
+  app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt → app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt
+- `StozharApp()` --calls--> `StozharBottomBar()`  [INFERRED]
+  app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt → app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt
+- `StozharNavHost()` --calls--> `AboutScreen()`  [INFERRED]
+  app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt → app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt
+- `StozharNavHost()` --calls--> `HomeScreen()`  [INFERRED]
+  app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt → app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt
+- `StozharNavHost()` --calls--> `SectionPlaceholderScreen()`  [INFERRED]
+  app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt → app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt
 
 ## Import Cycles
 - None detected.
@@ -144,7 +161,7 @@
 - **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **ADR Governance Process** — docs_adr_readme_adr_index, docs_adr_template_adr_template, docs_wiki_decisions_decisions_doc [EXTRACTED 0.95]
 
-## Communities (115 total, 45 thin omitted)
+## Communities (133 total, 50 thin omitted)
 
 ### Community 1 - "Status Board and Task Tracking"
 Cohesion: 0.14
@@ -170,9 +187,9 @@ Nodes (17): 10. Repository layout, 1. Immutable decisions, 2. Language policy, 3
 Cohesion: 0.14
 Nodes (13): 1. Map — Mapsforge `ukraine.map`, 2. POI — Mapsforge `ukraine.poi`, 3. Additional POI — Overpass API (per oblast), 4. Settlements — GeoNames `UA.zip`, 5. Routes — BRouter segments, 6. Wikipedia — Kiwix catalogue and ZIM files, 7. AI models — Hugging Face, 8. Guides — `content/guides/` in the APK (+5 more)
 
-### Community 16 - "SkeletonScreen.kt"
+### Community 16 - "StozharNavHost"
 Cohesion: 0.19
-Nodes (15): MainActivity, exportReport(), ExportReportSection(), ExportState, ExportStatusMessage(), Failed, Idle, InProgress (+7 more)
+Nodes (8): MainActivity, Modifier, StozharApp(), StozharNavHost(), Bundle, ComponentActivity, StozharTheme(), NavHostController
 
 ### Community 17 - "Development Workflow"
 Cohesion: 0.20
@@ -195,8 +212,8 @@ Cohesion: 0.10
 Nodes (11): AppLog, Context, Int, List, String, Int, List, String (+3 more)
 
 ### Community 22 - "ReportExporter"
-Cohesion: 0.15
-Nodes (10): AppVersion, ExportedReport, String, ReportExporter, String, ReportFormatter, ReportSnapshot, OutputStream (+2 more)
+Cohesion: 0.14
+Nodes (11): AppVersion, ExportedReport, AppVersion, String, ReportExporter, String, ReportFormatter, ReportSnapshot (+3 more)
 
 ### Community 23 - "Pull Request Template"
 Cohesion: 0.33
@@ -218,9 +235,9 @@ Nodes (15): toEntity(), toModel(), String, StozharTypeConverters, PoiEntityTest,
 Cohesion: 0.07
 Nodes (19): ActivityManager, AndroidDeviceProbe, Long, Pair, Set, String, DeviceCapabilityProfiler, List (+11 more)
 
-### Community 71 - "DataSource"
-Cohesion: 0.09
-Nodes (24): AssetManager, PackType, DataSource, SourceType, UpdateSignal, DataSourceTest, Boolean, String (+16 more)
+### Community 71 - "SourceEntry"
+Cohesion: 0.07
+Nodes (32): AssetManager, PackType, DataSource, SourceType, UpdateSignal, DataSourceTest, BundledEntry, KiwixEntry (+24 more)
 
 ### Community 74 - "Stozhar Shelter Data Sources — Verification Report (APP-304)"
 Cohesion: 0.08
@@ -231,8 +248,8 @@ Cohesion: 0.33
 Nodes (6): Device and guides, Packs and versions, See also, Shared Domain Contracts, Sources and POI, Tests and boundaries
 
 ### Community 77 - "PackVersion"
-Cohesion: 0.05
-Nodes (44): DataPack, Boolean, PackState, Boolean, PackVersion, DataPackTest, Long, String (+36 more)
+Cohesion: 0.12
+Nodes (9): DataPack, Boolean, PackState, Boolean, PackVersion, DataPackTest, Long, String (+1 more)
 
 ### Community 78 - "owner-build.sh"
 Cohesion: 0.43
@@ -263,8 +280,8 @@ Cohesion: 0.22
 Nodes (7): Adding a guide (APP-404 workflow), Build and CI behavior, Emergency Guides Content, Guide format, Layout, Running the verifier, Stored originals and verbatim comparison
 
 ### Community 87 - "decisions.md"
-Cohesion: 0.17
-Nodes (10): Architecture Decision Records, Index, Naming and format, Process, Alternatives considered, Consequences, Context, Decision (+2 more)
+Cohesion: 0.12
+Nodes (15): Architecture Decision Records, Index, Naming and format, Process, Alternatives considered, Consequences, Context, Decision (+7 more)
 
 ### Community 88 - "Owner Builds and Report Export"
 Cohesion: 0.29
@@ -279,8 +296,8 @@ Cohesion: 0.33
 Nodes (6): Attribution (APP-703), CP-3 options, Hard rules, See also, Shelter Data Sources, Verified machine-readable sources (2026-12-23)
 
 ### Community 91 - "HuggingFaceAdapterTest"
-Cohesion: 0.13
-Nodes (12): HuggingFaceAdapter, HttpUrl, Instant, String, LfsDto, RevisionDto, TreeItemDto, HuggingFaceEntry (+4 more)
+Cohesion: 0.27
+Nodes (3): HuggingFaceAdapterTest, MockWebServer, String
 
 ### Community 92 - "Stozhar LLM Wiki — Index"
 Cohesion: 0.50
@@ -346,28 +363,76 @@ Nodes (8): Алгоритм дій під час обстрілів, Види о
 Cohesion: 0.22
 Nodes (9): 1. Sources and metadata, 2. How the text was captured, 3. What each guide contains, 4. Dual verification record, 5. Re-verifying, Emergency Guide Content and Dual Verification (APP-404), Findings recorded by the second pass (non-blocking), Pass 1 — author check (2026-12-23) (+1 more)
 
-### Community 112 - "Fixed Decisions and ADR Process"
+### Community 112 - "SourceCheckException"
+Cohesion: 0.23
+Nodes (14): contentRangeTotal(), HttpFileSourceAdapter, HttpUrl, Instant, List, Long, Pair, String (+6 more)
+
+### Community 115 - "OverpassAdapter"
+Cohesion: 0.29
+Nodes (7): EndpointFailure, Instant, String, Osm3sDto, OverpassAdapter, OverpassResponseDto, IOException
+
+### Community 116 - "HomeScreen.kt"
+Cohesion: 0.38
+Nodes (11): exportReport(), ExportReportButton(), ExportState, ExportStatusMessage(), Failed, HomeScreen(), Idle, InProgress (+3 more)
+
+### Community 117 - "HuggingFaceAdapter"
+Cohesion: 0.39
+Nodes (6): HuggingFaceAdapter, HttpUrl, Instant, String, HuggingFaceEntry, T
+
+### Community 118 - "AboutScreen"
+Cohesion: 0.45
+Nodes (10): AboutHeader(), AboutScreen(), AboutSection(), AppVersion, Modifier, String, LicenseCard(), LinkErrorMessage() (+2 more)
+
+### Community 119 - "create"
+Cohesion: 0.20
+Nodes (6): BundledSourceAdapter, E, SourceAdapter, create(), String, SourceAdapters
+
+### Community 120 - "formatAppVersion"
+Cohesion: 0.27
+Nodes (6): AppVersion, formatAppVersion(), Context, String, readAppVersion(), AppVersionTest
+
+### Community 121 - "StozharBottomBar"
+Cohesion: 0.31
+Nodes (7): BottomBarItem(), Boolean, List, Modifier, String, StozharBottomBar(), StozharTopLevelDestination
+
+### Community 122 - "SectionPlaceholderScreen"
+Cohesion: 0.28
+Nodes (7): Int, Modifier, SectionPlaceholderScreen(), Modifier, String, ScreenHeading(), StozharScreenColumn()
+
+### Community 123 - "StozharThemeTest"
+Cohesion: 0.36
+Nodes (3): Color, Double, StozharThemeTest
+
+### Community 125 - "UI Shell: OLED Theme, Navigation and About Screen"
+Cohesion: 0.33
+Nodes (6): About screen (`:app`), Navigation (`:app`), OLED theme (`:core:ui`), See also, Tests, UI Shell: OLED Theme, Navigation and About Screen
+
+### Community 126 - "openExternalLink"
 Cohesion: 0.40
-Nodes (5): ADR process, Fixed Decisions and ADR Process, Product and platform, Safety and content, Technology
+Nodes (4): Boolean, Context, String, openExternalLink()
+
+### Community 129 - "HuggingFaceAdapter.kt"
+Cohesion: 0.50
+Nodes (3): LfsDto, RevisionDto, TreeItemDto
 
 ## Knowledge Gaps
-- **268 isolated node(s):** `GuideDomain`, `RevisionDto`, `TreeItemDto`, `LfsDto`, `Osm3sDto` (+263 more)
+- **275 isolated node(s):** `GuideDomain`, `RevisionDto`, `TreeItemDto`, `LfsDto`, `Osm3sDto` (+270 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **45 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **50 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `PackVersion` connect `PackVersion` to `HttpFileSourceAdapterTest`, `HuggingFaceAdapterTest`, `KiwixCatalogAdapter`?**
-  _High betweenness centrality (0.017) - this node is a cross-community bridge._
-- **Why does `DataSource` connect `DataSource` to `HttpFileSourceAdapterTest`, `OverpassAdapterTest`, `PackVersion`, `HuggingFaceAdapterTest`, `KiwixCatalogAdapterTest`, `SourceRegistryTest`?**
-  _High betweenness centrality (0.012) - this node is a cross-community bridge._
-- **Why does `SourceEntry` connect `PackVersion` to `HuggingFaceAdapterTest`, `DataSource`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+- **Why does `PackVersion` connect `PackVersion` to `HttpFileSourceAdapterTest`, `KiwixCatalogAdapter`, `SourceCheckException`, `OverpassAdapter`, `HuggingFaceAdapter`, `create`?**
+  _High betweenness centrality (0.021) - this node is a cross-community bridge._
+- **Why does `DataSource` connect `SourceEntry` to `HttpFileSourceAdapterTest`, `OverpassAdapterTest`, `HuggingFaceAdapterTest`, `KiwixCatalogAdapterTest`?**
+  _High betweenness centrality (0.014) - this node is a cross-community bridge._
+- **Why does `SourceRegistryTest` connect `SourceRegistryTest` to `SourceEntry`?**
+  _High betweenness centrality (0.014) - this node is a cross-community bridge._
 - **Are the 6 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?**
   _`PackVersion` has 6 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `A parsed guide file and its metadata.`, `Result of a verification run.`, `Normalize CRLF and CR line endings to LF.` to the rest of the system?**
-  _287 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _294 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?**

@@ -35,7 +35,7 @@
 
 - [PackVersion](PackVersion.md) (12 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
 
 ## Source Files
