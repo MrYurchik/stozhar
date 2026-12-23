@@ -92,8 +92,6 @@
       "docs_status",
       "docs_wiki_architecture",
       "docs_wiki_data_sources",
-      "docs_wiki_database",
-      "docs_wiki_decisions",
       "docs_wiki_device_profile",
       "docs_wiki_domain_model",
       "docs_wiki_graphify",
@@ -101,6 +99,7 @@
       "docs_wiki_index",
       "docs_wiki_owner_build",
       "docs_wiki_shelters",
+      "docs_wiki_sources_module",
       "docs_wiki_workflow"
     ],
     "13": [
@@ -439,7 +438,6 @@
       "core_model_src_main_kotlin_ua_stozhar_core_model_datapack",
       "core_model_src_main_kotlin_ua_stozhar_core_model_datapack_datapack",
       "core_model_src_main_kotlin_ua_stozhar_core_model_datapack_kt_boolean",
-      "core_model_src_main_kotlin_ua_stozhar_core_model_datapack_packtype",
       "core_model_src_main_kotlin_ua_stozhar_core_model_packstate",
       "core_model_src_main_kotlin_ua_stozhar_core_model_packstate_packstate",
       "core_model_src_main_kotlin_ua_stozhar_core_model_packversion",
@@ -468,18 +466,6 @@
       "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_rejects_blank_value_negative_size_and_malformed_checksum"
     ],
     "69": [
-      "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_toentity",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_tomodel",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_kt_string",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters_frompoicategory",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters_topoicategory",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest_keeps_optional_fields_empty_when_the_source_has_none",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest_round_trips_a_poi_through_the_database_entity",
       "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint",
       "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_geopoint",
       "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_isvalidlatitude",
@@ -512,6 +498,7 @@
       "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readmemory",
       "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readstorage",
       "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_long",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_pair",
       "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_set",
       "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_string",
       "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler",
@@ -552,10 +539,11 @@
       "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_deviceprofiletest_profile",
       "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_deviceprofiletest_rejects_inconsistent_measurements",
       "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_deviceprofiletest_resolves_android_abi_names",
-      "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_kt_long",
-      "pair"
+      "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_kt_long"
     ],
     "71": [
+      "assetmanager",
+      "core_model_src_main_kotlin_ua_stozhar_core_model_datapack_packtype",
       "core_model_src_main_kotlin_ua_stozhar_core_model_datasource",
       "core_model_src_main_kotlin_ua_stozhar_core_model_datasource_datasource",
       "core_model_src_main_kotlin_ua_stozhar_core_model_datasource_sourcetype",
@@ -565,7 +553,60 @@
       "core_model_src_test_kotlin_ua_stozhar_core_model_datasourcetest_datasourcetest_accepts_remote_sources_with_url_and_metadata",
       "core_model_src_test_kotlin_ua_stozhar_core_model_datasourcetest_datasourcetest_allows_bundled_source_without_url",
       "core_model_src_test_kotlin_ua_stozhar_core_model_datasourcetest_datasourcetest_covers_all_source_types_and_update_signals",
-      "core_model_src_test_kotlin_ua_stozhar_core_model_datasourcetest_datasourcetest_rejects_blank_id_and_missing_remote_url"
+      "core_model_src_test_kotlin_ua_stozhar_core_model_datasourcetest_datasourcetest_rejects_blank_id_and_missing_remote_url",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_bundledentry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_kiwixentry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_kt_long",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_kt_string",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_overpassentry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_sourceentry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_kt_boolean",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_kt_string",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_bundledentry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_httpfileentry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_huggingfaceentry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_kiwixentry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_optionaltext",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_overpassentry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_requirehttpurl",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_requiretext",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_toentry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentryfactory_sourceentryfactory_typefieldsabsent",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_kt_list",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_kt_string",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_load",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_parse",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistry",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistry_byid",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistry_bypackid",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistry_bypacktype",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistry_bytype",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistry_sourceregistryexception",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_kt_e",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_kt_list",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_kt_string",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_registrydto",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourcedto",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourceregistryparser",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourceregistryparser_decode",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourceregistryparser_parse",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourceregistryparser_parseenum",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceregistryparser_sourceregistryparser_requireunique",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceadapterstest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceadapterstest_sourceadapterstest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceadapterstest_sourceadapterstest_bundledentry",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceadapterstest_sourceadapterstest_dispatches_bundled_entries_to_the_app_version_adapter",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceadapterstest_sourceadapterstest_rejects_a_blank_app_version_for_bundled_entries",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_keeps_entry_invariants_when_constructed_directly",
+      "inputstream",
+      "map",
+      "okhttpclient",
+      "runtimeexception"
     ],
     "72": [
       "core_model_src_test_kotlin_ua_stozhar_core_model_guidedomaintest",
@@ -622,45 +663,76 @@
       "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatusesunknownwhendevicemodelisblank"
     ],
     "77": [
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_context",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_list",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_string",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_supportsqlitequery",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_doesnotmixukrainianandlatintokens",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_findsukrainianpoibyaddress",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_findsukrainianpoibynamewithcaseinsensitiveprefix",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_keepsfts5indexinsynconupdateanddelete",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_observessearchresultsasflow",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_persistsindexedpoisacrossdatabasereopen",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_pharmacy",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requirequery",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requiresalltermsandsearchesacrossnameandaddress",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_returnsemptyresultsforblankorunknowntext",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_setup",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_teardown",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_treatsfts5operatorsasplaintext",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_int",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_list",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_string",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_supportsqlitequery",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_count",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_deleteall",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_deletebyid",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_findbyid",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_getall",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_observesearch",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_search",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_upsert",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_upsertall",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase_poidao",
-      "flow"
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_bundledsourceadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_bundledsourceadapter_bundledsourceadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_bundledsourceadapter_bundledsourceadapter_check",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_contentrangetotal",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_check",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_conditionalheaders",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_fetch",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_fetchrange",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_notmodified",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_versionfrom",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_httpurl",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_instant",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_list",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_long",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_pair",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_string",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_normalizeetag",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_parsehttpdate",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_catalogitem",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_childelements",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_childtext",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_elementname",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_check",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_fetchchecksum",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_fetchtext",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_isacquisitionlink",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_parsecatalog",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_parsedocument",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_parseisoinstant",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_parsexml",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_resolveurl",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kiwixcatalogadapter_tocatalogitem",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kt_boolean",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kt_instant",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kt_list",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_kiwixcatalogadapter_kt_string",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_endpointfailure",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_kt_instant",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_kt_string",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_osm3sdto",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_check",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_executequery",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_parseresponse",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_parsetimestamp",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_queryendpoint",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassresponsedto",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_kt_e",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_sourceadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_sourceadapter_check",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_sourcecheckexception",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_sourceversion",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_create",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_kt_string",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_sourceadapters",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_sourceadapters_check",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_httpfileentry",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_normalizes_etags_and_parses_http_dates",
+      "document",
+      "documentbuilder",
+      "element",
+      "ioexception",
+      "response"
     ],
     "78": [
       "scripts_owner_build",
@@ -672,18 +744,6 @@
       "scripts_owner_build_usage"
     ],
     "79": [
-      "docs_adr_readme",
-      "docs_adr_readme_architecture_decision_records",
-      "docs_adr_readme_index",
-      "docs_adr_readme_naming_and_format",
-      "docs_adr_readme_process",
-      "docs_adr_template",
-      "docs_adr_template_alternatives_considered",
-      "docs_adr_template_consequences",
-      "docs_adr_template_context",
-      "docs_adr_template_decision",
-      "docs_adr_template_links",
-      "docs_adr_template_nnnn_short_decision_title",
       "docs_wiki_device_profile_components",
       "docs_wiki_device_profile_detected_characteristics",
       "docs_wiki_device_profile_device_capability_profiler",
@@ -721,6 +781,7 @@
       "docs_wiki_data_sources_corrections_and_caveats_found_by_app_201",
       "docs_wiki_data_sources_data_sources",
       "docs_wiki_data_sources_device_and_packs",
+      "docs_wiki_data_sources_registry_and_adapters",
       "docs_wiki_data_sources_rules",
       "docs_wiki_data_sources_see_also",
       "docs_wiki_data_sources_verified_sources"
@@ -854,23 +915,18 @@
       "content_guides_readme_stored_originals_and_verbatim_comparison"
     ],
     "87": [
-      "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_kt_list",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_kt_string",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5callback",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5callback_oncreate",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema_create",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema_rebuild",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_builder",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_create",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_kt_context",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_kt_string",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase",
-      "roomdatabase",
-      "sqliteconnection",
-      "supportsqlitedatabase"
+      "docs_adr_readme",
+      "docs_adr_readme_architecture_decision_records",
+      "docs_adr_readme_index",
+      "docs_adr_readme_naming_and_format",
+      "docs_adr_readme_process",
+      "docs_adr_template",
+      "docs_wiki_decisions",
+      "docs_wiki_decisions_adr_process",
+      "docs_wiki_decisions_fixed_decisions_and_adr_process",
+      "docs_wiki_decisions_product_and_platform",
+      "docs_wiki_decisions_safety_and_content",
+      "docs_wiki_decisions_technology"
     ],
     "88": [
       "docs_wiki_owner_build_alpha_build_type",
@@ -882,16 +938,12 @@
       "docs_wiki_owner_build_verification"
     ],
     "89": [
-      "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_collapses_newlines_and_tabs_between_terms",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_drops_terms_without_letters_or_digits",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_escapes_embedded_double_quotes",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_keeps_latin_and_apostrophes_inside_terms",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_neutralizes_fts5_operators_by_quoting_them",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_quotes_a_single_term_and_matches_it_as_a_prefix",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_quotes_every_term_and_makes_only_the_last_one_a_prefix",
-      "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_returns_null_for_blank_input"
+      "docs_adr_template_alternatives_considered",
+      "docs_adr_template_consequences",
+      "docs_adr_template_context",
+      "docs_adr_template_decision",
+      "docs_adr_template_links",
+      "docs_adr_template_nnnn_short_decision_title"
     ],
     "90": [
       "docs_wiki_shelters_attribution_app_703",
@@ -902,11 +954,40 @@
       "docs_wiki_shelters_verified_machine_readable_sources_2026_12_23"
     ],
     "91": [
-      "docs_wiki_decisions_adr_process",
-      "docs_wiki_decisions_fixed_decisions_and_adr_process",
-      "docs_wiki_decisions_product_and_platform",
-      "docs_wiki_decisions_safety_and_content",
-      "docs_wiki_decisions_technology"
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_huggingfaceadapter",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_huggingfaceadapter_check",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_huggingfaceadapter_fetchjson",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_huggingfaceadapter_parseisoinstant",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_huggingfaceadapter_resolveurl",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_huggingfaceadapter_revisionurl",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_huggingfaceadapter_treeurl",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_kt_httpurl",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_kt_instant",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_kt_string",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_lfsdto",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_revisiondto",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_huggingfaceadapter_treeitemdto",
+      "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_huggingfaceentry",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_enqueuemetadata",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_enqueuetree",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_entry",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_fails_on_an_empty_revision_sha",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_fails_on_malformed_metadata",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_fails_when_the_file_is_missing_from_the_revision",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_fails_when_the_repository_is_gated_for_anonymous_clients",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_ignores_directory_entries",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_normalizes_an_uppercase_lfs_oid",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_reports_only_the_size_for_a_non_lfs_file",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_resolves_a_branch_name_to_the_commit_sha",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_resolves_the_revision_and_returns_commit_version_size_and_checksum",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_setup",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest_teardown",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_kt_mockwebserver",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_kt_string",
+      "t"
     ],
     "92": [
       "docs_wiki_index_articles",
@@ -918,44 +999,108 @@
       "content_guides_tools_tests_init"
     ],
     "94": [
-      "docs_wiki_database_consumers",
-      "docs_wiki_database_database_core_database",
-      "docs_wiki_database_fts5_table_and_triggers",
-      "docs_wiki_database_migrations",
-      "docs_wiki_database_schema",
-      "docs_wiki_database_search",
-      "docs_wiki_database_stack",
-      "docs_wiki_database_tests",
-      "docs_wiki_database_why_the_bundled_driver_is_mandatory"
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_catalogfixture",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_accepts_any_flavour_when_the_entry_does_not_fix_one",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_catalogentry",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_enqueuefeed",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_enqueuesidecar",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_entry",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_fails_on_an_http_error_from_the_catalogue",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_fails_on_malformed_catalogue_xml",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_fails_when_no_catalogue_entry_matches_the_configured_name_and_flavour",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_falls_back_to_the_updated_stamp_when_dc_issued_is_missing",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_feed",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_leaves_checksum_empty_when_the_sidecar_is_malformed",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_leaves_checksum_empty_when_the_sidecar_is_missing",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_normalizes_uppercase_checksums_to_lowercase",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_picks_the_newest_snapshot_when_the_catalogue_lists_several_issues",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_selects_the_configured_entry_and_reads_its_version_size_date_and_checksum",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_setup",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest_teardown",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kt_boolean",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kt_mockwebserver",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kt_string"
     ],
     "95": [
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_kt_string",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_deletedatabasefile",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_migration1to2createsfts5indexandbackfillsexistingpois",
-      "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_queryfirstid",
-      "migrationtesthelper"
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_kt_string",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_bundled_brouter_entries_cover_the_fifteen_ukraine_tiles_with_verified_sizes",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_bundled_hugging_face_entries_pin_revisions_and_derive_resolve_urls",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_bundled_kiwix_entries_select_wikipedia_names_and_flavours",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_bundled_map_and_poi_entries_use_the_verified_v5_paths_with_mirrors",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_bundled_overpass_and_bundled_guides_entries_are_valid",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_bundled_registry_parses_and_matches_the_verified_app_201_sources",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_bundledjson",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_derives_the_hugging_face_resolve_url_and_rejects_a_custom_url",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_httpentryjson",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_kiwixentryjson",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_loads_from_an_input_stream",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_lookup_helpers_filter_entries_by_source_type_and_pack_type",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_registryjson",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_rejects_a_bundled_entry_with_a_url",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_rejects_an_overpass_entry_without_endpoints",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_rejects_an_update_signal_that_does_not_match_the_source_type",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_rejects_duplicate_source_and_pack_ids",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_rejects_malformed_json_and_unsupported_schema_versions",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_rejects_missing_and_invalid_fields_per_source_type",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest_rejects_unknown_enum_values_and_unknown_fields"
     ],
     "96": [
-      "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_kt_int",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_kt_string",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_kt_supportsqlitequery",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_poisearch",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_poisearch_query"
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_entry",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_fails_over_to_a_mirror_when_the_primary_url_fails",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_falls_back_to_a_range_get_when_head_is_not_allowed",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_falls_back_to_last_modified_when_etag_is_absent",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_ignores_malformed_last_modified_dates",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_normalizes_weak_etags_when_the_update_signal_is_etag",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_rejects_304_when_no_installed_version_is_supplied",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_reports_missing_validators_as_a_source_check_failure",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_returns_etag_version_published_date_and_size_from_head",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_sends_if_modified_since_for_the_last_modified_signal",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_sends_if_none_match_and_returns_the_installed_version_on_304",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_setup",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_teardown",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_throws_when_every_url_fails",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_uses_last_modified_token_when_the_update_signal_requires_it",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_kt_list",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_kt_mockwebserver",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_kt_string"
     ],
     "97": [
-      "array",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_migration_databasemigrations",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_migration_databasemigrations_databasemigrations",
-      "migration"
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_kt_mockwebserver",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_kt_string",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_enqueueok",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_entry",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_fails_when_every_endpoint_fails",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_posts_the_probe_query_and_returns_the_data_timestamp_as_version",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_rejects_a_data_timestamp_that_is_not_an_instant",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_reports_the_remark_of_a_failed_query",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_retries_when_the_same_endpoint_answers_valid_data_after_a_bad_payload",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_retries_with_backoff_and_fails_over_to_the_next_endpoint",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_setup",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_skips_retries_for_a_permanent_client_error_and_tries_the_next_endpoint",
+      "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_teardown"
     ],
     "98": [
-      "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery_ftsquery",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery_ftsquery_match",
-      "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery_kt_string"
+      "docs_wiki_sources_module_adapter_contract",
+      "docs_wiki_sources_module_bundled",
+      "docs_wiki_sources_module_dependencies",
+      "docs_wiki_sources_module_http_file",
+      "docs_wiki_sources_module_hugging_face",
+      "docs_wiki_sources_module_kiwix_catalogue",
+      "docs_wiki_sources_module_overpass",
+      "docs_wiki_sources_module_see_also",
+      "docs_wiki_sources_module_sources_json_schema",
+      "docs_wiki_sources_module_sources_module_core_sources",
+      "docs_wiki_sources_module_tests",
+      "docs_wiki_sources_module_usage",
+      "docs_wiki_sources_module_what_ships_in_the_module"
     ]
   },
   "cohesion": {
@@ -971,7 +1116,7 @@
     "9": 1.0,
     "10": 1.0,
     "11": 0.22666666666666666,
-    "12": 0.3333333333333333,
+    "12": 0.3619047619047619,
     "13": 0.19607843137254902,
     "14": 0.11764705882352941,
     "15": 0.14285714285714285,
@@ -1027,37 +1172,37 @@
     "65": 1.0,
     "66": 1.0,
     "67": 1.0,
-    "68": 0.11724137931034483,
-    "69": 0.09090909090909091,
+    "68": 0.12315270935960591,
+    "69": 0.14285714285714285,
     "70": 0.06612244897959184,
-    "71": 0.24444444444444444,
+    "71": 0.07163461538461538,
     "72": 0.4,
     "73": 1.0,
     "74": 0.08333333333333333,
     "75": 0.3333333333333333,
     "76": 0.2857142857142857,
-    "77": 0.10121457489878542,
+    "77": 0.06832298136645963,
     "78": 0.42857142857142855,
-    "79": 0.09473684210526316,
+    "79": 0.25,
     "80": 0.5,
     "81": 0.42857142857142855,
     "82": 0.2857142857142857,
-    "83": 0.3333333333333333,
+    "83": 0.2857142857142857,
     "84": 0.07963963963963964,
     "85": 0.08974358974358974,
     "86": 0.2857142857142857,
-    "87": 0.19117647058823528,
+    "87": 0.18181818181818182,
     "88": 0.2857142857142857,
-    "89": 0.2,
+    "89": 0.3333333333333333,
     "90": 0.3333333333333333,
-    "91": 0.4,
+    "91": 0.13368983957219252,
     "92": 0.5,
     "93": 1.0,
-    "94": 0.2222222222222222,
-    "95": 0.3333333333333333,
-    "96": 0.3333333333333333,
-    "97": 0.5,
-    "98": 0.5
+    "94": 0.22529644268774704,
+    "95": 0.18181818181818182,
+    "96": 0.16842105263157894,
+    "97": 0.26666666666666666,
+    "98": 0.15384615384615385
   },
   "gods": [
     {
@@ -1071,44 +1216,81 @@
       "degree": 29
     },
     {
+      "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packversion_packversion",
+      "label": "PackVersion",
+      "degree": 29
+    },
+    {
       "id": "content_guides_tools_tests_test_verify_guides_run_cli",
       "label": "run_cli()",
       "degree": 27
     },
     {
-      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
-      "label": "PoiFts5SearchTest",
+      "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_sourceregistrytest_sourceregistrytest",
+      "label": "SourceRegistryTest",
+      "degree": 22
+    },
+    {
+      "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_kiwixcatalogadaptertest_kiwixcatalogadaptertest",
+      "label": "KiwixCatalogAdapterTest",
       "degree": 19
     },
     {
-      "id": "scripts_setup_main",
-      "label": "main()",
-      "degree": 15
+      "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_sourceentry",
+      "label": "SourceEntry",
+      "degree": 18
     },
     {
-      "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packversion_packversion",
-      "label": "PackVersion",
-      "degree": 14
+      "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest",
+      "label": "HttpFileSourceAdapterTest",
+      "degree": 18
     },
     {
-      "id": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
-      "label": "Stozhar Shelter Data Sources — Verification Report (APP-304)",
-      "degree": 14
+      "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_huggingfaceadaptertest_huggingfaceadaptertest",
+      "label": "HuggingFaceAdapterTest",
+      "degree": 17
     },
     {
-      "id": "content_guides_tools_verify_guides_verify_guides_directory",
-      "label": "verify_guides_directory()",
-      "degree": 13
+      "id": "core_model_src_main_kotlin_ua_stozhar_core_model_datasource_datasource",
+      "label": "DataSource",
+      "degree": 16
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `DataSource` connect `SourceEntry` to `HttpFileSourceAdapterTest`, `OverpassAdapterTest`, `HuggingFaceAdapterTest`, `KiwixCatalogAdapterTest`?",
+      "why": "High betweenness centrality (0.024) - this node is a cross-community bridge."
     },
     {
-      "id": "docs_sources_stozhar_data_sources_verification_report_app_201",
-      "label": "Stozhar Data Sources — Verification Report (APP-201)",
-      "degree": 13
+      "type": "bridge_node",
+      "question": "Why does `PackVersion` connect `PackVersion` to `HttpFileSourceAdapterTest`, `HuggingFaceAdapterTest`, `SourceCheckException`?",
+      "why": "High betweenness centrality (0.021) - this node is a cross-community bridge."
     },
     {
-      "id": "content_guides_tools_tests_test_verify_guides_validguidetest",
-      "label": "ValidGuideTest",
-      "degree": 12
+      "type": "bridge_node",
+      "question": "Why does `SourceEntry` connect `SourceEntry` to `HuggingFaceAdapterTest`, `SourceCheckException`?",
+      "why": "High betweenness centrality (0.017) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 6 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?",
+      "why": "`PackVersion` has 6 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `A parsed guide file and its metadata.`, `Result of a verification run.`, `Normalize CRLF and CR line endings to LF.` to the rest of the system?",
+      "why": "218 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Status Board and Task Tracking` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected."
     }
   ],
   "surprises": [
@@ -1124,85 +1306,48 @@
       "why": "inferred connection - not explicitly stated in source; bridges separate communities"
     },
     {
-      "source": "PoiFts5SearchTest",
-      "target": "StozharDatabase",
+      "source": "create()",
+      "target": "HuggingFaceAdapter",
       "source_files": [
-        "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
-        "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt"
+        "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt",
+        "core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "BundledSourceAdapter",
+      "target": "BundledEntry",
+      "source_files": [
+        "core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt",
+        "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt"
       ],
       "confidence": "EXTRACTED",
       "relation": "references",
       "why": "bridges separate communities"
     },
     {
-      "source": "toModel()",
-      "target": "GeoPoint",
+      "source": "create()",
+      "target": "BundledSourceAdapter",
       "source_files": [
-        "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt",
-        "core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt"
+        "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt",
+        "core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt"
       ],
       "confidence": "INFERRED",
       "relation": "calls",
       "why": "inferred connection - not explicitly stated in source"
     },
     {
-      "source": "AppLog",
-      "target": "RollingLogFile",
+      "source": "create()",
+      "target": "HttpFileSourceAdapter",
       "source_files": [
-        "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
-        "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt"
+        "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt",
+        "core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt"
       ],
-      "confidence": "EXTRACTED",
-      "relation": "references",
-      "why": "cross-file semantic connection"
-    },
-    {
-      "source": "PoiFts5SearchTest",
-      "target": "PoiDao",
-      "source_files": [
-        "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
-        "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "references",
-      "why": "cross-file semantic connection"
-    }
-  ],
-  "questions": [
-    {
-      "type": "bridge_node",
-      "question": "Why does `Stozhar Shelter Data Sources — Verification Report (APP-304)` connect `Stozhar Shelter Data Sources — Verification Report (APP-304)` to `index.md`?",
-      "why": "High betweenness centrality (0.014) - this node is a cross-community bridge."
-    },
-    {
-      "type": "bridge_node",
-      "question": "Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?",
-      "why": "High betweenness centrality (0.010) - this node is a cross-community bridge."
-    },
-    {
-      "type": "bridge_node",
-      "question": "Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?",
-      "why": "High betweenness centrality (0.008) - this node is a cross-community bridge."
-    },
-    {
-      "type": "isolated_nodes",
-      "question": "What connects `A parsed guide file and its metadata.`, `Result of a verification run.`, `Normalize CRLF and CR line endings to LF.` to the rest of the system?",
-      "why": "210 weakly-connected nodes found - possible documentation gaps or missing edges."
-    },
-    {
-      "type": "low_cohesion",
-      "question": "Should `Status Board and Task Tracking` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected."
-    },
-    {
-      "type": "low_cohesion",
-      "question": "Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected."
-    },
-    {
-      "type": "low_cohesion",
-      "question": "Should `APP-201 Data Sources Verification` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected."
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
     }
   ]
 }
