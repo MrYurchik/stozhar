@@ -1,4 +1,4 @@
-# Fixed Decisions and ADR Process
+# Shared Domain Contracts
 
 > 5 nodes · cohesion 0.40
 

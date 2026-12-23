@@ -1,4 +1,4 @@
-# Graphify Knowledge Graph Docs
+# stozhar_llm_jni.cpp
 
 > 7 nodes · cohesion 0.29
 

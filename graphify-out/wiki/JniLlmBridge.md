@@ -1,10 +1,10 @@
-# core:llm Build
+# JniLlmBridge
 
 > 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `core/llm/build.gradle.kts`
+- **build.gradle.kts** (1 connections) — `core/llm/build.gradle.kts`
 
 ## Relationships
 
@@ -16,7 +16,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
+- EXTRACTED: 1 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

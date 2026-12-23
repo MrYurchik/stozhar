@@ -1,4 +1,4 @@
-# Data Sources Wiki
+# Local AI Engine (`:core:llm`)
 
 > 6 nodes · cohesion 0.33
 

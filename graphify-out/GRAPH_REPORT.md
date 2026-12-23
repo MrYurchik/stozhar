@@ -4,12 +4,12 @@
 - cluster-only mode — file stats not available
 
 ## Summary
-- 327 nodes · 375 edges · 74 communities (37 shown, 37 thin omitted)
-- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 21 edges (avg confidence: 0.8)
+- 504 nodes · 787 edges · 74 communities (37 shown, 37 thin omitted)
+- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 39 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `56c4f888`
+- Built from commit: `5b5233fa`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -33,12 +33,12 @@
 - [[_COMMUNITY_App Skeleton and Main Activity|App Skeleton and Main Activity]]
 - [[_COMMUNITY_Development Workflow|Development Workflow]]
 - [[_COMMUNITY_Architecture Overview|Architecture Overview]]
-- [[_COMMUNITY_Graphify Knowledge Graph Docs|Graphify Knowledge Graph Docs]]
-- [[_COMMUNITY_Emergency Guide Policy|Emergency Guide Policy]]
-- [[_COMMUNITY_ADR Template Sections|ADR Template Sections]]
-- [[_COMMUNITY_Data Sources Wiki|Data Sources Wiki]]
+- [[_COMMUNITY_stozhar_llm_jni.cpp|stozhar_llm_jni.cpp]]
+- [[_COMMUNITY_LlmEngine|LlmEngine]]
+- [[_COMMUNITY_LlmEngineTest|LlmEngineTest]]
+- [[_COMMUNITY_Local AI Engine (`corellm`)|Local AI Engine (`:core:llm`)]]
 - [[_COMMUNITY_Pull Request Template|Pull Request Template]]
-- [[_COMMUNITY_Fixed Decisions and ADR Process|Fixed Decisions and ADR Process]]
+- [[_COMMUNITY_Shared Domain Contracts|Shared Domain Contracts]]
 - [[_COMMUNITY_Application Entry Point|Application Entry Point]]
 - [[_COMMUNITY_check.sh Quality Gate|check.sh Quality Gate]]
 - [[_COMMUNITY_env.sh Toolchain Environment|env.sh Toolchain Environment]]
@@ -46,6 +46,7 @@
 - [[_COMMUNITY_Definition of Done|Definition of Done]]
 - [[_COMMUNITY_English-Only Documentation Policy|English-Only Documentation Policy]]
 - [[_COMMUNITY_Task Pickup Checklist|Task Pickup Checklist]]
+- [[_COMMUNITY_JniLlmBridge|JniLlmBridge]]
 - [[_COMMUNITY_ADR Template Node|ADR Template Node]]
 - [[_COMMUNITY_Architecture Documentation Node|Architecture Documentation Node]]
 - [[_COMMUNITY_Architecture corellm|Architecture: :core:llm]]
@@ -73,19 +74,26 @@
 - [[_COMMUNITY_GuideDomain.kt|GuideDomain.kt]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `main()` - 15 edges
-2. `PackVersion` - 14 edges
-3. `Stozhar Data Sources — Verification Report (APP-201)` - 13 edges
-4. `info()` - 12 edges
-5. `die()` - 12 edges
-6. `DataPackTest` - 11 edges
-7. `AGENTS.md — Stozhar Agent Manual` - 11 edges
-8. `Task statuses` - 10 edges
-9. `Development Workflow` - 10 edges
-10. `deploy-local.sh script` - 9 edges
+1. `LlmEngine` - 21 edges
+2. `LlmEngineTest` - 19 edges
+3. `Session` - 18 edges
+4. `FakeNativeBridge` - 17 edges
+5. `Java_ua_stozhar_core_llm_JniLlmBridge_nativeGenerate()` - 16 edges
+6. `main()` - 15 edges
+7. `GenerationParams` - 14 edges
+8. `JniLlmBridge` - 14 edges
+9. `PackVersion` - 14 edges
+10. `NativeGenerationResult` - 13 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `FakeNativeBridge` --references--> `GenerationParams`  [EXTRACTED]
+  core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt → core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt
+- `FakeNativeBridge` --references--> `LlmTokenSink`  [EXTRACTED]
+  core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt → core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt
+- `FakeNativeBridge` --implements--> `LlmNativeBridge`  [EXTRACTED]
+  core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt → core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt
+- `FakeNativeBridge` --references--> `NativeGenerationResult`  [EXTRACTED]
+  core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt → core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt
 
 ## Import Cycles
 - None detected.
@@ -111,8 +119,8 @@ Cohesion: 0.23
 Nodes (21): android_sdk_install(), assert_contains(), create_avd(), die(), download_verified(), info(), install_android_sdk_packages(), install_cmdline_tools() (+13 more)
 
 ### Community 12 - "index.md"
-Cohesion: 0.13
-Nodes (14): Architecture Decision Records, Index, Naming and format, Process, Device and guides, Packs and versions, See also, Shared Domain Contracts (+6 more)
+Cohesion: 0.05
+Nodes (39): Architecture Decision Records, Index, Naming and format, Process, Alternatives considered, Consequences, Context, Decision (+31 more)
 
 ### Community 13 - "deploy-local.sh Smoke Script"
 Cohesion: 0.20
@@ -138,29 +146,33 @@ Nodes (10): Branch and commit rules, Definition of Done, Dependencies and releas
 Cohesion: 0.29
 Nodes (7): Architecture, Dependency rules, Module layout, Offline and data model, Repository state, See also, Technology stack
 
-### Community 19 - "Graphify Knowledge Graph Docs"
-Cohesion: 0.29
-Nodes (7): After changing code or docs, Artifacts, Before coding, Graphify and the Knowledge Graph, How the wiki export works, See also, Troubleshooting
+### Community 19 - "stozhar_llm_jni.cpp"
+Cohesion: 0.07
+Nodes (49): atomic, build_sampler(), string, ensure_backend_initialized(), GeneratingGuard, session, Java_ua_stozhar_core_llm_JniLlmBridge_nativeCancel(), Java_ua_stozhar_core_llm_JniLlmBridge_nativeGenerate() (+41 more)
 
-### Community 20 - "Emergency Guide Policy"
-Cohesion: 0.29
-Nodes (7): AI behavior, Allowed sources, Emergency Guide Policy, Guide metadata and statuses, See also, Topics in scope, Verbatim requirement
+### Community 20 - "LlmEngine"
+Cohesion: 0.10
+Nodes (19): CompletableDeferred, Long, String, LlmEngineInstrumentedTest, Boolean, Int, Long, String (+11 more)
 
-### Community 21 - "ADR Template Sections"
-Cohesion: 0.33
-Nodes (6): Alternatives considered, Consequences, Context, Decision, Links, NNNN. Short decision title
+### Community 21 - "LlmEngineTest"
+Cohesion: 0.20
+Nodes (10): Class, LlmNativeException, NativeGenerationResult, FakeNativeBridge, Boolean, Long, String, LlmEngineTest (+2 more)
 
-### Community 22 - "Data Sources Wiki"
-Cohesion: 0.33
-Nodes (6): Corrections and caveats found by APP-201, Data Sources, Device and packs, Rules, See also, Verified sources
+### Community 22 - "Local AI Engine (`:core:llm`)"
+Cohesion: 0.22
+Nodes (9): 16 KB memory pages, Generation flow, JNI bridge, Kotlin API, Local AI Engine (`:core:llm`), Native build, Pinned llama.cpp, See also (+1 more)
 
 ### Community 23 - "Pull Request Template"
 Cohesion: 0.33
 Nodes (5): Checklist, How to verify, Related task, Screenshots / screen recording, What changed
 
-### Community 24 - "Fixed Decisions and ADR Process"
-Cohesion: 0.40
-Nodes (5): ADR process, Fixed Decisions and ADR Process, Product and platform, Safety and content, Technology
+### Community 24 - "Shared Domain Contracts"
+Cohesion: 0.33
+Nodes (6): Device and guides, Packs and versions, See also, Shared Domain Contracts, Sources and POI, Tests and boundaries
+
+### Community 37 - "JniLlmBridge"
+Cohesion: 0.12
+Nodes (11): ByteArray, String, sha256(), LlmConfig, JniLlmBridge, Int, Long, String (+3 more)
 
 ### Community 68 - "PackVersion"
 Cohesion: 0.12
@@ -179,7 +191,7 @@ Cohesion: 0.24
 Nodes (4): DataSource, SourceType, UpdateSignal, DataSourceTest
 
 ## Knowledge Gaps
-- **140 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+135 more)
+- **161 isolated node(s):** `model`, `ctx`, `vocab`, `batch`, `n_ctx` (+156 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **37 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -187,16 +199,16 @@ Nodes (4): DataSource, SourceType, UpdateSignal, DataSourceTest
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
+  _High betweenness centrality (0.015) - this node is a cross-community bridge._
 - **Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?**
-  _High betweenness centrality (0.026) - this node is a cross-community bridge._
-- **Are the 4 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?**
-  _`PackVersion` has 4 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `PackType`, `SourceType`, `UpdateSignal` to the rest of the system?**
-  _143 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _High betweenness centrality (0.012) - this node is a cross-community bridge._
+- **Are the 5 inferred relationships involving `LlmEngine` (e.g. with `.cancelStopsActiveGeneration()` and `.chunkedPromptAndContextLimit()`) actually correct?**
+  _`LlmEngine` has 5 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `model`, `ctx`, `vocab` to the rest of the system?**
+  _164 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `index.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.12615384615384614 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05203619909502263 - nodes in this community are weakly interconnected._
 - **Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?**
   _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
