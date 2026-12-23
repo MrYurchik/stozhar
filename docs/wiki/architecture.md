@@ -68,12 +68,13 @@ packs are downloaded.
 
 The multi-module Gradle skeleton, static checks and CI are in place
 (APP-003, APP-004). `:core:model` defines the shared domain contracts
-described in [domain-model.md](domain-model.md), and `:core:database` provides
+described in [domain-model.md](domain-model.md), `:core:database` provides
 Room + BundledSQLiteDriver with FTS5 search and migrations (see
-[database.md](database.md)). `:app` also provides the minified `alpha` owner
-build type, external owner signing and the diagnostic report export described
-in [owner-build.md](owner-build.md). This wiki is updated alongside each
-module as it lands.
+[database.md](database.md)), and `:core:device` detects device capabilities for
+pack and model selection (see [device-profile.md](device-profile.md)). `:app`
+also provides the minified `alpha` owner build type, external owner signing and
+the diagnostic report export described in [owner-build.md](owner-build.md).
+This wiki is updated alongside each module as it lands.
 
 ## See also
 
