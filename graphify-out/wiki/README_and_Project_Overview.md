@@ -7,16 +7,16 @@
 - **Stozhar** (7 connections) — `README.md`
 - **Building** (6 connections) — `README.md`
 - **README.md** (1 connections) — `README.md`
-- **Building the app** (1 connections) — `README.md`
-- **Checks and CI** (1 connections) — `README.md`
-- **Contributing** (1 connections) — `README.md`
-- **Development environment** (1 connections) — `README.md`
-- **License** (1 connections) — `README.md`
-- **Local deploy and smoke test** (1 connections) — `README.md`
-- **Planned features** (1 connections) — `README.md`
-- **Project layout** (1 connections) — `README.md`
 - **Status** (1 connections) — `README.md`
+- **Planned features** (1 connections) — `README.md`
 - **Tech stack** (1 connections) — `README.md`
+- **Development environment** (1 connections) — `README.md`
+- **Building the app** (1 connections) — `README.md`
+- **Local deploy and smoke test** (1 connections) — `README.md`
+- **Checks and CI** (1 connections) — `README.md`
+- **Project layout** (1 connections) — `README.md`
+- **Contributing** (1 connections) — `README.md`
+- **License** (1 connections) — `README.md`
 
 ## Relationships
 

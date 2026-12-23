@@ -1,35 +1,52 @@
 # LlmEngineTest
 
-> God node · 22 connections · `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+> 48 nodes · cohesion 0.14
 
-**Community:** [LlmEngine](LlmEngine.md)
+## Key Concepts
 
-## Connections by Relation
+- **LlmEngineTest** (22 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **FakeNativeBridge** (20 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.engineWithFake()** (19 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.load()** (18 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.generate()** (18 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **NativeGenerationResult** (15 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
+- **.withModelFile()** (14 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.unload()** (11 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.externalCancelProducesCancelledCompletion()** (10 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.cancelBeforeNativeGenerateStartsIsNotLost()** (10 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.assertFailsWith()** (9 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.beginGenerationClearsStaleCancelFlag()** (9 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.flowCancellationAbortsNativeGenerationAndAllowsUnload()** (9 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.unloadCancelsAndWaitsForActiveGeneration()** (9 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.generationFailurePropagatesAndResetsState()** (9 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **LlmConfig** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **Long** (8 connections)
+- **.isCancelled()** (8 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.loadAndUnloadTrackNativeHandle()** (7 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.generateStreamsTokensAndCompletes()** (7 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.concurrentGenerationIsRejectedAndStateRecovers()** (7 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.loadFailureResetsBusyFlag()** (7 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.reloadAfterUnloadUsesFreshHandle()** (7 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.cancel()** (6 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.contextLimitStopReasonIsMapped()** (6 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- *... and 23 more nodes in this community*
 
-### contains
-- LlmEngineTest.kt `EXTRACTED`
+## Relationships
 
-### method
-- .engineWithFake() `EXTRACTED`
-- .withModelFile() `EXTRACTED`
-- .cancelBeforeNativeGenerateStartsIsNotLost() `EXTRACTED`
-- .externalCancelProducesCancelledCompletion() `EXTRACTED`
-- .assertFailsWith() `EXTRACTED`
-- .beginGenerationClearsStaleCancelFlag() `EXTRACTED`
-- .flowCancellationAbortsNativeGenerationAndAllowsUnload() `EXTRACTED`
-- .generationFailurePropagatesAndResetsState() `EXTRACTED`
-- .unloadCancelsAndWaitsForActiveGeneration() `EXTRACTED`
-- .concurrentGenerationIsRejectedAndStateRecovers() `EXTRACTED`
-- .generateStreamsTokensAndCompletes() `EXTRACTED`
-- .loadAndUnloadTrackNativeHandle() `EXTRACTED`
-- .loadFailureResetsBusyFlag() `EXTRACTED`
-- .reloadAfterUnloadUsesFreshHandle() `EXTRACTED`
-- .cancelWaitsForInFlightUnloadAndSkipsFreedHandle() `EXTRACTED`
-- .contextLimitStopReasonIsMapped() `EXTRACTED`
-- .generateBeforeLoadFails() `EXTRACTED`
-- .loadRejectsMissingModelFile() `EXTRACTED`
-- .trimHeapDelegatesToBridge() `EXTRACTED`
-- .configRejectsInvalidValues() `EXTRACTED`
+- [LlmEngine](LlmEngine.md) (13 shared connections)
+- [JniLlmBridge](JniLlmBridge.md) (8 shared connections)
+
+## Source Files
+
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
+- `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+
+## Audit Trail
+
+- EXTRACTED: 327 (98%)
+- INFERRED: 6 (2%)
+- AMBIGUOUS: 0 (0%)
 
 ---
 

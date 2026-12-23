@@ -7,10 +7,10 @@
 - **Architecture** (6 connections) — `docs/wiki/architecture.md`
 - **Module layout** (2 connections) — `docs/wiki/architecture.md`
 - **Dependency rules** (1 connections) — `docs/wiki/architecture.md`
+- **Technology stack** (1 connections) — `docs/wiki/architecture.md`
 - **Offline and data model** (1 connections) — `docs/wiki/architecture.md`
 - **Repository state** (1 connections) — `docs/wiki/architecture.md`
 - **See also** (1 connections) — `docs/wiki/architecture.md`
-- **Technology stack** (1 connections) — `docs/wiki/architecture.md`
 
 ## Relationships
 

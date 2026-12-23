@@ -9,18 +9,18 @@
 - **activity_is_focused()** (4 connections) — `scripts/deploy-local.sh`
 - **wait_for_app_drawn()** (4 connections) — `scripts/deploy-local.sh`
 - **wait_for_app_focus()** (3 connections) — `scripts/deploy-local.sh`
-- **app_has_drawn()** (2 connections) — `scripts/deploy-local.sh`
-- **fail()** (2 connections) — `scripts/deploy-local.sh`
-- **install_maestro()** (2 connections) — `scripts/deploy-local.sh`
-- **launch_metadata_ok()** (2 connections) — `scripts/deploy-local.sh`
-- **on_exit()** (2 connections) — `scripts/deploy-local.sh`
-- **record_step()** (2 connections) — `scripts/deploy-local.sh`
-- **resolve_maestro()** (2 connections) — `scripts/deploy-local.sh`
 - **usage()** (2 connections) — `scripts/deploy-local.sh`
-- **wait_for_process_exit()** (2 connections) — `scripts/deploy-local.sh`
+- **record_step()** (2 connections) — `scripts/deploy-local.sh`
+- **fail()** (2 connections) — `scripts/deploy-local.sh`
 - **write_report()** (2 connections) — `scripts/deploy-local.sh`
-- **app_activity_records()** (1 connections) — `scripts/deploy-local.sh`
+- **on_exit()** (2 connections) — `scripts/deploy-local.sh`
+- **wait_for_process_exit()** (2 connections) — `scripts/deploy-local.sh`
+- **app_has_drawn()** (2 connections) — `scripts/deploy-local.sh`
+- **launch_metadata_ok()** (2 connections) — `scripts/deploy-local.sh`
+- **install_maestro()** (2 connections) — `scripts/deploy-local.sh`
+- **resolve_maestro()** (2 connections) — `scripts/deploy-local.sh`
 - **app_pids()** (1 connections) — `scripts/deploy-local.sh`
+- **app_activity_records()** (1 connections) — `scripts/deploy-local.sh`
 - **parse_launch_field()** (1 connections) — `scripts/deploy-local.sh`
 
 ## Relationships

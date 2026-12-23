@@ -6,13 +6,13 @@
 
 - **Local AI Engine (`:core:llm`)** (8 connections) — `docs/wiki/local-ai.md`
 - **Native build** (2 connections) — `docs/wiki/local-ai.md`
-- **16 KB memory pages** (1 connections) — `docs/wiki/local-ai.md`
-- **Generation flow** (1 connections) — `docs/wiki/local-ai.md`
-- **JNI bridge** (1 connections) — `docs/wiki/local-ai.md`
-- **Kotlin API** (1 connections) — `docs/wiki/local-ai.md`
 - **Pinned llama.cpp** (1 connections) — `docs/wiki/local-ai.md`
-- **See also** (1 connections) — `docs/wiki/local-ai.md`
+- **16 KB memory pages** (1 connections) — `docs/wiki/local-ai.md`
+- **Kotlin API** (1 connections) — `docs/wiki/local-ai.md`
+- **JNI bridge** (1 connections) — `docs/wiki/local-ai.md`
+- **Generation flow** (1 connections) — `docs/wiki/local-ai.md`
 - **Tests** (1 connections) — `docs/wiki/local-ai.md`
+- **See also** (1 connections) — `docs/wiki/local-ai.md`
 
 ## Relationships
 
