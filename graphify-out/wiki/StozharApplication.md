@@ -6,8 +6,8 @@
 
 - **StozharApplication** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt`
 - **StozharApplication.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt`
-- **Application** (1 connections)
 - **.onCreate()** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt`
+- **Application** (1 connections)
 
 ## Relationships
 

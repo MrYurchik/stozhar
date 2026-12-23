@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-104, APP-304, APP-403).
+Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-104, APP-202, APP-304, APP-403).
 
 ### E0. Infrastructure
 
@@ -43,7 +43,7 @@ Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-104, APP-304, APP-403).
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
 | APP-201 | Source research | APP-001 | REVIEW | Report `docs/SOURCES.md`; live verification done, PR open |
-| APP-202 | Source registry | APP-102, APP-201 | TODO | `sources.json` and adapters |
+| APP-202 | Source registry | APP-102, APP-201 | REVIEW | Branch `feat/APP-202-sources-registry`; `sources.json` registry and HTTP file, Kiwix, Hugging Face, Overpass adapters, PR open |
 | APP-203 | Downloader | APP-103, APP-202 | TODO | Pause, resume, retry, integrity, atomic replace |
 | APP-204 | Update check | APP-203 | TODO | Periodic and manual, ETag comparison |
 | APP-205 | Packs screen | APP-101, APP-203, APP-204 | TODO | Download, pause, update, delete |

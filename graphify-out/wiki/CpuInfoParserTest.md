@@ -6,10 +6,10 @@
 
 - **CpuInfoParserTest** (6 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
 - **CpuInfoParserTest.kt** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`parses arm64 features line`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`parses x86 flags line`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
 - **.`merges features from every core`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
 - **.`normalizes feature names and ignores blank tokens`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
+- **.`parses arm64 features line`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
+- **.`parses x86 flags line`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
 - **.`returns empty set when features are absent`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
 
 ## Relationships
