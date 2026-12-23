@@ -71,8 +71,10 @@ The multi-module Gradle skeleton, static checks and CI are in place
 touch targets, and `:app` provides the five-tab bottom navigation and About
 screen (see [ui-shell.md](ui-shell.md)). `:core:model` defines the shared
 domain contracts described in [domain-model.md](domain-model.md),
-`:core:device` detects device capabilities for pack and model selection
-(see [device-profile.md](device-profile.md)), and `:core:sources` bundles the
+`:core:database` provides Room + BundledSQLiteDriver with FTS5 search and
+migrations (see [database.md](database.md)), `:core:device` detects device
+capabilities for pack and model selection (see
+[device-profile.md](device-profile.md)), and `:core:sources` bundles the
 verified `sources.json` registry plus the version-check adapters described in
 [sources-module.md](sources-module.md). `content/guides/` defines the emergency
 guide format and the verbatim verification gate; `:feature:guides` generates
@@ -87,6 +89,7 @@ module as it lands.
 - [decisions.md](decisions.md) — fixed decisions and ADR process
 - [ui-shell.md](ui-shell.md) — OLED theme, bottom navigation and About screen
 - [domain-model.md](domain-model.md) — shared `:core:model` contracts
+- [database.md](database.md) — Room, FTS5 search and migrations
 - [device-profile.md](device-profile.md) — device capability profiler
 - [sources-module.md](sources-module.md) — bundled source registry and version-check adapters
 - [owner-build.md](owner-build.md) — alpha owner builds, signing and report export

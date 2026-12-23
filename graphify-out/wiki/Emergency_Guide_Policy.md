@@ -6,13 +6,13 @@
 
 - **Emergency Guide Policy** (7 connections) — `docs/wiki/guides-policy.md`
 - **Guide metadata and statuses** (3 connections) — `docs/wiki/guides-policy.md`
-- **AI behavior** (1 connections) — `docs/wiki/guides-policy.md`
 - **Allowed sources** (1 connections) — `docs/wiki/guides-policy.md`
-- **Build behavior** (1 connections) — `docs/wiki/guides-policy.md`
-- **Format and stored originals (APP-403)** (1 connections) — `docs/wiki/guides-policy.md`
-- **See also** (1 connections) — `docs/wiki/guides-policy.md`
-- **Topics in scope** (1 connections) — `docs/wiki/guides-policy.md`
 - **Verbatim requirement** (1 connections) — `docs/wiki/guides-policy.md`
+- **Format and stored originals (APP-403)** (1 connections) — `docs/wiki/guides-policy.md`
+- **Build behavior** (1 connections) — `docs/wiki/guides-policy.md`
+- **Topics in scope** (1 connections) — `docs/wiki/guides-policy.md`
+- **AI behavior** (1 connections) — `docs/wiki/guides-policy.md`
+- **See also** (1 connections) — `docs/wiki/guides-policy.md`
 
 ## Relationships
 
