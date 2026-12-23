@@ -1,11 +1,11 @@
 package ua.stozhar.core.device
 
-import java.util.Locale
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import ua.stozhar.core.model.Abi
 import ua.stozhar.core.model.DeviceProfile
+import java.util.Locale
 
 /**
  * Turns raw platform readings into a validated [DeviceProfile].
