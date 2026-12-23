@@ -31,7 +31,7 @@
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- [data-sources.md](data-sources.md.md) (1 shared connections)
 
 ## Source Files
 
