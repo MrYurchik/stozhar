@@ -34,12 +34,12 @@
 - [resolveFailureMessage](resolveFailureMessage.md) (3 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [DownloadDao](DownloadDao.md) (2 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
-- [.persistOutcome](persistOutcome.md) (1 shared connections)
-- [.runDownload](runDownload.md) (1 shared connections)
-- [InMemoryDownloadStore](InMemoryDownloadStore.md) (1 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
+- [GuidesViewModel](GuidesViewModel.md) (1 shared connections)
+- [GuideAssetRepository](GuideAssetRepository.md) (1 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files

@@ -21,6 +21,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
@@ -55,6 +56,7 @@ private sealed interface ExportState {
  */
 @Composable
 fun HomeScreen(
+    onGuidesClick: () -> Unit,
     onAboutClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -69,6 +71,16 @@ fun HomeScreen(
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onBackground,
         )
+        Button(
+            onClick = onGuidesClick,
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = StozharDimens.MinTouchTarget)
+                    .testTag("home_guides_button"),
+        ) {
+            Text(text = stringResource(R.string.home_guides_action))
+        }
         Surface(
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(StozharDimens.CardCorner),

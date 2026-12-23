@@ -1,11 +1,11 @@
-# GuideDomain.kt
+# GuidesScreen.kt
 
 > 2 nodes · cohesion 1.00
 
 ## Key Concepts
 
+- **GuideDomain** (9 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
 - **GuideDomain.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
-- **GuideDomain** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
 
 ## Relationships
 
@@ -17,7 +17,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 2 (100%)
+- EXTRACTED: 10 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

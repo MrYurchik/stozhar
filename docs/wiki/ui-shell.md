@@ -44,6 +44,9 @@ and appear in this order:
   grow unbounded.
 - `about` is a secondary route without a bottom-bar entry; the bar is hidden
   there and the in-screen back button returns to the previous tab.
+- `guides` and `guides/{guideId}` are secondary routes (APP-405) reached from
+  the Home screen button (`home_guides_button`), allowing a critical emergency
+  guide to open in two taps or fewer.
 - Map, Library, Assistant and Tools render `SectionPlaceholderScreen` until
   their feature modules land; Home carries the APP-007 diagnostic report
   export and the About entry point.

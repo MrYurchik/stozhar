@@ -4,6 +4,7 @@ import androidx.room.migration.Migration
 import androidx.sqlite.SQLiteConnection
 import androidx.sqlite.db.SupportSQLiteDatabase
 import androidx.sqlite.execSQL
+import ua.stozhar.core.database.fts.GuideFts5Schema
 import ua.stozhar.core.database.fts.PoiFts5Schema
 
 /**
@@ -49,11 +50,46 @@ object DatabaseMigrations {
             }
         }
 
+    /**
+     * Version 4 adds the `guides` table and its external content FTS5 index
+     * `guides_fts` (with sync triggers) for offline emergency guide search.
+     */
+    val MIGRATION_3_4: Migration =
+        object : Migration(VERSION_3, VERSION_4) {
+            override fun migrate(connection: SQLiteConnection) {
+                connection.execSQL(CREATE_GUIDES_TABLE)
+                GuideFts5Schema.create(connection)
+                GuideFts5Schema.rebuild(connection)
+            }
+
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(CREATE_GUIDES_TABLE)
+                GuideFts5Schema.create(db)
+                GuideFts5Schema.rebuild(db)
+            }
+        }
+
     /** Every migration known to the application, in ascending order. */
-    val ALL: Array<Migration> = arrayOf(MIGRATION_1_2, MIGRATION_2_3)
+    val ALL: Array<Migration> = arrayOf(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4)
 
     private const val VERSION_2 = 2
     private const val VERSION_3 = 3
+    private const val VERSION_4 = 4
+
+    private const val CREATE_GUIDES_TABLE =
+        "CREATE TABLE IF NOT EXISTS `guides` (" +
+            "`id` TEXT NOT NULL, " +
+            "`title` TEXT NOT NULL, " +
+            "`domain` TEXT NOT NULL, " +
+            "`critical` INTEGER NOT NULL, " +
+            "`sourceUrl` TEXT NOT NULL, " +
+            "`sourceDate` TEXT NOT NULL, " +
+            "`retrievedAt` TEXT NOT NULL, " +
+            "`sourceSha256` TEXT NOT NULL, " +
+            "`status` TEXT NOT NULL, " +
+            "`bodyMarkdown` TEXT NOT NULL, " +
+            "`assetFile` TEXT NOT NULL, " +
+            "PRIMARY KEY(`id`))"
 
     private const val CREATE_DOWNLOADS_TABLE =
         "CREATE TABLE IF NOT EXISTS `downloads` (" +

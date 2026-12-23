@@ -28,11 +28,11 @@
 
 ## Relationships
 
-- [RoomDownloadStore](RoomDownloadStore.md) (7 shared connections)
+- [DownloadDao](DownloadDao.md) (7 shared connections)
 - [PackState](PackState.md) (6 shared connections)
-- [.persistOutcome](persistOutcome.md) (4 shared connections)
-- [.runDownload](runDownload.md) (4 shared connections)
-- [InMemoryDownloadStore](InMemoryDownloadStore.md) (3 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (4 shared connections)
+- [GuidesViewModel](GuidesViewModel.md) (4 shared connections)
+- [GuideAssetRepository](GuideAssetRepository.md) (3 shared connections)
 - [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (2 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)

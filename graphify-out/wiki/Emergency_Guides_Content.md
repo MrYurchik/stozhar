@@ -18,7 +18,7 @@
 ## Relationships
 
 - [index.md](index.md.md) (4 shared connections)
-- [Emergency Guide Content and Dual Verification (APP-404)](Emergency_Guide_Content_and_Dual_Verification_%28APP-404%29.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 - [decisions.md](decisions.md.md) (1 shared connections)
 - [Emergency Guide Policy](Emergency_Guide_Policy.md) (1 shared connections)
 

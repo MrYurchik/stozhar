@@ -1,4 +1,4 @@
-# InMemoryDownloadStore
+# GuideAssetRepository
 
 > 13 nodes · cohesion 0.24
 
