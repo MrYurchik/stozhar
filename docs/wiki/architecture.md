@@ -70,13 +70,16 @@ The multi-module Gradle skeleton, static checks and CI are in place
 (APP-003, APP-004). `:core:model` defines the shared domain contracts
 described in [domain-model.md](domain-model.md), and `:core:database` provides
 Room + BundledSQLiteDriver with FTS5 search and migrations (see
-[database.md](database.md)). This wiki is updated alongside each module as it
-lands.
+[database.md](database.md)). `:app` also provides the minified `alpha` owner
+build type, external owner signing and the diagnostic report export described
+in [owner-build.md](owner-build.md). This wiki is updated alongside each
+module as it lands.
 
 ## See also
 
 - [decisions.md](decisions.md) — fixed decisions and ADR process
 - [domain-model.md](domain-model.md) — shared `:core:model` contracts
 - [database.md](database.md) — Room, FTS5 search and migrations
+- [owner-build.md](owner-build.md) — alpha owner builds, signing and report export
 - [data-sources.md](data-sources.md) — planned sources and update signals
 - [workflow.md](workflow.md) — how changes are built, reviewed and merged

@@ -8,19 +8,19 @@
 - **4. Development process** (4 connections) — `AGENTS.md`
 - **8. Graphify + LLM Wiki workflow** (3 connections) — `AGENTS.md`
 - **1. Immutable decisions** (2 connections) — `AGENTS.md`
-- **Module boundaries** (1 connections) — `AGENTS.md`
+- **10. Repository layout** (1 connections) — `AGENTS.md`
 - **2. Language policy** (1 connections) — `AGENTS.md`
 - **3. Roles** (1 connections) — `AGENTS.md`
-- **Parallel work** (1 connections) — `AGENTS.md`
-- **Licensing and dependencies** (1 connections) — `AGENTS.md`
-- **Forbidden** (1 connections) — `AGENTS.md`
 - **5. Definition of Done** (1 connections) — `AGENTS.md`
 - **6. Guide content rules** (1 connections) — `AGENTS.md`
 - **7. Owner checkpoints** (1 connections) — `AGENTS.md`
+- **9. Picking up a task** (1 connections) — `AGENTS.md`
+- **Forbidden** (1 connections) — `AGENTS.md`
+- **Licensing and dependencies** (1 connections) — `AGENTS.md`
+- **Module boundaries** (1 connections) — `AGENTS.md`
+- **Parallel work** (1 connections) — `AGENTS.md`
 - **Query before coding** (1 connections) — `AGENTS.md`
 - **Updating the graph and wiki** (1 connections) — `AGENTS.md`
-- **9. Picking up a task** (1 connections) — `AGENTS.md`
-- **10. Repository layout** (1 connections) — `AGENTS.md`
 
 ## Relationships
 

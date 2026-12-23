@@ -2,7 +2,7 @@
 
 > God node · 11 connections · `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
 
-**Community:** [PoiDao](PoiDao.md)
+**Community:** [PoiFts5SearchTest](PoiFts5SearchTest.md)
 
 ## Connections by Relation
 
