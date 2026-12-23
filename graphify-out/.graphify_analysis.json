@@ -1,0 +1,185 @@
+{
+  "communities": {
+    "0": [
+      "docs_adr_readme_adr_index",
+      "docs_adr_template_adr_template",
+      "docs_wiki_architecture_architecture_doc",
+      "docs_wiki_data_sources_data_sources_doc",
+      "docs_wiki_decisions_decisions_doc",
+      "docs_wiki_guides_policy_guides_policy_doc",
+      "docs_wiki_index_wiki_index"
+    ],
+    "1": [
+      "docs_status_owner_checkpoints",
+      "docs_status_status_board",
+      "docs_wiki_graphify_graphify_doc",
+      "docs_wiki_workflow_deploy_local_script",
+      "docs_wiki_workflow_workflow_doc"
+    ],
+    "2": [
+      "docs_wiki_decisions_gplv3_license",
+      "docs_wiki_workflow_check_script",
+      "github_pull_request_template_pr_template",
+      "readme_offline_first_architecture",
+      "readme_stozhar"
+    ],
+    "3": [
+      "docs_wiki_architecture_core_database",
+      "docs_wiki_architecture_core_llm",
+      "docs_wiki_architecture_core_rag",
+      "docs_wiki_architecture_feature_assistant"
+    ],
+    "4": [
+      "docs_wiki_architecture_core_download",
+      "docs_wiki_architecture_feature_packs",
+      "docs_wiki_data_sources_atomic_pack_download",
+      "docs_wiki_data_sources_pack_sets"
+    ],
+    "5": [
+      "docs_wiki_architecture_feature_guides",
+      "docs_wiki_guides_policy_source_verified_status"
+    ],
+    "6": [
+      "docs_wiki_architecture_feature_map",
+      "docs_wiki_architecture_map_engine"
+    ],
+    "7": [
+      "docs_wiki_architecture_core_model"
+    ],
+    "8": [
+      "docs_wiki_architecture_feature_library"
+    ],
+    "9": [
+      "docs_wiki_architecture_feature_tools"
+    ],
+    "10": [
+      "github_issue_template_bug_report_bug_report_template"
+    ]
+  },
+  "cohesion": {
+    "0": 0.5714285714285714,
+    "1": 0.5,
+    "2": 0.5,
+    "3": 0.5,
+    "4": 0.5,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0
+  },
+  "gods": [
+    {
+      "id": "docs_wiki_index_wiki_index",
+      "label": "Stozhar LLM Wiki Index",
+      "degree": 8
+    },
+    {
+      "id": "docs_wiki_workflow_workflow_doc",
+      "label": "Development Workflow",
+      "degree": 8
+    },
+    {
+      "id": "docs_wiki_decisions_decisions_doc",
+      "label": "Fixed Decisions and ADR Process",
+      "degree": 6
+    },
+    {
+      "id": "docs_wiki_architecture_architecture_doc",
+      "label": "Architecture Documentation",
+      "degree": 4
+    },
+    {
+      "id": "readme_stozhar",
+      "label": "Stozhar",
+      "degree": 3
+    },
+    {
+      "id": "docs_status_status_board",
+      "label": "Stozhar Status Board",
+      "degree": 3
+    },
+    {
+      "id": "docs_adr_readme_adr_index",
+      "label": "ADR Index",
+      "degree": 3
+    },
+    {
+      "id": "docs_wiki_data_sources_data_sources_doc",
+      "label": "Data Sources Documentation",
+      "degree": 3
+    },
+    {
+      "id": "docs_wiki_graphify_graphify_doc",
+      "label": "Graphify Knowledge Graph Documentation",
+      "degree": 3
+    },
+    {
+      "id": "docs_wiki_guides_policy_guides_policy_doc",
+      "label": "Emergency Guide Policy",
+      "degree": 3
+    }
+  ],
+  "surprises": [
+    {
+      "source": "GPLv3 License Requirement",
+      "target": "Stozhar",
+      "source_files": [
+        "docs/wiki/decisions.md",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "conceptually_related_to",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "Stozhar",
+      "target": "scripts/check.sh",
+      "source_files": [
+        "README.md",
+        "docs/wiki/workflow.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "GPLv3 License Requirement",
+      "target": "Pull Request Template",
+      "source_files": [
+        "docs/wiki/decisions.md",
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "conceptually_related_to",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "Pull Request Template",
+      "target": "scripts/check.sh",
+      "source_files": [
+        ".github/PULL_REQUEST_TEMPLATE.md",
+        "docs/wiki/workflow.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "Stozhar LLM Wiki Index",
+      "target": "Stozhar Status Board",
+      "source_files": [
+        "docs/wiki/index.md",
+        "docs/STATUS.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 11516,
+    "output": 9136
+  }
+}

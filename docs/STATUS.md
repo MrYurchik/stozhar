@@ -1,0 +1,134 @@
+# Stozhar Status Board
+
+Single place for task statuses and owner checkpoints. Update this file in the
+same PR whenever a task or checkpoint changes stage. Keep it in English.
+
+## Status legend
+
+`TODO` · `IN_PROGRESS` · `REVIEW` · `MERGED` · `TESTING` · `DONE` ·
+`CHANGES_REQUESTED` · `BLOCKED` · `WAITING_OWNER`
+
+- `REVIEW` — PR open, waiting for reviewer.
+- `MERGED` — squash-merged into `main`, awaiting deploy/smoke test.
+- `TESTING` — tester or owner is verifying the build.
+- `WAITING_OWNER` — owner decision or phone test required (checkpoints).
+
+## Task statuses
+
+Last updated: 2026-12-23 (APP-006).
+
+### E0. Infrastructure
+
+| Task | Title | Depends on | Status | Notes |
+|---|---|---|---|---|
+| APP-001 | Repository bootstrap | — | DONE | Public repo, branch protection, PR #1 merged (`0e8d44a`) |
+| APP-002 | Development environment | APP-001 | IN_PROGRESS | Branch `feat/APP-002-setup-script` (`scripts/setup.sh`) |
+| APP-003 | Project skeleton | APP-002 | TODO | Modules, version catalog, Hilt, empty Compose screen |
+| APP-004 | Checks and CI | APP-003 | TODO | ktlint, detekt, Android Lint, unit tests, `scripts/check.sh`, GitHub Actions |
+| APP-005 | Local deploy | APP-003 | TODO | `scripts/deploy-local.sh <serial>` |
+| APP-006 | Agent rules, Graphify and LLM Wiki | APP-001 | IN_PROGRESS | Branch `feat/APP-006-agents-graphify-wiki`; wiki and graph landed, `AGENTS.md` pending |
+| APP-007 | Owner build | APP-004 | TODO | `alpha` build type, `scripts/owner-build.sh`, export report |
+
+### E1. Foundation
+
+| Task | Title | Depends on | Status | Notes |
+|---|---|---|---|---|
+| APP-101 | Theme and navigation | APP-003 | TODO | Tabs, OLED dark theme, About screen |
+| APP-102 | Shared contracts | APP-003 | TODO | `:core:model` contracts |
+| APP-103 | Database | APP-102 | TODO | Room + BundledSQLiteDriver, FTS5, migrations |
+| APP-104 | Device profile | APP-102 | TODO | RAM, ABI, CPU features, storage, Android version |
+
+### E2. Packs and updates
+
+| Task | Title | Depends on | Status | Notes |
+|---|---|---|---|---|
+| APP-201 | Source research | APP-001 | TODO | Report `docs/SOURCES.md` |
+| APP-202 | Source registry | APP-102, APP-201 | TODO | `sources.json` and adapters |
+| APP-203 | Downloader | APP-103, APP-202 | TODO | Pause, resume, retry, integrity, atomic replace |
+| APP-204 | Update check | APP-203 | TODO | Periodic and manual, ETag comparison |
+| APP-205 | Packs screen | APP-101, APP-203, APP-204 | TODO | Download, pause, update, delete |
+| APP-206 | First-run wizard | APP-104, APP-205 | TODO | Minimal, Recommended, Full sets |
+
+### E3. Map
+
+| Task | Title | Depends on | Status | Notes |
+|---|---|---|---|---|
+| APP-301 | Map rendering | APP-101, APP-203 | TODO | Mapsforge via `MapEngine` |
+| APP-302 | Geolocation | APP-301 | TODO | GPS without Google Play Services, manual position |
+| APP-303 | POI | APP-103, APP-301 | TODO | Hospitals, pharmacies, water, fuel, police, DSNS |
+| APP-304 | Shelter research | APP-201 | TODO | Source review report for CP-3 |
+| APP-305 | Shelter layer | APP-303, APP-304, CP-3 | TODO | Approved sources only |
+| APP-306 | Place search | APP-103, APP-301 | TODO | Settlements, POI names, coordinates |
+| APP-307 | Routes | APP-302 | TODO | Embedded BRouter, walking and driving |
+| APP-308 | Markers | APP-103, APP-301 | TODO | Create, edit, GPX import/export |
+
+### E4. Knowledge
+
+| Task | Title | Depends on | Status | Notes |
+|---|---|---|---|---|
+| APP-401 | ZIM engine | APP-203 | TODO | libkiwix reading and search |
+| APP-402 | Library screen | APP-101, APP-401 | TODO | List, search, read, bookmarks |
+| APP-403 | Guides format | APP-004, APP-102 | TODO | Markdown + metadata, CI verification |
+| APP-404 | Guide content | APP-403 | TODO | Verified emergency guides |
+| APP-405 | Guides screen | APP-101, APP-103, APP-403 | TODO | Cards, search, emergency numbers |
+
+### E5. Tools
+
+| Task | Title | Depends on | Status | Notes |
+|---|---|---|---|---|
+| APP-501 | Compass | APP-101 | TODO | Azimuth, accuracy, calibration |
+| APP-502 | Flashlight and SOS | APP-101 | TODO | Constant light and Morse SOS |
+| APP-503 | Coordinates | APP-101, APP-102 | TODO | WGS84, MGRS, copy |
+| APP-504 | Battery saving | APP-101, APP-302 | TODO | Rarer GPS, no animations, AI off |
+| APP-505 | Radio directory | APP-101, APP-103, APP-201 | TODO | Ukrainian radio frequencies by region |
+
+### E6. Local AI
+
+| Task | Title | Depends on | Status | Notes |
+|---|---|---|---|---|
+| APP-601 | llama.cpp integration | APP-003 | TODO | Pinned commit, JNI, streaming, 16 KB pages |
+| APP-602 | Model benchmark | APP-007, APP-601 | TODO | 50 Ukrainian questions, `docs/MODELS.md` |
+| APP-603 | Model recommendation | APP-104, APP-202, APP-601 | TODO | RAM thresholds, post-download test |
+| APP-604 | RAG index | APP-103, APP-403, APP-601 | TODO | Chunks, `domain`, FTS5 + embeddings |
+| APP-605 | Topic routing | APP-401, APP-604 | TODO | medicine, survival, safety, general |
+| APP-606 | Safe answers | APP-404, APP-405, APP-605 | TODO | Critical topics open verified card |
+| APP-607 | Assistant chat | APP-101, APP-603, APP-606 | TODO | Streaming, stop, sources, topic picker |
+
+### E7. Release
+
+| Task | Title | Depends on | Status | Notes |
+|---|---|---|---|---|
+| APP-701 | Offline regression | E2, E3, E4, E5, E6 | TODO | Maestro scenarios in airplane mode |
+| APP-702 | Phone test | APP-701, APP-703 | TODO | Release candidate checklist for CP-6 |
+| APP-703 | Licenses and privacy | APP-201, APP-602 | TODO | Attributions screen, privacy policy |
+| APP-704 | Public beta (MVP) | APP-404, APP-702 | TODO | Signed APK, AAB, git tag |
+
+### E8. Post-MVP
+
+| Task | Title | Depends on | Status | Notes |
+|---|---|---|---|---|
+| APP-801 | Satellite imagery | APP-201, APP-301 | TODO | Sentinel-2 research and ADR |
+| APP-802 | Address search | APP-306 | TODO | Address source research and ADR |
+
+## Owner checkpoints
+
+| Checkpoint | When | Owner checks | Blocks | Status |
+|---|---|---|---|---|
+| CP-0 First build | APP-005, APP-007, APP-101 | APK installs, opens, UI is usable | nothing | PENDING |
+| CP-1 AI test | Benchmark from APP-602 | Speed, heat, answer quality | APP-602 completion | PENDING |
+| CP-2 Alpha-1 | APP-205, APP-206, APP-302, APP-303 | Downloads, map, GPS, POI | nothing | PENDING |
+| CP-3 Shelters | APP-304 | Source decision (no APK) | APP-305 | PENDING |
+| CP-4 Alpha-2 | E3, E4, E5 | Routes, Wikipedia, guides, tools | nothing | PENDING |
+| CP-5 Alpha-3 | APP-603, APP-607 | Offline AI assistant | nothing | PENDING |
+| CP-6 Release candidate | APP-701, APP-703 | Full checklist from APP-702 | APP-704 | PENDING |
+
+Checkpoint states: `PENDING`, `WAITING_OWNER`, `DONE` (owner replied `OK`).
+The orchestrator sets `WAITING_OWNER` when the checkpoint artifact is sent and
+updates it after the owner's reply.
+
+## Notes
+
+- APP-004 will add `scripts/check.sh`; until then PR checklist marks it as not
+  yet available.
+- `docs/wiki/` and `graphify-out/` are updated together with repository
+  changes; see `docs/wiki/graphify.md`.

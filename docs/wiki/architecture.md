@@ -1,0 +1,77 @@
+# Architecture
+
+Stozhar is a single Android app composed of feature modules over shared core
+modules. All user-facing functionality works offline after the required data
+packs are downloaded.
+
+## Module layout
+
+| Module | Responsibility |
+|---|---|
+| `:app` | Navigation, dependency injection, application entry point |
+| `:core:model` | Shared types and interfaces (`DataPack`, `PackVersion`, `PackState`, `DataSource`, `GeoPoint`, `Poi`, `DeviceProfile`, `GuideDomain`) |
+| `:core:ui` | Theme and reusable UI components |
+| `:core:database` | Room database, BundledSQLiteDriver, FTS5 search, migrations |
+| `:core:sources` | Source registry and version checks |
+| `:core:download` | Download engine and integrity verification |
+| `:core:device` | Device characteristics and model recommendations |
+| `:core:llm` | llama.cpp integration and JNI bridge |
+| `:core:rag` | Retrieval index, search and topic routing |
+| `:feature:map` | Offline map, geolocation, POI, routes, markers |
+| `:feature:library` | Offline Wikipedia (Kiwix ZIM) reader |
+| `:feature:guides` | Verified emergency guides |
+| `:feature:tools` | Compass, flashlight/SOS, coordinates, battery saving, radio directory |
+| `:feature:assistant` | Local AI chat |
+| `:feature:packs` | Download and pack management, first-run wizard |
+
+### Dependency rules
+
+- Feature modules **must not depend on each other**. Shared behavior belongs in
+  `:core:*` modules.
+- `:core:model` must contain no Android UI dependencies.
+- `:app` wires navigation and dependency injection; it does not hold feature
+  business logic.
+- Only one task at a time may change `gradle/libs.versions.toml`,
+  `settings.gradle.kts`, `:core:model` or the database schema.
+
+## Technology stack
+
+- **Language/UI**: Kotlin, Jetpack Compose, Material 3.
+- **Concurrency/DI**: Coroutines and Flow, Hilt.
+- **Storage**: Room with `BundledSQLiteDriver`, FTS5 full-text search.
+- **Networking**: OkHttp; background work with WorkManager.
+- **Map**: Mapsforge, hidden behind a `MapEngine` interface.
+- **Routing**: BRouter segments bundled for Ukraine, walking and driving profiles.
+- **Wikipedia**: libkiwix with ZIM files.
+- **Local AI**: llama.cpp (pinned commit, JNI, streaming), with an embeddings
+  bundle (`multilingual-e5-small` planned) and an FTS5 fallback when the
+  embedding model is not installed.
+- **SDK**: `minSdk` 28; `targetSdk` follows the current Google Play
+  requirement; `arm64-v8a` primary ABI, `x86_64` for emulators only.
+
+## Offline and data model
+
+- No own server, no accounts, no analytics. Packs are fetched directly from
+  original sources and stored on device.
+- Packs are written to a `.part` file, verified (SHA-256 when the source
+  provides it; otherwise size and test opening), then atomically moved into
+  place. A failed update leaves the previous version intact.
+- Download, upload and version metadata are kept per source (HTTP file, Kiwix
+  catalog, Hugging Face, Overpass).
+- One AI model and one knowledge base serve all topics; the `domain` field
+  separates medicine, survival, safety and general content. Topic routing
+  decides which domain to search first.
+- A first-run wizard offers Minimal, Recommended and Full pack sets based on
+  free storage and the device profile.
+
+## Repository state
+
+At the time of writing the code modules and Gradle build do not exist yet;
+they are created by APP-002 (environment) and APP-003 (skeleton). This wiki is
+updated alongside each module as it lands.
+
+## See also
+
+- [decisions.md](decisions.md) — fixed decisions and ADR process
+- [data-sources.md](data-sources.md) — planned sources and update signals
+- [workflow.md](workflow.md) — how changes are built, reviewed and merged
