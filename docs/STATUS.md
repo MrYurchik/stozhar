@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-23 (APP-102).
+Last updated: 2026-12-23 (APP-403).
 
 ### E0. Infrastructure
 
@@ -34,7 +34,7 @@ Last updated: 2026-12-23 (APP-102).
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
 | APP-101 | Theme and navigation | APP-003 | TODO | Tabs, OLED dark theme, About screen |
-| APP-102 | Shared contracts | APP-003 | REVIEW | Branch `feat/APP-102-core-model`; `:core:model` contracts and unit tests, PR open |
+| APP-102 | Shared contracts | APP-003 | DONE | `:core:model` contracts and unit tests merged (`a39e826`) |
 | APP-103 | Database | APP-102 | TODO | Room + BundledSQLiteDriver, FTS5, migrations |
 | APP-104 | Device profile | APP-102 | TODO | RAM, ABI, CPU features, storage, Android version |
 
@@ -68,7 +68,7 @@ Last updated: 2026-12-23 (APP-102).
 |---|---|---|---|---|
 | APP-401 | ZIM engine | APP-203 | TODO | libkiwix reading and search |
 | APP-402 | Library screen | APP-101, APP-401 | TODO | List, search, read, bookmarks |
-| APP-403 | Guides format | APP-004, APP-102 | TODO | Markdown + metadata, CI verification |
+| APP-403 | Guides format | APP-004, APP-102 | REVIEW | Branch `feat/APP-403-guides-format`; `content/guides/` format, verbatim verifier and alpha/release asset gate, PR open |
 | APP-404 | Guide content | APP-403 | TODO | Verified emergency guides |
 | APP-405 | Guides screen | APP-101, APP-103, APP-403 | TODO | Cards, search, emergency numbers |
 

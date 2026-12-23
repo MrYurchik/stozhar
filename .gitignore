@@ -33,6 +33,10 @@ keystore.properties
 *.onnx
 *.safetensors
 
+# Python
+__pycache__/
+*.pyc
+
 # IDE
 .idea/
 *.iml
@@ -56,4 +60,5 @@ graphify-out/.graphify_ast.json
 graphify-out/.graphify_semantic.json
 graphify-out/.graphify_uncached.txt
 graphify-out/cache/stat-index.json
+graphify-out/cache/ast/
 graphify-out/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/

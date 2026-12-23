@@ -68,8 +68,11 @@ packs are downloaded.
 
 The multi-module Gradle skeleton, static checks and CI are in place
 (APP-003, APP-004). `:core:model` now defines the shared domain contracts
-described in [domain-model.md](domain-model.md). This wiki is updated
-alongside each module as it lands.
+described in [domain-model.md](domain-model.md). `content/guides/` defines the
+emergency guide format and the verbatim verification gate; `:feature:guides`
+generates variant guide assets (alpha hides unverified guides, release fails on
+unverified or edited text). This wiki is updated alongside each module as it
+lands.
 
 ## See also
 

@@ -1,4 +1,4 @@
-# Graphify Knowledge Graph Docs
+# write_guide
 
 > 7 nodes · cohesion 0.29
 

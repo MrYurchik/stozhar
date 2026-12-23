@@ -1,4 +1,4 @@
-# Fixed Decisions and ADR Process
+# verify_guides.py
 
 > 5 nodes · cohesion 0.40
 
