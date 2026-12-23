@@ -19,6 +19,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 | Article | What it covers | Read it when |
 |---|---|---|
 | [architecture.md](architecture.md) | Module layout, dependencies, stack, storage and AI direction | Planning a change, adding a module or dependency |
+| [ui-shell.md](ui-shell.md) | Pure-black OLED theme, five-tab bottom navigation, accessibility and About screen | Working on screens, theme tokens, navigation or APP-101 consumers |
 | [domain-model.md](domain-model.md) | Shared `:core:model` contracts: packs, versions, sources, POI, device and guide domain | Working on models, storage, downloads, maps, guides or AI routing |
 | [device-profile.md](device-profile.md) | `:core:device` capability profiler: RAM, ABI, CPU features, storage and Android version detection | Working on device profiling, pack selection or model recommendations |
 | [workflow.md](workflow.md) | Roles, branch/PR lifecycle, checks, definition of done, forbidden actions | Starting or handing off any task |

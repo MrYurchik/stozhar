@@ -98,6 +98,72 @@
       "community_name": "signingValue"
     },
     {
+      "label": "StozharNavigationTest.kt",
+      "file_type": "code",
+      "source_file": "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 94,
+      "norm_label": "stozharnavigationtest.kt",
+      "id": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest",
+      "community_name": "StozharNavigationTest"
+    },
+    {
+      "label": "StozharNavigationTest",
+      "file_type": "code",
+      "source_file": "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt",
+      "source_location": "L19",
+      "_origin": "ast",
+      "community": 94,
+      "norm_label": "stozharnavigationtest",
+      "id": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest",
+      "community_name": "StozharNavigationTest"
+    },
+    {
+      "label": ".bottomBarShowsFiveAccessibleTabs()",
+      "file_type": "code",
+      "source_file": "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 94,
+      "norm_label": ".bottombarshowsfiveaccessibletabs()",
+      "id": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest_bottombarshowsfiveaccessibletabs",
+      "community_name": "StozharNavigationTest"
+    },
+    {
+      "label": ".tabsSwitchBetweenScreens()",
+      "file_type": "code",
+      "source_file": "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt",
+      "source_location": "L40",
+      "_origin": "ast",
+      "community": 94,
+      "norm_label": ".tabsswitchbetweenscreens()",
+      "id": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest_tabsswitchbetweenscreens",
+      "community_name": "StozharNavigationTest"
+    },
+    {
+      "label": ".aboutScreenShowsVersionLicenseAndRepositoryLink()",
+      "file_type": "code",
+      "source_file": "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt",
+      "source_location": "L60",
+      "_origin": "ast",
+      "community": 94,
+      "norm_label": ".aboutscreenshowsversionlicenseandrepositorylink()",
+      "id": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest_aboutscreenshowsversionlicenseandrepositorylink",
+      "community_name": "StozharNavigationTest"
+    },
+    {
+      "label": ".aboutBackButtonReturnsToHome()",
+      "file_type": "code",
+      "source_file": "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt",
+      "source_location": "L71",
+      "_origin": "ast",
+      "community": 94,
+      "norm_label": ".aboutbackbuttonreturnstohome()",
+      "id": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest_aboutbackbuttonreturnstohome",
+      "community_name": "StozharNavigationTest"
+    },
+    {
       "label": "MainActivity.kt",
       "file_type": "code",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt",
@@ -106,18 +172,18 @@
       "community": 16,
       "norm_label": "mainactivity.kt",
       "id": "app_src_main_kotlin_ua_stozhar_app_mainactivity",
-      "community_name": "SkeletonScreen.kt"
+      "community_name": "HomeScreen.kt"
     },
     {
       "label": "MainActivity",
       "file_type": "code",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt",
-      "source_location": "L10",
+      "source_location": "L12",
       "_origin": "ast",
       "community": 16,
       "norm_label": "mainactivity",
       "id": "app_src_main_kotlin_ua_stozhar_app_mainactivity_mainactivity",
-      "community_name": "SkeletonScreen.kt"
+      "community_name": "HomeScreen.kt"
     },
     {
       "label": "ComponentActivity",
@@ -128,18 +194,18 @@
       "community": 16,
       "norm_label": "componentactivity",
       "id": "componentactivity",
-      "community_name": "SkeletonScreen.kt"
+      "community_name": "HomeScreen.kt"
     },
     {
       "label": ".onCreate()",
       "file_type": "code",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt",
-      "source_location": "L12",
+      "source_location": "L14",
       "_origin": "ast",
       "community": 16,
       "norm_label": ".oncreate()",
       "id": "app_src_main_kotlin_ua_stozhar_app_mainactivity_mainactivity_oncreate",
-      "community_name": "SkeletonScreen.kt"
+      "community_name": "HomeScreen.kt"
     },
     {
       "label": "Bundle",
@@ -150,139 +216,7 @@
       "community": 16,
       "norm_label": "bundle",
       "id": "bundle",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "SkeletonScreen.kt",
-      "file_type": "code",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "skeletonscreen.kt",
-      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "ExportState",
-      "file_type": "code",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L32",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "exportstate",
-      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "Idle",
-      "file_type": "code",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L33",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "idle",
-      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_idle",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "InProgress",
-      "file_type": "code",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L35",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "inprogress",
-      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_inprogress",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "Saved",
-      "file_type": "code",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L37",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "saved",
-      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_saved",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "Failed",
-      "file_type": "code",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L41",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "failed",
-      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_failed",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "SkeletonScreen()",
-      "file_type": "code",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L50",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "skeletonscreen()",
-      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_skeletonscreen",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "Modifier",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "modifier",
-      "id": "modifier",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "ExportReportSection()",
-      "file_type": "code",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L87",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "exportreportsection()",
-      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "ExportStatusMessage()",
-      "file_type": "code",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L113",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "exportstatusmessage()",
-      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstatusmessage",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "exportReport()",
-      "file_type": "code",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L141",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "exportreport()",
-      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
-      "community_name": "SkeletonScreen.kt"
-    },
-    {
-      "label": "Context",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "context",
-      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_kt_context",
-      "community_name": "SkeletonScreen.kt"
+      "community_name": "HomeScreen.kt"
     },
     {
       "label": "StozharApplication.kt",
@@ -327,6 +261,215 @@
       "norm_label": ".oncreate()",
       "id": "app_src_main_kotlin_ua_stozhar_app_stozharapplication_stozharapplication_oncreate",
       "community_name": "StozharApplication"
+    },
+    {
+      "label": "ExternalLink.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "externallink.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_links_externallink",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "openExternalLink()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt",
+      "source_location": "L17",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "openexternallink()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_links_externallink_openexternallink",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "Context",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "context",
+      "id": "app_src_main_kotlin_ua_stozhar_app_links_externallink_kt_context",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "string",
+      "id": "app_src_main_kotlin_ua_stozhar_app_links_externallink_kt_string",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "Boolean",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "boolean",
+      "id": "app_src_main_kotlin_ua_stozhar_app_links_externallink_kt_boolean",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "StozharApp.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "stozharapp.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "StozharApp()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L26",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "stozharapp()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharapp",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "Modifier",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "modifier",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_kt_modifier",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "StozharNavHost()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L67",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "stozharnavhost()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharnavhost",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "NavHostController",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "navhostcontroller",
+      "id": "navhostcontroller",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "StozharBottomBar.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "stozharbottombar.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "StozharBottomBar()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L41",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "stozharbottombar()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_stozharbottombar",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "List",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "list",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_kt_list",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "string",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_kt_string",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "Modifier",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "modifier",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_kt_modifier",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "BottomBarItem()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L85",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "bottombaritem()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_bottombaritem",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "Boolean",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "boolean",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_kt_boolean",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "StozharDestination.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "stozhardestination.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozhardestination",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "StozharTopLevelDestination",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "stozhartopleveldestination",
+      "id": "app_src_main_kotlin_ua_stozhar_app_navigation_stozhardestination_stozhartopleveldestination",
+      "community_name": "HomeScreen.kt"
     },
     {
       "label": "AppLog.kt",
@@ -502,6 +645,17 @@
       "community": 22,
       "norm_label": ".appversion()",
       "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_appversion",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "AppVersion",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "appversion",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_kt_appversion",
       "community_name": "ReportExporter"
     },
     {
@@ -813,6 +967,479 @@
       "community_name": "SensitiveDataFilter"
     },
     {
+      "label": "AboutScreen.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "aboutscreen.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "AboutScreen()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L47",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "aboutscreen()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutscreen",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "Modifier",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "modifier",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_modifier",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "AboutHeader()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L86",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "aboutheader()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutheader",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "LicenseCard()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L109",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "licensecard()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_licensecard",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "string",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_string",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "SourceCard()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L146",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "sourcecard()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_sourcecard",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "AboutSection()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L182",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "aboutsection()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutsection",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "LinkErrorMessage()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L210",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "linkerrormessage()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_linkerrormessage",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "rememberAppVersion()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L220",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "rememberappversion()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_rememberappversion",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "AppVersion",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "appversion",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_appversion",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "HomeScreen.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "homescreen.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "ExportState",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L38",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "exportstate",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstate",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "Idle",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L39",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "idle",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_idle",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "InProgress",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L41",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "inprogress",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_inprogress",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "Saved",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L43",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "saved",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_saved",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "Failed",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L47",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "failed",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_failed",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "HomeScreen()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L56",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "homescreen()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_homescreen",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "Modifier",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "modifier",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_kt_modifier",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "ExportReportButton()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L113",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "exportreportbutton()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreportbutton",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "ExportStatusMessage()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L137",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "exportstatusmessage()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstatusmessage",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "exportReport()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L163",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "exportreport()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreport",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "Context",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "context",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_kt_context",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "PlaceholderScreen.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "placeholderscreen.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "SectionPlaceholderScreen()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt",
+      "source_location": "L15",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "sectionplaceholderscreen()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen_sectionplaceholderscreen",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "Int",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "int",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen_kt_int",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "Modifier",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "modifier",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen_kt_modifier",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "StozharScreenColumn.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "stozharscreencolumn.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "StozharScreenColumn()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt",
+      "source_location": "L23",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "stozharscreencolumn()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_stozharscreencolumn",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "Modifier",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "modifier",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_kt_modifier",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "ScreenHeading()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt",
+      "source_location": "L43",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "screenheading()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_screenheading",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "string",
+      "id": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_kt_string",
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "AppVersion.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "appversion.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_version_appversion",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "AppVersion",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "appversion",
+      "id": "app_src_main_kotlin_ua_stozhar_app_version_appversion_appversion",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "formatAppVersion()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "formatappversion()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_version_appversion_formatappversion",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "string",
+      "id": "app_src_main_kotlin_ua_stozhar_app_version_appversion_kt_string",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "readAppVersion()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt",
+      "source_location": "L19",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "readappversion()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_version_appversion_readappversion",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "Context",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "context",
+      "id": "app_src_main_kotlin_ua_stozhar_app_version_appversion_kt_context",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "StozharDestinationTest.kt",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 96,
+      "norm_label": "stozhardestinationtest.kt",
+      "id": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest",
+      "community_name": "StozharDestinationTest"
+    },
+    {
+      "label": "StozharDestinationTest",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 96,
+      "norm_label": "stozhardestinationtest",
+      "id": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest_stozhardestinationtest",
+      "community_name": "StozharDestinationTest"
+    },
+    {
+      "label": ".`bottom tabs follow the required order`()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt",
+      "source_location": "L8",
+      "_origin": "ast",
+      "community": 96,
+      "norm_label": ".`bottom tabs follow the required order`()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest_stozhardestinationtest_bottom_tabs_follow_the_required_order",
+      "community_name": "StozharDestinationTest"
+    },
+    {
+      "label": ".`routes labels and icons are distinct`()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 96,
+      "norm_label": ".`routes labels and icons are distinct`()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest_stozhardestinationtest_routes_labels_and_icons_are_distinct",
+      "community_name": "StozharDestinationTest"
+    },
+    {
+      "label": ".`about is a secondary route outside the bottom bar`()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 96,
+      "norm_label": ".`about is a secondary route outside the bottom bar`()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest_stozhardestinationtest_about_is_a_secondary_route_outside_the_bottom_bar",
+      "community_name": "StozharDestinationTest"
+    },
+    {
       "label": "ReportFormatterTest.kt",
       "file_type": "code",
       "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
@@ -1086,6 +1713,50 @@
       "norm_label": ".leavesversionnumbersuntouched()",
       "id": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_leavesversionnumbersuntouched",
       "community_name": "SensitiveDataFilterTest"
+    },
+    {
+      "label": "AppVersionTest.kt",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "appversiontest.kt",
+      "id": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": "AppVersionTest",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "appversiontest",
+      "id": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest_appversiontest",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": ".`formats version name and code`()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": ".`formats version name and code`()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest_appversiontest_formats_version_name_and_code",
+      "community_name": "AboutScreen"
+    },
+    {
+      "label": ".`formats multi digit version codes`()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": ".`formats multi digit version codes`()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest_appversiontest_formats_multi_digit_version_codes",
+      "community_name": "AboutScreen"
     },
     {
       "label": "build.gradle.kts",
@@ -2402,10 +3073,10 @@
       "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 77,
+      "community": 70,
       "norm_label": "androiddeviceprobe.kt",
       "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe",
-      "community_name": "AndroidDeviceProbe"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "AndroidDeviceProbe",
@@ -2413,10 +3084,10 @@
       "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 77,
+      "community": 70,
       "norm_label": "androiddeviceprobe",
       "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe",
-      "community_name": "AndroidDeviceProbe"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": ".read()",
@@ -2424,10 +3095,10 @@
       "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
       "source_location": "L21",
       "_origin": "ast",
-      "community": 77,
+      "community": 70,
       "norm_label": ".read()",
       "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_read",
-      "community_name": "AndroidDeviceProbe"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": ".readMemory()",
@@ -2435,10 +3106,10 @@
       "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
       "source_location": "L36",
       "_origin": "ast",
-      "community": 77,
+      "community": 70,
       "norm_label": ".readmemory()",
       "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readmemory",
-      "community_name": "AndroidDeviceProbe"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "ActivityManager",
@@ -2446,10 +3117,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 70,
       "norm_label": "activitymanager",
       "id": "activitymanager",
-      "community_name": "AndroidDeviceProbe"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": ".readStorage()",
@@ -2457,10 +3128,10 @@
       "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
       "source_location": "L45",
       "_origin": "ast",
-      "community": 77,
+      "community": 70,
       "norm_label": ".readstorage()",
       "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readstorage",
-      "community_name": "AndroidDeviceProbe"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "Pair",
@@ -2468,10 +3139,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 70,
       "norm_label": "pair",
       "id": "pair",
-      "community_name": "AndroidDeviceProbe"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "Long",
@@ -2479,10 +3150,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 70,
       "norm_label": "long",
       "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_long",
-      "community_name": "AndroidDeviceProbe"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": ".readCpuFeatures()",
@@ -2490,10 +3161,10 @@
       "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
       "source_location": "L50",
       "_origin": "ast",
-      "community": 77,
+      "community": 70,
       "norm_label": ".readcpufeatures()",
       "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readcpufeatures",
-      "community_name": "AndroidDeviceProbe"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "Set",
@@ -2501,10 +3172,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 70,
       "norm_label": "set",
       "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_set",
-      "community_name": "AndroidDeviceProbe"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "String",
@@ -2512,10 +3183,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 77,
+      "community": 70,
       "norm_label": "string",
       "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_string",
-      "community_name": "AndroidDeviceProbe"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "CpuInfoParser.kt",
@@ -3174,7 +3845,7 @@
       "_origin": "ast",
       "community": 69,
       "norm_label": "double",
-      "id": "double",
+      "id": "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_kt_double",
       "community_name": "GeoPoint"
     },
     {
@@ -3926,6 +4597,50 @@
       "community_name": "core:ui Build"
     },
     {
+      "label": "StozharDimens.kt",
+      "file_type": "code",
+      "source_file": "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharDimens.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 97,
+      "norm_label": "stozhardimens.kt",
+      "id": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhardimens",
+      "community_name": "StozharDimens.kt"
+    },
+    {
+      "label": "StozharDimens",
+      "file_type": "code",
+      "source_file": "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharDimens.kt",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 97,
+      "norm_label": "stozhardimens",
+      "id": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhardimens_stozhardimens",
+      "community_name": "StozharDimens.kt"
+    },
+    {
+      "label": "StozharOledPalette.kt",
+      "file_type": "code",
+      "source_file": "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharOledPalette.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 98,
+      "norm_label": "stozharoledpalette.kt",
+      "id": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozharoledpalette",
+      "community_name": "StozharOledPalette.kt"
+    },
+    {
+      "label": "StozharOledPalette",
+      "file_type": "code",
+      "source_file": "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharOledPalette.kt",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 98,
+      "norm_label": "stozharoledpalette",
+      "id": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozharoledpalette_stozharoledpalette",
+      "community_name": "StozharOledPalette.kt"
+    },
+    {
       "label": "StozharTheme.kt",
       "file_type": "code",
       "source_file": "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt",
@@ -3934,18 +4649,128 @@
       "community": 16,
       "norm_label": "stozhartheme.kt",
       "id": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhartheme",
-      "community_name": "SkeletonScreen.kt"
+      "community_name": "HomeScreen.kt"
     },
     {
       "label": "StozharTheme()",
       "file_type": "code",
       "source_file": "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt",
-      "source_location": "L11",
+      "source_location": "L10",
       "_origin": "ast",
       "community": 16,
       "norm_label": "stozhartheme()",
       "id": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhartheme_stozhartheme",
-      "community_name": "SkeletonScreen.kt"
+      "community_name": "HomeScreen.kt"
+    },
+    {
+      "label": "StozharTypography.kt",
+      "file_type": "code",
+      "source_file": "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTypography.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 99,
+      "norm_label": "stozhartypography.kt",
+      "id": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhartypography",
+      "community_name": "StozharTypography.kt"
+    },
+    {
+      "label": "StozharThemeTest.kt",
+      "file_type": "code",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "stozharthemetest.kt",
+      "id": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest",
+      "community_name": "StozharThemeTest"
+    },
+    {
+      "label": "StozharThemeTest",
+      "file_type": "code",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "stozharthemetest",
+      "id": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest",
+      "community_name": "StozharThemeTest"
+    },
+    {
+      "label": ".`background and base surfaces are pure black`()",
+      "file_type": "code",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": ".`background and base surfaces are pure black`()",
+      "id": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_background_and_base_surfaces_are_pure_black",
+      "community_name": "StozharThemeTest"
+    },
+    {
+      "label": ".`foreground text keeps WCAG AA contrast on its container`()",
+      "file_type": "code",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L19",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": ".`foreground text keeps wcag aa contrast on its container`()",
+      "id": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_foreground_text_keeps_wcag_aa_contrast_on_its_container",
+      "community_name": "StozharThemeTest"
+    },
+    {
+      "label": ".`touch targets exceed the 48 dp accessibility minimum`()",
+      "file_type": "code",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L33",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": ".`touch targets exceed the 48 dp accessibility minimum`()",
+      "id": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_touch_targets_exceed_the_48_dp_accessibility_minimum",
+      "community_name": "StozharThemeTest"
+    },
+    {
+      "label": ".assertContrastAtLeast()",
+      "file_type": "code",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L39",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": ".assertcontrastatleast()",
+      "id": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_assertcontrastatleast",
+      "community_name": "StozharThemeTest"
+    },
+    {
+      "label": "Double",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "double",
+      "id": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_kt_double",
+      "community_name": "StozharThemeTest"
+    },
+    {
+      "label": "Color",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "color",
+      "id": "color",
+      "community_name": "StozharThemeTest"
+    },
+    {
+      "label": ".contrastRatio()",
+      "file_type": "code",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L51",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": ".contrastratio()",
+      "id": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_contrastratio",
+      "community_name": "StozharThemeTest"
     },
     {
       "label": "build.gradle.kts",
@@ -5412,7 +6237,7 @@
       "source_file": "docs/SHELTERS.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 83,
+      "community": 90,
       "norm_label": "shelters.md",
       "id": "docs_shelters",
       "community_name": "data-sources.md"
@@ -6072,10 +6897,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "nnnn. short decision title",
       "id": "docs_adr_template_nnnn_short_decision_title",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Context",
@@ -6083,10 +6908,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "context",
       "id": "docs_adr_template_context",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Decision",
@@ -6094,10 +6919,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "decision",
       "id": "docs_adr_template_decision",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Alternatives considered",
@@ -6105,10 +6930,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "alternatives considered",
       "id": "docs_adr_template_alternatives_considered",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Consequences",
@@ -6116,10 +6941,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L21",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "consequences",
       "id": "docs_adr_template_consequences",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Links",
@@ -6127,10 +6952,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L26",
       "_origin": "ast",
-      "community": 89,
+      "community": 87,
       "norm_label": "links",
       "id": "docs_adr_template_links",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "architecture.md",
@@ -6213,7 +7038,7 @@
       "label": "See also",
       "file_type": "document",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L81",
+      "source_location": "L83",
       "_origin": "ast",
       "community": 18,
       "norm_label": "see also",
@@ -6226,7 +7051,7 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 83,
+      "community": 90,
       "norm_label": "data-sources.md",
       "id": "docs_wiki_data_sources",
       "community_name": "data-sources.md"
@@ -6240,7 +7065,7 @@
       "community": 83,
       "norm_label": "data sources",
       "id": "docs_wiki_data_sources_data_sources",
-      "community_name": "data-sources.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Verified sources",
@@ -6251,7 +7076,7 @@
       "community": 83,
       "norm_label": "verified sources",
       "id": "docs_wiki_data_sources_verified_sources",
-      "community_name": "data-sources.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Corrections and caveats found by APP-201",
@@ -6262,7 +7087,7 @@
       "community": 83,
       "norm_label": "corrections and caveats found by app-201",
       "id": "docs_wiki_data_sources_corrections_and_caveats_found_by_app_201",
-      "community_name": "data-sources.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Rules",
@@ -6273,7 +7098,7 @@
       "community": 83,
       "norm_label": "rules",
       "id": "docs_wiki_data_sources_rules",
-      "community_name": "data-sources.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Device and packs",
@@ -6284,7 +7109,7 @@
       "community": 83,
       "norm_label": "device and packs",
       "id": "docs_wiki_data_sources_device_and_packs",
-      "community_name": "data-sources.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "See also",
@@ -6295,7 +7120,7 @@
       "community": 83,
       "norm_label": "see also",
       "id": "docs_wiki_data_sources_see_also",
-      "community_name": "data-sources.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "decisions.md",
@@ -6774,7 +7599,7 @@
       "label": "Graph entry points",
       "file_type": "document",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L32",
+      "source_location": "L33",
       "_origin": "ast",
       "community": 92,
       "norm_label": "graph entry points",
@@ -6785,7 +7610,7 @@
       "label": "Source of truth",
       "file_type": "document",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L44",
+      "source_location": "L45",
       "_origin": "ast",
       "community": 92,
       "norm_label": "source of truth",
@@ -6886,7 +7711,7 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 83,
+      "community": 90,
       "norm_label": "shelters.md",
       "id": "docs_wiki_shelters",
       "community_name": "data-sources.md"
@@ -6900,7 +7725,7 @@
       "community": 90,
       "norm_label": "shelter data sources",
       "id": "docs_wiki_shelters_shelter_data_sources",
-      "community_name": "Shelter Data Sources"
+      "community_name": "data-sources.md"
     },
     {
       "label": "Hard rules",
@@ -6911,7 +7736,7 @@
       "community": 90,
       "norm_label": "hard rules",
       "id": "docs_wiki_shelters_hard_rules",
-      "community_name": "Shelter Data Sources"
+      "community_name": "data-sources.md"
     },
     {
       "label": "Verified machine-readable sources (2026-12-23)",
@@ -6922,7 +7747,7 @@
       "community": 90,
       "norm_label": "verified machine-readable sources (2026-12-23)",
       "id": "docs_wiki_shelters_verified_machine_readable_sources_2026_12_23",
-      "community_name": "Shelter Data Sources"
+      "community_name": "data-sources.md"
     },
     {
       "label": "CP-3 options",
@@ -6933,7 +7758,7 @@
       "community": 90,
       "norm_label": "cp-3 options",
       "id": "docs_wiki_shelters_cp_3_options",
-      "community_name": "Shelter Data Sources"
+      "community_name": "data-sources.md"
     },
     {
       "label": "Attribution (APP-703)",
@@ -6944,7 +7769,7 @@
       "community": 90,
       "norm_label": "attribution (app-703)",
       "id": "docs_wiki_shelters_attribution_app_703",
-      "community_name": "Shelter Data Sources"
+      "community_name": "data-sources.md"
     },
     {
       "label": "See also",
@@ -6955,7 +7780,84 @@
       "community": 90,
       "norm_label": "see also",
       "id": "docs_wiki_shelters_see_also",
-      "community_name": "Shelter Data Sources"
+      "community_name": "data-sources.md"
+    },
+    {
+      "label": "ui-shell.md",
+      "file_type": "document",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "ui-shell.md",
+      "id": "docs_wiki_ui_shell",
+      "community_name": "index.md"
+    },
+    {
+      "label": "UI Shell: OLED Theme, Navigation and About Screen",
+      "file_type": "document",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 95,
+      "norm_label": "ui shell: oled theme, navigation and about screen",
+      "id": "docs_wiki_ui_shell_ui_shell_oled_theme_navigation_and_about_screen",
+      "community_name": "UI Shell: OLED Theme, Navigation and About Screen"
+    },
+    {
+      "label": "OLED theme (`:core:ui`)",
+      "file_type": "document",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 95,
+      "norm_label": "oled theme (`:core:ui`)",
+      "id": "docs_wiki_ui_shell_oled_theme_core_ui",
+      "community_name": "UI Shell: OLED Theme, Navigation and About Screen"
+    },
+    {
+      "label": "Navigation (`:app`)",
+      "file_type": "document",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 95,
+      "norm_label": "navigation (`:app`)",
+      "id": "docs_wiki_ui_shell_navigation_app",
+      "community_name": "UI Shell: OLED Theme, Navigation and About Screen"
+    },
+    {
+      "label": "About screen (`:app`)",
+      "file_type": "document",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L56",
+      "_origin": "ast",
+      "community": 95,
+      "norm_label": "about screen (`:app`)",
+      "id": "docs_wiki_ui_shell_about_screen_app",
+      "community_name": "UI Shell: OLED Theme, Navigation and About Screen"
+    },
+    {
+      "label": "Tests",
+      "file_type": "document",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L78",
+      "_origin": "ast",
+      "community": 95,
+      "norm_label": "tests",
+      "id": "docs_wiki_ui_shell_tests",
+      "community_name": "UI Shell: OLED Theme, Navigation and About Screen"
+    },
+    {
+      "label": "See also",
+      "file_type": "document",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L88",
+      "_origin": "ast",
+      "community": 95,
+      "norm_label": "see also",
+      "id": "docs_wiki_ui_shell_see_also",
+      "community_name": "UI Shell: OLED Theme, Navigation and About Screen"
     },
     {
       "label": "workflow.md",
@@ -7552,8 +8454,58 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest",
+      "target": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt",
+      "source_location": "L71",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest",
+      "target": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest_aboutbackbuttonreturnstohome"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest",
+      "target": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest_aboutscreenshowsversionlicenseandrepositorylink"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest",
+      "target": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest_bottombarshowsfiveaccessibletabs"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest",
+      "target": "app_src_androidtest_kotlin_ua_stozhar_app_stozharnavigationtest_stozharnavigationtest_tabsswitchbetweenscreens"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt",
-      "source_location": "L10",
+      "source_location": "L12",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "app_src_main_kotlin_ua_stozhar_app_mainactivity",
@@ -7563,7 +8515,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt",
-      "source_location": "L12",
+      "source_location": "L14",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "app_src_main_kotlin_ua_stozhar_app_mainactivity_mainactivity",
@@ -7573,7 +8525,7 @@
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt",
-      "source_location": "L10",
+      "source_location": "L12",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "app_src_main_kotlin_ua_stozhar_app_mainactivity_mainactivity",
@@ -7585,16 +8537,16 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt",
-      "source_location": "L17",
+      "source_location": "L24",
       "weight": 1.0,
       "source": "app_src_main_kotlin_ua_stozhar_app_mainactivity_mainactivity_oncreate",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_skeletonscreen"
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharapp"
     },
     {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt",
-      "source_location": "L12",
+      "source_location": "L14",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -7607,283 +8559,10 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt",
-      "source_location": "L16",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "app_src_main_kotlin_ua_stozhar_app_mainactivity_mainactivity_oncreate",
       "target": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhartheme_stozhartheme"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L141",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L87",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L32",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L113",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstatusmessage"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L41",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_failed"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L33",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_idle"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L35",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_inprogress"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L37",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_saved"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L50",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_skeletonscreen"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L141",
-      "weight": 1.0,
-      "context": "return_type",
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L87",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L113",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstatusmessage",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
-    },
-    {
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L41",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_failed",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
-    },
-    {
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L33",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_idle",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
-    },
-    {
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L35",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_inprogress",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
-    },
-    {
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L37",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_saved",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L147",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_saved"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L149",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_failed"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L79",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_skeletonscreen",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L74",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_skeletonscreen",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L50",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_skeletonscreen",
-      "target": "modifier"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L87",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection",
-      "target": "modifier"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L113",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstatusmessage",
-      "target": "modifier"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L109",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstatusmessage"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L145",
-      "weight": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
-      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L141",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "confidence_score": 1.0,
-      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
-      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_kt_context"
     },
     {
       "relation": "contains",
@@ -7914,6 +8593,286 @@
       "confidence_score": 1.0,
       "source": "app_src_main_kotlin_ua_stozhar_app_stozharapplication_stozharapplication",
       "target": "application"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_links_externallink",
+      "target": "app_src_main_kotlin_ua_stozhar_app_links_externallink_openexternallink"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_links_externallink_openexternallink",
+      "target": "app_src_main_kotlin_ua_stozhar_app_links_externallink_kt_boolean"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_links_externallink_openexternallink",
+      "target": "app_src_main_kotlin_ua_stozhar_app_links_externallink_kt_context"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_links_externallink_openexternallink",
+      "target": "app_src_main_kotlin_ua_stozhar_app_links_externallink_kt_string"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_links_externallink_openexternallink"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharapp"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L67",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharnavhost"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L26",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharapp",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_kt_modifier"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L56",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharapp",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharnavhost"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharapp",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_stozharbottombar"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L67",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharnavhost",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_kt_modifier"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L113",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharnavhost",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutscreen"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharnavhost",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_homescreen"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharnavhost",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen_sectionplaceholderscreen"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt",
+      "source_location": "L67",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharapp_stozharnavhost",
+      "target": "navhostcontroller"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L85",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_bottombaritem"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_stozharbottombar"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L73",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_stozharbottombar",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_bottombaritem"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_stozharbottombar",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_kt_list"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_stozharbottombar",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_kt_modifier"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_stozharbottombar",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_stozharbottombar",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozhardestination_stozhartopleveldestination"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L85",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_bottombaritem",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_kt_modifier"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L85",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_bottombaritem",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_kt_boolean"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt",
+      "source_location": "L85",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozharbottombar_bottombaritem",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozhardestination_stozhartopleveldestination"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_navigation_stozhardestination",
+      "target": "app_src_main_kotlin_ua_stozhar_app_navigation_stozhardestination_stozhartopleveldestination"
     },
     {
       "relation": "contains",
@@ -8240,6 +9199,17 @@
       "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writetodownloads"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L167",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter"
+    },
+    {
       "relation": "references",
       "context": "return_type",
       "confidence": "EXTRACTED",
@@ -8284,15 +9254,26 @@
       "target": "app_src_main_kotlin_ua_stozhar_app_report_reportsnapshot_reportsnapshot"
     },
     {
-      "relation": "references",
-      "context": "return_type",
+      "relation": "calls",
+      "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
-      "source_location": "L58",
+      "source_location": "L64",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_appversion",
       "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_appversion"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L58",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_appversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_kt_appversion"
     },
     {
       "relation": "calls",
@@ -8641,6 +9622,845 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L86",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutheader"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutscreen"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L182",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutsection"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L109",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_licensecard"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L210",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_linkerrormessage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L220",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_rememberappversion"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L146",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_sourcecard"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutheader"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L47",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_modifier"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L75",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_licensecard"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L53",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_rememberappversion"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L79",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_sourcecard"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_stozharscreencolumn"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_version_appversion_formatappversion"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L86",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutheader",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_modifier"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L182",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutsection",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_modifier"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L109",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_licensecard",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_modifier"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L210",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_linkerrormessage",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_modifier"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L146",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_sourcecard",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_modifier"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutheader",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_screenheading"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L116",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_licensecard",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutsection"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L109",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_licensecard",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_string"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L141",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_licensecard",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_linkerrormessage"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L182",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutsection",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L146",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_sourcecard",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_string"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L153",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_sourcecard",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_aboutsection"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L177",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_sourcecard",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_linkerrormessage"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L220",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_rememberappversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_kt_appversion"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt",
+      "source_location": "L223",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_aboutscreen_rememberappversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_version_appversion_readappversion"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L163",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreport"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L113",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreportbutton"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstate"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L137",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstatusmessage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_failed"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L56",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_homescreen"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_idle"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_inprogress"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_saved"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L163",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstate"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L113",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreportbutton",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstate"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L137",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstatusmessage",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstate"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_failed",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstate"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_idle",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstate"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_inprogress",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstate"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_saved",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstate"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L169",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_saved"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L171",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_failed"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L93",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreport"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L88",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreportbutton"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L97",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstatusmessage"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L56",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_kt_modifier"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_screenheading"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_homescreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_stozharscreencolumn"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L113",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreportbutton",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_kt_modifier"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L137",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportstatusmessage",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_kt_modifier"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt",
+      "source_location": "L163",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_exportreport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_homescreen_kt_context"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen_sectionplaceholderscreen"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt",
+      "source_location": "L15",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen_sectionplaceholderscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen_kt_int"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt",
+      "source_location": "L15",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen_sectionplaceholderscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen_kt_modifier"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen_sectionplaceholderscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_screenheading"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_placeholderscreen_sectionplaceholderscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_stozharscreencolumn"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_screenheading"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_stozharscreencolumn"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt",
+      "source_location": "L23",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_stozharscreencolumn",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_kt_modifier"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_screenheading",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_kt_modifier"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_screenheading",
+      "target": "app_src_main_kotlin_ua_stozhar_app_ui_stozharscreencolumn_kt_string"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_version_appversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_version_appversion_appversion"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_version_appversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_version_appversion_formatappversion"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_version_appversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_version_appversion_readappversion"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt",
+      "source_location": "L13",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_version_appversion_formatappversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_version_appversion_appversion"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_version_appversion_readappversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_version_appversion_appversion"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt",
+      "source_location": "L13",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_version_appversion_formatappversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_version_appversion_kt_string"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest_appversiontest_formats_multi_digit_version_codes",
+      "target": "app_src_main_kotlin_ua_stozhar_app_version_appversion_formatappversion"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest_appversiontest_formats_version_name_and_code",
+      "target": "app_src_main_kotlin_ua_stozhar_app_version_appversion_formatappversion"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt",
+      "source_location": "L19",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_version_appversion_readappversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_version_appversion_kt_context"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest_stozhardestinationtest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest_stozhardestinationtest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest_stozhardestinationtest_about_is_a_secondary_route_outside_the_bottom_bar"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest_stozhardestinationtest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest_stozhardestinationtest_bottom_tabs_follow_the_required_order"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest_stozhardestinationtest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_navigation_stozhardestinationtest_stozhardestinationtest_routes_labels_and_icons_are_distinct"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
       "source_location": "L8",
       "weight": 1.0,
@@ -8858,6 +10678,36 @@
       "confidence_score": 1.0,
       "source": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
       "target": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactslabeledcoordinates"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest_appversiontest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest_appversiontest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest_appversiontest_formats_multi_digit_version_codes"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest_appversiontest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_version_appversiontest_appversiontest_formats_version_name_and_code"
     },
     {
       "relation": "contains",
@@ -13151,7 +15001,7 @@
       "context": "parameter_type",
       "confidence_score": 1.0,
       "source": "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_isvalidlatitude",
-      "target": "double"
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_kt_double"
     },
     {
       "relation": "calls",
@@ -13173,7 +15023,7 @@
       "context": "parameter_type",
       "confidence_score": 1.0,
       "source": "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_isvalidlongitude",
-      "target": "double"
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_kt_double"
     },
     {
       "relation": "references",
@@ -13184,7 +15034,7 @@
       "context": "parameter_type",
       "confidence_score": 1.0,
       "source": "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_ofornull",
-      "target": "double"
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_kt_double"
     },
     {
       "relation": "references",
@@ -14012,12 +15862,169 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt",
+      "source_file": "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharDimens.kt",
       "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhardimens",
+      "target": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhardimens_stozhardimens"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharOledPalette.kt",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozharoledpalette",
+      "target": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozharoledpalette_stozharoledpalette"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt",
+      "source_location": "L10",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhartheme",
       "target": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhartheme_stozhartheme"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest",
+      "target": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest",
+      "target": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_assertcontrastatleast"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest",
+      "target": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_background_and_base_surfaces_are_pure_black"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest",
+      "target": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_contrastratio"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest",
+      "target": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_foreground_text_keeps_wcag_aa_contrast_on_its_container"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest",
+      "target": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_touch_targets_exceed_the_48_dp_accessibility_minimum"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_background_and_base_surfaces_are_pure_black",
+      "target": "color"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_foreground_text_keeps_wcag_aa_contrast_on_its_container",
+      "target": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_assertcontrastatleast"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_assertcontrastatleast",
+      "target": "color"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_assertcontrastatleast",
+      "target": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_kt_double"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_assertcontrastatleast",
+      "target": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_contrastratio"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L51",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_contrastratio",
+      "target": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_kt_double"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt",
+      "source_location": "L51",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_ui_src_test_kotlin_ua_stozhar_core_ui_theme_stozharthemetest_stozharthemetest_contrastratio",
+      "target": "color"
     },
     {
       "relation": "contains",
@@ -16147,7 +18154,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L48",
+      "source_location": "L49",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -16437,7 +18444,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L86",
+      "source_location": "L89",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -16447,7 +18454,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L83",
+      "source_location": "L85",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -16457,7 +18464,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L73",
+      "source_location": "L75",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -16467,7 +18474,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L71",
+      "source_location": "L73",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -16477,7 +18484,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L78",
+      "source_location": "L80",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -16487,7 +18494,17 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L87",
+      "source_location": "L72",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_architecture",
+      "target": "docs_wiki_ui_shell"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": "L90",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -16547,7 +18564,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L81",
+      "source_location": "L83",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture_architecture",
@@ -16617,7 +18634,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -16697,7 +18714,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L26",
+      "source_location": "L27",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -16767,7 +18784,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -16867,7 +18884,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -17037,7 +19054,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L29",
+      "source_location": "L30",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -17137,7 +19154,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -17147,7 +19164,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L28",
+      "source_location": "L29",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -17157,7 +19174,17 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L24",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_index",
+      "target": "docs_wiki_ui_shell"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/index.md",
+      "source_location": "L25",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -17177,7 +19204,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L32",
+      "source_location": "L33",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index_stozhar_llm_wiki_index",
@@ -17187,7 +19214,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L44",
+      "source_location": "L45",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index_stozhar_llm_wiki_index",
@@ -17212,6 +19239,16 @@
       "confidence_score": 1.0,
       "source": "docs_wiki_owner_build",
       "target": "docs_wiki_workflow"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L91",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_ui_shell",
+      "target": "docs_wiki_owner_build"
     },
     {
       "relation": "contains",
@@ -17332,6 +19369,76 @@
       "confidence_score": 1.0,
       "source": "docs_wiki_shelters_shelter_data_sources",
       "target": "docs_wiki_shelters_verified_machine_readable_sources_2026_12_23"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_ui_shell",
+      "target": "docs_wiki_ui_shell_ui_shell_oled_theme_navigation_and_about_screen"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_ui_shell",
+      "target": "docs_wiki_workflow"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_ui_shell_ui_shell_oled_theme_navigation_and_about_screen",
+      "target": "docs_wiki_ui_shell_about_screen_app"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_ui_shell_ui_shell_oled_theme_navigation_and_about_screen",
+      "target": "docs_wiki_ui_shell_navigation_app"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_ui_shell_ui_shell_oled_theme_navigation_and_about_screen",
+      "target": "docs_wiki_ui_shell_oled_theme_core_ui"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_ui_shell_ui_shell_oled_theme_navigation_and_about_screen",
+      "target": "docs_wiki_ui_shell_see_also"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/ui-shell.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_ui_shell_ui_shell_oled_theme_navigation_and_about_screen",
+      "target": "docs_wiki_ui_shell_tests"
     },
     {
       "relation": "contains",
@@ -17494,5 +19601,5 @@
       "source_file": "docs/wiki/decisions.md"
     }
   ],
-  "built_at_commit": "694dc35222d2e52a25ed9491256269140eb3a2ac"
+  "built_at_commit": "ca83ceb41077fc56500364df44e5b55a00a19ed5"
 }

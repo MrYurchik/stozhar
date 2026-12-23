@@ -1,6 +1,6 @@
 # GeoPoint
 
-> 22 nodes · cohesion 0.14
+> 21 nodes · cohesion 0.14
 
 ## Key Concepts
 
@@ -12,7 +12,6 @@
 - **isValidLatitude()** (4 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
 - **isValidLongitude()** (4 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
 - **Poi** (4 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
-- **Double** (3 connections)
 - **.`creates a named poi with provenance fields`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PoiTest.kt`
 - **.`allows unnamed poi`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PoiTest.kt`
 - **.`rejects blank id and blank source id`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PoiTest.kt`
@@ -40,8 +39,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 48 (73%)
-- INFERRED: 18 (27%)
+- EXTRACTED: 45 (71%)
+- INFERRED: 18 (29%)
 - AMBIGUOUS: 0 (0%)
 
 ---

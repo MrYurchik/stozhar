@@ -4,13 +4,13 @@
 
 ## Key Concepts
 
-- **index.md** (13 connections) — `docs/wiki/index.md`
-- **architecture.md** (10 connections) — `docs/wiki/architecture.md`
+- **index.md** (14 connections) — `docs/wiki/index.md`
+- **architecture.md** (11 connections) — `docs/wiki/architecture.md`
+- **workflow.md** (9 connections) — `docs/wiki/workflow.md`
 - **AGENTS.md** (8 connections) — `AGENTS.md`
-- **workflow.md** (8 connections) — `docs/wiki/workflow.md`
 - **domain-model.md** (6 connections) — `docs/wiki/domain-model.md`
 - **guides-policy.md** (6 connections) — `docs/wiki/guides-policy.md`
-- **owner-build.md** (5 connections) — `docs/wiki/owner-build.md`
+- **owner-build.md** (6 connections) — `docs/wiki/owner-build.md`
 - **STATUS.md** (4 connections) — `docs/STATUS.md`
 - **device-profile.md** (4 connections) — `docs/wiki/device-profile.md`
 - **graphify.md** (4 connections) — `docs/wiki/graphify.md`
@@ -18,7 +18,7 @@
 
 ## Relationships
 
-- [data-sources.md](data-sources.md.md) (5 shared connections)
+- [Data Sources](Data_Sources.md) (5 shared connections)
 - [decisions.md](decisions.md.md) (3 shared connections)
 - [Agent Manual: Roles and Process](Agent_Manual-_Roles_and_Process.md) (1 shared connections)
 - [Emergency Guides Content](Emergency_Guides_Content.md) (1 shared connections)
@@ -47,7 +47,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 71 (100%)
+- EXTRACTED: 75 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

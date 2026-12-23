@@ -67,9 +67,11 @@ packs are downloaded.
 ## Repository state
 
 The multi-module Gradle skeleton, static checks and CI are in place
-(APP-003, APP-004). `:core:model` defines the shared domain contracts
-described in [domain-model.md](domain-model.md), and `:core:device` detects
-device capabilities for pack and model selection
+(APP-003, APP-004). `:core:ui` provides the pure-black OLED theme and large
+touch targets, and `:app` provides the five-tab bottom navigation and About
+screen (see [ui-shell.md](ui-shell.md)). `:core:model` defines the shared
+domain contracts described in [domain-model.md](domain-model.md), and
+`:core:device` detects device capabilities for pack and model selection
 (see [device-profile.md](device-profile.md)). `content/guides/` defines the
 emergency guide format and the verbatim verification gate; `:feature:guides`
 generates variant guide assets (alpha hides unverified guides, release fails on
@@ -81,6 +83,7 @@ module as it lands.
 ## See also
 
 - [decisions.md](decisions.md) — fixed decisions and ADR process
+- [ui-shell.md](ui-shell.md) — OLED theme, bottom navigation and About screen
 - [domain-model.md](domain-model.md) — shared `:core:model` contracts
 - [owner-build.md](owner-build.md) — alpha owner builds, signing and report export
 - [data-sources.md](data-sources.md) — planned sources and update signals

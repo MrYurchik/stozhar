@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [AndroidDeviceProbe](AndroidDeviceProbe.md) (2 shared connections)
+- [AboutScreen](AboutScreen.md) (2 shared connections)
 
 ## Source Files
 

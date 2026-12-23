@@ -15,8 +15,8 @@
 ## Relationships
 
 - [index.md](index.md.md) (3 shared connections)
-- [NNNN. Short decision title](NNNN._Short_decision_title.md) (1 shared connections)
-- [data-sources.md](data-sources.md.md) (1 shared connections)
+- [StozharThemeTest](StozharThemeTest.md) (1 shared connections)
+- [Data Sources](Data_Sources.md) (1 shared connections)
 - [Fixed Decisions and ADR Process](Fixed_Decisions_and_ADR_Process.md) (1 shared connections)
 
 ## Source Files

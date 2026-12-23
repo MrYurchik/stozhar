@@ -1,4 +1,4 @@
-# NNNN. Short decision title
+# StozharThemeTest
 
 > 6 nodes · cohesion 0.33
 

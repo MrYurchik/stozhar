@@ -6,9 +6,9 @@
 
 - **ReportExporter** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **.export()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.appVersion()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **.writeReport()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **.openReportStream()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
-- **.appVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **String** (4 connections)
 - **.writeToDownloads()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **ReportExporter.kt** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
@@ -28,7 +28,7 @@
 
 ## Relationships
 
-- [SkeletonScreen.kt](SkeletonScreen.kt.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
@@ -38,7 +38,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 60 (95%)
+- EXTRACTED: 61 (95%)
 - INFERRED: 3 (5%)
 - AMBIGUOUS: 0 (0%)
 
