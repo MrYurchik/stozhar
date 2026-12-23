@@ -71,12 +71,15 @@ The multi-module Gradle skeleton, static checks and CI are in place
 described in [domain-model.md](domain-model.md). `content/guides/` defines the
 emergency guide format and the verbatim verification gate; `:feature:guides`
 generates variant guide assets (alpha hides unverified guides, release fails on
-unverified or edited text). This wiki is updated alongside each module as it
-lands.
+unverified or edited text). `:app` also provides the minified `alpha` owner
+build type, external owner signing and the diagnostic report export described
+in [owner-build.md](owner-build.md). This wiki is updated alongside each
+module as it lands.
 
 ## See also
 
 - [decisions.md](decisions.md) — fixed decisions and ADR process
 - [domain-model.md](domain-model.md) — shared `:core:model` contracts
+- [owner-build.md](owner-build.md) — alpha owner builds, signing and report export
 - [data-sources.md](data-sources.md) — planned sources and update signals
 - [workflow.md](workflow.md) — how changes are built, reviewed and merged

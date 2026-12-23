@@ -21,6 +21,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 | [architecture.md](architecture.md) | Module layout, dependencies, stack, storage and AI direction | Planning a change, adding a module or dependency |
 | [domain-model.md](domain-model.md) | Shared `:core:model` contracts: packs, versions, sources, POI, device and guide domain | Working on models, storage, downloads, maps, guides or AI routing |
 | [workflow.md](workflow.md) | Roles, branch/PR lifecycle, checks, definition of done, forbidden actions | Starting or handing off any task |
+| [owner-build.md](owner-build.md) | Alpha build type, external owner signing, `scripts/owner-build.sh` artifacts, in-app report export | Building an owner checkpoint APK or changing diagnostics |
 | [decisions.md](decisions.md) | Immutable project decisions and the ADR process | Proposing a change to the stack, storage, licensing or product shape |
 | [data-sources.md](data-sources.md) | Verified external data sources, update signals and licensing checks (full report in `docs/SOURCES.md`) | Working on downloads, maps, Wikipedia, models or packs |
 | [shelters.md](shelters.md) | Shelter data source verification, CP-3 options and hard exclusions (full report in `docs/SHELTERS.md`) | Working on APP-303, APP-304, APP-305, CP-3 or shelter/POI layers |

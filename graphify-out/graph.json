@@ -73,7 +73,29 @@
       "community": 32,
       "norm_label": "build.gradle.kts",
       "id": "app_build_gradle",
-      "community_name": "app Module Build"
+      "community_name": "signingValue"
+    },
+    {
+      "label": "signingValue()",
+      "file_type": "code",
+      "source_file": "app/build.gradle.kts",
+      "source_location": "L23",
+      "_origin": "ast",
+      "community": 32,
+      "norm_label": "signingvalue()",
+      "id": "app_build_gradle_signingvalue",
+      "community_name": "signingValue"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 32,
+      "norm_label": "string",
+      "id": "app_build_gradle_kts_string",
+      "community_name": "signingValue"
     },
     {
       "label": "MainActivity.kt",
@@ -84,7 +106,7 @@
       "community": 16,
       "norm_label": "mainactivity.kt",
       "id": "app_src_main_kotlin_ua_stozhar_app_mainactivity",
-      "community_name": "App Skeleton and Main Activity"
+      "community_name": "SkeletonScreen.kt"
     },
     {
       "label": "MainActivity",
@@ -95,7 +117,7 @@
       "community": 16,
       "norm_label": "mainactivity",
       "id": "app_src_main_kotlin_ua_stozhar_app_mainactivity_mainactivity",
-      "community_name": "App Skeleton and Main Activity"
+      "community_name": "SkeletonScreen.kt"
     },
     {
       "label": "ComponentActivity",
@@ -106,7 +128,7 @@
       "community": 16,
       "norm_label": "componentactivity",
       "id": "componentactivity",
-      "community_name": "App Skeleton and Main Activity"
+      "community_name": "SkeletonScreen.kt"
     },
     {
       "label": ".onCreate()",
@@ -117,7 +139,7 @@
       "community": 16,
       "norm_label": ".oncreate()",
       "id": "app_src_main_kotlin_ua_stozhar_app_mainactivity_mainactivity_oncreate",
-      "community_name": "App Skeleton and Main Activity"
+      "community_name": "SkeletonScreen.kt"
     },
     {
       "label": "Bundle",
@@ -128,7 +150,7 @@
       "community": 16,
       "norm_label": "bundle",
       "id": "bundle",
-      "community_name": "App Skeleton and Main Activity"
+      "community_name": "SkeletonScreen.kt"
     },
     {
       "label": "SkeletonScreen.kt",
@@ -139,18 +161,73 @@
       "community": 16,
       "norm_label": "skeletonscreen.kt",
       "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
-      "community_name": "App Skeleton and Main Activity"
+      "community_name": "SkeletonScreen.kt"
+    },
+    {
+      "label": "ExportState",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L32",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "exportstate",
+      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate",
+      "community_name": "SkeletonScreen.kt"
+    },
+    {
+      "label": "Idle",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L33",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "idle",
+      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_idle",
+      "community_name": "SkeletonScreen.kt"
+    },
+    {
+      "label": "InProgress",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L35",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "inprogress",
+      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_inprogress",
+      "community_name": "SkeletonScreen.kt"
+    },
+    {
+      "label": "Saved",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L37",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "saved",
+      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_saved",
+      "community_name": "SkeletonScreen.kt"
+    },
+    {
+      "label": "Failed",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L41",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "failed",
+      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_failed",
+      "community_name": "SkeletonScreen.kt"
     },
     {
       "label": "SkeletonScreen()",
       "file_type": "code",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L17",
+      "source_location": "L50",
       "_origin": "ast",
       "community": 16,
       "norm_label": "skeletonscreen()",
       "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_skeletonscreen",
-      "community_name": "App Skeleton and Main Activity"
+      "community_name": "SkeletonScreen.kt"
     },
     {
       "label": "Modifier",
@@ -161,7 +238,51 @@
       "community": 16,
       "norm_label": "modifier",
       "id": "modifier",
-      "community_name": "App Skeleton and Main Activity"
+      "community_name": "SkeletonScreen.kt"
+    },
+    {
+      "label": "ExportReportSection()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L87",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "exportreportsection()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection",
+      "community_name": "SkeletonScreen.kt"
+    },
+    {
+      "label": "ExportStatusMessage()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L113",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "exportstatusmessage()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstatusmessage",
+      "community_name": "SkeletonScreen.kt"
+    },
+    {
+      "label": "exportReport()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L141",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "exportreport()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
+      "community_name": "SkeletonScreen.kt"
+    },
+    {
+      "label": "Context",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 16,
+      "norm_label": "context",
+      "id": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_kt_context",
+      "community_name": "SkeletonScreen.kt"
     },
     {
       "label": "StozharApplication.kt",
@@ -172,18 +293,18 @@
       "community": 25,
       "norm_label": "stozharapplication.kt",
       "id": "app_src_main_kotlin_ua_stozhar_app_stozharapplication",
-      "community_name": "Application Entry Point"
+      "community_name": "StozharApplication"
     },
     {
       "label": "StozharApplication",
       "file_type": "code",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt",
-      "source_location": "L6",
+      "source_location": "L7",
       "_origin": "ast",
       "community": 25,
       "norm_label": "stozharapplication",
       "id": "app_src_main_kotlin_ua_stozhar_app_stozharapplication_stozharapplication",
-      "community_name": "Application Entry Point"
+      "community_name": "StozharApplication"
     },
     {
       "label": "Application",
@@ -194,7 +315,777 @@
       "community": 25,
       "norm_label": "application",
       "id": "application",
-      "community_name": "Application Entry Point"
+      "community_name": "StozharApplication"
+    },
+    {
+      "label": ".onCreate()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt",
+      "source_location": "L9",
+      "_origin": "ast",
+      "community": 25,
+      "norm_label": ".oncreate()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_stozharapplication_stozharapplication_oncreate",
+      "community_name": "StozharApplication"
+    },
+    {
+      "label": "AppLog.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "applog.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "AppLog",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "applog",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".init()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L21",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".init()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_init",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "Context",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "context",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_context",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".info()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L26",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".info()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_info",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "string",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_string",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".warn()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L31",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".warn()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_warn",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".error()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L36",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".error()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_error",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".recentLines()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L41",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".recentlines()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_recentlines",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "Int",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "int",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_int",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "List",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "list",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_list",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".append()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L51",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".append()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_append",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "ReportExporter.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "reportexporter.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "ReportExporter",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L28",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "reportexporter",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": ".export()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L32",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": ".export()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_export",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": ".appVersion()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L58",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": ".appversion()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_appversion",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": ".packageInfo()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L72",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": ".packageinfo()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_packageinfo",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "PackageInfo",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "packageinfo",
+      "id": "packageinfo",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": ".writeReport()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L82",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": ".writereport()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writereport",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "string",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_kt_string",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": ".writeToAppExternalFiles()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L93",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": ".writetoappexternalfiles()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writetoappexternalfiles",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": ".writeToDownloads()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L106",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": ".writetodownloads()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writetodownloads",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": ".openReportStream()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L141",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": ".openreportstream()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_openreportstream",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "Uri",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "uri",
+      "id": "uri",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "OutputStream",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "outputstream",
+      "id": "outputstream",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "AppVersion",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L148",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "appversion",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_appversion",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "ExportedReport",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L163",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "exportedreport",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_exportedreport",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "ReportFormatter.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "reportformatter.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportformatter",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "ReportFormatter",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt",
+      "source_location": "L9",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "reportformatter",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportformatter_reportformatter",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": ".format()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": ".format()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportformatter_reportformatter_format",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "string",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportformatter_kt_string",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "ReportSnapshot.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "reportsnapshot.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportsnapshot",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "ReportSnapshot",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt",
+      "source_location": "L10",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "reportsnapshot",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_reportsnapshot_reportsnapshot",
+      "community_name": "ReportExporter"
+    },
+    {
+      "label": "RollingLogFile.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "rollinglogfile.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "RollingLogFile",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "rollinglogfile",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".append()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt",
+      "source_location": "L21",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".append()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile_append",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "string",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_kt_string",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".tail()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt",
+      "source_location": "L39",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".tail()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile_tail",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "Int",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "int",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_kt_int",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "List",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "list",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_kt_list",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "SensitiveDataFilter.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/SensitiveDataFilter.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 80,
+      "norm_label": "sensitivedatafilter.kt",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter",
+      "community_name": "SensitiveDataFilter"
+    },
+    {
+      "label": "SensitiveDataFilter",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/SensitiveDataFilter.kt",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 80,
+      "norm_label": "sensitivedatafilter",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_sensitivedatafilter",
+      "community_name": "SensitiveDataFilter"
+    },
+    {
+      "label": ".redact()",
+      "file_type": "code",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/SensitiveDataFilter.kt",
+      "source_location": "L28",
+      "_origin": "ast",
+      "community": 80,
+      "norm_label": ".redact()",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_sensitivedatafilter_redact",
+      "community_name": "SensitiveDataFilter"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 80,
+      "norm_label": "string",
+      "id": "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_kt_string",
+      "community_name": "SensitiveDataFilter"
+    },
+    {
+      "label": "ReportFormatterTest.kt",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 76,
+      "norm_label": "reportformattertest.kt",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest",
+      "community_name": "ReportFormatterTest"
+    },
+    {
+      "label": "ReportFormatterTest",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L8",
+      "_origin": "ast",
+      "community": 76,
+      "norm_label": "reportformattertest",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest",
+      "community_name": "ReportFormatterTest"
+    },
+    {
+      "label": ".formatContainsVersionDeviceAndLogs()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 76,
+      "norm_label": ".formatcontainsversiondeviceandlogs()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatcontainsversiondeviceandlogs",
+      "community_name": "ReportFormatterTest"
+    },
+    {
+      "label": ".formatHeaderHasOnlyAllowListedFields()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L44",
+      "_origin": "ast",
+      "community": 76,
+      "norm_label": ".formatheaderhasonlyallowlistedfields()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatheaderhasonlyallowlistedfields",
+      "community_name": "ReportFormatterTest"
+    },
+    {
+      "label": ".formatRedactsCoordinatesInLogs()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L67",
+      "_origin": "ast",
+      "community": 76,
+      "norm_label": ".formatredactscoordinatesinlogs()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatredactscoordinatesinlogs",
+      "community_name": "ReportFormatterTest"
+    },
+    {
+      "label": ".formatHandlesEmptyLogs()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L87",
+      "_origin": "ast",
+      "community": 76,
+      "norm_label": ".formathandlesemptylogs()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formathandlesemptylogs",
+      "community_name": "ReportFormatterTest"
+    },
+    {
+      "label": ".formatUsesUnknownWhenDeviceModelIsBlank()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L95",
+      "_origin": "ast",
+      "community": 76,
+      "norm_label": ".formatusesunknownwhendevicemodelisblank()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatusesunknownwhendevicemodelisblank",
+      "community_name": "ReportFormatterTest"
+    },
+    {
+      "label": "RollingLogFileTest.kt",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "rollinglogfiletest.kt",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "RollingLogFileTest",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "rollinglogfiletest",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "File",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "file",
+      "id": "file",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".tearDown()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L19",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".teardown()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_teardown",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".appendWritesTimestampedSanitizedLine()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".appendwritestimestampedsanitizedline()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_appendwritestimestampedsanitizedline",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".appendKeepsOnlyNewestLines()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L36",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".appendkeepsonlynewestlines()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_appendkeepsonlynewestlines",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".tailHonoursLimit()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L49",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".tailhonourslimit()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_tailhonourslimit",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".tailReturnsEmptyForMissingFile()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L61",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".tailreturnsemptyformissingfile()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_tailreturnsemptyformissingfile",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".appendTruncatesLongMessages()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L68",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".appendtruncateslongmessages()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_appendtruncateslongmessages",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": ".rejectsNonPositiveMaxLines()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L80",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": ".rejectsnonpositivemaxlines()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_rejectsnonpositivemaxlines",
+      "community_name": "RollingLogFile"
+    },
+    {
+      "label": "SensitiveDataFilterTest.kt",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 24,
+      "norm_label": "sensitivedatafiltertest.kt",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest",
+      "community_name": "SensitiveDataFilterTest"
+    },
+    {
+      "label": "SensitiveDataFilterTest",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L8",
+      "_origin": "ast",
+      "community": 24,
+      "norm_label": "sensitivedatafiltertest",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
+      "community_name": "SensitiveDataFilterTest"
+    },
+    {
+      "label": ".redactsGeoUri()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L9",
+      "_origin": "ast",
+      "community": 24,
+      "norm_label": ".redactsgeouri()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactsgeouri",
+      "community_name": "SensitiveDataFilterTest"
+    },
+    {
+      "label": ".redactsLabeledCoordinates()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 24,
+      "norm_label": ".redactslabeledcoordinates()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactslabeledcoordinates",
+      "community_name": "SensitiveDataFilterTest"
+    },
+    {
+      "label": ".redactsDecimalCoordinatePairs()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L23",
+      "_origin": "ast",
+      "community": 24,
+      "norm_label": ".redactsdecimalcoordinatepairs()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactsdecimalcoordinatepairs",
+      "community_name": "SensitiveDataFilterTest"
+    },
+    {
+      "label": ".keepsNormalMessagesIntact()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L30",
+      "_origin": "ast",
+      "community": 24,
+      "norm_label": ".keepsnormalmessagesintact()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_keepsnormalmessagesintact",
+      "community_name": "SensitiveDataFilterTest"
+    },
+    {
+      "label": ".collapsesControlCharactersIntoSpaces()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L37",
+      "_origin": "ast",
+      "community": 24,
+      "norm_label": ".collapsescontrolcharactersintospaces()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_collapsescontrolcharactersintospaces",
+      "community_name": "SensitiveDataFilterTest"
+    },
+    {
+      "label": ".leavesVersionNumbersUntouched()",
+      "file_type": "code",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L48",
+      "_origin": "ast",
+      "community": 24,
+      "norm_label": ".leavesversionnumbersuntouched()",
+      "id": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_leavesversionnumbersuntouched",
+      "community_name": "SensitiveDataFilterTest"
     },
     {
       "label": "build.gradle.kts",
@@ -213,7 +1104,7 @@
       "source_file": "content/guides/tools/tests/__init__.py",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 75,
+      "community": 89,
       "norm_label": "__init__.py",
       "id": "content_guides_tools_tests_init",
       "community_name": "__init__.py"
@@ -224,7 +1115,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "test_verify_guides.py",
       "id": "content_guides_tools_tests_test_verify_guides",
       "community_name": "write_guide"
@@ -235,7 +1126,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L23",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "_load_module()",
       "id": "content_guides_tools_tests_test_verify_guides_load_module",
       "community_name": "write_guide"
@@ -246,7 +1137,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L36",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "sha256_text()",
       "id": "content_guides_tools_tests_test_verify_guides_sha256_text",
       "community_name": "write_guide"
@@ -257,7 +1148,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L40",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "default_meta()",
       "id": "content_guides_tools_tests_test_verify_guides_default_meta",
       "community_name": "write_guide"
@@ -268,7 +1159,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L54",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "render_guide()",
       "id": "content_guides_tools_tests_test_verify_guides_render_guide",
       "community_name": "write_guide"
@@ -279,7 +1170,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L62",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "write_guide()",
       "id": "content_guides_tools_tests_test_verify_guides_write_guide",
       "community_name": "write_guide"
@@ -290,7 +1181,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "path",
       "id": "content_guides_tools_tests_test_verify_guides_py_path",
       "community_name": "write_guide"
@@ -301,7 +1192,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L84",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "run_cli()",
       "id": "content_guides_tools_tests_test_verify_guides_run_cli",
       "community_name": "write_guide"
@@ -312,7 +1203,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L90",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "verifiertestcase",
       "id": "content_guides_tools_tests_test_verify_guides_verifiertestcase",
       "community_name": "write_guide"
@@ -323,7 +1214,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L91",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".setup()",
       "id": "content_guides_tools_tests_test_verify_guides_verifiertestcase_setup",
       "community_name": "write_guide"
@@ -334,7 +1225,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L95",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".teardown()",
       "id": "content_guides_tools_tests_test_verify_guides_verifiertestcase_teardown",
       "community_name": "write_guide"
@@ -345,7 +1236,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L98",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".assertfails()",
       "id": "content_guides_tools_tests_test_verify_guides_verifiertestcase_assertfails",
       "community_name": "write_guide"
@@ -356,7 +1247,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L105",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "validguidetest",
       "id": "content_guides_tools_tests_test_verify_guides_validguidetest",
       "community_name": "write_guide"
@@ -367,7 +1258,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L106",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_valid_guide_passes_ci()",
       "id": "content_guides_tools_tests_test_verify_guides_validguidetest_test_valid_guide_passes_ci",
       "community_name": "write_guide"
@@ -378,7 +1269,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L113",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_zero_guides_passes_with_warning()",
       "id": "content_guides_tools_tests_test_verify_guides_validguidetest_test_zero_guides_passes_with_warning",
       "community_name": "write_guide"
@@ -389,7 +1280,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L121",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_zero_guides_emits_empty_index()",
       "id": "content_guides_tools_tests_test_verify_guides_validguidetest_test_zero_guides_emits_empty_index",
       "community_name": "write_guide"
@@ -400,7 +1291,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L130",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_formatting_differences_are_allowed()",
       "id": "content_guides_tools_tests_test_verify_guides_validguidetest_test_formatting_differences_are_allowed",
       "community_name": "write_guide"
@@ -411,7 +1302,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L144",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_line_wrapping_and_crlf_are_allowed()",
       "id": "content_guides_tools_tests_test_verify_guides_validguidetest_test_line_wrapping_and_crlf_are_allowed",
       "community_name": "write_guide"
@@ -422,7 +1313,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L156",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_escaped_markdown_character_matches_literal()",
       "id": "content_guides_tools_tests_test_verify_guides_validguidetest_test_escaped_markdown_character_matches_literal",
       "community_name": "write_guide"
@@ -433,7 +1324,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L163",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_link_text_is_compared_without_url()",
       "id": "content_guides_tools_tests_test_verify_guides_validguidetest_test_link_text_is_compared_without_url",
       "community_name": "write_guide"
@@ -444,7 +1335,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L171",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_non_http_link_destination_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_validguidetest_test_non_http_link_destination_fails",
       "community_name": "write_guide"
@@ -455,7 +1346,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L177",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_quoted_frontmatter_values_and_utf8()",
       "id": "content_guides_tools_tests_test_verify_guides_validguidetest_test_quoted_frontmatter_values_and_utf8",
       "community_name": "write_guide"
@@ -466,7 +1357,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L186",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_date_only_retrieved_at_is_accepted()",
       "id": "content_guides_tools_tests_test_verify_guides_validguidetest_test_date_only_retrieved_at_is_accepted",
       "community_name": "write_guide"
@@ -477,7 +1368,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L194",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "verbatimcomparisontest",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest",
       "community_name": "write_guide"
@@ -488,7 +1379,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L195",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_changed_word_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_changed_word_fails",
       "community_name": "write_guide"
@@ -499,7 +1390,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L203",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_missing_word_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_missing_word_fails",
       "community_name": "write_guide"
@@ -510,7 +1401,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L208",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_added_word_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_added_word_fails",
       "community_name": "write_guide"
@@ -521,7 +1412,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L213",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_case_change_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_case_change_fails",
       "community_name": "write_guide"
@@ -532,7 +1423,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L218",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_punctuation_change_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_punctuation_change_fails",
       "community_name": "write_guide"
@@ -543,7 +1434,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L223",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_number_change_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_number_change_fails",
       "community_name": "write_guide"
@@ -554,7 +1445,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L228",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_reordered_words_fail()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimcomparisontest_test_reordered_words_fail",
       "community_name": "write_guide"
@@ -565,7 +1456,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L234",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "verbatimlistandfencetest",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest",
       "community_name": "write_guide"
@@ -576,7 +1467,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L235",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_verbatim_numbered_list_passes()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_verbatim_numbered_list_passes",
       "community_name": "write_guide"
@@ -587,7 +1478,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L241",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_numbered_list_with_markdown_formatting_passes()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_numbered_list_with_markdown_formatting_passes",
       "community_name": "write_guide"
@@ -598,7 +1489,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L248",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_changed_step_number_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_changed_step_number_fails",
       "community_name": "write_guide"
@@ -609,7 +1500,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L255",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_removed_step_number_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_removed_step_number_fails",
       "community_name": "write_guide"
@@ -620,7 +1511,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L262",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_guide_may_add_markdown_numbering_to_plain_original()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_guide_may_add_markdown_numbering_to_plain_original",
       "community_name": "write_guide"
@@ -631,7 +1522,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L269",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_verbatim_bullet_list_passes()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_verbatim_bullet_list_passes",
       "community_name": "write_guide"
@@ -642,7 +1533,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L275",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_bullet_style_may_change()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_bullet_style_may_change",
       "community_name": "write_guide"
@@ -653,7 +1544,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L282",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_fence_info_string_text_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_fence_info_string_text_fails",
       "community_name": "write_guide"
@@ -664,7 +1555,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L289",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_bare_code_fence_passes()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_bare_code_fence_passes",
       "community_name": "write_guide"
@@ -675,7 +1566,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L296",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_leading_bom_is_normalized_symmetrically()",
       "id": "content_guides_tools_tests_test_verify_guides_verbatimlistandfencetest_test_leading_bom_is_normalized_symmetrically",
       "community_name": "write_guide"
@@ -686,7 +1577,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L304",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "statusandmodetest",
       "id": "content_guides_tools_tests_test_verify_guides_statusandmodetest",
       "community_name": "write_guide"
@@ -697,7 +1588,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L305",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "._add_two_guides()",
       "id": "content_guides_tools_tests_test_verify_guides_statusandmodetest_add_two_guides",
       "community_name": "write_guide"
@@ -708,7 +1599,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L314",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_draft_and_blocked_warn_in_ci_but_pass()",
       "id": "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_draft_and_blocked_warn_in_ci_but_pass",
       "community_name": "write_guide"
@@ -719,7 +1610,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L322",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_alpha_hides_unverified_guides()",
       "id": "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_alpha_hides_unverified_guides",
       "community_name": "write_guide"
@@ -730,7 +1621,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L334",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_release_fails_if_any_guide_not_verified()",
       "id": "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_release_fails_if_any_guide_not_verified",
       "community_name": "write_guide"
@@ -741,7 +1632,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L347",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_alpha_fails_on_verbatim_mismatch_even_for_draft()",
       "id": "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_alpha_fails_on_verbatim_mismatch_even_for_draft",
       "community_name": "write_guide"
@@ -752,7 +1643,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L353",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_release_passes_and_emits_verified_guides()",
       "id": "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_release_passes_and_emits_verified_guides",
       "community_name": "write_guide"
@@ -763,7 +1654,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L367",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_release_fails_on_verbatim_mismatch()",
       "id": "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_release_fails_on_verbatim_mismatch",
       "community_name": "write_guide"
@@ -774,7 +1665,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L371",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_debug_emits_all_guides()",
       "id": "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_debug_emits_all_guides",
       "community_name": "write_guide"
@@ -785,7 +1676,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L383",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_emit_flag_is_required_for_bundle_modes()",
       "id": "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_emit_flag_is_required_for_bundle_modes",
       "community_name": "write_guide"
@@ -796,7 +1687,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L390",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_emit_flag_is_rejected_in_ci_mode()",
       "id": "content_guides_tools_tests_test_verify_guides_statusandmodetest_test_emit_flag_is_rejected_in_ci_mode",
       "community_name": "write_guide"
@@ -807,7 +1698,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L397",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "metadatavalidationtest",
       "id": "content_guides_tools_tests_test_verify_guides_metadatavalidationtest",
       "community_name": "write_guide"
@@ -818,7 +1709,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L398",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_missing_required_field()",
       "id": "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_missing_required_field",
       "community_name": "write_guide"
@@ -829,7 +1720,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L404",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_unknown_field()",
       "id": "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_unknown_field",
       "community_name": "write_guide"
@@ -840,7 +1731,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L410",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_invalid_field_values()",
       "id": "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_invalid_field_values",
       "community_name": "write_guide"
@@ -851,7 +1742,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L439",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_id_must_match_file_name()",
       "id": "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_id_must_match_file_name",
       "community_name": "write_guide"
@@ -862,7 +1753,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L444",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_file_name_must_be_kebab_case()",
       "id": "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_file_name_must_be_kebab_case",
       "community_name": "write_guide"
@@ -873,7 +1764,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L448",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_duplicate_frontmatter_field()",
       "id": "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_duplicate_frontmatter_field",
       "community_name": "write_guide"
@@ -884,7 +1775,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L454",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_missing_frontmatter_delimiters()",
       "id": "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_missing_frontmatter_delimiters",
       "community_name": "write_guide"
@@ -895,7 +1786,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L460",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_malformed_frontmatter_line()",
       "id": "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_malformed_frontmatter_line",
       "community_name": "write_guide"
@@ -906,7 +1797,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L466",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_unterminated_quoted_value()",
       "id": "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_unterminated_quoted_value",
       "community_name": "write_guide"
@@ -917,7 +1808,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L472",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_empty_body_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_metadatavalidationtest_test_empty_body_fails",
       "community_name": "write_guide"
@@ -928,7 +1819,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L477",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "originalintegritytest",
       "id": "content_guides_tools_tests_test_verify_guides_originalintegritytest",
       "community_name": "write_guide"
@@ -939,7 +1830,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L478",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_missing_original_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_missing_original_fails",
       "community_name": "write_guide"
@@ -950,7 +1841,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L482",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_checksum_mismatch_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_checksum_mismatch_fails",
       "community_name": "write_guide"
@@ -961,7 +1852,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L486",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_orphan_original_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_orphan_original_fails",
       "community_name": "write_guide"
@@ -972,7 +1863,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L491",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_empty_original_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_empty_original_fails",
       "community_name": "write_guide"
@@ -983,7 +1874,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L495",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_non_utf8_original_fails()",
       "id": "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_non_utf8_original_fails",
       "community_name": "write_guide"
@@ -994,7 +1885,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L499",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_unexpected_entries_fail()",
       "id": "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_unexpected_entries_fail",
       "community_name": "write_guide"
@@ -1005,7 +1896,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L507",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_dotfiles_are_ignored()",
       "id": "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_dotfiles_are_ignored",
       "community_name": "write_guide"
@@ -1016,7 +1907,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L514",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_missing_directories_fail()",
       "id": "content_guides_tools_tests_test_verify_guides_originalintegritytest_test_missing_directories_fail",
       "community_name": "write_guide"
@@ -1027,7 +1918,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L520",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": "coremodelconsistencytest",
       "id": "content_guides_tools_tests_test_verify_guides_coremodelconsistencytest",
       "community_name": "write_guide"
@@ -1038,7 +1929,7 @@
       "source_file": "content/guides/tools/tests/test_verify_guides.py",
       "source_location": "L521",
       "_origin": "ast",
-      "community": 22,
+      "community": 81,
       "norm_label": ".test_domains_match_core_model_guide_domain()",
       "id": "content_guides_tools_tests_test_verify_guides_coremodelconsistencytest_test_domains_match_core_model_guide_domain",
       "community_name": "write_guide"
@@ -1049,7 +1940,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "verify_guides.py",
       "id": "content_guides_tools_verify_guides",
       "community_name": "verify_guides.py"
@@ -1060,7 +1951,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L99",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "guide",
       "id": "content_guides_tools_verify_guides_guide",
       "community_name": "verify_guides.py"
@@ -1071,7 +1962,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L110",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "report",
       "id": "content_guides_tools_verify_guides_report",
       "community_name": "verify_guides.py"
@@ -1082,7 +1973,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L118",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "normalize_newlines()",
       "id": "content_guides_tools_verify_guides_normalize_newlines",
       "community_name": "verify_guides.py"
@@ -1093,7 +1984,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L123",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "collapse_whitespace()",
       "id": "content_guides_tools_verify_guides_collapse_whitespace",
       "community_name": "verify_guides.py"
@@ -1104,7 +1995,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L128",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "_protect_escapes()",
       "id": "content_guides_tools_verify_guides_protect_escapes",
       "community_name": "verify_guides.py"
@@ -1115,7 +2006,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L138",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "_restore_escapes()",
       "id": "content_guides_tools_verify_guides_restore_escapes",
       "community_name": "verify_guides.py"
@@ -1126,7 +2017,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L142",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "_strip_block_prefixes()",
       "id": "content_guides_tools_verify_guides_strip_block_prefixes",
       "community_name": "verify_guides.py"
@@ -1137,7 +2028,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L153",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "ordered_list_numbers()",
       "id": "content_guides_tools_verify_guides_ordered_list_numbers",
       "community_name": "verify_guides.py"
@@ -1148,7 +2039,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L174",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "normalize_markdown()",
       "id": "content_guides_tools_verify_guides_normalize_markdown",
       "community_name": "verify_guides.py"
@@ -1159,7 +2050,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L206",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "normalize_original()",
       "id": "content_guides_tools_verify_guides_normalize_original",
       "community_name": "verify_guides.py"
@@ -1170,7 +2061,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L221",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "_parse_frontmatter_value()",
       "id": "content_guides_tools_verify_guides_parse_frontmatter_value",
       "community_name": "verify_guides.py"
@@ -1181,7 +2072,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L265",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "parse_guide_text()",
       "id": "content_guides_tools_verify_guides_parse_guide_text",
       "community_name": "verify_guides.py"
@@ -1192,7 +2083,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L302",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "_validate_date()",
       "id": "content_guides_tools_verify_guides_validate_date",
       "community_name": "verify_guides.py"
@@ -1203,7 +2094,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L320",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "validate_metadata()",
       "id": "content_guides_tools_verify_guides_validate_metadata",
       "community_name": "verify_guides.py"
@@ -1214,7 +2105,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L370",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "describe_difference()",
       "id": "content_guides_tools_verify_guides_describe_difference",
       "community_name": "verify_guides.py"
@@ -1225,7 +2116,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L385",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "validate_links()",
       "id": "content_guides_tools_verify_guides_validate_links",
       "community_name": "verify_guides.py"
@@ -1236,7 +2127,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L412",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "verify_guides_directory()",
       "id": "content_guides_tools_verify_guides_verify_guides_directory",
       "community_name": "verify_guides.py"
@@ -1247,7 +2138,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "path",
       "id": "content_guides_tools_verify_guides_py_path",
       "community_name": "verify_guides.py"
@@ -1258,7 +2149,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L517",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "emit_assets()",
       "id": "content_guides_tools_verify_guides_emit_assets",
       "community_name": "verify_guides.py"
@@ -1269,7 +2160,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L539",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "run_mode()",
       "id": "content_guides_tools_verify_guides_run_mode",
       "community_name": "verify_guides.py"
@@ -1280,7 +2171,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L597",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "parse_args()",
       "id": "content_guides_tools_verify_guides_parse_args",
       "community_name": "verify_guides.py"
@@ -1291,7 +2182,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "namespace",
       "id": "namespace",
       "community_name": "verify_guides.py"
@@ -1302,7 +2193,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L621",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "main()",
       "id": "content_guides_tools_verify_guides_main",
       "community_name": "verify_guides.py"
@@ -1313,7 +2204,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L100",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "a parsed guide file and its metadata.",
       "id": "content_guides_tools_verify_guides_rationale_100",
       "community_name": "verify_guides.py"
@@ -1324,7 +2215,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L111",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "result of a verification run.",
       "id": "content_guides_tools_verify_guides_rationale_111",
       "community_name": "verify_guides.py"
@@ -1335,7 +2226,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L119",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "normalize crlf and cr line endings to lf.",
       "id": "content_guides_tools_verify_guides_rationale_119",
       "community_name": "verify_guides.py"
@@ -1346,7 +2237,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L124",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "collapse every whitespace run to one space and trim the ends.",
       "id": "content_guides_tools_verify_guides_rationale_124",
       "community_name": "verify_guides.py"
@@ -1357,7 +2248,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L143",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "strip allowed markdown block markers (headings, quotes, lists) from a line.",
       "id": "content_guides_tools_verify_guides_rationale_143",
       "community_name": "verify_guides.py"
@@ -1368,7 +2259,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L154",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "return ordered-list marker numbers found at line starts.      outer block marker",
       "id": "content_guides_tools_verify_guides_rationale_154",
       "community_name": "verify_guides.py"
@@ -1379,7 +2270,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L175",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "strip allowed markdown formatting and collapse whitespace.      only structural",
       "id": "content_guides_tools_verify_guides_rationale_175",
       "community_name": "verify_guides.py"
@@ -1390,7 +2281,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L207",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "normalize line endings, whitespace and allowed block markers.      block markers",
       "id": "content_guides_tools_verify_guides_rationale_207",
       "community_name": "verify_guides.py"
@@ -1401,7 +2292,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L222",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "parse one scalar yaml value; return (value, error).",
       "id": "content_guides_tools_verify_guides_rationale_222",
       "community_name": "verify_guides.py"
@@ -1412,7 +2303,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L266",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "split a guide into frontmatter metadata and body.      returns (metadata, body,",
       "id": "content_guides_tools_verify_guides_rationale_266",
       "community_name": "verify_guides.py"
@@ -1423,7 +2314,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L325",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "validate frontmatter fields; return a list of error messages.",
       "id": "content_guides_tools_verify_guides_rationale_325",
       "community_name": "verify_guides.py"
@@ -1434,7 +2325,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L371",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "return a short description of the first word that differs.",
       "id": "content_guides_tools_verify_guides_rationale_371",
       "community_name": "verify_guides.py"
@@ -1445,7 +2336,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L386",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "validate markdown link destinations and flag them for content review.      link",
       "id": "content_guides_tools_verify_guides_rationale_386",
       "community_name": "verify_guides.py"
@@ -1456,7 +2347,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L413",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "verify every guide under ``guides_root`` and return a report.",
       "id": "content_guides_tools_verify_guides_rationale_413",
       "community_name": "verify_guides.py"
@@ -1467,7 +2358,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L518",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "write generated assets: guides/index.json and guides/<id>.md files.",
       "id": "content_guides_tools_verify_guides_rationale_518",
       "community_name": "verify_guides.py"
@@ -1478,7 +2369,7 @@
       "source_file": "content/guides/tools/verify_guides.py",
       "source_location": "L540",
       "_origin": "ast",
-      "community": 24,
+      "community": 82,
       "norm_label": "verify guides for a mode, optionally emit assets, and return an exit code.",
       "id": "content_guides_tools_verify_guides_rationale_540",
       "community_name": "verify_guides.py"
@@ -2460,7 +3351,7 @@
       "community": 16,
       "norm_label": "stozhartheme.kt",
       "id": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhartheme",
-      "community_name": "App Skeleton and Main Activity"
+      "community_name": "SkeletonScreen.kt"
     },
     {
       "label": "StozharTheme()",
@@ -2471,7 +3362,7 @@
       "community": 16,
       "norm_label": "stozhartheme()",
       "id": "core_ui_src_main_kotlin_ua_stozhar_core_ui_theme_stozhartheme_stozhartheme",
-      "community_name": "App Skeleton and Main Activity"
+      "community_name": "SkeletonScreen.kt"
     },
     {
       "label": "build.gradle.kts",
@@ -2945,6 +3836,111 @@
       "norm_label": "env.sh script",
       "id": "scripts_env_sh__entry",
       "community_name": "env.sh Toolchain Environment"
+    },
+    {
+      "label": "owner-build.sh",
+      "file_type": "code",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "_origin": "ast",
+      "community": 78,
+      "norm_label": "owner-build.sh",
+      "id": "scripts_owner_build",
+      "community_name": "owner-build.sh"
+    },
+    {
+      "label": "owner-build.sh script",
+      "file_type": "code",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "_origin": "ast",
+      "community": 78,
+      "norm_label": "owner-build.sh script",
+      "id": "scripts_owner_build_sh__entry",
+      "community_name": "owner-build.sh"
+    },
+    {
+      "label": "usage()",
+      "file_type": "code",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L36",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "_origin": "ast",
+      "community": 78,
+      "norm_label": "usage()",
+      "id": "scripts_owner_build_usage",
+      "community_name": "owner-build.sh"
+    },
+    {
+      "label": "fail()",
+      "file_type": "code",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L66",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "_origin": "ast",
+      "community": 78,
+      "norm_label": "fail()",
+      "id": "scripts_owner_build_fail",
+      "community_name": "owner-build.sh"
+    },
+    {
+      "label": "ensure_parent_dir()",
+      "file_type": "code",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L267",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "_origin": "ast",
+      "community": 78,
+      "norm_label": "ensure_parent_dir()",
+      "id": "scripts_owner_build_ensure_parent_dir",
+      "community_name": "owner-build.sh"
+    },
+    {
+      "label": "generate_password()",
+      "file_type": "code",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L277",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "_origin": "ast",
+      "community": 78,
+      "norm_label": "generate_password()",
+      "id": "scripts_owner_build_generate_password",
+      "community_name": "owner-build.sh"
+    },
+    {
+      "label": "STOZHAR_SIGNING_PROPERTIES",
+      "file_type": "code",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L340",
+      "metadata": {
+        "language": "bash",
+        "kind": "code"
+      },
+      "_origin": "ast",
+      "community": 78,
+      "norm_label": "stozhar_signing_properties",
+      "id": "scripts_owner_build_stozhar_signing_properties",
+      "community_name": "owner-build.sh"
     },
     {
       "label": "setup.sh",
@@ -3756,10 +4752,10 @@
       "source_file": "content/guides/README.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "emergency guides content",
       "id": "content_guides_readme_emergency_guides_content",
-      "community_name": "index.md"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "Layout",
@@ -3767,10 +4763,10 @@
       "source_file": "content/guides/README.md",
       "source_location": "L10",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "layout",
       "id": "content_guides_readme_layout",
-      "community_name": "index.md"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "Guide format",
@@ -3778,10 +4774,10 @@
       "source_file": "content/guides/README.md",
       "source_location": "L25",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "guide format",
       "id": "content_guides_readme_guide_format",
-      "community_name": "index.md"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "Stored originals and verbatim comparison",
@@ -3789,10 +4785,10 @@
       "source_file": "content/guides/README.md",
       "source_location": "L66",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "stored originals and verbatim comparison",
       "id": "content_guides_readme_stored_originals_and_verbatim_comparison",
-      "community_name": "index.md"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "Build and CI behavior",
@@ -3800,10 +4796,10 @@
       "source_file": "content/guides/README.md",
       "source_location": "L95",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "build and ci behavior",
       "id": "content_guides_readme_build_and_ci_behavior",
-      "community_name": "index.md"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "Running the verifier",
@@ -3811,10 +4807,10 @@
       "source_file": "content/guides/README.md",
       "source_location": "L114",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "running the verifier",
       "id": "content_guides_readme_running_the_verifier",
-      "community_name": "index.md"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "Adding a guide (APP-404 workflow)",
@@ -3822,10 +4818,10 @@
       "source_file": "content/guides/README.md",
       "source_location": "L134",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "adding a guide (app-404 workflow)",
       "id": "content_guides_readme_adding_a_guide_app_404_workflow",
-      "community_name": "index.md"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "SHELTERS.md",
@@ -4427,10 +5423,10 @@
       "source_file": "docs/adr/README.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 21,
+      "community": 84,
       "norm_label": "readme.md",
       "id": "docs_adr_readme",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Architecture Decision Records",
@@ -4438,10 +5434,10 @@
       "source_file": "docs/adr/README.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 21,
+      "community": 84,
       "norm_label": "architecture decision records",
       "id": "docs_adr_readme_architecture_decision_records",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Naming and format",
@@ -4449,10 +5445,10 @@
       "source_file": "docs/adr/README.md",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 21,
+      "community": 84,
       "norm_label": "naming and format",
       "id": "docs_adr_readme_naming_and_format",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Process",
@@ -4460,10 +5456,10 @@
       "source_file": "docs/adr/README.md",
       "source_location": "L15",
       "_origin": "ast",
-      "community": 21,
+      "community": 84,
       "norm_label": "process",
       "id": "docs_adr_readme_process",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "Index",
@@ -4471,10 +5467,10 @@
       "source_file": "docs/adr/README.md",
       "source_location": "L23",
       "_origin": "ast",
-      "community": 21,
+      "community": 84,
       "norm_label": "index",
       "id": "docs_adr_readme_index",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "template.md",
@@ -4482,10 +5478,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 21,
+      "community": 84,
       "norm_label": "template.md",
       "id": "docs_adr_template",
-      "community_name": "NNNN. Short decision title"
+      "community_name": "decisions.md"
     },
     {
       "label": "NNNN. Short decision title",
@@ -4493,7 +5489,7 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 21,
+      "community": 85,
       "norm_label": "nnnn. short decision title",
       "id": "docs_adr_template_nnnn_short_decision_title",
       "community_name": "NNNN. Short decision title"
@@ -4504,7 +5500,7 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 21,
+      "community": 85,
       "norm_label": "context",
       "id": "docs_adr_template_context",
       "community_name": "NNNN. Short decision title"
@@ -4515,7 +5511,7 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 21,
+      "community": 85,
       "norm_label": "decision",
       "id": "docs_adr_template_decision",
       "community_name": "NNNN. Short decision title"
@@ -4526,7 +5522,7 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 21,
+      "community": 85,
       "norm_label": "alternatives considered",
       "id": "docs_adr_template_alternatives_considered",
       "community_name": "NNNN. Short decision title"
@@ -4537,7 +5533,7 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L21",
       "_origin": "ast",
-      "community": 21,
+      "community": 85,
       "norm_label": "consequences",
       "id": "docs_adr_template_consequences",
       "community_name": "NNNN. Short decision title"
@@ -4548,7 +5544,7 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L26",
       "_origin": "ast",
-      "community": 21,
+      "community": 85,
       "norm_label": "links",
       "id": "docs_adr_template_links",
       "community_name": "NNNN. Short decision title"
@@ -4634,7 +5630,7 @@
       "label": "See also",
       "file_type": "document",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L77",
+      "source_location": "L79",
       "_origin": "ast",
       "community": 18,
       "norm_label": "see also",
@@ -4658,10 +5654,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "data sources",
       "id": "docs_wiki_data_sources_data_sources",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Verified sources",
@@ -4669,10 +5665,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L9",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "verified sources",
       "id": "docs_wiki_data_sources_verified_sources",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Corrections and caveats found by APP-201",
@@ -4680,10 +5676,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L22",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "corrections and caveats found by app-201",
       "id": "docs_wiki_data_sources_corrections_and_caveats_found_by_app_201",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Rules",
@@ -4691,10 +5687,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L45",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "rules",
       "id": "docs_wiki_data_sources_rules",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Device and packs",
@@ -4702,10 +5698,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L68",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "device and packs",
       "id": "docs_wiki_data_sources_device_and_packs",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "See also",
@@ -4713,10 +5709,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L78",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "see also",
       "id": "docs_wiki_data_sources_see_also",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "decisions.md",
@@ -4724,10 +5720,10 @@
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 84,
       "norm_label": "decisions.md",
       "id": "docs_wiki_decisions",
-      "community_name": "index.md"
+      "community_name": "decisions.md"
     },
     {
       "label": "Fixed Decisions and ADR Process",
@@ -4735,10 +5731,10 @@
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 87,
       "norm_label": "fixed decisions and adr process",
       "id": "docs_wiki_decisions_fixed_decisions_and_adr_process",
-      "community_name": "index.md"
+      "community_name": "Fixed Decisions and ADR Process"
     },
     {
       "label": "Product and platform",
@@ -4746,10 +5742,10 @@
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L6",
       "_origin": "ast",
-      "community": 12,
+      "community": 87,
       "norm_label": "product and platform",
       "id": "docs_wiki_decisions_product_and_platform",
-      "community_name": "index.md"
+      "community_name": "Fixed Decisions and ADR Process"
     },
     {
       "label": "Technology",
@@ -4757,10 +5753,10 @@
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 12,
+      "community": 87,
       "norm_label": "technology",
       "id": "docs_wiki_decisions_technology",
-      "community_name": "index.md"
+      "community_name": "Fixed Decisions and ADR Process"
     },
     {
       "label": "Safety and content",
@@ -4768,10 +5764,10 @@
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L28",
       "_origin": "ast",
-      "community": 12,
+      "community": 87,
       "norm_label": "safety and content",
       "id": "docs_wiki_decisions_safety_and_content",
-      "community_name": "index.md"
+      "community_name": "Fixed Decisions and ADR Process"
     },
     {
       "label": "ADR process",
@@ -4779,10 +5775,10 @@
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L38",
       "_origin": "ast",
-      "community": 12,
+      "community": 87,
       "norm_label": "adr process",
       "id": "docs_wiki_decisions_adr_process",
-      "community_name": "index.md"
+      "community_name": "Fixed Decisions and ADR Process"
     },
     {
       "label": "domain-model.md",
@@ -4801,10 +5797,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "shared domain contracts",
       "id": "docs_wiki_domain_model_shared_domain_contracts",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "Packs and versions",
@@ -4812,10 +5808,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L11",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "packs and versions",
       "id": "docs_wiki_domain_model_packs_and_versions",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "Sources and POI",
@@ -4823,10 +5819,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L40",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "sources and poi",
       "id": "docs_wiki_domain_model_sources_and_poi",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "Device and guides",
@@ -4834,10 +5830,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L63",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "device and guides",
       "id": "docs_wiki_domain_model_device_and_guides",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "Tests and boundaries",
@@ -4845,10 +5841,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L77",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "tests and boundaries",
       "id": "docs_wiki_domain_model_tests_and_boundaries",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "See also",
@@ -4856,10 +5852,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L85",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "see also",
       "id": "docs_wiki_domain_model_see_also",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "graphify.md",
@@ -5076,10 +6072,10 @@
       "source_file": "docs/wiki/index.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 88,
       "norm_label": "stozhar llm wiki \u2014 index",
       "id": "docs_wiki_index_stozhar_llm_wiki_index",
-      "community_name": "index.md"
+      "community_name": "Stozhar LLM Wiki \u2014 Index"
     },
     {
       "label": "Articles",
@@ -5087,32 +6083,120 @@
       "source_file": "docs/wiki/index.md",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 12,
+      "community": 88,
       "norm_label": "articles",
       "id": "docs_wiki_index_articles",
-      "community_name": "index.md"
+      "community_name": "Stozhar LLM Wiki \u2014 Index"
     },
     {
       "label": "Graph entry points",
       "file_type": "document",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L30",
+      "source_location": "L31",
       "_origin": "ast",
-      "community": 12,
+      "community": 88,
       "norm_label": "graph entry points",
       "id": "docs_wiki_index_graph_entry_points",
-      "community_name": "index.md"
+      "community_name": "Stozhar LLM Wiki \u2014 Index"
     },
     {
       "label": "Source of truth",
       "file_type": "document",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L42",
+      "source_location": "L43",
       "_origin": "ast",
-      "community": 12,
+      "community": 88,
       "norm_label": "source of truth",
       "id": "docs_wiki_index_source_of_truth",
+      "community_name": "Stozhar LLM Wiki \u2014 Index"
+    },
+    {
+      "label": "owner-build.md",
+      "file_type": "document",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "owner-build.md",
+      "id": "docs_wiki_owner_build",
       "community_name": "index.md"
+    },
+    {
+      "label": "Owner Builds and Report Export",
+      "file_type": "document",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "owner builds and report export",
+      "id": "docs_wiki_owner_build_owner_builds_and_report_export",
+      "community_name": "Owner Builds and Report Export"
+    },
+    {
+      "label": "Alpha build type",
+      "file_type": "document",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "alpha build type",
+      "id": "docs_wiki_owner_build_alpha_build_type",
+      "community_name": "Owner Builds and Report Export"
+    },
+    {
+      "label": "Persistent external signing",
+      "file_type": "document",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "persistent external signing",
+      "id": "docs_wiki_owner_build_persistent_external_signing",
+      "community_name": "Owner Builds and Report Export"
+    },
+    {
+      "label": "Owner build script",
+      "file_type": "document",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L47",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "owner build script",
+      "id": "docs_wiki_owner_build_owner_build_script",
+      "community_name": "Owner Builds and Report Export"
+    },
+    {
+      "label": "Export report",
+      "file_type": "document",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L79",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "export report",
+      "id": "docs_wiki_owner_build_export_report",
+      "community_name": "Owner Builds and Report Export"
+    },
+    {
+      "label": "Verification",
+      "file_type": "document",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L100",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "verification",
+      "id": "docs_wiki_owner_build_verification",
+      "community_name": "Owner Builds and Report Export"
+    },
+    {
+      "label": "See also",
+      "file_type": "document",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L110",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "see also",
+      "id": "docs_wiki_owner_build_see_also",
+      "community_name": "Owner Builds and Report Export"
     },
     {
       "label": "shelters.md",
@@ -5131,10 +6215,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 79,
       "norm_label": "shelter data sources",
       "id": "docs_wiki_shelters_shelter_data_sources",
-      "community_name": "index.md"
+      "community_name": "Shelter Data Sources"
     },
     {
       "label": "Hard rules",
@@ -5142,10 +6226,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L9",
       "_origin": "ast",
-      "community": 12,
+      "community": 79,
       "norm_label": "hard rules",
       "id": "docs_wiki_shelters_hard_rules",
-      "community_name": "index.md"
+      "community_name": "Shelter Data Sources"
     },
     {
       "label": "Verified machine-readable sources (2026-12-23)",
@@ -5153,10 +6237,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L30",
       "_origin": "ast",
-      "community": 12,
+      "community": 79,
       "norm_label": "verified machine-readable sources (2026-12-23)",
       "id": "docs_wiki_shelters_verified_machine_readable_sources_2026_12_23",
-      "community_name": "index.md"
+      "community_name": "Shelter Data Sources"
     },
     {
       "label": "CP-3 options",
@@ -5164,10 +6248,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L51",
       "_origin": "ast",
-      "community": 12,
+      "community": 79,
       "norm_label": "cp-3 options",
       "id": "docs_wiki_shelters_cp_3_options",
-      "community_name": "index.md"
+      "community_name": "Shelter Data Sources"
     },
     {
       "label": "Attribution (APP-703)",
@@ -5175,10 +6259,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L62",
       "_origin": "ast",
-      "community": 12,
+      "community": 79,
       "norm_label": "attribution (app-703)",
       "id": "docs_wiki_shelters_attribution_app_703",
-      "community_name": "index.md"
+      "community_name": "Shelter Data Sources"
     },
     {
       "label": "See also",
@@ -5186,10 +6270,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L76",
       "_origin": "ast",
-      "community": 12,
+      "community": 79,
       "norm_label": "see also",
       "id": "docs_wiki_shelters_see_also",
-      "community_name": "index.md"
+      "community_name": "Shelter Data Sources"
     },
     {
       "label": "workflow.md",
@@ -5765,6 +6849,27 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "app/build.gradle.kts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_build_gradle",
+      "target": "app_build_gradle_signingvalue"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/build.gradle.kts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_build_gradle_signingvalue",
+      "target": "app_build_gradle_kts_string"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt",
       "source_location": "L10",
       "weight": 1.0,
@@ -5829,7 +6934,87 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L17",
+      "source_location": "L141",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L87",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L32",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L113",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstatusmessage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_failed"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_idle"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L35",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_inprogress"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_saved"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L50",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen",
@@ -5839,7 +7024,124 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
-      "source_location": "L17",
+      "source_location": "L141",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L87",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L113",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstatusmessage",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_failed",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_idle",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L35",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_inprogress",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_saved",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstate"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L147",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_saved"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L149",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_failed"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L79",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_skeletonscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L74",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_skeletonscreen",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L50",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -5847,24 +7149,1022 @@
       "target": "modifier"
     },
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L87",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection",
+      "target": "modifier"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L113",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstatusmessage",
+      "target": "modifier"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L109",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreportsection",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportstatusmessage"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L145",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt",
+      "source_location": "L141",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_exportreport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_skeletonscreen_kt_context"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "app_src_main_kotlin_ua_stozhar_app_stozharapplication",
       "target": "app_src_main_kotlin_ua_stozhar_app_stozharapplication_stozharapplication"
     },
     {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_stozharapplication_stozharapplication",
+      "target": "app_src_main_kotlin_ua_stozhar_app_stozharapplication_stozharapplication_oncreate"
+    },
+    {
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "app_src_main_kotlin_ua_stozhar_app_stozharapplication_stozharapplication",
       "target": "application"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_append"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_error"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_info"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_recentlines"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_warn"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L18",
+      "weight": 1.0,
+      "context": "field",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L21",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_init",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_context"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_init",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_info",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_append"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L26",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_info",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L51",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_append",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L36",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_error",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_recentlines",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L31",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_warn",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_string"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_warn",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_append"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_error",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_append"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_recentlines",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_int"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_recentlines",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_kt_list"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L148",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_appversion"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L163",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_exportedreport"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L58",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_appversion"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L32",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_export"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L141",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_openreportstream"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L72",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_packageinfo"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L82",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writereport"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L93",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writetoappexternalfiles"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L106",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writetodownloads"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L32",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_export",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_exportedreport"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_export",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_appversion"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L53",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_export",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writereport"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_export",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportsnapshot_reportsnapshot"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L58",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_appversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_appversion"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L61",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_appversion",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_packageinfo"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L72",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_packageinfo",
+      "target": "packageinfo"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L82",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writereport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_kt_string"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L90",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writereport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writetoappexternalfiles"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L88",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writereport",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writetodownloads"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L141",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_openreportstream",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L93",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writetoappexternalfiles",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L106",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writetodownloads",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_kt_string"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L125",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_writetodownloads",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_openreportstream"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L141",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_openreportstream",
+      "target": "outputstream"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt",
+      "source_location": "L141",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_reportexporter_openreportstream",
+      "target": "uri"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportformatter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportformatter_reportformatter"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportformatter_reportformatter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportformatter_reportformatter_format"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt",
+      "source_location": "L12",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportformatter_reportformatter_format",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportformatter_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt",
+      "source_location": "L12",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportformatter_reportformatter_format",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportsnapshot_reportsnapshot"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_reportsnapshot",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_reportsnapshot_reportsnapshot"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile_append"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile_tail"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_appendkeepsonlynewestlines",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_appendtruncateslongmessages",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_appendwritestimestampedsanitizedline",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_rejectsnonpositivemaxlines",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_tailhonourslimit",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_tailreturnsemptyformissingfile",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt",
+      "source_location": "L21",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile_append",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile_tail",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile_tail",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_kt_int"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_rollinglogfile_tail",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_rollinglogfile_kt_list"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/SensitiveDataFilter.kt",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_sensitivedatafilter"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/SensitiveDataFilter.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_sensitivedatafilter",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_sensitivedatafilter_redact"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/kotlin/ua/stozhar/app/report/SensitiveDataFilter.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_sensitivedatafilter_redact",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_kt_string"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatcontainsversiondeviceandlogs"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L87",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formathandlesemptylogs"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatheaderhasonlyallowlistedfields"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L67",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatredactscoordinatesinlogs"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt",
+      "source_location": "L95",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatusesunknownwhendevicemodelisblank"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_appendkeepsonlynewestlines"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L68",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_appendtruncateslongmessages"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_appendwritestimestampedsanitizedline"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L80",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_rejectsnonpositivemaxlines"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_tailhonourslimit"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L61",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_tailreturnsemptyformissingfile"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest_teardown"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt",
+      "source_location": "L15",
+      "weight": 1.0,
+      "context": "field",
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_rollinglogfiletest_rollinglogfiletest",
+      "target": "file"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_collapsescontrolcharactersintospaces"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_keepsnormalmessagesintact"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_leavesversionnumbersuntouched"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactsdecimalcoordinatepairs"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactsgeouri"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
+      "target": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactslabeledcoordinates"
     },
     {
       "relation": "contains",
@@ -10557,6 +12857,99 @@
     {
       "relation": "defines",
       "confidence": "EXTRACTED",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L267",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_owner_build",
+      "target": "scripts_owner_build_ensure_parent_dir"
+    },
+    {
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_owner_build",
+      "target": "scripts_owner_build_fail"
+    },
+    {
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L277",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_owner_build",
+      "target": "scripts_owner_build_generate_password"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_owner_build",
+      "target": "scripts_owner_build_sh__entry"
+    },
+    {
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L340",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_owner_build",
+      "target": "scripts_owner_build_stozhar_signing_properties"
+    },
+    {
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_owner_build",
+      "target": "scripts_owner_build_usage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L285",
+      "weight": 1.0,
+      "context": "call",
+      "confidence_score": 1.0,
+      "source": "scripts_owner_build_sh__entry",
+      "target": "scripts_owner_build_ensure_parent_dir"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L85",
+      "weight": 1.0,
+      "context": "call",
+      "confidence_score": 1.0,
+      "source": "scripts_owner_build_sh__entry",
+      "target": "scripts_owner_build_fail"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/owner-build.sh",
+      "source_location": "L81",
+      "weight": 1.0,
+      "context": "call",
+      "confidence_score": 1.0,
+      "source": "scripts_owner_build_sh__entry",
+      "target": "scripts_owner_build_usage"
+    },
+    {
+      "relation": "defines",
+      "confidence": "EXTRACTED",
       "source_file": "scripts/setup.sh",
       "source_location": "L248",
       "weight": 1.0,
@@ -11391,6 +13784,16 @@
     {
       "relation": "references",
       "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L114",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_owner_build",
+      "target": "agents"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
       "source_file": "docs/wiki/workflow.md",
       "source_location": "L3",
       "weight": 1.0,
@@ -12172,7 +14575,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L46",
+      "source_location": "L47",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -12462,7 +14865,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L81",
+      "source_location": "L84",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -12472,7 +14875,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L79",
+      "source_location": "L81",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -12492,7 +14895,17 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L82",
+      "source_location": "L76",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_architecture",
+      "target": "docs_wiki_owner_build"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": "L85",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -12552,7 +14965,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L77",
+      "source_location": "L79",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture_architecture",
@@ -12622,7 +15035,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -12702,7 +15115,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L24",
+      "source_location": "L25",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -12942,7 +15355,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -13042,7 +15455,17 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L26",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_index",
+      "target": "docs_wiki_owner_build"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/index.md",
+      "source_location": "L27",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -13072,7 +15495,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L30",
+      "source_location": "L31",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index_stozhar_llm_wiki_index",
@@ -13082,11 +15505,91 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L42",
+      "source_location": "L43",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index_stozhar_llm_wiki_index",
       "target": "docs_wiki_index_source_of_truth"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_owner_build",
+      "target": "docs_wiki_owner_build_owner_builds_and_report_export"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L113",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_owner_build",
+      "target": "docs_wiki_workflow"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_owner_build_owner_builds_and_report_export",
+      "target": "docs_wiki_owner_build_alpha_build_type"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_owner_build_owner_builds_and_report_export",
+      "target": "docs_wiki_owner_build_export_report"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_owner_build_owner_builds_and_report_export",
+      "target": "docs_wiki_owner_build_owner_build_script"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_owner_build_owner_builds_and_report_export",
+      "target": "docs_wiki_owner_build_persistent_external_signing"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L110",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_owner_build_owner_builds_and_report_export",
+      "target": "docs_wiki_owner_build_see_also"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/owner-build.md",
+      "source_location": "L100",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_owner_build_owner_builds_and_report_export",
+      "target": "docs_wiki_owner_build_verification"
     },
     {
       "relation": "contains",
@@ -13309,5 +15812,5 @@
       "source_file": "docs/wiki/decisions.md"
     }
   ],
-  "built_at_commit": "07ed528920fe4b9a1122f5cca576e2d8d93f0fe9"
+  "built_at_commit": "2ad6f22fb718e02550e599421fe4b0ed6795546d"
 }

@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "docs/STATUS.md": {
-    "mtime": 1798050569.181915,
-    "ast_hash": "318acb2f52f3a7e731d707c8e9e1c5dd",
+    "mtime": 1798051245.8691983,
+    "ast_hash": "c8c3720beed2a4a4c1dd4b7dac3b8393",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -30,8 +30,8 @@
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798049729.3153071,
-    "ast_hash": "d5b524dfc5570984f3c0571fa3ba309e",
+    "mtime": 1798051245.9129422,
+    "ast_hash": "21ce6cd5e0a09808c1986d9deefc4e77",
     "semantic_hash": ""
   },
   "docs/wiki/data-sources.md": {
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/index.md": {
-    "mtime": 1798050569.1855829,
-    "ast_hash": "03c9ddc309add21a5fd87b9412970460",
+    "mtime": 1798051238.0824423,
+    "ast_hash": "f5cef8b26dcc3a40a33f6cae7c54e754",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
@@ -70,8 +70,8 @@
     "semantic_hash": ""
   },
   "app/build.gradle.kts": {
-    "mtime": 1798049145.3785512,
-    "ast_hash": "8ff6eb04e6e679d9e1e175911b8aee91",
+    "mtime": 1798051238.0624423,
+    "ast_hash": "ac7749ad185175c582d3ae6eb9d545c2",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt": {
@@ -80,13 +80,13 @@
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt": {
-    "mtime": 1798049145.3798914,
-    "ast_hash": "bb520862c119a53020df21d25439d2b9",
+    "mtime": 1798051238.0654423,
+    "ast_hash": "a25e8abf0d8d058c3ff696c321c9c9c6",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt": {
-    "mtime": 1798049145.3798914,
-    "ast_hash": "bd687324c44c6efbe742e2148349061e",
+    "mtime": 1798051238.0664423,
+    "ast_hash": "52d85c4f20eedb738721d281093717f3",
     "semantic_hash": ""
   },
   "build.gradle.kts": {
@@ -307,6 +307,61 @@
   "docs/wiki/shelters.md": {
     "mtime": 1798050535.9127743,
     "ast_hash": "f01c5026ac5926dc54a98b7dab85e2fc",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt": {
+    "mtime": 1798051238.0674424,
+    "ast_hash": "58a2d288ee31b44607bfc7d816cf325c",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt": {
+    "mtime": 1798051238.068636,
+    "ast_hash": "885fa6b83b3a3798831fef0ae3c27149",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt": {
+    "mtime": 1798051238.068636,
+    "ast_hash": "df8ce8d33727774fc7bdd75ac848d388",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt": {
+    "mtime": 1798051238.0704424,
+    "ast_hash": "d0220a06c797b60e2c5d04caf851caf2",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt": {
+    "mtime": 1798051238.0704424,
+    "ast_hash": "8ad76e893422f1bd55129a6893b894ee",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/SensitiveDataFilter.kt": {
+    "mtime": 1798051238.0704424,
+    "ast_hash": "4284b0d1f6f26d70ae0fc96c84e8d0a6",
+    "semantic_hash": ""
+  },
+  "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt": {
+    "mtime": 1798051238.0761988,
+    "ast_hash": "3f957696050118420f9a4d9083bafba8",
+    "semantic_hash": ""
+  },
+  "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt": {
+    "mtime": 1798051238.0765293,
+    "ast_hash": "2a40b4ac4fc376624648b4df3269365e",
+    "semantic_hash": ""
+  },
+  "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt": {
+    "mtime": 1798051238.0765293,
+    "ast_hash": "76b4901c36d799fc89caa89f26323520",
+    "semantic_hash": ""
+  },
+  "scripts/owner-build.sh": {
+    "mtime": 1798051238.1094425,
+    "ast_hash": "8d8f699399d4cd4f68cf075bc163c94e",
+    "semantic_hash": ""
+  },
+  "docs/wiki/owner-build.md": {
+    "mtime": 1798051238.0824423,
+    "ast_hash": "2624bb40fdcbac26fe68bd529fc3954f",
     "semantic_hash": ""
   },
   "content/guides/tools/tests/__init__.py": {
