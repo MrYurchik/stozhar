@@ -5,13 +5,13 @@
 ## Key Concepts
 
 - **GenerateGuideAssetsTask** (7 connections) — `feature/guides/build.gradle.kts`
+- **build.gradle.kts** (1 connections) — `feature/guides/build.gradle.kts`
 - **DefaultTask** (1 connections)
 - **DirectoryProperty** (1 connections)
-- **build.gradle.kts** (1 connections) — `feature/guides/build.gradle.kts`
-- **.generate()** (1 connections) — `feature/guides/build.gradle.kts`
-- **String** (1 connections)
-- **Property** (1 connections)
 - **RegularFileProperty** (1 connections)
+- **Property** (1 connections)
+- **String** (1 connections)
+- **.generate()** (1 connections) — `feature/guides/build.gradle.kts`
 
 ## Relationships
 

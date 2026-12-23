@@ -1,11 +1,11 @@
 # index.md
 
-> 15 nodes · cohesion 0.36
+> 16 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **index.md** (14 connections) — `docs/wiki/index.md`
-- **architecture.md** (11 connections) — `docs/wiki/architecture.md`
+- **index.md** (15 connections) — `docs/wiki/index.md`
+- **architecture.md** (12 connections) — `docs/wiki/architecture.md`
 - **data-sources.md** (9 connections) — `docs/wiki/data-sources.md`
 - **AGENTS.md** (8 connections) — `AGENTS.md`
 - **workflow.md** (8 connections) — `docs/wiki/workflow.md`
@@ -19,6 +19,7 @@
 - **device-profile.md** (4 connections) — `docs/wiki/device-profile.md`
 - **graphify.md** (4 connections) — `docs/wiki/graphify.md`
 - **SHELTERS.md** (3 connections) — `docs/SHELTERS.md`
+- **database.md** (3 connections) — `docs/wiki/database.md`
 
 ## Relationships
 
@@ -30,10 +31,10 @@
 - [Architecture Overview](Architecture_Overview.md) (1 shared connections)
 - [APP-201 Data Sources Verification](APP-201_Data_Sources_Verification.md) (1 shared connections)
 - [Data Sources](Data_Sources.md) (1 shared connections)
+- [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (1 shared connections)
 - [Device Capability Profiler](Device_Capability_Profiler.md) (1 shared connections)
 - [Shared Domain Contracts](Shared_Domain_Contracts.md) (1 shared connections)
 - [Graphify and the Knowledge Graph](Graphify_and_the_Knowledge_Graph.md) (1 shared connections)
-- [Emergency Guide Policy](Emergency_Guide_Policy.md) (1 shared connections)
 
 ## Source Files
 
@@ -43,6 +44,7 @@
 - `docs/STATUS.md`
 - `docs/wiki/architecture.md`
 - `docs/wiki/data-sources.md`
+- `docs/wiki/database.md`
 - `docs/wiki/device-profile.md`
 - `docs/wiki/domain-model.md`
 - `docs/wiki/graphify.md`
@@ -55,7 +57,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 98 (100%)
+- EXTRACTED: 103 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

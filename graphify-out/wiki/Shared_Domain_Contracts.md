@@ -5,11 +5,11 @@
 ## Key Concepts
 
 - **Shared Domain Contracts** (6 connections) — `docs/wiki/domain-model.md`
-- **Device and guides** (1 connections) — `docs/wiki/domain-model.md`
 - **Packs and versions** (1 connections) — `docs/wiki/domain-model.md`
-- **See also** (1 connections) — `docs/wiki/domain-model.md`
 - **Sources and POI** (1 connections) — `docs/wiki/domain-model.md`
+- **Device and guides** (1 connections) — `docs/wiki/domain-model.md`
 - **Tests and boundaries** (1 connections) — `docs/wiki/domain-model.md`
+- **See also** (1 connections) — `docs/wiki/domain-model.md`
 
 ## Relationships
 

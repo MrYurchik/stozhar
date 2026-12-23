@@ -16,17 +16,17 @@
 - **DeviceProfileTest** (6 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
 - **.read()** (5 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
 - **.resolveAbi()** (5 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
-- **.readCpuFeatures()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
 - **.readMemory()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
 - **.readStorage()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
+- **.readCpuFeatures()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
 - **.sanitizeCpuFeatures()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
 - **DeviceProbe** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt`
 - **.profile()** (4 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
 - **.profile()** (3 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.`profiles 3 4 6 8 and 12 gb ram devices`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
+- **.`normalizes inconsistent platform readings`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
 - **.`drops total storage smaller than free storage`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
 - **.`keeps absent optional values`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.`normalizes inconsistent platform readings`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.`profiles 3 4 6 8 and 12 gb ram devices`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
 - **.`rejects devices with non positive total ram`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
 - **.`rejects invalid android sdk level`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
 - *... and 25 more nodes in this community*

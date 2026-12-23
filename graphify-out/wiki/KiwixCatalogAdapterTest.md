@@ -8,29 +8,30 @@
 - **.entry()** (15 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **.enqueueFeed()** (11 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **.catalogEntry()** (10 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
+- **String** (5 connections)
 - **.enqueueSidecar()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
+- **.`selects the configured entry and reads its version size date and checksum`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **.`leaves checksum empty when the sidecar is malformed`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **.`normalizes uppercase checksums to lowercase`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
-- **.`selects the configured entry and reads its version size date and checksum`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
-- **String** (5 connections)
+- **.`picks the newest snapshot when the catalogue lists several issues`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
+- **.`leaves checksum empty when the sidecar is missing`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **.`accepts any flavour when the entry does not fix one`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **.`fails when no catalogue entry matches the configured name and flavour`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
-- **.`leaves checksum empty when the sidecar is missing`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
-- **.`picks the newest snapshot when the catalogue lists several issues`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
-- **.`falls back to the updated stamp when dc issued is missing`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **.feed()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
+- **.`falls back to the updated stamp when dc issued is missing`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **KiwixCatalogAdapterTest.kt** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **CatalogFixture** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
+- **MockWebServer** (2 connections)
+- **.setUp()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **.`fails on an HTTP error from the catalogue`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **.`fails on malformed catalogue XML`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
-- **.setUp()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
-- **MockWebServer** (2 connections)
 - **.tearDown()** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt`
 - **Boolean** (1 connections)
 
 ## Relationships
 
-- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [DataSource](DataSource.md) (1 shared connections)
+- [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files
 
