@@ -67,7 +67,8 @@ packs are downloaded.
 ## Repository state
 
 The multi-module Gradle skeleton, static checks, CI, local deploy scripts and
-the `:core:model` shared contracts are in place (APP-003, APP-004, APP-005,
+the `:core:model` shared domain contracts described in
+[domain-model.md](domain-model.md) are in place (APP-003, APP-004, APP-005,
 APP-102). APP-601 adds the `:core:llm` llama.cpp JNI engine. Feature and
 remaining core modules land task by task; this wiki is updated alongside each
 module.
@@ -75,6 +76,7 @@ module.
 ## See also
 
 - [decisions.md](decisions.md) — fixed decisions and ADR process
+- [domain-model.md](domain-model.md) — shared `:core:model` contracts
 - [data-sources.md](data-sources.md) — planned sources and update signals
 - [local-ai.md](local-ai.md) — llama.cpp engine details
 - [workflow.md](workflow.md) — how changes are built, reviewed and merged

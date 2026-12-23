@@ -1,54 +1,91 @@
 # Graph Report - .  (2026-12-23)
 
 ## Corpus Check
-- Corpus is ~7,037 words - fits in a single context window. You may not need a graph.
+- cluster-only mode — file stats not available
 
 ## Summary
-- 38 nodes · 56 edges · 11 communities (6 shown, 5 thin omitted)
-- Extraction: 82% EXTRACTED · 18% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.86)
+- 327 nodes · 375 edges · 74 communities (37 shown, 37 thin omitted)
+- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 21 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c1eccbc4`
+- Built from commit: `56c4f888`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- [[_COMMUNITY_Project Docs, Decisions and ADRs|Project Docs, Decisions and ADRs]]
-- [[_COMMUNITY_Agent Manual and Delivery Workflow|Agent Manual and Delivery Workflow]]
-- [[_COMMUNITY_Project Standards and Onboarding|Project Standards and Onboarding]]
-- [[_COMMUNITY_AI Assistant Core Modules|AI Assistant Core Modules]]
-- [[_COMMUNITY_Content Pack Download System|Content Pack Download System]]
-- [[_COMMUNITY_Emergency Guides and Content Policy|Emergency Guides and Content Policy]]
-- [[_COMMUNITY_Map Feature and Engine|Map Feature and Engine]]
-- [[_COMMUNITY_Core Data Models|Core Data Models]]
-- [[_COMMUNITY_Library Feature Module|Library Feature Module]]
-- [[_COMMUNITY_Tools Feature Module|Tools Feature Module]]
-- [[_COMMUNITY_Bug Reporting Template|Bug Reporting Template]]
+- [[_COMMUNITY_ADR Index|ADR Index]]
+- [[_COMMUNITY_Status Board and Task Tracking|Status Board and Task Tracking]]
+- [[_COMMUNITY_README and Project Overview|README and Project Overview]]
+- [[_COMMUNITY_Architecture coredatabase|Architecture: :core:database]]
+- [[_COMMUNITY_Architecture coredownload|Architecture: :core:download]]
+- [[_COMMUNITY_Emergency Guide Content Rules|Emergency Guide Content Rules]]
+- [[_COMMUNITY_Architecture featuremap|Architecture: :feature:map]]
+- [[_COMMUNITY_Architecture coremodel|Architecture: :core:model]]
+- [[_COMMUNITY_Architecture featurelibrary|Architecture: :feature:library]]
+- [[_COMMUNITY_Architecture featuretools|Architecture: :feature:tools]]
+- [[_COMMUNITY_Bug Report Issue Template|Bug Report Issue Template]]
+- [[_COMMUNITY_setup.sh Toolchain Script|setup.sh Toolchain Script]]
+- [[_COMMUNITY_index|index.md]]
+- [[_COMMUNITY_deploy-local.sh Smoke Script|deploy-local.sh Smoke Script]]
+- [[_COMMUNITY_Agent Manual Roles and Process|Agent Manual: Roles and Process]]
+- [[_COMMUNITY_APP-201 Data Sources Verification|APP-201 Data Sources Verification]]
+- [[_COMMUNITY_App Skeleton and Main Activity|App Skeleton and Main Activity]]
+- [[_COMMUNITY_Development Workflow|Development Workflow]]
+- [[_COMMUNITY_Architecture Overview|Architecture Overview]]
+- [[_COMMUNITY_Graphify Knowledge Graph Docs|Graphify Knowledge Graph Docs]]
+- [[_COMMUNITY_Emergency Guide Policy|Emergency Guide Policy]]
+- [[_COMMUNITY_ADR Template Sections|ADR Template Sections]]
+- [[_COMMUNITY_Data Sources Wiki|Data Sources Wiki]]
+- [[_COMMUNITY_Pull Request Template|Pull Request Template]]
+- [[_COMMUNITY_Fixed Decisions and ADR Process|Fixed Decisions and ADR Process]]
+- [[_COMMUNITY_Application Entry Point|Application Entry Point]]
+- [[_COMMUNITY_check.sh Quality Gate|check.sh Quality Gate]]
+- [[_COMMUNITY_env.sh Toolchain Environment|env.sh Toolchain Environment]]
+- [[_COMMUNITY_Agent Manual Node|Agent Manual Node]]
+- [[_COMMUNITY_Definition of Done|Definition of Done]]
+- [[_COMMUNITY_English-Only Documentation Policy|English-Only Documentation Policy]]
+- [[_COMMUNITY_Task Pickup Checklist|Task Pickup Checklist]]
+- [[_COMMUNITY_ADR Template Node|ADR Template Node]]
+- [[_COMMUNITY_Architecture Documentation Node|Architecture Documentation Node]]
+- [[_COMMUNITY_Architecture corellm|Architecture: :core:llm]]
+- [[_COMMUNITY_Architecture corerag|Architecture: :core:rag]]
+- [[_COMMUNITY_Architecture featureassistant|Architecture: :feature:assistant]]
+- [[_COMMUNITY_Architecture featureguides|Architecture: :feature:guides]]
+- [[_COMMUNITY_Architecture featurepacks|Architecture: :feature:packs]]
+- [[_COMMUNITY_MapEngine Interface|MapEngine Interface]]
+- [[_COMMUNITY_Atomic Pack Download|Atomic Pack Download]]
+- [[_COMMUNITY_Data Sources Documentation Node|Data Sources Documentation Node]]
+- [[_COMMUNITY_Pack Sets Definition|Pack Sets Definition]]
+- [[_COMMUNITY_GPLv3 License Requirement|GPLv3 License Requirement]]
+- [[_COMMUNITY_Graphify Documentation Node|Graphify Documentation Node]]
+- [[_COMMUNITY_source_verified Guide Status|source_verified Guide Status]]
+- [[_COMMUNITY_LLM Wiki Index Node|LLM Wiki Index Node]]
+- [[_COMMUNITY_Workflow check.sh Reference|Workflow: check.sh Reference]]
+- [[_COMMUNITY_Workflow deploy-local.sh Reference|Workflow: deploy-local.sh Reference]]
+- [[_COMMUNITY_Pull Request Template Node|Pull Request Template Node]]
+- [[_COMMUNITY_Offline-First Architecture|Offline-First Architecture]]
+- [[_COMMUNITY_PackVersion|PackVersion]]
+- [[_COMMUNITY_GeoPoint|GeoPoint]]
+- [[_COMMUNITY_DeviceProfileTest|DeviceProfileTest]]
+- [[_COMMUNITY_DataSourceTest|DataSourceTest]]
+- [[_COMMUNITY_GuideDomainTest|GuideDomainTest]]
+- [[_COMMUNITY_GuideDomain.kt|GuideDomain.kt]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `Stozhar Agent Manual` - 14 edges
-2. `Development Workflow` - 10 edges
-3. `Stozhar LLM Wiki Index` - 9 edges
-4. `Fixed Decisions and ADR Process` - 7 edges
-5. `Emergency Guide Policy` - 6 edges
-6. `Architecture Documentation` - 5 edges
-7. `Graphify Knowledge Graph Documentation` - 5 edges
-8. `Stozhar` - 4 edges
-9. `ADR Index` - 4 edges
-10. `scripts/check.sh` - 4 edges
+1. `main()` - 15 edges
+2. `PackVersion` - 14 edges
+3. `Stozhar Data Sources — Verification Report (APP-201)` - 13 edges
+4. `info()` - 12 edges
+5. `die()` - 12 edges
+6. `DataPackTest` - 11 edges
+7. `AGENTS.md — Stozhar Agent Manual` - 11 edges
+8. `Task statuses` - 10 edges
+9. `Development Workflow` - 10 edges
+10. `deploy-local.sh script` - 9 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `English-Only Repository Documentation Policy` --conceptually_related_to--> `Emergency Guide Policy`  [INFERRED]
-  AGENTS.md → docs/wiki/guides-policy.md
-- `Stozhar Agent Manual` --references--> `Stozhar`  [EXTRACTED]
-  AGENTS.md → README.md
-- `Stozhar Agent Manual` --references--> `ADR Index`  [EXTRACTED]
-  AGENTS.md → docs/adr/README.md
-- `Stozhar Agent Manual` --references--> `Fixed Decisions and ADR Process`  [EXTRACTED]
-  AGENTS.md → docs/wiki/decisions.md
-- `Stozhar Agent Manual` --references--> `Stozhar LLM Wiki Index`  [EXTRACTED]
-  AGENTS.md → docs/wiki/index.md
+- None detected - all connections are within the same source files.
 
 ## Import Cycles
 - None detected.
@@ -59,47 +96,107 @@
 - **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **ADR Governance Process** — docs_adr_readme_adr_index, docs_adr_template_adr_template, docs_wiki_decisions_decisions_doc [EXTRACTED 0.95]
 
-## Communities (11 total, 5 thin omitted)
+## Communities (74 total, 37 thin omitted)
 
-### Community 0 - "Project Docs, Decisions and ADRs"
-Cohesion: 0.67
-Nodes (6): ADR Index, ADR Template, Architecture Documentation, Data Sources Documentation, Fixed Decisions and ADR Process, Stozhar LLM Wiki Index
+### Community 1 - "Status Board and Task Tracking"
+Cohesion: 0.14
+Nodes (14): E0. Infrastructure, E1. Foundation, E2. Packs and updates, E3. Map, E4. Knowledge, E5. Tools, E6. Local AI, E7. Release (+6 more)
 
-### Community 1 - "Agent Manual and Delivery Workflow"
-Cohesion: 0.57
-Nodes (7): Stozhar Agent Manual, Task Pickup Checklist, Owner Checkpoints (CP-0 to CP-6), Stozhar Status Board, Graphify Knowledge Graph Documentation, scripts/deploy-local.sh, Development Workflow
+### Community 2 - "README and Project Overview"
+Cohesion: 0.15
+Nodes (12): Building, Building the app, Checks and CI, Contributing, Development environment, License, Local deploy and smoke test, Planned features (+4 more)
 
-### Community 2 - "Project Standards and Onboarding"
+### Community 11 - "setup.sh Toolchain Script"
+Cohesion: 0.23
+Nodes (21): android_sdk_install(), assert_contains(), create_avd(), die(), download_verified(), info(), install_android_sdk_packages(), install_cmdline_tools() (+13 more)
+
+### Community 12 - "index.md"
+Cohesion: 0.13
+Nodes (14): Architecture Decision Records, Index, Naming and format, Process, Device and guides, Packs and versions, See also, Shared Domain Contracts (+6 more)
+
+### Community 13 - "deploy-local.sh Smoke Script"
+Cohesion: 0.20
+Nodes (14): activity_is_focused(), app_has_drawn(), fail(), install_maestro(), launch_metadata_ok(), on_exit(), record_step(), resolve_maestro() (+6 more)
+
+### Community 14 - "Agent Manual: Roles and Process"
+Cohesion: 0.12
+Nodes (17): 10. Repository layout, 1. Immutable decisions, 2. Language policy, 3. Roles, 4. Development process, 5. Definition of Done, 6. Guide content rules, 7. Owner checkpoints (+9 more)
+
+### Community 15 - "APP-201 Data Sources Verification"
+Cohesion: 0.14
+Nodes (13): 1. Map — Mapsforge `ukraine.map`, 2. POI — Mapsforge `ukraine.poi`, 3. Additional POI — Overpass API (per oblast), 4. Settlements — GeoNames `UA.zip`, 5. Routes — BRouter segments, 6. Wikipedia — Kiwix catalogue and ZIM files, 7. AI models — Hugging Face, 8. Guides — `content/guides/` in the APK (+5 more)
+
+### Community 16 - "App Skeleton and Main Activity"
+Cohesion: 0.20
+Nodes (6): MainActivity, SkeletonScreen(), Bundle, ComponentActivity, StozharTheme(), Modifier
+
+### Community 17 - "Development Workflow"
+Cohesion: 0.20
+Nodes (10): Branch and commit rules, Definition of Done, Dependencies and releases, Development Workflow, Forbidden, Parallel work constraints, Pull request flow, Roles (+2 more)
+
+### Community 18 - "Architecture Overview"
+Cohesion: 0.29
+Nodes (7): Architecture, Dependency rules, Module layout, Offline and data model, Repository state, See also, Technology stack
+
+### Community 19 - "Graphify Knowledge Graph Docs"
+Cohesion: 0.29
+Nodes (7): After changing code or docs, Artifacts, Before coding, Graphify and the Knowledge Graph, How the wiki export works, See also, Troubleshooting
+
+### Community 20 - "Emergency Guide Policy"
+Cohesion: 0.29
+Nodes (7): AI behavior, Allowed sources, Emergency Guide Policy, Guide metadata and statuses, See also, Topics in scope, Verbatim requirement
+
+### Community 21 - "ADR Template Sections"
+Cohesion: 0.33
+Nodes (6): Alternatives considered, Consequences, Context, Decision, Links, NNNN. Short decision title
+
+### Community 22 - "Data Sources Wiki"
+Cohesion: 0.33
+Nodes (6): Corrections and caveats found by APP-201, Data Sources, Device and packs, Rules, See also, Verified sources
+
+### Community 23 - "Pull Request Template"
+Cohesion: 0.33
+Nodes (5): Checklist, How to verify, Related task, Screenshots / screen recording, What changed
+
+### Community 24 - "Fixed Decisions and ADR Process"
 Cohesion: 0.40
-Nodes (6): Definition of Done, GPLv3 License Requirement, scripts/check.sh, Pull Request Template, Offline-First Architecture, Stozhar
+Nodes (5): ADR process, Fixed Decisions and ADR Process, Product and platform, Safety and content, Technology
 
-### Community 3 - "AI Assistant Core Modules"
-Cohesion: 0.50
-Nodes (4): :core:database Module, :core:llm Module, :core:rag Module, :feature:assistant Module
+### Community 68 - "PackVersion"
+Cohesion: 0.12
+Nodes (10): DataPack, Boolean, PackType, PackState, Boolean, PackVersion, DataPackTest, Long (+2 more)
 
-### Community 4 - "Content Pack Download System"
-Cohesion: 0.50
-Nodes (4): :core:download Module, :feature:packs Module, Atomic Pack Download (.part + SHA-256), Pack Sets (Minimal, Recommended, Full)
+### Community 69 - "GeoPoint"
+Cohesion: 0.14
+Nodes (10): GeoPoint, isValidLatitude(), isValidLongitude(), Boolean, ofOrNull(), Poi, PoiCategory, GeoPointTest (+2 more)
 
-### Community 5 - "Emergency Guides and Content Policy"
-Cohesion: 0.40
-Nodes (5): Emergency Guide Content Rules, English-Only Repository Documentation Policy, :feature:guides Module, Emergency Guide Policy, source_verified Guide Status
+### Community 70 - "DeviceProfileTest"
+Cohesion: 0.24
+Nodes (4): Abi, DeviceProfile, DeviceProfileTest, Long
+
+### Community 71 - "DataSourceTest"
+Cohesion: 0.24
+Nodes (4): DataSource, SourceType, UpdateSignal, DataSourceTest
 
 ## Knowledge Gaps
-- **13 isolated node(s):** `Offline-First Architecture`, `Bug Report Template`, `Atomic Pack Download (.part + SHA-256)`, `Pack Sets (Minimal, Recommended, Full)`, `scripts/deploy-local.sh` (+8 more)
+- **140 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+135 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **37 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Stozhar Agent Manual` connect `Agent Manual and Delivery Workflow` to `Project Docs, Decisions and ADRs`, `Project Standards and Onboarding`, `Emergency Guides and Content Policy`?**
-  _High betweenness centrality (0.199) - this node is a cross-community bridge._
-- **Why does `Development Workflow` connect `Agent Manual and Delivery Workflow` to `Project Docs, Decisions and ADRs`, `Project Standards and Onboarding`, `Emergency Guides and Content Policy`?**
-  _High betweenness centrality (0.079) - this node is a cross-community bridge._
-- **Why does `Stozhar` connect `Project Standards and Onboarding` to `Agent Manual and Delivery Workflow`?**
-  _High betweenness centrality (0.068) - this node is a cross-community bridge._
-- **Are the 2 inferred relationships involving `Emergency Guide Policy` (e.g. with `Emergency Guide Content Rules` and `English-Only Repository Documentation Policy`) actually correct?**
-  _`Emergency Guide Policy` has 2 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Offline-First Architecture`, `Bug Report Template`, `Atomic Pack Download (.part + SHA-256)` to the rest of the system?**
-  _13 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?**
+  _High betweenness centrality (0.033) - this node is a cross-community bridge._
+- **Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?**
+  _High betweenness centrality (0.026) - this node is a cross-community bridge._
+- **Are the 4 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?**
+  _`PackVersion` has 4 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `PackType`, `SourceType`, `UpdateSignal` to the rest of the system?**
+  _143 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
+  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
+- **Should `index.md` be split into smaller, more focused modules?**
+  _Cohesion score 0.12615384615384614 - nodes in this community are weakly interconnected._
+- **Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?**
+  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._

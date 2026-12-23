@@ -1,20 +1,30 @@
 # Emergency Guide Policy
 
-> God node · 6 connections · `docs/wiki/guides-policy.md`
+> 7 nodes · cohesion 0.29
 
-**Community:** [Emergency Guides and Content Policy](Emergency_Guides_and_Content_Policy.md)
+## Key Concepts
 
-## Connections by Relation
+- **Emergency Guide Policy** (7 connections) — `docs/wiki/guides-policy.md`
+- **AI behavior** (1 connections) — `docs/wiki/guides-policy.md`
+- **Allowed sources** (1 connections) — `docs/wiki/guides-policy.md`
+- **Guide metadata and statuses** (1 connections) — `docs/wiki/guides-policy.md`
+- **See also** (1 connections) — `docs/wiki/guides-policy.md`
+- **Topics in scope** (1 connections) — `docs/wiki/guides-policy.md`
+- **Verbatim requirement** (1 connections) — `docs/wiki/guides-policy.md`
 
-### conceptually_related_to
-- Emergency Guide Content Rules `INFERRED`
-- English-Only Repository Documentation Policy `INFERRED`
+## Relationships
 
-### references
-- [Stozhar Agent Manual](Stozhar_Agent_Manual.md) `EXTRACTED`
-- [Development Workflow](Development_Workflow.md) `EXTRACTED`
-- [Stozhar LLM Wiki Index](Stozhar_LLM_Wiki_Index.md) `EXTRACTED`
-- [Fixed Decisions and ADR Process](Fixed_Decisions_and_ADR_Process.md) `EXTRACTED`
+- [index.md](index.md.md) (1 shared connections)
+
+## Source Files
+
+- `docs/wiki/guides-policy.md`
+
+## Audit Trail
+
+- EXTRACTED: 13 (100%)
+- INFERRED: 0 (0%)
+- AMBIGUOUS: 0 (0%)
 
 ---
 

@@ -1,19 +1,28 @@
 # Fixed Decisions and ADR Process
 
-> God node · 7 connections · `docs/wiki/decisions.md`
+> 5 nodes · cohesion 0.40
 
-**Community:** [Project Docs, Decisions and ADRs](Project_Docs%2C_Decisions_and_ADRs.md)
+## Key Concepts
 
-## Connections by Relation
+- **Fixed Decisions and ADR Process** (5 connections) — `docs/wiki/decisions.md`
+- **ADR process** (1 connections) — `docs/wiki/decisions.md`
+- **Product and platform** (1 connections) — `docs/wiki/decisions.md`
+- **Safety and content** (1 connections) — `docs/wiki/decisions.md`
+- **Technology** (1 connections) — `docs/wiki/decisions.md`
 
-### references
-- [Stozhar Agent Manual](Stozhar_Agent_Manual.md) `EXTRACTED`
-- [Stozhar LLM Wiki Index](Stozhar_LLM_Wiki_Index.md) `EXTRACTED`
-- [Emergency Guide Policy](Emergency_Guide_Policy.md) `EXTRACTED`
-- [Architecture Documentation](Architecture_Documentation.md) `EXTRACTED`
-- [ADR Index](ADR_Index.md) `EXTRACTED`
-- Data Sources Documentation `EXTRACTED`
-- ADR Template `EXTRACTED`
+## Relationships
+
+- [index.md](index.md.md) (1 shared connections)
+
+## Source Files
+
+- `docs/wiki/decisions.md`
+
+## Audit Trail
+
+- EXTRACTED: 9 (100%)
+- INFERRED: 0 (0%)
+- AMBIGUOUS: 0 (0%)
 
 ---
 

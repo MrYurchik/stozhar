@@ -1,24 +1,33 @@
 # Development Workflow
 
-> God node · 10 connections · `docs/wiki/workflow.md`
+> 10 nodes · cohesion 0.20
 
-**Community:** [Agent Manual and Delivery Workflow](Agent_Manual_and_Delivery_Workflow.md)
+## Key Concepts
 
-## Connections by Relation
+- **Development Workflow** (10 connections) — `docs/wiki/workflow.md`
+- **Branch and commit rules** (1 connections) — `docs/wiki/workflow.md`
+- **Definition of Done** (1 connections) — `docs/wiki/workflow.md`
+- **Dependencies and releases** (1 connections) — `docs/wiki/workflow.md`
+- **Forbidden** (1 connections) — `docs/wiki/workflow.md`
+- **Parallel work constraints** (1 connections) — `docs/wiki/workflow.md`
+- **Pull request flow** (1 connections) — `docs/wiki/workflow.md`
+- **Roles** (1 connections) — `docs/wiki/workflow.md`
+- **See also** (1 connections) — `docs/wiki/workflow.md`
+- **Task lifecycle** (1 connections) — `docs/wiki/workflow.md`
 
-### conceptually_related_to
-- Owner Checkpoints (CP-0 to CP-6) `EXTRACTED`
+## Relationships
 
-### references
-- [Stozhar Agent Manual](Stozhar_Agent_Manual.md) `EXTRACTED`
-- [Stozhar LLM Wiki Index](Stozhar_LLM_Wiki_Index.md) `EXTRACTED`
-- [Emergency Guide Policy](Emergency_Guide_Policy.md) `EXTRACTED`
-- [Architecture Documentation](Architecture_Documentation.md) `EXTRACTED`
-- [Graphify Knowledge Graph Documentation](Graphify_Knowledge_Graph_Documentation.md) `EXTRACTED`
-- Stozhar Status Board `EXTRACTED`
-- [scripts/check.sh](scripts-check.sh.md) `EXTRACTED`
-- Task Pickup Checklist `EXTRACTED`
-- scripts/deploy-local.sh `EXTRACTED`
+- [index.md](index.md.md) (1 shared connections)
+
+## Source Files
+
+- `docs/wiki/workflow.md`
+
+## Audit Trail
+
+- EXTRACTED: 19 (100%)
+- INFERRED: 0 (0%)
+- AMBIGUOUS: 0 (0%)
 
 ---
 
