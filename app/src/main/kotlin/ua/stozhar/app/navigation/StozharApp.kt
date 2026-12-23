@@ -111,7 +111,12 @@ private fun StozharNavHost(
         }
         composable(ABOUT_ROUTE) {
             AboutScreen(
-                onBack = { navController.popBackStack() },
+                onBack = {
+                    // Ignore repeat taps after the first pop already left About.
+                    if (navController.currentDestination?.route == ABOUT_ROUTE) {
+                        navController.popBackStack()
+                    }
+                },
                 modifier = Modifier.testTag("screen_about"),
             )
         }
