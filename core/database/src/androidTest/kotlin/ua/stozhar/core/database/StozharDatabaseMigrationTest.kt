@@ -5,7 +5,6 @@ import androidx.sqlite.driver.bundled.BundledSQLiteDriver
 import androidx.sqlite.execSQL
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Before
@@ -13,6 +12,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import ua.stozhar.core.database.migration.DatabaseMigrations
+import java.io.File
 
 /**
  * Verifies the Room migration path with the exported schema files and the
@@ -39,7 +39,7 @@ class StozharDatabaseMigrationTest {
 
     @Before
     fun deleteDatabaseFile() {
-        listOf(databaseFile, databaseFile.resolve("-wal"), databaseFile.resolve("-shm")).forEach { file ->
+        listOf(databaseFile, File("${databaseFile.path}-wal"), File("${databaseFile.path}-shm")).forEach { file ->
             if (file.exists()) {
                 assertTrue("Could not delete ${file.name}", file.delete())
             }
