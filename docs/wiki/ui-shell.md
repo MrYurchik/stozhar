@@ -84,6 +84,8 @@ Ukrainian; non-translatable URLs are marked `translatable="false"`.
 - `AppVersionTest`: `name (code)` formatting.
 - `StozharNavigationTest` (instrumented): five accessible `Role.Tab` tabs,
   tab switching, About screen content and back navigation.
+- `StozharFontScaleTest` (instrumented): the bottom tabs and the About screen
+  stay visible, selectable and reachable with `fontScale = 2f` (200%).
 
 ## See also
 
