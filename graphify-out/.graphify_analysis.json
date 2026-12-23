@@ -93,10 +93,17 @@
       "docs_adr_readme_naming_and_format",
       "docs_adr_readme_process",
       "docs_adr_template",
+      "docs_sources",
       "docs_status",
       "docs_wiki_architecture",
       "docs_wiki_data_sources",
       "docs_wiki_decisions",
+      "docs_wiki_decisions_adr_process",
+      "docs_wiki_decisions_fixed_decisions_and_adr_process",
+      "docs_wiki_decisions_product_and_platform",
+      "docs_wiki_decisions_safety_and_content",
+      "docs_wiki_decisions_technology",
+      "docs_wiki_device_profile",
       "docs_wiki_domain_model",
       "docs_wiki_domain_model_device_and_guides",
       "docs_wiki_domain_model_packs_and_versions",
@@ -153,7 +160,6 @@
       "agents_updating_the_graph_and_wiki"
     ],
     "15": [
-      "docs_sources",
       "docs_sources_1_map_mapsforge_ukraine_map",
       "docs_sources_2_poi_mapsforge_ukraine_poi",
       "docs_sources_3_additional_poi_overpass_api_per_oblast",
@@ -244,11 +250,25 @@
       "github_pull_request_template_what_changed"
     ],
     "24": [
-      "docs_wiki_decisions_adr_process",
-      "docs_wiki_decisions_fixed_decisions_and_adr_process",
-      "docs_wiki_decisions_product_and_platform",
-      "docs_wiki_decisions_safety_and_content",
-      "docs_wiki_decisions_technology"
+      "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe_deviceprobe",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe_deviceprobe_read",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_devicereadings",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_devicereadings_devicereadings",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_abiof",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_drops_total_storage_smaller_than_free_storage",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_keeps_absent_optional_values",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_normalizes_inconsistent_platform_readings",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profiles_3_4_6_8_and_12_gb_ram_devices",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_readings",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_rejects_devices_with_non_positive_total_ram",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_rejects_invalid_android_sdk_level",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_resolves_primary_abi_from_supported_list",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_kt_long",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_kt_string"
     ],
     "25": [
       "app_src_main_kotlin_ua_stozhar_app_stozharapplication",
@@ -407,13 +427,13 @@
       "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_rejects_invalid_invariants",
       "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_stores_a_valid_local_path",
       "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_kt_long",
+      "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_kt_string",
       "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest",
       "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest",
       "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_accepts_a_full_version_descriptor",
       "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_accepts_optional_fields_and_uppercase_checksum",
       "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_differsfrom_compares_version_identity",
-      "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_rejects_blank_value_negative_size_and_malformed_checksum",
-      "string"
+      "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_rejects_blank_value_negative_size_and_malformed_checksum"
     ],
     "69": [
       "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint",
@@ -440,6 +460,15 @@
       "double"
     ],
     "70": [
+      "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_profile",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_resolveabi",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_sanitizecpufeatures",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_toprofile",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_kt_list",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_kt_set",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_kt_string",
       "core_model_src_main_kotlin_ua_stozhar_core_model_deviceprofile",
       "core_model_src_main_kotlin_ua_stozhar_core_model_deviceprofile_abi",
       "core_model_src_main_kotlin_ua_stozhar_core_model_deviceprofile_deviceprofile",
@@ -474,6 +503,47 @@
     "73": [
       "core_model_src_main_kotlin_ua_stozhar_core_model_guidedomain",
       "core_model_src_main_kotlin_ua_stozhar_core_model_guidedomain_guidedomain"
+    ],
+    "74": [
+      "activitymanager",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_read",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readcpufeatures",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readmemory",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readstorage",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_long",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_set",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_string",
+      "pair"
+    ],
+    "75": [
+      "docs_wiki_device_profile_components",
+      "docs_wiki_device_profile_detected_characteristics",
+      "docs_wiki_device_profile_device_capability_profiler",
+      "docs_wiki_device_profile_module_dependencies",
+      "docs_wiki_device_profile_normalization_rules",
+      "docs_wiki_device_profile_see_also",
+      "docs_wiki_device_profile_tests",
+      "docs_wiki_device_profile_usage"
+    ],
+    "76": [
+      "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_featuretokens",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_parse",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_kt_list",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_kt_set",
+      "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_kt_string"
+    ],
+    "77": [
+      "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_merges_features_from_every_core",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_normalizes_feature_names_and_ignores_blank_tokens",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_parses_arm64_features_line",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_parses_x86_flags_line",
+      "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_returns_empty_set_when_features_are_absent"
     ]
   },
   "cohesion": {
@@ -489,10 +559,10 @@
     "9": 1.0,
     "10": 1.0,
     "11": 0.22666666666666666,
-    "12": 0.12615384615384614,
+    "12": 0.0946969696969697,
     "13": 0.19607843137254902,
     "14": 0.11764705882352941,
-    "15": 0.14285714285714285,
+    "15": 0.15384615384615385,
     "16": 0.2,
     "17": 0.2,
     "18": 0.2857142857142857,
@@ -501,7 +571,7 @@
     "21": 0.3333333333333333,
     "22": 0.3333333333333333,
     "23": 0.3333333333333333,
-    "24": 0.4,
+    "24": 0.19883040935672514,
     "25": 0.6666666666666666,
     "26": 1.0,
     "27": 1.0,
@@ -547,10 +617,14 @@
     "67": 1.0,
     "68": 0.11724137931034483,
     "69": 0.14285714285714285,
-    "70": 0.23636363636363636,
+    "70": 0.14736842105263157,
     "71": 0.24444444444444444,
     "72": 0.4,
-    "73": 1.0
+    "73": 1.0,
+    "74": 0.23636363636363636,
+    "75": 0.25,
+    "76": 0.42857142857142855,
+    "77": 0.2857142857142857
   },
   "gods": [
     {
@@ -579,6 +653,11 @@
       "degree": 12
     },
     {
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "label": "DeviceCapabilityProfilerTest",
+      "degree": 11
+    },
+    {
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest",
       "label": "DataPackTest",
       "degree": 11
@@ -597,24 +676,36 @@
       "id": "docs_wiki_workflow_development_workflow",
       "label": "Development Workflow",
       "degree": 10
-    },
-    {
-      "id": "scripts_deploy_local_sh__entry",
-      "label": "deploy-local.sh script",
-      "degree": 9
     }
   ],
-  "surprises": [],
+  "surprises": [
+    {
+      "source": "AndroidDeviceProbe",
+      "target": "DeviceProbe",
+      "source_files": [
+        "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+        "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "implements",
+      "why": "bridges separate communities"
+    }
+  ],
   "questions": [
     {
       "type": "bridge_node",
       "question": "Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?",
-      "why": "High betweenness centrality (0.033) - this node is a cross-community bridge."
+      "why": "High betweenness centrality (0.025) - this node is a cross-community bridge."
     },
     {
       "type": "bridge_node",
       "question": "Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?",
-      "why": "High betweenness centrality (0.026) - this node is a cross-community bridge."
+      "why": "High betweenness centrality (0.020) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Stozhar Data Sources — Verification Report (APP-201)` connect `Stozhar Data Sources — Verification Report (APP-201)` to `index.md`?",
+      "why": "High betweenness centrality (0.019) - this node is a cross-community bridge."
     },
     {
       "type": "verify_inferred",
@@ -624,7 +715,7 @@
     {
       "type": "isolated_nodes",
       "question": "What connects `PackType`, `SourceType`, `UpdateSignal` to the rest of the system?",
-      "why": "143 weakly-connected nodes found - possible documentation gaps or missing edges."
+      "why": "149 weakly-connected nodes found - possible documentation gaps or missing edges."
     },
     {
       "type": "low_cohesion",
@@ -634,12 +725,7 @@
     {
       "type": "low_cohesion",
       "question": "Should `index.md` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.12615384615384614 - nodes in this community are weakly interconnected."
-    },
-    {
-      "type": "low_cohesion",
-      "question": "Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected."
+      "why": "Cohesion score 0.0946969696969697 - nodes in this community are weakly interconnected."
     }
   ]
 }

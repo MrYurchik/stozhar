@@ -67,9 +67,11 @@ packs are downloaded.
 ## Repository state
 
 The multi-module Gradle skeleton, static checks and CI are in place
-(APP-003, APP-004). `:core:model` now defines the shared domain contracts
-described in [domain-model.md](domain-model.md). This wiki is updated
-alongside each module as it lands.
+(APP-003, APP-004). `:core:model` defines the shared domain contracts
+described in [domain-model.md](domain-model.md), and `:core:device` detects
+device capabilities for pack and model selection
+(see [device-profile.md](device-profile.md)). This wiki is updated alongside
+each module as it lands.
 
 ## See also
 
