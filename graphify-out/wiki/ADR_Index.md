@@ -1,14 +1,10 @@
 # ADR Index
 
-> 5 nodes · cohesion 0.67
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
 - **ADR Index** (0 connections) — `docs/adr/README.md`
-- **ADR Template** (0 connections) — `docs/adr/template.md`
-- **Architecture Documentation** (0 connections) — `docs/wiki/architecture.md`
-- **Data Sources Documentation** (0 connections) — `docs/wiki/data-sources.md`
-- **Stozhar LLM Wiki Index** (0 connections) — `docs/wiki/index.md`
 
 ## Relationships
 
@@ -17,10 +13,6 @@
 ## Source Files
 
 - `docs/adr/README.md`
-- `docs/adr/template.md`
-- `docs/wiki/architecture.md`
-- `docs/wiki/data-sources.md`
-- `docs/wiki/index.md`
 
 ## Audit Trail
 

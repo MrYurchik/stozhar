@@ -1,13 +1,10 @@
 # Emergency Guide Content Rules
 
-> 4 nodes · cohesion 0.40
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
 - **Emergency Guide Content Rules** (0 connections) — `AGENTS.md`
-- **English-Only Repository Documentation Policy** (0 connections) — `AGENTS.md`
-- **:feature:guides Module** (0 connections) — `docs/wiki/architecture.md`
-- **source_verified Guide Status** (0 connections) — `docs/wiki/guides-policy.md`
 
 ## Relationships
 
@@ -16,8 +13,6 @@
 ## Source Files
 
 - `AGENTS.md`
-- `docs/wiki/architecture.md`
-- `docs/wiki/guides-policy.md`
 
 ## Audit Trail
 

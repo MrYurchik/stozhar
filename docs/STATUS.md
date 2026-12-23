@@ -42,7 +42,7 @@ Last updated: 2026-12-23 (APP-102).
 
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
-| APP-201 | Source research | APP-001 | TODO | Report `docs/SOURCES.md` |
+| APP-201 | Source research | APP-001 | REVIEW | Report `docs/SOURCES.md`; live verification done, PR open |
 | APP-202 | Source registry | APP-102, APP-201 | TODO | `sources.json` and adapters |
 | APP-203 | Downloader | APP-103, APP-202 | TODO | Pause, resume, retry, integrity, atomic replace |
 | APP-204 | Update check | APP-203 | TODO | Periodic and manual, ETag comparison |

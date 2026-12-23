@@ -1,31 +1,22 @@
 # Task statuses
 
-> 5 nodes · cohesion 0.57
+> God node · 10 connections · `docs/STATUS.md`
 
-## Key Concepts
+**Community:** [Status Board and Task Tracking](Status_Board_and_Task_Tracking.md)
 
-- **Owner checkpoints** (1 connections) — `docs/STATUS.md`
-- **Stozhar Agent Manual** (0 connections) — `AGENTS.md`
-- **Task Pickup Checklist** (0 connections) — `AGENTS.md`
-- **Graphify Knowledge Graph Documentation** (0 connections) — `docs/wiki/graphify.md`
-- **scripts/deploy-local.sh** (0 connections) — `docs/wiki/workflow.md`
+## Connections by Relation
 
-## Relationships
-
-- No strong cross-community connections detected
-
-## Source Files
-
-- `AGENTS.md`
-- `docs/STATUS.md`
-- `docs/wiki/graphify.md`
-- `docs/wiki/workflow.md`
-
-## Audit Trail
-
-- EXTRACTED: 1 (100%)
-- INFERRED: 0 (0%)
-- AMBIGUOUS: 0 (0%)
+### contains
+- Stozhar Status Board `EXTRACTED`
+- E0. Infrastructure `EXTRACTED`
+- E1. Foundation `EXTRACTED`
+- E2. Packs and updates `EXTRACTED`
+- E3. Map `EXTRACTED`
+- E4. Knowledge `EXTRACTED`
+- E5. Tools `EXTRACTED`
+- E6. Local AI `EXTRACTED`
+- E7. Release `EXTRACTED`
+- E8. Post-MVP `EXTRACTED`
 
 ---
 

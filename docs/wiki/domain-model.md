@@ -1,9 +1,10 @@
 # Shared Domain Contracts
 
-`:core:model` is a pure Kotlin/JVM module with no Android, Compose or
-third-party dependencies. It defines the contracts shared by `:core:*` and
-`:feature:*` modules so that storage, sources, downloads, maps and guides
-agree on the same types.
+`:core:model` is a pure Kotlin/JVM module with zero third-party runtime
+dependencies: no Android, Compose or external libraries on the runtime
+classpath (`libs.junit` is test-only). It defines the contracts shared by
+`:core:*` and `:feature:*` modules so that storage, sources, downloads, maps
+and guides agree on the same types.
 
 Package: `ua.stozhar.core.model`.
 

@@ -11,7 +11,7 @@ class DataSourceTest {
             DataSource(
                 id = "map_ukraine",
                 type = SourceType.HTTP_FILE,
-                url = "https://download.mapsforge.org/maps/europe/ukraine.map",
+                url = "https://download.mapsforge.org/maps/v5/europe/ukraine.map",
                 updateSignal = UpdateSignal.HTTP_ETAG,
                 license = "ODbL",
                 attribution = "OpenStreetMap contributors",
