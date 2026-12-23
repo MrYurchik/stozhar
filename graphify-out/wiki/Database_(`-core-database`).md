@@ -1,18 +1,19 @@
 # Database (`:core:database`)
 
-> 9 nodes · cohesion 0.22
+> 10 nodes · cohesion 0.20
 
 ## Key Concepts
 
 - **Database (`:core:database`)** (7 connections) — `docs/wiki/database.md`
 - **Schema** (3 connections) — `docs/wiki/database.md`
 - **Stack** (2 connections) — `docs/wiki/database.md`
-- **Why the bundled driver is mandatory** (1 connections) — `docs/wiki/database.md`
-- **FTS5 table and triggers** (1 connections) — `docs/wiki/database.md`
-- **Search** (1 connections) — `docs/wiki/database.md`
-- **Migrations** (1 connections) — `docs/wiki/database.md`
-- **Tests** (1 connections) — `docs/wiki/database.md`
 - **Consumers** (1 connections) — `docs/wiki/database.md`
+- **Downloads table** (1 connections) — `docs/wiki/database.md`
+- **FTS5 table and triggers** (1 connections) — `docs/wiki/database.md`
+- **Migrations** (1 connections) — `docs/wiki/database.md`
+- **Search** (1 connections) — `docs/wiki/database.md`
+- **Tests** (1 connections) — `docs/wiki/database.md`
+- **Why the bundled driver is mandatory** (1 connections) — `docs/wiki/database.md`
 
 ## Relationships
 
@@ -24,7 +25,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 18 (100%)
+- EXTRACTED: 19 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

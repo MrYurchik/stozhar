@@ -57,6 +57,7 @@ class DownloadWorker(
         trySetForeground(
             runtime.notifications.foregroundInfo(record, record.downloadedBytes, record.totalBytes),
         )
+        val generation = runtime.beginRun(packId)
         val control = PauseControl()
         runtime.registerControl(packId, control)
         return try {
@@ -68,21 +69,25 @@ class DownloadWorker(
                     wifiOnly = runtime.settings.wifiOnly,
                     control = control,
                     listener = listener,
+                    isCurrentRun = { runtime.isCurrentRun(packId, generation) },
                 )
-            finish(runtime, record, outcome)
+            finish(runtime, record, generation, outcome)
         } finally {
-            runtime.unregisterControl(packId)
+            runtime.unregisterControl(packId, control)
         }
     }
 
     private suspend fun finish(
         runtime: DownloadRuntime,
         record: DownloadRecord,
+        generation: Long,
         outcome: DownloadRunOutcome,
     ): Result =
         when (outcome) {
             is DownloadRunOutcome.Installed -> {
-                runtime.notifications.notifyFinished(record, PackState.INSTALLED)
+                if (runtime.isCurrentRun(record.packId, generation)) {
+                    runtime.notifications.notifyFinished(record, PackState.INSTALLED)
+                }
                 Result.success()
             }
 
@@ -91,10 +96,12 @@ class DownloadWorker(
             }
 
             is DownloadRunOutcome.Failed -> {
-                runtime.notifications.notifyFinished(record, PackState.FAILED, outcome.failure.code)
                 if (outcome.failure.retryable && runAttemptCount + 1 < MAX_WORKER_ATTEMPTS) {
                     Result.retry()
                 } else {
+                    if (runtime.isCurrentRun(record.packId, generation)) {
+                        runtime.notifications.notifyFinished(record, PackState.FAILED, outcome.failure.code)
+                    }
                     Result.failure(workDataOf(KEY_ERROR_CODE to outcome.failure.code))
                 }
             }

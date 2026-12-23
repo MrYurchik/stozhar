@@ -26,7 +26,7 @@ intact.
 | `AtomicReplace.kt` | `ATOMIC_MOVE` rename onto the target with a backup/restore fallback |
 | `FileVerifier.kt` | `DefaultFileVerifier` (SHA-256 or size + open check), `Sha256Digest`, `FileOpenCheck` |
 | `FreeSpace.kt` | `FreeSpaceChecker` / `FileFreeSpaceChecker` (`File.usableSpace`) |
-| `DownloadRetryPolicy.kt` | Bounded attempts with exponential backoff |
+| `RetryPolicy.kt` | Bounded attempts with exponential backoff |
 | `DownloadStore.kt` / `RoomDownloadStore.kt` | Store interface + Room-backed implementation and entity mapping |
 | `DownloadRunner.kt` | Runs a record through the engine and persists every state/progress transition |
 | `DownloadSettings.kt` | Wi-Fi-only toggle persisted in `SharedPreferences` (default on) |

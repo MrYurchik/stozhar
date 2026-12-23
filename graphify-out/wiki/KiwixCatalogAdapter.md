@@ -1,63 +1,48 @@
 # KiwixCatalogAdapter
 
-> 82 nodes · cohesion 0.06
+> 23 nodes · cohesion 0.20
 
 ## Key Concepts
 
-- **SourceCheckException** (16 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
-- **SourceVersion** (15 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **KiwixCatalogAdapter** (14 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **.fetchRange()** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
-- **.fetch()** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **String** (11 connections)
-- **OverpassAdapter** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **HttpFileEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **OverpassEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **HttpFileSourceAdapter** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
-- **.versionFrom()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
-- **.notModified()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.toCatalogItem()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **KiwixEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **String** (8 connections)
-- **.conditionalHeaders()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **childElements()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
 - **.check()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
 - **.parseCatalog()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **childElements()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **BundledEntry** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **.queryEndpoint()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.executeQuery()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.parseResponse()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **SourceAdapter** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
-- *... and 57 more nodes in this community*
+- **.parseDocument()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **.parseXml()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **KiwixCatalogAdapter.kt** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **childText()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **.fetchChecksum()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **.fetchText()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **.parseIsoInstant()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **CatalogItem** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **elementName()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **.isAcquisitionLink()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **.resolveUrl()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
+- **Element** (3 connections)
+- **List** (2 connections)
+- **Document** (2 connections)
+- **Boolean** (1 connections)
+- **Instant** (1 connections)
+- **DocumentBuilder** (1 connections)
 
 ## Relationships
 
-- [SourceEntry](SourceEntry.md) (15 shared connections)
-- [PackVersion](PackVersion.md) (12 shared connections)
-- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (6 shared connections)
-- [OverpassAdapterTest](OverpassAdapterTest.md) (3 shared connections)
-- [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
-- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
-- [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)
+- [SourceCheckException](SourceCheckException.md) (7 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [create](create.md) (1 shared connections)
+- [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 379 (88%)
-- INFERRED: 50 (12%)
+- EXTRACTED: 107 (95%)
+- INFERRED: 6 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

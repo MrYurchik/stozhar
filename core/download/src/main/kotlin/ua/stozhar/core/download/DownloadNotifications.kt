@@ -140,10 +140,18 @@ class DownloadNotifications(
                 }
 
                 else -> {
-                    appContext.getString(
-                        R.string.download_notification_failed,
-                        errorCode ?: record.fileName,
-                    ) to android.R.drawable.stat_notify_error
+                    val reason =
+                        when (val message = resolveFailureMessage(errorCode)) {
+                            is FailureMessage.Http -> {
+                                appContext.getString(R.string.download_error_http, message.statusCode)
+                            }
+
+                            is FailureMessage.Resource -> {
+                                appContext.getString(message.resId)
+                            }
+                        }
+                    appContext.getString(R.string.download_notification_failed, reason) to
+                        android.R.drawable.stat_notify_error
                 }
             }
         return NotificationCompat
@@ -208,5 +216,56 @@ class DownloadNotifications(
         private const val ID_MASK = 0x0FFF
         private const val PERCENT_MAX = 100
         private const val PROGRESS_MAX = 100
+        private const val HTTP_CODE_PREFIX = "http_"
+
+        internal fun resolveFailureMessage(errorCode: String?): FailureMessage =
+            when {
+                errorCode == NetworkBlockReason.WIFI_REQUIRED.code -> {
+                    FailureMessage.Resource(R.string.download_error_wifi_required)
+                }
+
+                errorCode == NetworkBlockReason.NO_NETWORK.code -> {
+                    FailureMessage.Resource(R.string.download_error_no_network)
+                }
+
+                errorCode == DownloadFailure.CODE_INSUFFICIENT_SPACE -> {
+                    FailureMessage.Resource(R.string.download_error_insufficient_space)
+                }
+
+                errorCode == DownloadFailure.CODE_INTEGRITY -> {
+                    FailureMessage.Resource(R.string.download_error_integrity)
+                }
+
+                errorCode == DownloadFailure.CODE_IO -> {
+                    FailureMessage.Resource(R.string.download_error_io)
+                }
+
+                errorCode == DownloadFailure.CODE_STORAGE -> {
+                    FailureMessage.Resource(R.string.download_error_storage)
+                }
+
+                errorCode != null && errorCode.startsWith(HTTP_CODE_PREFIX) -> {
+                    val status = errorCode.removePrefix(HTTP_CODE_PREFIX).toIntOrNull()
+                    if (status != null) {
+                        FailureMessage.Http(status)
+                    } else {
+                        FailureMessage.Resource(R.string.download_error_unknown)
+                    }
+                }
+
+                else -> {
+                    FailureMessage.Resource(R.string.download_error_unknown)
+                }
+            }
+    }
+
+    internal sealed interface FailureMessage {
+        data class Resource(
+            val resId: Int,
+        ) : FailureMessage
+
+        data class Http(
+            val statusCode: Int,
+        ) : FailureMessage
     }
 }

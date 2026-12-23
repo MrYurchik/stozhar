@@ -4,8 +4,10 @@ Authoring format and verification gate for Stozhar emergency guides (APP-403).
 Guide content is safety-critical; read the rules in
 [`AGENTS.md`](../../AGENTS.md#6-guide-content-rules) and
 [`docs/wiki/guides-policy.md`](../../docs/wiki/guides-policy.md) before adding
-a guide. Real guide content is added by APP-404; this directory currently
-defines the format, the stored-original layout and the CI gate.
+a guide. APP-403 defined the format, the stored-original layout and the CI
+gate; APP-404 added the first seven verified guides. The source inventory,
+verified numbers and doses, image findings and the dual verification record
+are in [`docs/guides-content.md`](../../docs/guides-content.md).
 
 ## Layout
 
@@ -109,7 +111,8 @@ original, never the comparison.
   before Gradle. GitHub Actions runs `scripts/check.sh`, so a schema error,
   checksum mismatch or edited word blocks the pull request.
 - With zero guides the verifier passes with a warning and emits an empty
-  index; APP-404 adds the first verified guides.
+  index; the seven APP-404 guides are all `source_verified` and are emitted in
+  every mode.
 
 ## Running the verifier
 

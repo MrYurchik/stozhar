@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "docs/STATUS.md": {
-    "mtime": 1798061634.5519285,
-    "ast_hash": "ea387bdbf5ef37b8c17952dfc782cb20",
+    "mtime": 1798063444.8419104,
+    "ast_hash": "665e3e61faa3b9a2fcc5214185729d00",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -30,8 +30,8 @@
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798061634.3248277,
-    "ast_hash": "d18f57dcdf6f52cc505a7852f0475bf1",
+    "mtime": 1798063444.8436968,
+    "ast_hash": "c887b464b25a2347d3a33fa2e6c018e2",
     "semantic_hash": ""
   },
   "docs/wiki/data-sources.md": {
@@ -50,13 +50,13 @@
     "semantic_hash": "3ef3f10fc1188d381e3a26ede9bced84"
   },
   "docs/wiki/guides-policy.md": {
-    "mtime": 1798060393.756986,
-    "ast_hash": "2c9574ef96dce63aec23c0f202d970a6",
+    "mtime": 1798063342.4869409,
+    "ast_hash": "b71d45dd7d5a75747c7f6770190af29a",
     "semantic_hash": ""
   },
   "docs/wiki/index.md": {
-    "mtime": 1798061633.9326177,
-    "ast_hash": "c85ba4aac0e6505146c809064c4ec0c9",
+    "mtime": 1798063342.487224,
+    "ast_hash": "4969617521e42f6d0faf4c94f09a740e",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
@@ -110,8 +110,8 @@
     "semantic_hash": ""
   },
   "core/llm/build.gradle.kts": {
-    "mtime": 1798060393.7520816,
-    "ast_hash": "379429df83ee6e0fdc2568d1cb0afe10",
+    "mtime": 1798063342.484224,
+    "ast_hash": "72a6252ed42c35571ff52c37afbdf206",
     "semantic_hash": ""
   },
   "core/model/build.gradle.kts": {
@@ -200,8 +200,8 @@
     "semantic_hash": ""
   },
   ".github/workflows/ci.yml": {
-    "mtime": 1798060393.746192,
-    "ast_hash": "22785b4fa223d265db8bab06d7d3df58",
+    "mtime": 1798063342.482224,
+    "ast_hash": "5bf784afe2ac45bd2cc4840c15fdef26",
     "semantic_hash": ""
   },
   ".maestro/smoke.yaml": {
@@ -420,8 +420,8 @@
     "semantic_hash": ""
   },
   "content/guides/README.md": {
-    "mtime": 1798060393.7486782,
-    "ast_hash": "b65df90acefe930ceac681103b7c5c2a",
+    "mtime": 1798063342.483224,
+    "ast_hash": "d8b1a63986a4de54e6bacd3e58de0e83",
     "semantic_hash": ""
   },
   "core/sources/src/main/assets/sources.json": {
@@ -594,6 +594,121 @@
     "ast_hash": "4b23ab44c14ee7ea581007c755a5a229",
     "semantic_hash": ""
   },
+  "content/guides/guides/blackout-safety.md": {
+    "mtime": 1798063342.483224,
+    "ast_hash": "1cf640f759f10fbfe8ea0210737dd991",
+    "semantic_hash": ""
+  },
+  "content/guides/guides/cbrn-radiation-chemical.md": {
+    "mtime": 1798063342.483224,
+    "ast_hash": "305f33da4a9ac2fbac18764b632ee0f2",
+    "semantic_hash": ""
+  },
+  "content/guides/guides/first-aid-basic.md": {
+    "mtime": 1798063342.483224,
+    "ast_hash": "d731c11ff332130fd527e71db2a9cd16",
+    "semantic_hash": ""
+  },
+  "content/guides/guides/mine-safety.md": {
+    "mtime": 1798063342.483224,
+    "ast_hash": "e14f57a6ac706fee19fca5da84fb19e1",
+    "semantic_hash": ""
+  },
+  "content/guides/guides/shelling-safety.md": {
+    "mtime": 1798063342.483224,
+    "ast_hash": "b858c39d0d31a4d241ffb7b1eace957f",
+    "semantic_hash": ""
+  },
+  "content/guides/guides/warmth-hypothermia.md": {
+    "mtime": 1798063342.483224,
+    "ast_hash": "e0238160d4bbdbd6bf8d63c52be0b24d",
+    "semantic_hash": ""
+  },
+  "content/guides/guides/water-disinfection.md": {
+    "mtime": 1798063342.483224,
+    "ast_hash": "f82da790a6e9fb6a16d18df468eb3cab",
+    "semantic_hash": ""
+  },
+  "content/guides/originals/blackout-safety.txt": {
+    "mtime": 1798063342.484224,
+    "ast_hash": "1da898fdede8fb1bfaae1248b4a3701a",
+    "semantic_hash": ""
+  },
+  "content/guides/originals/cbrn-radiation-chemical.txt": {
+    "mtime": 1798063342.484224,
+    "ast_hash": "0a704073e1aa77631e9886bb9853602a",
+    "semantic_hash": ""
+  },
+  "content/guides/originals/first-aid-basic.txt": {
+    "mtime": 1798063342.484224,
+    "ast_hash": "1f22c59dc5bb1bee16763cba83eb6d2a",
+    "semantic_hash": ""
+  },
+  "content/guides/originals/mine-safety.txt": {
+    "mtime": 1798063342.484224,
+    "ast_hash": "273ff9b15f7232532157c00d63b2fa5d",
+    "semantic_hash": ""
+  },
+  "content/guides/originals/shelling-safety.txt": {
+    "mtime": 1798063342.484224,
+    "ast_hash": "e7f47572332210f911a8438f5d9c04d3",
+    "semantic_hash": ""
+  },
+  "content/guides/originals/warmth-hypothermia.txt": {
+    "mtime": 1798063342.484224,
+    "ast_hash": "f76b3f03a7970d046149ffef1ed4809b",
+    "semantic_hash": ""
+  },
+  "content/guides/originals/water-disinfection.txt": {
+    "mtime": 1798063342.484224,
+    "ast_hash": "1970862648acf899882b54b11d11290b",
+    "semantic_hash": ""
+  },
+  "docs/guides-content.md": {
+    "mtime": 1798063342.4869409,
+    "ast_hash": "d2e26e5393a5da6ff78524dad2ebc613",
+    "semantic_hash": ""
+  },
+  "core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt": {
+    "mtime": 1798063342.486137,
+    "ast_hash": "3a3409af24dc443511705c78d982194c",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/cpp/stozhar_llm_jni.cpp": {
+    "mtime": 1798063342.486382,
+    "ast_hash": "de688a4bbd68f8b6a5368c10676dff18",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt": {
+    "mtime": 1798063342.4865317,
+    "ast_hash": "54025c6b61cc64ea229ffa19a033d482",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt": {
+    "mtime": 1798063342.4866726,
+    "ast_hash": "e8bb1abb74a6b9efd539921a0d67505e",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt": {
+    "mtime": 1798063342.4866726,
+    "ast_hash": "33c3dfafab0b2f8cca4820ad8a28b9ce",
+    "semantic_hash": ""
+  },
+  "core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt": {
+    "mtime": 1798063342.4869409,
+    "ast_hash": "e1465ab985d5c572cbbcb26403376531",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/cpp/CMakeLists.txt": {
+    "mtime": 1798063342.486137,
+    "ast_hash": "3e275e595d3b6d3882c4c438f63175a5",
+    "semantic_hash": ""
+  },
+  "docs/wiki/local-ai.md": {
+    "mtime": 1798063342.487224,
+    "ast_hash": "1052d5e44b21d7874c556d9be0f6925b",
+    "semantic_hash": ""
+  },
   "core/database/schemas/ua.stozhar.core.database.StozharDatabase/3.json": {
     "mtime": 1798060693.4736931,
     "ast_hash": "31d6ddab406bde223e521a95ecad3c02",
@@ -625,18 +740,18 @@
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt": {
-    "mtime": 1798061684.3667932,
-    "ast_hash": "2dc587d4460a2dce8502ef0d8b8bc09b",
+    "mtime": 1798064087.7477145,
+    "ast_hash": "b0b178406f701545be50e3b6d6583713",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt": {
-    "mtime": 1798061860.2889915,
-    "ast_hash": "cc89748866b3581d6040d3c1792926d5",
+    "mtime": 1798064070.062654,
+    "ast_hash": "76da887647458ec0ae729dcb0fe1ce65",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt": {
-    "mtime": 1798061961.0798745,
-    "ast_hash": "741b431e008de0169cdd07346fd6a963",
+    "mtime": 1798064099.7683878,
+    "ast_hash": "23df12ac3835a1cf1ac7df245e24ee75",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt": {
@@ -655,13 +770,13 @@
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt": {
-    "mtime": 1798061861.3234134,
-    "ast_hash": "e8db97ce2e8965c1eaabab9c475f3767",
+    "mtime": 1798064089.066384,
+    "ast_hash": "32931f6d8b670b29932835068c0ba0bd",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt": {
-    "mtime": 1798061861.5601268,
-    "ast_hash": "9c6deeceee9f18f9261d9c7f685da7c1",
+    "mtime": 1798063468.152823,
+    "ast_hash": "821da336fa90cd8bb3bc7f69a1c18eef",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt": {
@@ -685,8 +800,8 @@
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt": {
-    "mtime": 1798061861.9957325,
-    "ast_hash": "e7b543e5a0cf4315809178638fbb368a",
+    "mtime": 1798063468.0499754,
+    "ast_hash": "0cc7479a23aabb7cefcae9c7c563beef",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt": {
@@ -715,13 +830,13 @@
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt": {
-    "mtime": 1798061859.7159874,
-    "ast_hash": "61e448cf3361a5e5d3178e7a8f6f228d",
+    "mtime": 1798063503.1928418,
+    "ast_hash": "5b94b4413d38b0db31810b10a405bec2",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/DownloadRunnerTest.kt": {
-    "mtime": 1798061860.922649,
-    "ast_hash": "ac6ac5a29bf35007ff70bc217293ec39",
+    "mtime": 1798064070.1144507,
+    "ast_hash": "2be3f03be3d55e21d770a0e6bdc44c53",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt": {
@@ -750,8 +865,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/downloads-module.md": {
-    "mtime": 1798062237.2568226,
-    "ast_hash": "d4ba099a3db015dc1acdb2f4eed3b91b",
+    "mtime": 1798063444.8659403,
+    "ast_hash": "cd4d18148753c145d401f29d6037d865",
     "semantic_hash": ""
   }
 }

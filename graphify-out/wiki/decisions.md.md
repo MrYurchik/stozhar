@@ -1,26 +1,32 @@
 # decisions.md
 
-> 12 nodes · cohesion 0.18
+> 18 nodes · cohesion 0.12
 
 ## Key Concepts
 
 - **decisions.md** (7 connections) — `docs/wiki/decisions.md`
+- **NNNN. Short decision title** (6 connections) — `docs/adr/template.md`
 - **Fixed Decisions and ADR Process** (5 connections) — `docs/wiki/decisions.md`
 - **Architecture Decision Records** (4 connections) — `docs/adr/README.md`
 - **README.md** (3 connections) — `docs/adr/README.md`
 - **template.md** (3 connections) — `docs/adr/template.md`
+- **Index** (1 connections) — `docs/adr/README.md`
 - **Naming and format** (1 connections) — `docs/adr/README.md`
 - **Process** (1 connections) — `docs/adr/README.md`
-- **Index** (1 connections) — `docs/adr/README.md`
-- **Product and platform** (1 connections) — `docs/wiki/decisions.md`
-- **Technology** (1 connections) — `docs/wiki/decisions.md`
-- **Safety and content** (1 connections) — `docs/wiki/decisions.md`
+- **Alternatives considered** (1 connections) — `docs/adr/template.md`
+- **Consequences** (1 connections) — `docs/adr/template.md`
+- **Context** (1 connections) — `docs/adr/template.md`
+- **Decision** (1 connections) — `docs/adr/template.md`
+- **Links** (1 connections) — `docs/adr/template.md`
 - **ADR process** (1 connections) — `docs/wiki/decisions.md`
+- **Product and platform** (1 connections) — `docs/wiki/decisions.md`
+- **Safety and content** (1 connections) — `docs/wiki/decisions.md`
+- **Technology** (1 connections) — `docs/wiki/decisions.md`
 
 ## Relationships
 
-- [index.md](index.md.md) (4 shared connections)
-- [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
+- [index.md](index.md.md) (3 shared connections)
+- [Emergency Guides Content](Emergency_Guides_Content.md) (1 shared connections)
 
 ## Source Files
 
@@ -30,7 +36,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 29 (100%)
+- EXTRACTED: 40 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

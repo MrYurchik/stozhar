@@ -7,8 +7,8 @@
 - **.query()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt`
 - **PoiSearch** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt`
 - **PoiSearch.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt`
-- **String** (1 connections)
 - **Int** (1 connections)
+- **String** (1 connections)
 - **SupportSQLiteQuery** (1 connections)
 
 ## Relationships

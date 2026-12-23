@@ -10,4 +10,12 @@
     <string name="download_notification_paused">Завантаження призупинено</string>
     <string name="download_notification_installed">Завантаження завершено: %1$s</string>
     <string name="download_notification_failed">Не вдалося завантажити: %1$s</string>
+    <string name="download_error_wifi_required">потрібен Wi-Fi</string>
+    <string name="download_error_no_network">немає підключення до мережі</string>
+    <string name="download_error_insufficient_space">недостатньо вільного місця</string>
+    <string name="download_error_http">помилка сервера (HTTP %1$d)</string>
+    <string name="download_error_integrity">помилка перевірки цілісності</string>
+    <string name="download_error_io">помилка вводу-виводу</string>
+    <string name="download_error_storage">помилка сховища</string>
+    <string name="download_error_unknown">невідома помилка</string>
 </resources>

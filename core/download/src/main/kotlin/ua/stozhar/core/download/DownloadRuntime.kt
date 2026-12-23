@@ -8,6 +8,7 @@ import ua.stozhar.core.database.StozharDatabase
 import java.io.File
 import java.time.Duration
 import java.util.concurrent.ConcurrentHashMap
+import java.util.concurrent.atomic.AtomicLong
 
 /**
  * Shared download dependencies used by the WorkManager worker and the
@@ -32,6 +33,7 @@ class DownloadRuntime(
     val settings: DownloadSettings,
 ) {
     private val controls = ConcurrentHashMap<String, PauseControl>()
+    private val generations = ConcurrentHashMap<String, AtomicLong>()
 
     internal fun registerControl(
         packId: String,
@@ -40,9 +42,29 @@ class DownloadRuntime(
         controls[packId] = control
     }
 
-    internal fun unregisterControl(packId: String) {
-        controls.remove(packId)
+    internal fun unregisterControl(
+        packId: String,
+        control: PauseControl,
+    ) {
+        controls.remove(packId, control)
     }
+
+    /**
+     * Advances and returns the run generation for [packId]. Any earlier
+     * worker or coordinator call holding a smaller generation is superseded
+     * and must skip its state/progress writes.
+     */
+    internal fun beginRun(packId: String): Long =
+        generations.computeIfAbsent(packId) { AtomicLong(0L) }.incrementAndGet()
+
+    /** Invalidates any active run of [packId] before queuing, pausing or cancelling. */
+    internal fun invalidateRun(packId: String): Long = beginRun(packId)
+
+    /** True while [generation] is still the latest run generation for [packId]. */
+    internal fun isCurrentRun(
+        packId: String,
+        generation: Long,
+    ): Boolean = generations[packId]?.get() == generation
 
     /** Returns the pause handle of the running download of [packId], if any. */
     fun pauseControl(packId: String): PauseControl? = controls[packId]

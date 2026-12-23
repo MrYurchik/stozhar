@@ -573,6 +573,40 @@ class DownloadEngineTest {
             assertFalse(partFile().exists())
         }
 
+    @Test
+    fun `complete part file matching expected size is verified and installed without network`() =
+        runBlocking {
+            partFile().apply {
+                parentFile?.mkdirs()
+                writeBytes(payloadBytes)
+            }
+
+            val result = engine().execute(spec(), policy(), RecordingObserver())
+
+            assertTrue(result is DownloadResult.Completed)
+            assertEquals(0, server.requestCount)
+            assertArrayEquals(payloadBytes, targetFile().readBytes())
+            assertFalse(partFile().exists())
+        }
+
+    @Test
+    fun `mirror failover continues when first mirror returns conflicting content length`() =
+        runBlocking {
+            server.enqueue(okBytes("wrong".toByteArray()))
+            server.enqueue(okBytes(payloadBytes))
+            val mirrorSpec =
+                spec().copy(
+                    url = server.url("/primary.map").toString(),
+                    mirrors = listOf(server.url("/mirror.map").toString()),
+                )
+
+            val result = engine().execute(mirrorSpec, policy(), RecordingObserver())
+
+            assertTrue(result is DownloadResult.Completed)
+            assertEquals(2, server.requestCount)
+            assertArrayEquals(payloadBytes, targetFile().readBytes())
+        }
+
     private fun zipBytes(): ByteArray {
         val output = ByteArrayOutputStream()
         ZipOutputStream(output).use { zip ->

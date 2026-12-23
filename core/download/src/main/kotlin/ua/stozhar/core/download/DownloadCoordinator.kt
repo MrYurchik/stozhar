@@ -44,9 +44,14 @@ class DownloadCoordinator(
 
     /** Starts (or restarts) the download described by [spec]. */
     suspend fun enqueue(spec: DownloadSpec) {
+        runtime.invalidateRun(spec.packId)
         val previous = runtime.store.find(spec.packId)
         if (previous != null && previous.toSpec() != spec) {
-            runtime.storage.deletePart(spec)
+            val previousSpec = previous.toSpec()
+            runtime.storage.deletePart(previousSpec)
+            if (previousSpec.fileName != spec.fileName) {
+                runtime.storage.deletePart(spec)
+            }
         }
         runtime.store.upsert(DownloadRecord.fromSpec(spec, state = PackState.QUEUED, updatedAt = clock()))
         DownloadWork.enqueue(appContext, spec.packId, runtime.settings.wifiOnly, ExistingWorkPolicy.REPLACE)
@@ -58,26 +63,34 @@ class DownloadCoordinator(
      * reflects the pause even before the worker observes the cancellation.
      */
     suspend fun pause(packId: String) {
+        val generation = runtime.invalidateRun(packId)
         runtime.pauseControl(packId)?.requestPause()
         DownloadWork.cancel(appContext, packId)
-        val record = runtime.store.find(packId) ?: return
-        if (record.state == PackState.INSTALLED) return
-        val partBytes = runtime.storage.partSize(record.toSpec())
-        val total = record.totalBytes
-        val downloaded = if (total != null) minOf(partBytes, total) else partBytes
-        val now = clock()
-        runtime.store.updateProgress(packId, downloaded, total, now)
-        runtime.store.updateState(packId, PackState.PAUSED, null, now)
+        val record = runtime.store.find(packId)
+        if (record != null && record.state != PackState.INSTALLED && runtime.isCurrentRun(packId, generation)) {
+            val partBytes = runtime.storage.partSize(record.toSpec())
+            val total = record.totalBytes
+            val downloaded = if (total != null) minOf(partBytes, total) else partBytes
+            val now = clock()
+            runtime.store.updateProgress(packId, downloaded, total, now)
+            if (runtime.isCurrentRun(packId, generation)) {
+                runtime.store.updateState(packId, PackState.PAUSED, null, now)
+            }
+        }
     }
 
     /** Resumes a paused or failed download of [packId] from its `.part` file. */
     suspend fun resume(packId: String) {
-        val record = runtime.store.find(packId) ?: return
-        if (record.state == PackState.INSTALLED) return
-        val now = clock()
-        runtime.store.updateProgress(packId, record.downloadedBytes, record.totalBytes, now)
-        runtime.store.updateState(packId, PackState.QUEUED, null, now)
-        DownloadWork.enqueue(appContext, packId, runtime.settings.wifiOnly, ExistingWorkPolicy.REPLACE)
+        val generation = runtime.invalidateRun(packId)
+        val record = runtime.store.find(packId)
+        if (record != null && record.state != PackState.INSTALLED && runtime.isCurrentRun(packId, generation)) {
+            val now = clock()
+            runtime.store.updateProgress(packId, record.downloadedBytes, record.totalBytes, now)
+            if (runtime.isCurrentRun(packId, generation)) {
+                runtime.store.updateState(packId, PackState.QUEUED, null, now)
+                DownloadWork.enqueue(appContext, packId, runtime.settings.wifiOnly, ExistingWorkPolicy.REPLACE)
+            }
+        }
     }
 
     /** Retries a failed download; the `.part` file is reused when present. */
@@ -85,6 +98,7 @@ class DownloadCoordinator(
 
     /** Cancels the download of [packId] and deletes its `.part` file and row. */
     suspend fun cancel(packId: String) {
+        runtime.invalidateRun(packId)
         runtime.pauseControl(packId)?.requestPause()
         DownloadWork.cancel(appContext, packId)
         runtime.store.find(packId)?.let { record -> runtime.storage.deletePart(record.toSpec()) }

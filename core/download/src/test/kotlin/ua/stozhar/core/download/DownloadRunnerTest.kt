@@ -252,6 +252,60 @@ class DownloadRunnerTest {
             assertEquals(PackState.FAILED, store.find("map-ukraine")!!.state)
             assertEquals(0, server.requestCount)
         }
+
+    @Test
+    fun `superseded paused run does not overwrite a newer queued resume`() =
+        runBlocking {
+            server.enqueue(
+                MockResponse
+                    .Builder()
+                    .code(200)
+                    .body(payload)
+                    .build(),
+            )
+            val record = DownloadRecord.fromSpec(spec(), state = PackState.QUEUED, updatedAt = 1L)
+            store.upsert(record)
+            val generation =
+                java.util.concurrent.atomic
+                    .AtomicLong(1L)
+            val gen1 = generation.get()
+            val control = PauseControl()
+            var now = 0L
+            val listener =
+                object : DownloadRunListener {
+                    override suspend fun onProgress(
+                        record: DownloadRecord,
+                        downloadedBytes: Long,
+                        totalBytes: Long?,
+                    ) {
+                        // Pause and immediately resume before the unwinding run persists Paused.
+                        control.requestPause()
+                        generation.incrementAndGet()
+                        store.updateState(record.packId, PackState.QUEUED, null, 999L)
+                    }
+                }
+
+            val outcome =
+                DownloadRunner(
+                    engine(clock = {
+                        now += 300L
+                        now
+                    }),
+                    store,
+                ).run(
+                    record = record,
+                    wifiOnly = true,
+                    control = control,
+                    listener = listener,
+                    isCurrentRun = { generation.get() == gen1 },
+                )
+
+            assertTrue(outcome is DownloadRunOutcome.Paused)
+            val stored = store.find(record.packId)!!
+            assertEquals(PackState.QUEUED, stored.state)
+            assertEquals(999L, stored.updatedAt)
+            assertFalse(store.stateHistory.contains(PackState.PAUSED))
+        }
 }
 
 /** In-memory [DownloadStore] used to test state persistence without Room. */

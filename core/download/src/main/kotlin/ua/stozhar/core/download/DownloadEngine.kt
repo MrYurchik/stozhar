@@ -163,8 +163,22 @@ class DownloadEngine(
             null
         }
 
-    private suspend fun attemptOnce(session: TransferSession): AttemptOutcome =
-        when (val transfer = session.transfer()) {
+    private suspend fun attemptOnce(session: TransferSession): AttemptOutcome {
+        val expected = session.spec.expectedSizeBytes
+        if (expected != null && session.partSize() == expected) {
+            session.observer.onState(PackState.VERIFYING)
+            when (val verification = verifier.verify(session.part, session.spec)) {
+                is VerificationOutcome.Valid -> {
+                    return install(session, verification.sha256)
+                }
+
+                is VerificationOutcome.Invalid -> {
+                    session.deletePart()
+                    session.observer.onState(PackState.DOWNLOADING)
+                }
+            }
+        }
+        return when (val transfer = session.transfer()) {
             is TransferOutcome.Complete -> {
                 verifyAndInstall(session)
             }
@@ -185,6 +199,7 @@ class DownloadEngine(
                 AttemptOutcome.Retry(DownloadFailure.Io("Unexpected range restart"))
             }
         }
+    }
 
     private suspend fun verifyAndInstall(session: TransferSession): AttemptOutcome {
         session.observer.onState(PackState.VERIFYING)
@@ -368,8 +383,7 @@ internal class TransferSession(
 
     private fun stopsMirrorFailover(failure: DownloadFailure): Boolean =
         failure is DownloadFailure.InsufficientSpace ||
-            failure is DownloadFailure.Storage ||
-            failure is DownloadFailure.Integrity
+            failure is DownloadFailure.Storage
 
     private suspend fun fetchCandidate(url: String): TransferOutcome {
         val httpUrl = url.toHttpUrlOrNull()

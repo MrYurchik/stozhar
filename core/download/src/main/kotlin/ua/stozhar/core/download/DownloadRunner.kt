@@ -66,18 +66,23 @@ class DownloadRunner(
 ) {
     /**
      * Executes [record]. [wifiOnly] comes from the user-facing Wi-Fi-only
-     * toggle; [control] lets the UI pause a running download.
+     * toggle; [control] lets the UI pause a running download. [isCurrentRun]
+     * guards every store write so a superseded cancelled run cannot overwrite
+     * a newer `QUEUED` or `DOWNLOADING` state after an immediate resume.
      */
     suspend fun run(
         record: DownloadRecord,
         wifiOnly: Boolean,
         control: PauseControl = PauseControl(),
         listener: DownloadRunListener = DownloadRunListener.NONE,
+        isCurrentRun: () -> Boolean = { true },
     ): DownloadRunOutcome {
         val packId = record.packId
         var lastDownloaded = record.downloadedBytes
         var lastTotal = record.totalBytes
-        persistState(packId, PackState.DOWNLOADING, errorCode = null, lastDownloaded, lastTotal)
+        if (!persistState(StateUpdate(packId, PackState.DOWNLOADING, null, lastDownloaded, lastTotal), isCurrentRun)) {
+            return DownloadRunOutcome.Paused(lastDownloaded, lastTotal)
+        }
         listener.onState(PackState.DOWNLOADING, record)
 
         val observer =
@@ -87,7 +92,10 @@ class DownloadRunner(
                     failure: DownloadFailure?,
                 ) {
                     if (state != PackState.DOWNLOADING) {
-                        persistState(packId, state, failure?.code, lastDownloaded, lastTotal)
+                        val update = StateUpdate(packId, state, failure?.code, lastDownloaded, lastTotal)
+                        if (!persistState(update, isCurrentRun)) {
+                            return
+                        }
                     }
                     listener.onState(state, record.copy(downloadedBytes = lastDownloaded, totalBytes = lastTotal))
                 }
@@ -98,7 +106,7 @@ class DownloadRunner(
                 ) {
                     lastDownloaded = downloadedBytes
                     lastTotal = totalBytes ?: lastTotal
-                    persistProgress(packId, lastDownloaded, lastTotal)
+                    if (!persistProgress(packId, lastDownloaded, lastTotal, isCurrentRun)) return
                     listener.onProgress(record, lastDownloaded, lastTotal)
                 }
             }
@@ -114,57 +122,83 @@ class DownloadRunner(
             } catch (ignored: CancellationException) {
                 DownloadResult.Paused(downloadedBytes = lastDownloaded, totalBytes = lastTotal)
             }
-        return persistOutcome(record, result, listener)
+        return persistOutcome(record, result, listener, isCurrentRun)
     }
 
     private suspend fun persistOutcome(
         record: DownloadRecord,
         result: DownloadResult,
         listener: DownloadRunListener,
+        isCurrentRun: () -> Boolean,
     ): DownloadRunOutcome {
         val packId = record.packId
         return when (result) {
             is DownloadResult.Completed -> {
-                persistState(packId, PackState.INSTALLED, null, result.bytes, result.bytes)
-                listener.onState(PackState.INSTALLED, record)
+                val update = StateUpdate(packId, PackState.INSTALLED, null, result.bytes, result.bytes)
+                if (persistState(update, isCurrentRun)) {
+                    listener.onState(PackState.INSTALLED, record)
+                }
                 DownloadRunOutcome.Installed(result.targetPath, result.bytes, result.sha256)
             }
 
             is DownloadResult.Paused -> {
-                persistState(packId, PackState.PAUSED, null, result.downloadedBytes, result.totalBytes)
-                listener.onState(PackState.PAUSED, record)
+                val update = StateUpdate(packId, PackState.PAUSED, null, result.downloadedBytes, result.totalBytes)
+                if (persistState(update, isCurrentRun)) {
+                    listener.onState(PackState.PAUSED, record)
+                }
                 DownloadRunOutcome.Paused(result.downloadedBytes, result.totalBytes)
             }
 
             is DownloadResult.Failed -> {
-                persistState(packId, PackState.FAILED, result.failure.code, result.downloadedBytes, result.totalBytes)
-                listener.onState(PackState.FAILED, record)
+                val update =
+                    StateUpdate(
+                        packId,
+                        PackState.FAILED,
+                        result.failure.code,
+                        result.downloadedBytes,
+                        result.totalBytes,
+                    )
+                if (persistState(update, isCurrentRun)) {
+                    listener.onState(PackState.FAILED, record)
+                }
                 DownloadRunOutcome.Failed(result.failure, result.downloadedBytes, result.totalBytes)
             }
         }
     }
 
+    private data class StateUpdate(
+        val packId: String,
+        val state: PackState,
+        val errorCode: String?,
+        val downloadedBytes: Long,
+        val totalBytes: Long?,
+    )
+
     private suspend fun persistState(
-        packId: String,
-        state: PackState,
-        errorCode: String?,
-        downloadedBytes: Long,
-        totalBytes: Long?,
-    ) {
+        update: StateUpdate,
+        isCurrentRun: () -> Boolean,
+    ): Boolean =
         withContext(NonCancellable) {
+            if (!isCurrentRun()) return@withContext false
+            if (update.state == PackState.PAUSED && store.find(update.packId)?.state == PackState.QUEUED) {
+                return@withContext false
+            }
             val now = clock()
-            store.updateProgress(packId, downloadedBytes, totalBytes, now)
-            store.updateState(packId, state, errorCode, now)
+            store.updateProgress(update.packId, update.downloadedBytes, update.totalBytes, now)
+            if (!isCurrentRun()) return@withContext false
+            store.updateState(update.packId, update.state, update.errorCode, now)
+            true
         }
-    }
 
     private suspend fun persistProgress(
         packId: String,
         downloadedBytes: Long,
         totalBytes: Long?,
-    ) {
+        isCurrentRun: () -> Boolean,
+    ): Boolean =
         withContext(NonCancellable) {
+            if (!isCurrentRun()) return@withContext false
             store.updateProgress(packId, downloadedBytes, totalBytes, clock())
+            true
         }
-    }
 }

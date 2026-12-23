@@ -1,43 +1,55 @@
 # TransferSession
 
-> 19 nodes · cohesion 0.19
+> 82 nodes · cohesion 0.08
 
 ## Key Concepts
 
-- **SkeletonScreen.kt** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- **ExportState** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- **exportReport()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- **SkeletonScreen()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- **ExportReportSection()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **ExportStatusMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- **MainActivity** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **Saved** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- **Failed** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- **Modifier** (3 connections)
-- **Idle** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- **InProgress** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- **StozharTheme()** (2 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
-- **MainActivity.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **ComponentActivity** (1 connections)
-- **Bundle** (1 connections)
-- **Context** (1 connections)
-- **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- **TransferSession** (38 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **Long** (19 connections)
+- **TransferOutcome** (19 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **Failed** (17 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **DownloadFailure** (15 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt`
+- **DownloadEngine.kt** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **DownloadEngine** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.execute()** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **DownloadResult.kt** (13 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt`
+- **.attemptOnce()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.copyBody()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.executeRequest()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.runSingleAttempt()** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.streamBody()** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.runAttempts()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.transferFrom()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **DownloadResult** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt`
+- **.retryOrFail()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.handleResponse()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.pumpBody()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **AttemptOutcome** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.install()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.partSize()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.pausedOutcome()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.reportedDownloaded()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- *... and 57 more nodes in this community*
 
 ## Relationships
 
-- [ReportExporter](ReportExporter.md) (1 shared connections)
+- [PauseControl](PauseControl.md) (5 shared connections)
+- [DownloadSpec](DownloadSpec.md) (3 shared connections)
+- [DownloadEngineTest](DownloadEngineTest.md) (3 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (3 shared connections)
+- [PackState](PackState.md) (2 shared connections)
+- [StozharDatabaseMigrationTest](StozharDatabaseMigrationTest.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 60 (92%)
-- INFERRED: 5 (8%)
+- EXTRACTED: 531 (99%)
+- INFERRED: 4 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---
