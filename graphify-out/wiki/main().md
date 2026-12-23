@@ -7,8 +7,8 @@
 ## Connections by Relation
 
 ### calls
-- [info()](info%28%29.md) `EXTRACTED`
-- [die()](die%28%29.md) `EXTRACTED`
+- info() `EXTRACTED`
+- die() `EXTRACTED`
 - install_cmdline_tools() `EXTRACTED`
 - install_jdk() `EXTRACTED`
 - install_android_sdk_packages() `EXTRACTED`
