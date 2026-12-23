@@ -1,10 +1,10 @@
-# GenerateGuideAssetsTask
+# feature:guides Build
 
 > 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **build.gradle.kts** (1 connections) — `feature/guides/build.gradle.kts`
+- **build.gradle.kts** (0 connections) — `feature/guides/build.gradle.kts`
 
 ## Relationships
 
@@ -16,7 +16,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 1 (100%)
+- EXTRACTED: 0 (0%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
