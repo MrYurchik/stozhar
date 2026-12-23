@@ -1,5 +1,6 @@
 package ua.stozhar.core.llm
 
+import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
@@ -17,19 +18,42 @@ import java.nio.file.Files
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.CopyOnWriteArrayList
 import java.util.concurrent.CountDownLatch
+import java.util.concurrent.LinkedBlockingQueue
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicInteger
 import java.util.concurrent.atomic.AtomicLong
+import kotlin.coroutines.CoroutineContext
 
 class LlmEngineTest {
+    private class QueueDispatcher : CoroutineDispatcher() {
+        private val tasks = LinkedBlockingQueue<Runnable>()
+
+        override fun dispatch(
+            context: CoroutineContext,
+            block: Runnable,
+        ) {
+            tasks.add(block)
+        }
+
+        fun runAll() {
+            while (true) {
+                val task = tasks.poll() ?: return
+                task.run()
+            }
+        }
+    }
+
     private class FakeNativeBridge : LlmNativeBridge {
         private val nextHandle = AtomicLong(1L)
         val loadCalls = CopyOnWriteArrayList<Pair<String, LlmConfig>>()
         val unloadedHandles = CopyOnWriteArrayList<Long>()
         val events = CopyOnWriteArrayList<String>()
         val cancelCalls = AtomicInteger()
+        val resetCancelCalls = AtomicInteger()
+        val generateCalls = AtomicInteger()
         val trimCalls = AtomicInteger()
+        val cancelSequence = CopyOnWriteArrayList<String>()
         private val cancelled = ConcurrentHashMap<Long, AtomicBoolean>()
 
         @Volatile
@@ -38,13 +62,18 @@ class LlmEngineTest {
         @Volatile
         var generateBlock: ((Long, String, GenerationParams, LlmTokenSink) -> NativeGenerationResult)? = null
 
+        @Volatile
+        var unloadBlock: (() -> Unit)? = null
+
         override fun load(
             modelPath: String,
             config: LlmConfig,
         ): Long {
             loadFailure?.let { throw it }
             loadCalls += modelPath to config
-            return nextHandle.getAndIncrement()
+            val handle = nextHandle.getAndIncrement()
+            cancelled[handle] = AtomicBoolean(false)
+            return handle
         }
 
         override fun generate(
@@ -53,12 +82,19 @@ class LlmEngineTest {
             params: GenerationParams,
             sink: LlmTokenSink,
         ): NativeGenerationResult {
+            generateCalls.incrementAndGet()
             events += "generate-start"
             try {
-                val block =
-                    generateBlock
-                        ?: return NativeGenerationResult(STOP_END_OF_GENERATION, 0)
-                return block(handle, prompt, params, sink)
+                // Mirrors the native contract: the cancel flag is sticky for
+                // the whole generation and only resetCancel() clears it.
+                val result =
+                    if (isCancelled(handle)) {
+                        NativeGenerationResult(STOP_CANCELLED, 0)
+                    } else {
+                        generateBlock?.invoke(handle, prompt, params, sink)
+                            ?: NativeGenerationResult(STOP_END_OF_GENERATION, 0)
+                    }
+                return result
             } finally {
                 events += "generate-end"
             }
@@ -66,10 +102,18 @@ class LlmEngineTest {
 
         override fun cancel(handle: Long) {
             cancelCalls.incrementAndGet()
-            cancelled[handle]?.set(true)
+            cancelSequence += "cancel"
+            cancelled.computeIfAbsent(handle) { AtomicBoolean(false) }.set(true)
+        }
+
+        override fun resetCancel(handle: Long) {
+            resetCancelCalls.incrementAndGet()
+            cancelSequence += "reset"
+            cancelled.computeIfAbsent(handle) { AtomicBoolean(false) }.set(false)
         }
 
         override fun unload(handle: Long) {
+            unloadBlock?.invoke()
             events += "unload"
             unloadedHandles += handle
         }
@@ -81,7 +125,7 @@ class LlmEngineTest {
         override fun version(): String = "test-version"
 
         fun registerHandle(handle: Long) {
-            cancelled[handle] = AtomicBoolean(false)
+            cancelled.computeIfAbsent(handle) { AtomicBoolean(false) }
         }
 
         fun isCancelled(handle: Long): Boolean = cancelled[handle]?.get() ?: false
@@ -219,10 +263,12 @@ class LlmEngineTest {
         withModelFile { path ->
             val (engine, bridge) = engineWithFake()
             val started = CountDownLatch(1)
+            val handleRef = AtomicLong()
             bridge.generateBlock = { handle, _, _, sink ->
                 bridge.registerHandle(handle)
-                started.countDown()
+                handleRef.set(handle)
                 sink.onToken("a".toByteArray(Charsets.UTF_8))
+                started.countDown()
                 val deadline = System.nanoTime() + TimeUnit.SECONDS.toNanos(5)
                 while (!bridge.isCancelled(handle) && System.nanoTime() < deadline) {
                     Thread.sleep(5)
@@ -235,17 +281,105 @@ class LlmEngineTest {
                     engine.generate("hello", GenerationParams(maxTokens = 100)).toList()
                 }
             assertTrue(started.await(5, TimeUnit.SECONDS))
-            while (result.isActive && bridge.cancelCalls.get() == 0) {
-                // Wait until the generation is running before requesting cancel.
-                Thread.sleep(5)
-            }
             engine.cancel()
             val events = result.await()
 
             assertTrue(bridge.cancelCalls.get() >= 1)
+            assertTrue(bridge.isCancelled(handleRef.get()))
             val completed = events.last() as GenerationEvent.Completed
             assertEquals(StopReason.CANCELLED, completed.stopReason)
             assertEquals(1, completed.generatedTokens)
+        }
+
+    @Test
+    fun cancelBeforeNativeGenerateStartsIsNotLost() =
+        withModelFile { path ->
+            val bridge = FakeNativeBridge()
+            val workerDispatcher = QueueDispatcher()
+            val engine = LlmEngine(bridge, workerDispatcher)
+            engine.load(path)
+            val result = async(Dispatchers.Default) { engine.generate("hello").toList() }
+            val deadline = System.nanoTime() + TimeUnit.SECONDS.toNanos(5)
+            while (bridge.resetCancelCalls.get() == 0 && System.nanoTime() < deadline) {
+                Thread.sleep(1)
+            }
+            assertEquals(1, bridge.resetCancelCalls.get())
+            // The worker task is queued on the test dispatcher, so cancel()
+            // lands after beginGeneration() but before bridge.generate().
+            assertEquals(0, bridge.generateCalls.get())
+
+            engine.cancel()
+            workerDispatcher.runAll()
+            val events = result.await()
+
+            assertEquals(1, events.size)
+            val completed = events.single() as GenerationEvent.Completed
+            assertEquals(StopReason.CANCELLED, completed.stopReason)
+            assertEquals(0, completed.generatedTokens)
+            assertEquals(0, bridge.generateCalls.get())
+            assertEquals(listOf("reset", "cancel"), bridge.cancelSequence.toList())
+            assertEquals(1, bridge.cancelCalls.get())
+            engine.unload()
+            assertFalse(engine.isLoaded)
+        }
+
+    @Test
+    fun beginGenerationClearsStaleCancelFlag() =
+        withModelFile { path ->
+            val (engine, bridge) = engineWithFake()
+            engine.load(path)
+            engine.cancel()
+            assertTrue(bridge.isCancelled(1L))
+            bridge.generateBlock = { _, _, _, sink ->
+                sink.onToken("ok".toByteArray(Charsets.UTF_8))
+                NativeGenerationResult(STOP_END_OF_GENERATION, 1)
+            }
+
+            val events = engine.generate("hello").toList()
+
+            assertFalse(bridge.isCancelled(1L))
+            assertEquals(GenerationEvent.Token("ok"), events.first())
+            assertEquals(
+                StopReason.END_OF_GENERATION,
+                (events.last() as GenerationEvent.Completed).stopReason,
+            )
+            engine.unload()
+        }
+
+    @Test
+    fun cancelWaitsForInFlightUnloadAndSkipsFreedHandle() =
+        withModelFile { path ->
+            val (engine, bridge) = engineWithFake()
+            val unloadEntered = CountDownLatch(1)
+            val releaseUnload = CountDownLatch(1)
+            bridge.unloadBlock = {
+                unloadEntered.countDown()
+                assertTrue(releaseUnload.await(5, TimeUnit.SECONDS))
+            }
+            engine.load(path)
+            val unloading = async(Dispatchers.Default) { engine.unload() }
+            assertTrue(unloadEntered.await(5, TimeUnit.SECONDS))
+
+            val cancelReturned = CountDownLatch(1)
+            val cancelThread =
+                Thread {
+                    engine.cancel()
+                    cancelReturned.countDown()
+                }
+            cancelThread.start()
+            // unload() holds the native session lock while freeing the handle,
+            // so cancel() must not dispatch to the bridge concurrently.
+            assertFalse(cancelReturned.await(200, TimeUnit.MILLISECONDS))
+            assertEquals(0, bridge.cancelCalls.get())
+
+            releaseUnload.countDown()
+            unloading.await()
+            assertTrue(cancelReturned.await(5, TimeUnit.SECONDS))
+            cancelThread.join()
+
+            assertEquals(0, bridge.cancelCalls.get())
+            assertEquals(listOf(1L), bridge.unloadedHandles)
+            assertFalse(engine.isLoaded)
         }
 
     @Test

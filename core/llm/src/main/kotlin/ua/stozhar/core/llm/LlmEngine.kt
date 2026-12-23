@@ -2,9 +2,11 @@ package ua.stozhar.core.llm
 
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.channels.awaitClose
+import kotlinx.coroutines.channels.trySendBlocking
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.callbackFlow
 import kotlinx.coroutines.launch
@@ -22,13 +24,20 @@ import java.io.File
  */
 class LlmEngine internal constructor(
     private val bridge: LlmNativeBridge,
+    private val workerDispatcher: CoroutineDispatcher = Dispatchers.IO,
 ) {
     constructor() : this(JniLlmBridge)
 
+    /**
+     * Serializes native [LlmNativeBridge.cancel], [LlmNativeBridge.resetCancel]
+     * and [LlmNativeBridge.unload] calls so a session handle can never be
+     * freed while a cancel request is being dispatched to it.
+     */
+    private val nativeLock = Any()
     private val lock = Any()
     private var handle: Long = 0L
     private var busy = false
-    private var activeGeneration: CompletableDeferred<Unit>? = null
+    private var activeGeneration: Generation? = null
 
     /** True while a model is loaded and not being unloaded. */
     val isLoaded: Boolean
@@ -87,19 +96,29 @@ class LlmEngine internal constructor(
         params: GenerationParams = GenerationParams(),
     ): Flow<GenerationEvent> =
         callbackFlow {
-            val sessionHandle = beginGeneration()
+            val generation = beginGeneration()
             val startedAtNanos = System.nanoTime()
             val sink =
                 LlmTokenSink { utf8 ->
-                    trySend(GenerationEvent.Token(String(utf8, Charsets.UTF_8)))
+                    // The native decode thread may outpace the collector; block
+                    // instead of dropping tokens when the flow buffer is full.
+                    trySendBlocking(GenerationEvent.Token(String(utf8, Charsets.UTF_8)))
                 }
             val worker =
-                launch(Dispatchers.IO) {
+                launch(workerDispatcher) {
                     try {
-                        val result = bridge.generate(sessionHandle, prompt, params, sink)
+                        val result =
+                            if (generation.isCancelled()) {
+                                NativeGenerationResult(STOP_CODE_CANCELLED, 0)
+                            } else {
+                                bridge.generate(generation.handle, prompt, params, sink)
+                            }
                         val reason = stopReasonFor(result.stopCode)
                         val elapsedMs = (System.nanoTime() - startedAtNanos) / NANOS_PER_MILLI
-                        trySend(GenerationEvent.Completed(reason, result.generatedTokens, elapsedMs))
+                        synchronized(lock) { generation.finished = true }
+                        trySendBlocking(
+                            GenerationEvent.Completed(reason, result.generatedTokens, elapsedMs),
+                        )
                         close()
                     } catch (cancelled: CancellationException) {
                         throw cancelled
@@ -109,7 +128,7 @@ class LlmEngine internal constructor(
                 }
             try {
                 awaitClose {
-                    bridge.cancel(sessionHandle)
+                    cancelGeneration(generation)
                 }
             } finally {
                 withContext(NonCancellable) {
@@ -126,9 +145,16 @@ class LlmEngine internal constructor(
      * between tokens and aborts prompt processing through its abort callback.
      */
     fun cancel() {
-        val current = synchronized(lock) { handle }
-        if (current != 0L) {
-            bridge.cancel(current)
+        synchronized(nativeLock) {
+            val target =
+                synchronized(lock) {
+                    val generation = activeGeneration
+                    generation?.cancelled = true
+                    generation?.handle ?: handle
+                }
+            if (target != 0L) {
+                bridge.cancel(target)
+            }
         }
     }
 
@@ -139,22 +165,31 @@ class LlmEngine internal constructor(
      */
     suspend fun unload() {
         val currentHandle: Long
-        val pending: CompletableDeferred<Unit>?
+        val pending: Generation?
         synchronized(lock) {
             check(handle != 0L) { "Model is not loaded" }
             check(!busy) { "Engine is busy" }
             busy = true
             currentHandle = handle
             pending = activeGeneration
+            pending?.cancelled = true
         }
         if (pending != null) {
-            bridge.cancel(currentHandle)
+            cancelGeneration(pending)
         }
         withContext(NonCancellable) {
             try {
-                pending?.await()
-                synchronized(lock) { handle = 0L }
-                withContext(Dispatchers.IO) { bridge.unload(currentHandle) }
+                pending?.done?.await()
+                withContext(Dispatchers.IO) {
+                    // Holding nativeLock while freeing the session keeps
+                    // cancel() from dispatching to a handle that no longer
+                    // exists; the handle is cleared first so late cancels
+                    // observe no loaded model.
+                    synchronized(nativeLock) {
+                        synchronized(lock) { handle = 0L }
+                        bridge.unload(currentHandle)
+                    }
+                }
             } finally {
                 synchronized(lock) {
                     if (handle == currentHandle) {
@@ -175,13 +210,41 @@ class LlmEngine internal constructor(
         }
     }
 
-    private fun beginGeneration(): Long {
-        synchronized(lock) {
-            check(handle != 0L) { "Model is not loaded" }
-            check(!busy) { "Engine is busy" }
-            check(activeGeneration == null) { "Generation is already running" }
-            activeGeneration = CompletableDeferred()
-            return handle
+    private fun beginGeneration(): Generation =
+        synchronized(nativeLock) {
+            synchronized(lock) {
+                check(handle != 0L) { "Model is not loaded" }
+                check(!busy) { "Engine is busy" }
+                check(activeGeneration == null) { "Generation is already running" }
+                // Clear a cancel flag left by a previous generation (or by a
+                // cancel() call while idle) before publishing the generation.
+                // Holding nativeLock makes this atomic with respect to
+                // cancel()/unload(), so a cancel that arrives after
+                // publication is never wiped by the native generate call.
+                bridge.resetCancel(handle)
+                val generation = Generation(handle)
+                activeGeneration = generation
+                generation
+            }
+        }
+
+    private fun cancelGeneration(generation: Generation) {
+        synchronized(nativeLock) {
+            val notifyNative =
+                synchronized(lock) {
+                    if (generation.finished) {
+                        false
+                    } else {
+                        generation.cancelled = true
+                        true
+                    }
+                }
+            // The generation is still active, so unload() cannot have freed
+            // the handle yet; nativeLock keeps that ordering even if a
+            // concurrent unload is already waiting for this generation.
+            if (notifyNative) {
+                bridge.cancel(generation.handle)
+            }
         }
     }
 
@@ -192,7 +255,18 @@ class LlmEngine internal constructor(
                 activeGeneration = null
                 current
             }
-        pending?.complete(Unit)
+        pending?.done?.complete(Unit)
+    }
+
+    /** State of one in-flight generation; fields are guarded by [lock]. */
+    private inner class Generation(
+        val handle: Long,
+    ) {
+        val done = CompletableDeferred<Unit>()
+        var cancelled: Boolean = false
+        var finished: Boolean = false
+
+        fun isCancelled(): Boolean = synchronized(lock) { cancelled }
     }
 
     private fun stopReasonFor(stopCode: Int): StopReason =

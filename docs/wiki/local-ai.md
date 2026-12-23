@@ -73,10 +73,14 @@ zipalign -c -P 16 -v 4 core/llm/build/outputs/apk/androidTest/debug/llm-debug-an
 - `StopReason` — `END_OF_GENERATION`, `MAX_TOKENS`, `CONTEXT_LIMIT`,
   `CANCELLED`.
 - `LlmEngine.cancel()` — thread-safe cancellation request; produces
-  `Completed(CANCELLED)` when called during collection.
+  `Completed(CANCELLED)` when called during collection. The cancel flag is
+  sticky for the active generation: `beginGeneration()` clears any stale flag
+  before publishing the generation, so a cancel that arrives before the native
+  decode loop starts is never lost.
 - `LlmEngine.unload()` — cancels an active generation, waits for the native
-  call to return, and frees the model and context. It is safe to load a new
-  model afterwards.
+  call to return, and frees the model and context. Native cancel and unload
+  dispatch are serialized, so a handle can never be freed while a cancel
+  request is using it. It is safe to load a new model afterwards.
 - `LlmEngine.trimHeap()` — asks the native allocator to release unused pages.
 - `LlmEngine.isLoaded`, `LlmEngine.nativeVersion` — state and llama.cpp
   version diagnostics.
@@ -93,10 +97,19 @@ Failures from llama.cpp surface as `LlmNativeException` (a subclass of
   llama_vocab, llama_batch_ext, ... }`; it is never shared across engines.
 - `LlmTokenSink.onToken(ByteArray)` receives UTF-8 bytes. C++ buffers partial
   code points before emitting, so every chunk decoded by Kotlin is valid text.
-  Bytes are used instead of JNI strings to avoid modified-UTF-8 limitations for
+  If generation stops on `MAX_TOKENS`/`CONTEXT_LIMIT` in the middle of a
+  multi-byte code point, the incomplete trailing bytes are dropped. Bytes are
+  used instead of JNI strings to avoid modified-UTF-8 limitations for
   characters outside the BMP.
 - `nativeGenerate` returns a packed `jlong`: low 32 bits hold the stop code,
   high 32 bits hold the generated token count.
+- `nativeGenerate` never clears the session cancel flag. Kotlin calls
+  `nativeResetCancel` in `beginGeneration()` (before publishing the
+  generation) so a cancel request that races with generation start is
+  preserved; `nativeCancel` only sets the flag.
+- `LlmEngine` streams tokens with `trySendBlocking` so a fast native decode
+  loop back-pressures the collector instead of silently dropping events when
+  the flow buffer is full.
 - `llama_backend_init()` runs once per process; `llama_log_set` forwards logs
   to logcat under the `StozharLlm` tag. Model and context are freed on every
   `unload`, so repeated load/unload cycles release their memory.
@@ -123,8 +136,9 @@ Failures from llama.cpp surface as `LlmNativeException` (a subclass of
 
 - JVM unit tests (`core/llm/src/test/.../LlmEngineTest.kt`) use a fake
   `LlmNativeBridge` to cover configuration validation, load/unload state,
-  streaming, cancellation (external and via flow cancellation), concurrent
-  generation rejection, error propagation, context-limit mapping and reloads.
+  streaming, cancellation (external, before the native call starts, and via
+  flow cancellation), cancel/unload serialization, concurrent generation
+  rejection, error propagation, context-limit mapping and reloads.
 - Instrumented tests (`core/llm/src/androidTest/.../LlmEngineInstrumentedTest.kt`)
   run on an emulator or device with a real GGUF model and verify generation,
   Ukrainian UTF-8 streaming, cancellation latency, chunked prompts, context

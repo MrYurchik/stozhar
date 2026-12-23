@@ -30,6 +30,13 @@ internal interface LlmNativeBridge {
 
     fun cancel(handle: Long)
 
+    /**
+     * Clears the native cancel flag before a new generation is published.
+     * Called by the engine after the previous generation has stopped, so no
+     * decode loop can observe the cleared flag.
+     */
+    fun resetCancel(handle: Long)
+
     fun unload(handle: Long)
 
     fun trimHeap()
@@ -37,8 +44,8 @@ internal interface LlmNativeBridge {
     fun version(): String
 }
 
-// The bridge mirrors the JNI surface one-to-one: six interface methods plus
-// their six native entry points.
+// The bridge mirrors the JNI surface one-to-one: seven interface methods plus
+// their seven native entry points.
 @Suppress("TooManyFunctions")
 internal object JniLlmBridge : LlmNativeBridge {
     init {
@@ -76,6 +83,8 @@ internal object JniLlmBridge : LlmNativeBridge {
 
     override fun cancel(handle: Long) = nativeCancel(handle)
 
+    override fun resetCancel(handle: Long) = nativeResetCancel(handle)
+
     override fun unload(handle: Long) = nativeUnload(handle)
 
     override fun trimHeap() = nativeTrimHeap()
@@ -104,6 +113,8 @@ internal object JniLlmBridge : LlmNativeBridge {
     ): Long
 
     private external fun nativeCancel(handle: Long)
+
+    private external fun nativeResetCancel(handle: Long)
 
     private external fun nativeUnload(handle: Long)
 

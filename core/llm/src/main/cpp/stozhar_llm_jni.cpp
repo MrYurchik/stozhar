@@ -56,7 +56,10 @@ struct GeneratingGuard {
 
     explicit GeneratingGuard(Session* value) : session(value) {}
     ~GeneratingGuard() {
-        session->cancel_requested.store(false);
+        // The cancel flag is intentionally not cleared here: it is cleared by
+        // nativeResetCancel before the next generation is published, so a
+        // cancel request that races with the end of a generation cannot leak
+        // into the next one and a cancel during teardown is never lost.
         session->generating.store(false);
     }
 };
@@ -199,10 +202,17 @@ struct TokenEmitter {
     }
 
     void flush() {
-        if (!pending.empty()) {
-            emit(pending.data(), pending.size());
-            pending.clear();
+        if (pending.empty()) {
+            return;
         }
+        // Generation can stop on MAX_TOKENS/CONTEXT_LIMIT in the middle of a
+        // multi-byte code point. Emit only complete characters and drop the
+        // incomplete trailing sequence so every chunk stays valid UTF-8.
+        const size_t complete = utf8_complete_prefix_len(pending);
+        if (complete > 0) {
+            emit(pending.data(), complete);
+        }
+        pending.clear();
     }
 };
 
@@ -244,15 +254,20 @@ void ensure_backend_initialized() {
 // negative = invalid batch/fatal error. -1 also signals an invalid batch entry.
 int32_t process_chunk(Session* session, const llama_token* tokens, int n_tokens, int pos_start) {
     llama_batch_ext_clear(session->batch);
+    int32_t last_index = -1;
     for (int i = 0; i < n_tokens; ++i) {
         const int32_t index = llama_batch_ext_add_token(session->batch, 0, tokens[i]);
         if (index < 0) {
             return -1;
         }
+        last_index = index;
         llama_pos pos = pos_start + i;
         llama_batch_ext_set_pos(session->batch, index, &pos);
     }
-    llama_batch_ext_set_output_logits(session->batch, n_tokens - 1, true);
+    if (last_index < 0) {
+        return -1;
+    }
+    llama_batch_ext_set_output_logits(session->batch, last_index, true);
     return llama_process(session->ctx, LLAMA_PROCESS_TYPE_DECODE, session->batch);
 }
 
@@ -436,7 +451,9 @@ Java_ua_stozhar_core_llm_JniLlmBridge_nativeGenerate(
         return pack_result(kStopError, 0);
     }
     GeneratingGuard generating_guard(session);
-    session->cancel_requested.store(false);
+    // The cancel flag is sticky for the whole generation: Kotlin clears it
+    // with nativeResetCancel before publishing the generation, so a cancel
+    // arriving before this call started is not wiped here.
 
     const std::string prompt = jstring_to_utf8(env, j_prompt);
     int32_t n_prompt = -llama_tokenize(
@@ -589,6 +606,17 @@ Java_ua_stozhar_core_llm_JniLlmBridge_nativeCancel(
     auto* session = reinterpret_cast<Session*>(handle);
     if (session != nullptr) {
         session->cancel_requested.store(true);
+    }
+}
+
+extern "C" JNIEXPORT void JNICALL
+Java_ua_stozhar_core_llm_JniLlmBridge_nativeResetCancel(
+    JNIEnv* /*env*/,
+    jobject /*thiz*/,
+    jlong handle) {
+    auto* session = reinterpret_cast<Session*>(handle);
+    if (session != nullptr) {
+        session->cancel_requested.store(false);
     }
 }
 

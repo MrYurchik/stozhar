@@ -63,7 +63,10 @@ class LlmEngineInstrumentedTest {
         val instrumentation = InstrumentationRegistry.getInstrumentation()
         val partial = File(target.parentFile, "${target.name}.part")
         try {
-            val descriptor = instrumentation.uiAutomation.executeShellCommand("cat '$requested'")
+            val descriptor =
+                instrumentation.uiAutomation.executeShellCommand(
+                    "cat '" + requested.replace("'", "'\\''") + "'",
+                )
             ParcelFileDescriptor.AutoCloseInputStream(descriptor).use { input ->
                 partial.outputStream().use { output -> input.copyTo(output) }
             }

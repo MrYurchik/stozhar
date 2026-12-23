@@ -2,6 +2,8 @@ import java.net.URI
 import java.net.http.HttpClient
 import java.net.http.HttpRequest
 import java.net.http.HttpResponse
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
 import java.security.MessageDigest
 
 plugins {
@@ -38,14 +40,37 @@ val prepareLlamaCpp = tasks.register("prepareLlamaCpp") {
     doLast {
         if (!archiveFile.isFile || archiveFile.sha256() != expectedSha256) {
             archiveFile.parentFile.mkdirs()
-            val client = HttpClient
-                .newBuilder()
-                .followRedirects(HttpClient.Redirect.NORMAL)
-                .build()
-            val request = HttpRequest.newBuilder(URI(archiveUrl)).GET().build()
-            val response = client.send(request, HttpResponse.BodyHandlers.ofFile(archiveFile.toPath()))
-            check(response.statusCode() == 200) {
-                "Failed to download llama.cpp archive: HTTP ${response.statusCode()}"
+            // Download into a private temp file and publish it with an atomic
+            // rename: concurrent Gradle daemons share this cache and must
+            // never observe a partially written archive.
+            val tempPath = Files.createTempFile(
+                archiveFile.parentFile.toPath(),
+                "${archiveFile.name}.",
+                ".part",
+            )
+            val tempFile = tempPath.toFile()
+            try {
+                val client = HttpClient
+                    .newBuilder()
+                    .followRedirects(HttpClient.Redirect.NORMAL)
+                    .build()
+                val request = HttpRequest.newBuilder(URI(archiveUrl)).GET().build()
+                val response = client.send(request, HttpResponse.BodyHandlers.ofFile(tempFile.toPath()))
+                check(response.statusCode() == 200) {
+                    "Failed to download llama.cpp archive: HTTP ${response.statusCode()}"
+                }
+                val downloadedSha256 = tempFile.sha256()
+                check(downloadedSha256 == expectedSha256) {
+                    "llama.cpp archive checksum mismatch: expected $expectedSha256, got $downloadedSha256"
+                }
+                Files.move(
+                    tempFile.toPath(),
+                    archiveFile.toPath(),
+                    StandardCopyOption.ATOMIC_MOVE,
+                    StandardCopyOption.REPLACE_EXISTING,
+                )
+            } finally {
+                tempFile.delete()
             }
         }
         val actualSha256 = archiveFile.sha256()
