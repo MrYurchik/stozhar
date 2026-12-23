@@ -1,28 +1,50 @@
 # RollingLogFile
 
-> 6 nodes · cohesion 0.33
+> 29 nodes · cohesion 0.10
 
 ## Key Concepts
 
-- **NNNN. Short decision title** (6 connections) — `docs/adr/template.md`
-- **Alternatives considered** (1 connections) — `docs/adr/template.md`
-- **Consequences** (1 connections) — `docs/adr/template.md`
-- **Context** (1 connections) — `docs/adr/template.md`
-- **Decision** (1 connections) — `docs/adr/template.md`
-- **Links** (1 connections) — `docs/adr/template.md`
+- **RollingLogFile** (11 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **RollingLogFileTest** (9 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **AppLog** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.append()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **String** (5 connections)
+- **.recentLines()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.tail()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **.error()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.info()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.init()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.warn()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **String** (2 connections)
+- **.append()** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **.appendKeepsOnlyNewestLines()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.appendTruncatesLongMessages()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.appendWritesTimestampedSanitizedLine()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.rejectsNonPositiveMaxLines()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.tailHonoursLimit()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.tailReturnsEmptyForMissingFile()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **AppLog.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **Context** (1 connections)
+- **Int** (1 connections)
+- **List** (1 connections)
+- **RollingLogFile.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **Int** (1 connections)
+- *... and 4 more nodes in this community*
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docs/adr/template.md`
+- `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 72 (86%)
+- INFERRED: 12 (14%)
 - AMBIGUOUS: 0 (0%)
 
 ---

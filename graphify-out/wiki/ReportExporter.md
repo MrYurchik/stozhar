@@ -1,27 +1,45 @@
 # ReportExporter
 
-> 5 nodes · cohesion 0.40
+> 21 nodes · cohesion 0.15
 
 ## Key Concepts
 
-- **Fixed Decisions and ADR Process** (5 connections) — `docs/wiki/decisions.md`
-- **ADR process** (1 connections) — `docs/wiki/decisions.md`
-- **Product and platform** (1 connections) — `docs/wiki/decisions.md`
-- **Safety and content** (1 connections) — `docs/wiki/decisions.md`
-- **Technology** (1 connections) — `docs/wiki/decisions.md`
+- **ReportExporter** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.export()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.openReportStream()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.writeReport()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **String** (4 connections)
+- **.appVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.writeToDownloads()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **ReportExporter.kt** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.packageInfo()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.writeToAppExternalFiles()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.format()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- **ReportSnapshot** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
+- **AppVersion** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **ExportedReport** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **ReportFormatter** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- **ReportFormatter.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- **String** (1 connections)
+- **ReportSnapshot.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
+- **OutputStream** (1 connections)
+- **PackageInfo** (1 connections)
+- **Uri** (1 connections)
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- [SkeletonScreen.kt](SkeletonScreen.kt.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/wiki/decisions.md`
+- `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 9 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 60 (95%)
+- INFERRED: 3 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

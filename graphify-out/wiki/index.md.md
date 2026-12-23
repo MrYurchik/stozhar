@@ -1,6 +1,6 @@
 # index.md
 
-> 26 nodes · cohesion 0.13
+> 32 nodes · cohesion 0.10
 
 ## Key Concepts
 
@@ -9,10 +9,12 @@
 - **workflow.md** (8 connections) — `docs/wiki/workflow.md`
 - **AGENTS.md** (7 connections) — `AGENTS.md`
 - **decisions.md** (7 connections) — `docs/wiki/decisions.md`
+- **NNNN. Short decision title** (6 connections) — `docs/adr/template.md`
 - **data-sources.md** (6 connections) — `docs/wiki/data-sources.md`
-- **Shared Domain Contracts** (6 connections) — `docs/wiki/domain-model.md`
+- **Fixed Decisions and ADR Process** (5 connections) — `docs/wiki/decisions.md`
 - **domain-model.md** (5 connections) — `docs/wiki/domain-model.md`
 - **guides-policy.md** (5 connections) — `docs/wiki/guides-policy.md`
+- **owner-build.md** (5 connections) — `docs/wiki/owner-build.md`
 - **Architecture Decision Records** (4 connections) — `docs/adr/README.md`
 - **STATUS.md** (4 connections) — `docs/STATUS.md`
 - **graphify.md** (4 connections) — `docs/wiki/graphify.md`
@@ -22,26 +24,24 @@
 - **Index** (1 connections) — `docs/adr/README.md`
 - **Naming and format** (1 connections) — `docs/adr/README.md`
 - **Process** (1 connections) — `docs/adr/README.md`
-- **Device and guides** (1 connections) — `docs/wiki/domain-model.md`
-- **Packs and versions** (1 connections) — `docs/wiki/domain-model.md`
-- **See also** (1 connections) — `docs/wiki/domain-model.md`
-- **Sources and POI** (1 connections) — `docs/wiki/domain-model.md`
-- **Tests and boundaries** (1 connections) — `docs/wiki/domain-model.md`
-- **Articles** (1 connections) — `docs/wiki/index.md`
-- **Graph entry points** (1 connections) — `docs/wiki/index.md`
-- *... and 1 more nodes in this community*
+- **Alternatives considered** (1 connections) — `docs/adr/template.md`
+- **Consequences** (1 connections) — `docs/adr/template.md`
+- **Context** (1 connections) — `docs/adr/template.md`
+- **Decision** (1 connections) — `docs/adr/template.md`
+- **Links** (1 connections) — `docs/adr/template.md`
+- *... and 7 more nodes in this community*
 
 ## Relationships
 
 - [Agent Manual: Roles and Process](Agent_Manual-_Roles_and_Process.md) (1 shared connections)
-- [RollingLogFile](RollingLogFile.md) (1 shared connections)
 - [Status Board and Task Tracking](Status_Board_and_Task_Tracking.md) (1 shared connections)
 - [Architecture Overview](Architecture_Overview.md) (1 shared connections)
 - [APP-201 Data Sources Verification](APP-201_Data_Sources_Verification.md) (1 shared connections)
 - [Data Sources Wiki](Data_Sources_Wiki.md) (1 shared connections)
-- [ReportExporter](ReportExporter.md) (1 shared connections)
+- [Shared Domain Contracts](Shared_Domain_Contracts.md) (1 shared connections)
 - [Graphify Knowledge Graph Docs](Graphify_Knowledge_Graph_Docs.md) (1 shared connections)
 - [Emergency Guide Policy](Emergency_Guide_Policy.md) (1 shared connections)
+- [Owner Builds and Report Export](Owner_Builds_and_Report_Export.md) (1 shared connections)
 - [Development Workflow](Development_Workflow.md) (1 shared connections)
 
 ## Source Files
@@ -57,11 +57,12 @@
 - `docs/wiki/graphify.md`
 - `docs/wiki/guides-policy.md`
 - `docs/wiki/index.md`
+- `docs/wiki/owner-build.md`
 - `docs/wiki/workflow.md`
 
 ## Audit Trail
 
-- EXTRACTED: 96 (100%)
+- EXTRACTED: 110 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
