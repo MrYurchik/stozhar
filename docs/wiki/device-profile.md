@@ -13,15 +13,15 @@ Package: `ua.stozhar.core.device`.
 | Total RAM | `ActivityManager.MemoryInfo.totalMem` | `totalRamBytes` |
 | Available RAM | `ActivityManager.MemoryInfo.availMem` | `availableRamBytes` |
 | ABI | `Build.SUPPORTED_ABIS` (primary supported entry) | `abi` |
-| CPU features | `Features` / `flags` lines in `/proc/cpuinfo` | `cpuFeatures` |
+| CPU features | `Features`, `flags` and `cpu features` lines in `/proc/cpuinfo` | `cpuFeatures` |
 | Free storage | `StatFs` on the data directory | `freeStorageBytes` |
 | Total storage | `StatFs` on the data directory | `totalStorageBytes` |
 | Android version | `Build.VERSION.SDK_INT`, `Build.VERSION.RELEASE` | `androidSdkInt`, `androidRelease` |
 
 CPU features from every core are merged, because big.LITTLE devices publish a
 separate `/proc/cpuinfo` block per core. Feature names are trimmed and
-lowercased. A missing or unreadable `/proc/cpuinfo` yields an empty set rather
-than a failure.
+lowercased with `Locale.ROOT`. A missing or unreadable `/proc/cpuinfo` yields an
+empty set rather than a failure.
 
 ## Components
 
@@ -35,7 +35,8 @@ than a failure.
   directory and CPU info file are constructor parameters (defaulting to the
   data directory and `/proc/cpuinfo`).
 - **`CpuInfoParser`** — parses `/proc/cpuinfo` text into a set of CPU feature
-  names. It understands ARM `Features` and x86 `flags` lines.
+  names. It understands ARM `Features`, ARM64 `cpu features` and x86 `flags`
+  lines.
 - **`DeviceCapabilityProfiler`** — reads the probe on an injected dispatcher
   (default `Dispatchers.IO`) and maps the readings to `DeviceProfile`.
 

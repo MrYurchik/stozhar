@@ -1,5 +1,6 @@
 package ua.stozhar.core.device
 
+import java.util.Locale
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -27,7 +28,7 @@ class DeviceCapabilityProfiler(
         }
         val freeStorageBytes = readings.freeStorageBytes.coerceAtLeast(0L)
         val totalStorageBytes =
-            readings.totalStorageBytes?.takeIf { it >= freeStorageBytes && it >= 0L }
+            readings.totalStorageBytes?.takeIf { it >= freeStorageBytes }
         return DeviceProfile(
             totalRamBytes = readings.totalRamBytes,
             availableRamBytes = readings.availableRamBytes.coerceIn(0L, readings.totalRamBytes),
@@ -50,7 +51,7 @@ class DeviceCapabilityProfiler(
     private fun sanitizeCpuFeatures(features: Set<String>): Set<String> =
         features
             .asSequence()
-            .map { it.trim().lowercase() }
+            .map { it.trim().lowercase(Locale.ROOT) }
             .filter { it.isNotEmpty() }
             .toSet()
 }

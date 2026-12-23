@@ -1,5 +1,7 @@
 package ua.stozhar.core.device
 
+import java.util.Locale
+
 /**
  * Extracts CPU feature names from the contents of `/proc/cpuinfo`.
  *
@@ -18,7 +20,7 @@ object CpuInfoParser {
         cpuInfo
             .lineSequence()
             .flatMap { featureTokens(it).asSequence() }
-            .map { it.trim().lowercase() }
+            .map { it.trim().lowercase(Locale.ROOT) }
             .filter { it.isNotEmpty() }
             .toCollection(features)
         return features
@@ -26,7 +28,7 @@ object CpuInfoParser {
 
     private fun featureTokens(line: String): List<String> {
         val separator = line.indexOf(':')
-        val key = if (separator > 0) line.substring(0, separator).trim().lowercase() else ""
+        val key = if (separator > 0) line.substring(0, separator).trim().lowercase(Locale.ROOT) else ""
         return if (key in featureKeys) {
             line.substring(separator + 1).trim().split(whitespace)
         } else {
