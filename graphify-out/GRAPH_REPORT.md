@@ -4,12 +4,12 @@
 - cluster-only mode — file stats not available
 
 ## Summary
-- 455 nodes · 546 edges · 81 communities (40 shown, 41 thin omitted)
-- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 29 edges (avg confidence: 0.8)
+- 517 nodes · 641 edges · 84 communities (42 shown, 42 thin omitted)
+- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 34 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4ed49c8a`
+- Built from commit: `d25040a5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -33,7 +33,7 @@
 - [[_COMMUNITY_SkeletonScreen.kt|SkeletonScreen.kt]]
 - [[_COMMUNITY_Development Workflow|Development Workflow]]
 - [[_COMMUNITY_Architecture Overview|Architecture Overview]]
-- [[_COMMUNITY_Graphify Knowledge Graph Docs|Graphify Knowledge Graph Docs]]
+- [[_COMMUNITY_Graphify and the Knowledge Graph|Graphify and the Knowledge Graph]]
 - [[_COMMUNITY_Emergency Guide Policy|Emergency Guide Policy]]
 - [[_COMMUNITY_RollingLogFile|RollingLogFile]]
 - [[_COMMUNITY_ReportExporter|ReportExporter]]
@@ -68,17 +68,20 @@
 - [[_COMMUNITY_Offline-First Architecture|Offline-First Architecture]]
 - [[_COMMUNITY_PackVersion|PackVersion]]
 - [[_COMMUNITY_GeoPoint|GeoPoint]]
-- [[_COMMUNITY_DeviceProfileTest|DeviceProfileTest]]
+- [[_COMMUNITY_DeviceCapabilityProfilerTest|DeviceCapabilityProfilerTest]]
 - [[_COMMUNITY_DataSourceTest|DataSourceTest]]
 - [[_COMMUNITY_GuideDomainTest|GuideDomainTest]]
 - [[_COMMUNITY_GuideDomain.kt|GuideDomain.kt]]
 - [[_COMMUNITY_Stozhar Shelter Data Sources — Verification Report (APP-304)|Stozhar Shelter Data Sources — Verification Report (APP-304)]]
 - [[_COMMUNITY_Shared Domain Contracts|Shared Domain Contracts]]
 - [[_COMMUNITY_ReportFormatterTest|ReportFormatterTest]]
-- [[_COMMUNITY_Owner Builds and Report Export|Owner Builds and Report Export]]
+- [[_COMMUNITY_AndroidDeviceProbe|AndroidDeviceProbe]]
 - [[_COMMUNITY_owner-build.sh|owner-build.sh]]
-- [[_COMMUNITY_Shelter Data Sources|Shelter Data Sources]]
+- [[_COMMUNITY_Device Capability Profiler|Device Capability Profiler]]
 - [[_COMMUNITY_SensitiveDataFilter|SensitiveDataFilter]]
+- [[_COMMUNITY_CpuInfoParser|CpuInfoParser]]
+- [[_COMMUNITY_CpuInfoParserTest|CpuInfoParserTest]]
+- [[_COMMUNITY_Data Sources|Data Sources]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `main()` - 15 edges
@@ -88,13 +91,15 @@
 5. `info()` - 12 edges
 6. `die()` - 12 edges
 7. `RollingLogFile` - 11 edges
-8. `DataPackTest` - 11 edges
-9. `AGENTS.md — Stozhar Agent Manual` - 11 edges
-10. `Task statuses` - 10 edges
+8. `DeviceCapabilityProfilerTest` - 11 edges
+9. `DataPackTest` - 11 edges
+10. `AGENTS.md — Stozhar Agent Manual` - 11 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `exportReport()` --calls--> `ReportExporter`  [INFERRED]
   app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt → app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt
+- `AndroidDeviceProbe` --implements--> `DeviceProbe`  [EXTRACTED]
+  core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt → core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt
 - `AppLog` --references--> `RollingLogFile`  [EXTRACTED]
   app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt → app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt
 
@@ -107,7 +112,7 @@
 - **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **ADR Governance Process** — docs_adr_readme_adr_index, docs_adr_template_adr_template, docs_wiki_decisions_decisions_doc [EXTRACTED 0.95]
 
-## Communities (81 total, 41 thin omitted)
+## Communities (84 total, 42 thin omitted)
 
 ### Community 1 - "Status Board and Task Tracking"
 Cohesion: 0.14
@@ -123,7 +128,7 @@ Nodes (21): android_sdk_install(), assert_contains(), create_avd(), die(), downl
 
 ### Community 12 - "index.md"
 Cohesion: 0.08
-Nodes (25): Architecture Decision Records, Index, Naming and format, Process, Alternatives considered, Consequences, Context, Decision (+17 more)
+Nodes (26): Architecture Decision Records, Index, Naming and format, Process, Alternatives considered, Consequences, Context, Decision (+18 more)
 
 ### Community 13 - "deploy-local.sh Smoke Script"
 Cohesion: 0.20
@@ -149,9 +154,9 @@ Nodes (10): Branch and commit rules, Definition of Done, Dependencies and releas
 Cohesion: 0.29
 Nodes (7): Architecture, Dependency rules, Module layout, Offline and data model, Repository state, See also, Technology stack
 
-### Community 19 - "Graphify Knowledge Graph Docs"
-Cohesion: 0.29
-Nodes (7): After changing code or docs, Artifacts, Before coding, Graphify and the Knowledge Graph, How the wiki export works, See also, Troubleshooting
+### Community 19 - "Graphify and the Knowledge Graph"
+Cohesion: 0.14
+Nodes (13): After changing code or docs, Artifacts, Before coding, Graphify and the Knowledge Graph, How the wiki export works, See also, Troubleshooting, Attribution (APP-703) (+5 more)
 
 ### Community 20 - "Emergency Guide Policy"
 Cohesion: 0.29
@@ -177,9 +182,9 @@ Nodes (10): DataPack, Boolean, PackType, PackState, Boolean, PackVersion, DataPa
 Cohesion: 0.14
 Nodes (10): GeoPoint, isValidLatitude(), isValidLongitude(), Boolean, ofOrNull(), Poi, PoiCategory, GeoPointTest (+2 more)
 
-### Community 70 - "DeviceProfileTest"
-Cohesion: 0.24
-Nodes (4): Abi, DeviceProfile, DeviceProfileTest, Long
+### Community 70 - "DeviceCapabilityProfilerTest"
+Cohesion: 0.09
+Nodes (13): DeviceCapabilityProfiler, List, Set, String, DeviceProbe, DeviceReadings, DeviceCapabilityProfilerTest, Long (+5 more)
 
 ### Community 71 - "DataSourceTest"
 Cohesion: 0.24
@@ -193,37 +198,45 @@ Nodes (24): 1. OSM tags, 2. Official DSNS protective-structures registry, 3. Nat
 Cohesion: 0.33
 Nodes (6): Device and guides, Packs and versions, See also, Shared Domain Contracts, Sources and POI, Tests and boundaries
 
-### Community 77 - "Owner Builds and Report Export"
-Cohesion: 0.29
-Nodes (7): Alpha build type, Export report, Owner build script, Owner Builds and Report Export, Persistent external signing, See also, Verification
+### Community 77 - "AndroidDeviceProbe"
+Cohesion: 0.24
+Nodes (6): ActivityManager, AndroidDeviceProbe, Long, Set, String, Pair
 
 ### Community 78 - "owner-build.sh"
 Cohesion: 0.43
 Nodes (5): ensure_parent_dir(), fail(), owner-build.sh script, STOZHAR_SIGNING_PROPERTIES, usage()
 
-### Community 79 - "Shelter Data Sources"
+### Community 79 - "Device Capability Profiler"
+Cohesion: 0.25
+Nodes (8): Components, Detected characteristics, Device Capability Profiler, Module dependencies, Normalization rules, See also, Tests, Usage
+
+### Community 81 - "CpuInfoParser"
+Cohesion: 0.43
+Nodes (4): CpuInfoParser, List, Set, String
+
+### Community 83 - "Data Sources"
 Cohesion: 0.33
-Nodes (6): Attribution (APP-703), CP-3 options, Hard rules, See also, Shelter Data Sources, Verified machine-readable sources (2026-12-23)
+Nodes (6): Corrections and caveats found by APP-201, Data Sources, Device and packs, Rules, See also, Verified sources
 
 ## Knowledge Gaps
-- **173 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+168 more)
+- **179 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `GuideDomain`, `PoiCategory` (+174 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **41 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **42 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Stozhar Shelter Data Sources — Verification Report (APP-304)` connect `Stozhar Shelter Data Sources — Verification Report (APP-304)` to `index.md`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
+  _High betweenness centrality (0.027) - this node is a cross-community bridge._
 - **Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?**
-  _High betweenness centrality (0.023) - this node is a cross-community bridge._
-- **Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?**
   _High betweenness centrality (0.019) - this node is a cross-community bridge._
+- **Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?**
+  _High betweenness centrality (0.015) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?**
   _`PackVersion` has 4 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PackType`, `SourceType`, `UpdateSignal` to the rest of the system?**
-  _176 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _182 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `index.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.0782051282051282 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07549361207897794 - nodes in this community are weakly interconnected._

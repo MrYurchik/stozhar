@@ -1121,6 +1121,589 @@
       "community_name": "core:device Build"
     },
     {
+      "label": "AndroidDeviceProbe.kt",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "androiddeviceprobe.kt",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe",
+      "community_name": "AndroidDeviceProbe"
+    },
+    {
+      "label": "AndroidDeviceProbe",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "androiddeviceprobe",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe",
+      "community_name": "AndroidDeviceProbe"
+    },
+    {
+      "label": ".read()",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L21",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": ".read()",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_read",
+      "community_name": "AndroidDeviceProbe"
+    },
+    {
+      "label": ".readMemory()",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L36",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": ".readmemory()",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readmemory",
+      "community_name": "AndroidDeviceProbe"
+    },
+    {
+      "label": "ActivityManager",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "activitymanager",
+      "id": "activitymanager",
+      "community_name": "AndroidDeviceProbe"
+    },
+    {
+      "label": ".readStorage()",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L45",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": ".readstorage()",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readstorage",
+      "community_name": "AndroidDeviceProbe"
+    },
+    {
+      "label": "Pair",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "pair",
+      "id": "pair",
+      "community_name": "AndroidDeviceProbe"
+    },
+    {
+      "label": "Long",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "long",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_long",
+      "community_name": "AndroidDeviceProbe"
+    },
+    {
+      "label": ".readCpuFeatures()",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L50",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": ".readcpufeatures()",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readcpufeatures",
+      "community_name": "AndroidDeviceProbe"
+    },
+    {
+      "label": "Set",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "set",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_set",
+      "community_name": "AndroidDeviceProbe"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 77,
+      "norm_label": "string",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_string",
+      "community_name": "AndroidDeviceProbe"
+    },
+    {
+      "label": "CpuInfoParser.kt",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 81,
+      "norm_label": "cpuinfoparser.kt",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser",
+      "community_name": "CpuInfoParser"
+    },
+    {
+      "label": "CpuInfoParser",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 81,
+      "norm_label": "cpuinfoparser",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser",
+      "community_name": "CpuInfoParser"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 81,
+      "norm_label": "string",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_kt_string",
+      "community_name": "CpuInfoParser"
+    },
+    {
+      "label": ".parse()",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L18",
+      "_origin": "ast",
+      "community": 81,
+      "norm_label": ".parse()",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_parse",
+      "community_name": "CpuInfoParser"
+    },
+    {
+      "label": "Set",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 81,
+      "norm_label": "set",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_kt_set",
+      "community_name": "CpuInfoParser"
+    },
+    {
+      "label": ".featureTokens()",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L29",
+      "_origin": "ast",
+      "community": 81,
+      "norm_label": ".featuretokens()",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_featuretokens",
+      "community_name": "CpuInfoParser"
+    },
+    {
+      "label": "List",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 81,
+      "norm_label": "list",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_kt_list",
+      "community_name": "CpuInfoParser"
+    },
+    {
+      "label": "DeviceCapabilityProfiler.kt",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "devicecapabilityprofiler.kt",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "DeviceCapabilityProfiler",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L18",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "devicecapabilityprofiler",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".profile()",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L23",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".profile()",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_profile",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".toProfile()",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".toprofile()",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_toprofile",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".resolveAbi()",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L44",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".resolveabi()",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_resolveabi",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "List",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "list",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_kt_list",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "string",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_kt_string",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".sanitizeCpuFeatures()",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L51",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".sanitizecpufeatures()",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_sanitizecpufeatures",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "Set",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "set",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_kt_set",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "DeviceProbe.kt",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "deviceprobe.kt",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "DeviceProbe",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt",
+      "source_location": "L9",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "deviceprobe",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe_deviceprobe",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".read()",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".read()",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe_deviceprobe_read",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "DeviceReadings.kt",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "devicereadings.kt",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_devicereadings",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "DeviceReadings",
+      "file_type": "code",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt",
+      "source_location": "L10",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "devicereadings",
+      "id": "core_device_src_main_kotlin_ua_stozhar_core_device_devicereadings_devicereadings",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "CpuInfoParserTest.kt",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 82,
+      "norm_label": "cpuinfoparsertest.kt",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest",
+      "community_name": "CpuInfoParserTest"
+    },
+    {
+      "label": "CpuInfoParserTest",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 82,
+      "norm_label": "cpuinfoparsertest",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest",
+      "community_name": "CpuInfoParserTest"
+    },
+    {
+      "label": ".`parses arm64 features line`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 82,
+      "norm_label": ".`parses arm64 features line`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_parses_arm64_features_line",
+      "community_name": "CpuInfoParserTest"
+    },
+    {
+      "label": ".`parses x86 flags line`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L22",
+      "_origin": "ast",
+      "community": 82,
+      "norm_label": ".`parses x86 flags line`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_parses_x86_flags_line",
+      "community_name": "CpuInfoParserTest"
+    },
+    {
+      "label": ".`merges features from every core`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L34",
+      "_origin": "ast",
+      "community": 82,
+      "norm_label": ".`merges features from every core`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_merges_features_from_every_core",
+      "community_name": "CpuInfoParserTest"
+    },
+    {
+      "label": ".`normalizes feature names and ignores blank tokens`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L49",
+      "_origin": "ast",
+      "community": 82,
+      "norm_label": ".`normalizes feature names and ignores blank tokens`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_normalizes_feature_names_and_ignores_blank_tokens",
+      "community_name": "CpuInfoParserTest"
+    },
+    {
+      "label": ".`returns empty set when features are absent`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L57",
+      "_origin": "ast",
+      "community": 82,
+      "norm_label": ".`returns empty set when features are absent`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_returns_empty_set_when_features_are_absent",
+      "community_name": "CpuInfoParserTest"
+    },
+    {
+      "label": "DeviceCapabilityProfilerTest.kt",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "devicecapabilityprofilertest.kt",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "DeviceCapabilityProfilerTest",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "devicecapabilityprofilertest",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".readings()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".readings()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_readings",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "Long",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "long",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_kt_long",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".profile()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L28",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".profile()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".abiOf()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L33",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".abiof()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_abiof",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": "string",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_kt_string",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".`profiles 3 4 6 8 and 12 gb ram devices`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L35",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".`profiles 3 4 6 8 and 12 gb ram devices`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profiles_3_4_6_8_and_12_gb_ram_devices",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".`resolves primary abi from supported list`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L51",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".`resolves primary abi from supported list`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_resolves_primary_abi_from_supported_list",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".`normalizes inconsistent platform readings`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L60",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".`normalizes inconsistent platform readings`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_normalizes_inconsistent_platform_readings",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".`drops total storage smaller than free storage`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L81",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".`drops total storage smaller than free storage`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_drops_total_storage_smaller_than_free_storage",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".`keeps absent optional values`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L91",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".`keeps absent optional values`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_keeps_absent_optional_values",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".`rejects devices with non positive total ram`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L102",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".`rejects devices with non positive total ram`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_rejects_devices_with_non_positive_total_ram",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
+      "label": ".`rejects invalid android sdk level`()",
+      "file_type": "code",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L109",
+      "_origin": "ast",
+      "community": 70,
+      "norm_label": ".`rejects invalid android sdk level`()",
+      "id": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_rejects_invalid_android_sdk_level",
+      "community_name": "DeviceCapabilityProfilerTest"
+    },
+    {
       "label": "build.gradle.kts",
       "file_type": "code",
       "source_file": "core/download/build.gradle.kts",
@@ -1250,7 +1833,7 @@
       "community": 70,
       "norm_label": "deviceprofile.kt",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_deviceprofile",
-      "community_name": "DeviceProfileTest"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "Abi",
@@ -1261,7 +1844,7 @@
       "community": 70,
       "norm_label": "abi",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_deviceprofile_abi",
-      "community_name": "DeviceProfileTest"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "DeviceProfile",
@@ -1272,7 +1855,7 @@
       "community": 70,
       "norm_label": "deviceprofile",
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_deviceprofile_deviceprofile",
-      "community_name": "DeviceProfileTest"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "GeoPoint.kt",
@@ -1701,7 +2284,7 @@
       "community": 70,
       "norm_label": "deviceprofiletest.kt",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest",
-      "community_name": "DeviceProfileTest"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "DeviceProfileTest",
@@ -1712,7 +2295,7 @@
       "community": 70,
       "norm_label": "deviceprofiletest",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_deviceprofiletest",
-      "community_name": "DeviceProfileTest"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": ".profile()",
@@ -1723,7 +2306,7 @@
       "community": 70,
       "norm_label": ".profile()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_deviceprofiletest_profile",
-      "community_name": "DeviceProfileTest"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "Long",
@@ -1734,7 +2317,7 @@
       "community": 70,
       "norm_label": "long",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_kt_long",
-      "community_name": "DeviceProfileTest"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": ".`covers common ram capacities`()",
@@ -1745,7 +2328,7 @@
       "community": 70,
       "norm_label": ".`covers common ram capacities`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_deviceprofiletest_covers_common_ram_capacities",
-      "community_name": "DeviceProfileTest"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": ".`accepts optional fields as absent`()",
@@ -1756,7 +2339,7 @@
       "community": 70,
       "norm_label": ".`accepts optional fields as absent`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_deviceprofiletest_accepts_optional_fields_as_absent",
-      "community_name": "DeviceProfileTest"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": ".`rejects inconsistent measurements`()",
@@ -1767,7 +2350,7 @@
       "community": 70,
       "norm_label": ".`rejects inconsistent measurements`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_deviceprofiletest_rejects_inconsistent_measurements",
-      "community_name": "DeviceProfileTest"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": ".`resolves android abi names`()",
@@ -1778,7 +2361,7 @@
       "community": 70,
       "norm_label": ".`resolves android abi names`()",
       "id": "core_model_src_test_kotlin_ua_stozhar_core_model_deviceprofiletest_deviceprofiletest_resolves_android_abi_names",
-      "community_name": "DeviceProfileTest"
+      "community_name": "DeviceCapabilityProfilerTest"
     },
     {
       "label": "GeoPointTest.kt",
@@ -4189,7 +4772,7 @@
       "label": "See also",
       "file_type": "document",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L76",
+      "source_location": "L78",
       "_origin": "ast",
       "community": 18,
       "norm_label": "see also",
@@ -4213,10 +4796,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "data sources",
       "id": "docs_wiki_data_sources_data_sources",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Verified sources",
@@ -4224,10 +4807,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L9",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "verified sources",
       "id": "docs_wiki_data_sources_verified_sources",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Corrections and caveats found by APP-201",
@@ -4235,10 +4818,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L22",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "corrections and caveats found by app-201",
       "id": "docs_wiki_data_sources_corrections_and_caveats_found_by_app_201",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Rules",
@@ -4246,10 +4829,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L45",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "rules",
       "id": "docs_wiki_data_sources_rules",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "Device and packs",
@@ -4257,10 +4840,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L68",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "device and packs",
       "id": "docs_wiki_data_sources_device_and_packs",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "See also",
@@ -4268,10 +4851,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L78",
       "_origin": "ast",
-      "community": 12,
+      "community": 83,
       "norm_label": "see also",
       "id": "docs_wiki_data_sources_see_also",
-      "community_name": "index.md"
+      "community_name": "Data Sources"
     },
     {
       "label": "decisions.md",
@@ -4338,6 +4921,105 @@
       "norm_label": "adr process",
       "id": "docs_wiki_decisions_adr_process",
       "community_name": "index.md"
+    },
+    {
+      "label": "device-profile.md",
+      "file_type": "document",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "device-profile.md",
+      "id": "docs_wiki_device_profile",
+      "community_name": "index.md"
+    },
+    {
+      "label": "Device Capability Profiler",
+      "file_type": "document",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 79,
+      "norm_label": "device capability profiler",
+      "id": "docs_wiki_device_profile_device_capability_profiler",
+      "community_name": "Device Capability Profiler"
+    },
+    {
+      "label": "Detected characteristics",
+      "file_type": "document",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "community": 79,
+      "norm_label": "detected characteristics",
+      "id": "docs_wiki_device_profile_detected_characteristics",
+      "community_name": "Device Capability Profiler"
+    },
+    {
+      "label": "Components",
+      "file_type": "document",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "community": 79,
+      "norm_label": "components",
+      "id": "docs_wiki_device_profile_components",
+      "community_name": "Device Capability Profiler"
+    },
+    {
+      "label": "Normalization rules",
+      "file_type": "document",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L43",
+      "_origin": "ast",
+      "community": 79,
+      "norm_label": "normalization rules",
+      "id": "docs_wiki_device_profile_normalization_rules",
+      "community_name": "Device Capability Profiler"
+    },
+    {
+      "label": "Usage",
+      "file_type": "document",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L57",
+      "_origin": "ast",
+      "community": 79,
+      "norm_label": "usage",
+      "id": "docs_wiki_device_profile_usage",
+      "community_name": "Device Capability Profiler"
+    },
+    {
+      "label": "Tests",
+      "file_type": "document",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L67",
+      "_origin": "ast",
+      "community": 79,
+      "norm_label": "tests",
+      "id": "docs_wiki_device_profile_tests",
+      "community_name": "Device Capability Profiler"
+    },
+    {
+      "label": "Module dependencies",
+      "file_type": "document",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L81",
+      "_origin": "ast",
+      "community": 79,
+      "norm_label": "module dependencies",
+      "id": "docs_wiki_device_profile_module_dependencies",
+      "community_name": "Device Capability Profiler"
+    },
+    {
+      "label": "See also",
+      "file_type": "document",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L87",
+      "_origin": "ast",
+      "community": 79,
+      "norm_label": "see also",
+      "id": "docs_wiki_device_profile_see_also",
+      "community_name": "Device Capability Profiler"
     },
     {
       "label": "domain-model.md",
@@ -4436,7 +5118,7 @@
       "community": 19,
       "norm_label": "graphify and the knowledge graph",
       "id": "docs_wiki_graphify_graphify_and_the_knowledge_graph",
-      "community_name": "Graphify Knowledge Graph Docs"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "Artifacts",
@@ -4447,7 +5129,7 @@
       "community": 19,
       "norm_label": "artifacts",
       "id": "docs_wiki_graphify_artifacts",
-      "community_name": "Graphify Knowledge Graph Docs"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "Before coding",
@@ -4458,7 +5140,7 @@
       "community": 19,
       "norm_label": "before coding",
       "id": "docs_wiki_graphify_before_coding",
-      "community_name": "Graphify Knowledge Graph Docs"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "After changing code or docs",
@@ -4469,7 +5151,7 @@
       "community": 19,
       "norm_label": "after changing code or docs",
       "id": "docs_wiki_graphify_after_changing_code_or_docs",
-      "community_name": "Graphify Knowledge Graph Docs"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "How the wiki export works",
@@ -4480,7 +5162,7 @@
       "community": 19,
       "norm_label": "how the wiki export works",
       "id": "docs_wiki_graphify_how_the_wiki_export_works",
-      "community_name": "Graphify Knowledge Graph Docs"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "Troubleshooting",
@@ -4491,7 +5173,7 @@
       "community": 19,
       "norm_label": "troubleshooting",
       "id": "docs_wiki_graphify_troubleshooting",
-      "community_name": "Graphify Knowledge Graph Docs"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "See also",
@@ -4502,7 +5184,7 @@
       "community": 19,
       "norm_label": "see also",
       "id": "docs_wiki_graphify_see_also",
-      "community_name": "Graphify Knowledge Graph Docs"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "guides-policy.md",
@@ -4629,7 +5311,7 @@
       "label": "Graph entry points",
       "file_type": "document",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L31",
+      "source_location": "L32",
       "_origin": "ast",
       "community": 12,
       "norm_label": "graph entry points",
@@ -4640,7 +5322,7 @@
       "label": "Source of truth",
       "file_type": "document",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L43",
+      "source_location": "L44",
       "_origin": "ast",
       "community": 12,
       "norm_label": "source of truth",
@@ -4664,10 +5346,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 77,
+      "community": 12,
       "norm_label": "owner builds and report export",
       "id": "docs_wiki_owner_build_owner_builds_and_report_export",
-      "community_name": "Owner Builds and Report Export"
+      "community_name": "index.md"
     },
     {
       "label": "Alpha build type",
@@ -4675,10 +5357,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 77,
+      "community": 12,
       "norm_label": "alpha build type",
       "id": "docs_wiki_owner_build_alpha_build_type",
-      "community_name": "Owner Builds and Report Export"
+      "community_name": "index.md"
     },
     {
       "label": "Persistent external signing",
@@ -4686,10 +5368,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L22",
       "_origin": "ast",
-      "community": 77,
+      "community": 12,
       "norm_label": "persistent external signing",
       "id": "docs_wiki_owner_build_persistent_external_signing",
-      "community_name": "Owner Builds and Report Export"
+      "community_name": "index.md"
     },
     {
       "label": "Owner build script",
@@ -4697,10 +5379,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L47",
       "_origin": "ast",
-      "community": 77,
+      "community": 12,
       "norm_label": "owner build script",
       "id": "docs_wiki_owner_build_owner_build_script",
-      "community_name": "Owner Builds and Report Export"
+      "community_name": "index.md"
     },
     {
       "label": "Export report",
@@ -4708,10 +5390,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L79",
       "_origin": "ast",
-      "community": 77,
+      "community": 12,
       "norm_label": "export report",
       "id": "docs_wiki_owner_build_export_report",
-      "community_name": "Owner Builds and Report Export"
+      "community_name": "index.md"
     },
     {
       "label": "Verification",
@@ -4719,10 +5401,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L100",
       "_origin": "ast",
-      "community": 77,
+      "community": 12,
       "norm_label": "verification",
       "id": "docs_wiki_owner_build_verification",
-      "community_name": "Owner Builds and Report Export"
+      "community_name": "index.md"
     },
     {
       "label": "See also",
@@ -4730,10 +5412,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L110",
       "_origin": "ast",
-      "community": 77,
+      "community": 12,
       "norm_label": "see also",
       "id": "docs_wiki_owner_build_see_also",
-      "community_name": "Owner Builds and Report Export"
+      "community_name": "index.md"
     },
     {
       "label": "shelters.md",
@@ -4752,10 +5434,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 79,
+      "community": 19,
       "norm_label": "shelter data sources",
       "id": "docs_wiki_shelters_shelter_data_sources",
-      "community_name": "Shelter Data Sources"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "Hard rules",
@@ -4763,10 +5445,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L9",
       "_origin": "ast",
-      "community": 79,
+      "community": 19,
       "norm_label": "hard rules",
       "id": "docs_wiki_shelters_hard_rules",
-      "community_name": "Shelter Data Sources"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "Verified machine-readable sources (2026-12-23)",
@@ -4774,10 +5456,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L30",
       "_origin": "ast",
-      "community": 79,
+      "community": 19,
       "norm_label": "verified machine-readable sources (2026-12-23)",
       "id": "docs_wiki_shelters_verified_machine_readable_sources_2026_12_23",
-      "community_name": "Shelter Data Sources"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "CP-3 options",
@@ -4785,10 +5467,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L51",
       "_origin": "ast",
-      "community": 79,
+      "community": 19,
       "norm_label": "cp-3 options",
       "id": "docs_wiki_shelters_cp_3_options",
-      "community_name": "Shelter Data Sources"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "Attribution (APP-703)",
@@ -4796,10 +5478,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L62",
       "_origin": "ast",
-      "community": 79,
+      "community": 19,
       "norm_label": "attribution (app-703)",
       "id": "docs_wiki_shelters_attribution_app_703",
-      "community_name": "Shelter Data Sources"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "See also",
@@ -4807,10 +5489,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L76",
       "_origin": "ast",
-      "community": 79,
+      "community": 19,
       "norm_label": "see also",
       "id": "docs_wiki_shelters_see_also",
-      "community_name": "Shelter Data Sources"
+      "community_name": "Graphify and the Knowledge Graph"
     },
     {
       "label": "workflow.md",
@@ -5962,6 +6644,17 @@
       "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_append"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readmemory",
+      "target": "app_src_main_kotlin_ua_stozhar_app_report_applog_applog_error"
+    },
+    {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt",
@@ -6702,6 +7395,885 @@
       "confidence_score": 1.0,
       "source": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
       "target": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactslabeledcoordinates"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_read"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readcpufeatures"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readmemory"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L45",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readstorage"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe_deviceprobe"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_read",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readcpufeatures"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_read",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readmemory"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_read",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readstorage"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_read",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicereadings_devicereadings"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L36",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readmemory",
+      "target": "activitymanager"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L45",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readstorage",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_long"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L45",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readstorage",
+      "target": "pair"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L50",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readcpufeatures",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_set"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt",
+      "source_location": "L50",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_androiddeviceprobe_readcpufeatures",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_androiddeviceprobe_kt_string"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_featuretokens"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_parse"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L13",
+      "weight": 1.0,
+      "context": "field",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L29",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_featuretokens",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L18",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_parse",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_kt_string"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_parse",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_featuretokens"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L18",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_parse",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_kt_set"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt",
+      "source_location": "L29",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_cpuinfoparser_featuretokens",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_cpuinfoparser_kt_list"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_profile"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_resolveabi"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_sanitizecpufeatures"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_toprofile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_profile",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_toprofile"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L23",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_profile",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_deviceprofile_deviceprofile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L35",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_toprofile",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_resolveabi"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_toprofile",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_sanitizecpufeatures"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_toprofile",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicereadings_devicereadings"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_toprofile",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_deviceprofile_deviceprofile"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L44",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_resolveabi",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_kt_list"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L44",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_resolveabi",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L44",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_resolveabi",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_deviceprofile_abi"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L51",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_sanitizecpufeatures",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt",
+      "source_location": "L51",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_devicecapabilityprofiler_sanitizecpufeatures",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicecapabilityprofiler_kt_set"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe_deviceprobe"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe_deviceprobe",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe_deviceprobe_read"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe_deviceprobe"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt",
+      "source_location": "L11",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_deviceprobe_deviceprobe_read",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicereadings_devicereadings"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_main_kotlin_ua_stozhar_core_device_devicereadings",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicereadings_devicereadings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_normalizes_inconsistent_platform_readings",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicereadings_devicereadings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_readings",
+      "target": "core_device_src_main_kotlin_ua_stozhar_core_device_devicereadings_devicereadings"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_merges_features_from_every_core"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_normalizes_feature_names_and_ignores_blank_tokens"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_parses_arm64_features_line"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_parses_x86_flags_line"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt",
+      "source_location": "L57",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_cpuinfoparsertest_cpuinfoparsertest_returns_empty_set_when_features_are_absent"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_abiof"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L81",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_drops_total_storage_smaller_than_free_storage"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L91",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_keeps_absent_optional_values"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_normalizes_inconsistent_platform_readings"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L35",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profiles_3_4_6_8_and_12_gb_ram_devices"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_readings"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L102",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_rejects_devices_with_non_positive_total_ram"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L109",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_rejects_invalid_android_sdk_level"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_resolves_primary_abi_from_supported_list"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_abiof",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_readings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L84",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_drops_total_storage_smaller_than_free_storage",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_readings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L94",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_keeps_absent_optional_values",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_readings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profiles_3_4_6_8_and_12_gb_ram_devices",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_readings"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L14",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_readings",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_kt_long"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L105",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_rejects_devices_with_non_positive_total_ram",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_readings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L112",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_rejects_invalid_android_sdk_level",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_readings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_abiof",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L84",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_drops_total_storage_smaller_than_free_storage",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L94",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_keeps_absent_optional_values",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L63",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_normalizes_inconsistent_platform_readings",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_deviceprofile_deviceprofile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profiles_3_4_6_8_and_12_gb_ram_devices",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L105",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_rejects_devices_with_non_positive_total_ram",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L112",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_rejects_invalid_android_sdk_level",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_profile"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L33",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_abiof",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L33",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_abiof",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_deviceprofile_abi"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt",
+      "source_location": "L53",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_resolves_primary_abi_from_supported_list",
+      "target": "core_device_src_test_kotlin_ua_stozhar_core_device_devicecapabilityprofilertest_devicecapabilityprofilertest_abiof"
     },
     {
       "relation": "contains",
@@ -9863,7 +11435,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L47",
+      "source_location": "L48",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -10153,7 +11725,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L81",
+      "source_location": "L83",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -10163,11 +11735,21 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L78",
+      "source_location": "L80",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
       "target": "docs_wiki_decisions"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": "L73",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_architecture",
+      "target": "docs_wiki_device_profile"
     },
     {
       "relation": "references",
@@ -10183,7 +11765,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L73",
+      "source_location": "L75",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -10193,7 +11775,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L82",
+      "source_location": "L84",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -10253,7 +11835,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L76",
+      "source_location": "L78",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture_architecture",
@@ -10313,7 +11895,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/domain-model.md",
-      "source_location": "L88",
+      "source_location": "L89",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_domain_model",
@@ -10323,7 +11905,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L26",
+      "source_location": "L27",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -10403,7 +11985,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -10452,6 +12034,106 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_device_profile",
+      "target": "docs_wiki_device_profile_device_capability_profiler"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_device_profile",
+      "target": "docs_wiki_domain_model"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/index.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_index",
+      "target": "docs_wiki_device_profile"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_device_profile_device_capability_profiler",
+      "target": "docs_wiki_device_profile_components"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_device_profile_device_capability_profiler",
+      "target": "docs_wiki_device_profile_detected_characteristics"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L81",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_device_profile_device_capability_profiler",
+      "target": "docs_wiki_device_profile_module_dependencies"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_device_profile_device_capability_profiler",
+      "target": "docs_wiki_device_profile_normalization_rules"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L87",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_device_profile_device_capability_profiler",
+      "target": "docs_wiki_device_profile_see_also"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L67",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_device_profile_device_capability_profiler",
+      "target": "docs_wiki_device_profile_tests"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/device-profile.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_device_profile_device_capability_profiler",
+      "target": "docs_wiki_device_profile_usage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -10463,7 +12145,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/domain-model.md",
-      "source_location": "L89",
+      "source_location": "L90",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_domain_model",
@@ -10643,7 +12325,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L28",
+      "source_location": "L29",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -10723,7 +12405,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L24",
+      "source_location": "L25",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -10733,7 +12415,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -10743,7 +12425,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -10763,7 +12445,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L31",
+      "source_location": "L32",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index_stozhar_llm_wiki_index",
@@ -10773,7 +12455,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L43",
+      "source_location": "L44",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index_stozhar_llm_wiki_index",
@@ -11080,5 +12762,5 @@
       "source_file": "docs/wiki/decisions.md"
     }
   ],
-  "built_at_commit": "4ed49c8afc660b8fa26dc6690ff5265a948529a2"
+  "built_at_commit": "d25040a5f4b229d50c5f84f903058543e2513231"
 }

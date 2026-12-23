@@ -67,8 +67,10 @@ packs are downloaded.
 ## Repository state
 
 The multi-module Gradle skeleton, static checks and CI are in place
-(APP-003, APP-004). `:core:model` now defines the shared domain contracts
-described in [domain-model.md](domain-model.md). `:app` also provides the
+(APP-003, APP-004). `:core:model` defines the shared domain contracts
+described in [domain-model.md](domain-model.md), and `:core:device` detects
+device capabilities for pack and model selection
+(see [device-profile.md](device-profile.md)). `:app` also provides the
 minified `alpha` owner build type, external owner signing and the diagnostic
 report export described in [owner-build.md](owner-build.md). This wiki is
 updated alongside each module as it lands.

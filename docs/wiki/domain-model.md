@@ -85,5 +85,6 @@ time, per the parallel-work rules in `AGENTS.md`.
 ## See also
 
 - [architecture.md](architecture.md) — module layout and dependency rules
+- [device-profile.md](device-profile.md) — `:core:device` capability profiler
 - [data-sources.md](data-sources.md) — source landscape and update signals
 - [guides-policy.md](guides-policy.md) — guide metadata and statuses
