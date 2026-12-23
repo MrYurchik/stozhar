@@ -1,4 +1,4 @@
-# ADR Template Sections
+# RollingLogFile
 
 > 6 nodes · cohesion 0.33
 

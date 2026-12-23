@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-23 (APP-102).
+Last updated: 2026-12-23 (APP-007).
 
 ### E0. Infrastructure
 
@@ -27,7 +27,7 @@ Last updated: 2026-12-23 (APP-102).
 | APP-004 | Checks and CI | APP-003 | TODO | ktlint, detekt, Android Lint, unit tests, `scripts/check.sh`, GitHub Actions |
 | APP-005 | Local deploy | APP-003 | TODO | `scripts/deploy-local.sh <serial>` |
 | APP-006 | Agent rules, Graphify and LLM Wiki | APP-001 | REVIEW | Branch `feat/APP-006-agents-graphify-wiki`; `AGENTS.md`, `docs/wiki/`, ADRs and `graphify-out/` complete, PR open |
-| APP-007 | Owner build | APP-004 | TODO | `alpha` build type, `scripts/owner-build.sh`, export report |
+| APP-007 | Owner build | APP-004 | REVIEW | Branch `feat/APP-007-owner-build`; `alpha` build type, external signing, `scripts/owner-build.sh`, export report, PR open |
 
 ### E1. Foundation
 

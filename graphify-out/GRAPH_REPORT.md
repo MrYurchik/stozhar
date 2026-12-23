@@ -4,12 +4,12 @@
 - cluster-only mode — file stats not available
 
 ## Summary
-- 327 nodes · 375 edges · 74 communities (37 shown, 37 thin omitted)
-- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 21 edges (avg confidence: 0.8)
+- 423 nodes · 511 edges · 80 communities (39 shown, 41 thin omitted)
+- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 29 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `56c4f888`
+- Built from commit: `d87cf748`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -30,22 +30,23 @@
 - [[_COMMUNITY_deploy-local.sh Smoke Script|deploy-local.sh Smoke Script]]
 - [[_COMMUNITY_Agent Manual Roles and Process|Agent Manual: Roles and Process]]
 - [[_COMMUNITY_APP-201 Data Sources Verification|APP-201 Data Sources Verification]]
-- [[_COMMUNITY_App Skeleton and Main Activity|App Skeleton and Main Activity]]
+- [[_COMMUNITY_SkeletonScreen.kt|SkeletonScreen.kt]]
 - [[_COMMUNITY_Development Workflow|Development Workflow]]
 - [[_COMMUNITY_Architecture Overview|Architecture Overview]]
 - [[_COMMUNITY_Graphify Knowledge Graph Docs|Graphify Knowledge Graph Docs]]
 - [[_COMMUNITY_Emergency Guide Policy|Emergency Guide Policy]]
-- [[_COMMUNITY_ADR Template Sections|ADR Template Sections]]
+- [[_COMMUNITY_RollingLogFile|RollingLogFile]]
 - [[_COMMUNITY_Data Sources Wiki|Data Sources Wiki]]
 - [[_COMMUNITY_Pull Request Template|Pull Request Template]]
-- [[_COMMUNITY_Fixed Decisions and ADR Process|Fixed Decisions and ADR Process]]
-- [[_COMMUNITY_Application Entry Point|Application Entry Point]]
+- [[_COMMUNITY_ReportExporter|ReportExporter]]
+- [[_COMMUNITY_StozharApplication|StozharApplication]]
 - [[_COMMUNITY_check.sh Quality Gate|check.sh Quality Gate]]
 - [[_COMMUNITY_env.sh Toolchain Environment|env.sh Toolchain Environment]]
 - [[_COMMUNITY_Agent Manual Node|Agent Manual Node]]
 - [[_COMMUNITY_Definition of Done|Definition of Done]]
 - [[_COMMUNITY_English-Only Documentation Policy|English-Only Documentation Policy]]
 - [[_COMMUNITY_Task Pickup Checklist|Task Pickup Checklist]]
+- [[_COMMUNITY_signingValue|signingValue]]
 - [[_COMMUNITY_ADR Template Node|ADR Template Node]]
 - [[_COMMUNITY_Architecture Documentation Node|Architecture Documentation Node]]
 - [[_COMMUNITY_Architecture corellm|Architecture: :core:llm]]
@@ -71,6 +72,12 @@
 - [[_COMMUNITY_DataSourceTest|DataSourceTest]]
 - [[_COMMUNITY_GuideDomainTest|GuideDomainTest]]
 - [[_COMMUNITY_GuideDomain.kt|GuideDomain.kt]]
+- [[_COMMUNITY_SensitiveDataFilterTest|SensitiveDataFilterTest]]
+- [[_COMMUNITY_ReportFormatterTest|ReportFormatterTest]]
+- [[_COMMUNITY_Owner Builds and Report Export|Owner Builds and Report Export]]
+- [[_COMMUNITY_owner-build.sh|owner-build.sh]]
+- [[_COMMUNITY_Shared Domain Contracts|Shared Domain Contracts]]
+- [[_COMMUNITY_SensitiveDataFilter|SensitiveDataFilter]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `main()` - 15 edges
@@ -78,14 +85,17 @@
 3. `Stozhar Data Sources — Verification Report (APP-201)` - 13 edges
 4. `info()` - 12 edges
 5. `die()` - 12 edges
-6. `DataPackTest` - 11 edges
-7. `AGENTS.md — Stozhar Agent Manual` - 11 edges
-8. `Task statuses` - 10 edges
-9. `Development Workflow` - 10 edges
-10. `deploy-local.sh script` - 9 edges
+6. `RollingLogFile` - 11 edges
+7. `DataPackTest` - 11 edges
+8. `AGENTS.md — Stozhar Agent Manual` - 11 edges
+9. `Task statuses` - 10 edges
+10. `Development Workflow` - 10 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `exportReport()` --calls--> `ReportExporter`  [INFERRED]
+  app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt → app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt
+- `AppLog` --references--> `RollingLogFile`  [EXTRACTED]
+  app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt → app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt
 
 ## Import Cycles
 - None detected.
@@ -96,7 +106,7 @@
 - **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **ADR Governance Process** — docs_adr_readme_adr_index, docs_adr_template_adr_template, docs_wiki_decisions_decisions_doc [EXTRACTED 0.95]
 
-## Communities (74 total, 37 thin omitted)
+## Communities (80 total, 41 thin omitted)
 
 ### Community 1 - "Status Board and Task Tracking"
 Cohesion: 0.14
@@ -111,8 +121,8 @@ Cohesion: 0.23
 Nodes (21): android_sdk_install(), assert_contains(), create_avd(), die(), download_verified(), info(), install_android_sdk_packages(), install_cmdline_tools() (+13 more)
 
 ### Community 12 - "index.md"
-Cohesion: 0.13
-Nodes (14): Architecture Decision Records, Index, Naming and format, Process, Device and guides, Packs and versions, See also, Shared Domain Contracts (+6 more)
+Cohesion: 0.10
+Nodes (19): Architecture Decision Records, Index, Naming and format, Process, Alternatives considered, Consequences, Context, Decision (+11 more)
 
 ### Community 13 - "deploy-local.sh Smoke Script"
 Cohesion: 0.20
@@ -126,9 +136,9 @@ Nodes (17): 10. Repository layout, 1. Immutable decisions, 2. Language policy, 3
 Cohesion: 0.14
 Nodes (13): 1. Map — Mapsforge `ukraine.map`, 2. POI — Mapsforge `ukraine.poi`, 3. Additional POI — Overpass API (per oblast), 4. Settlements — GeoNames `UA.zip`, 5. Routes — BRouter segments, 6. Wikipedia — Kiwix catalogue and ZIM files, 7. AI models — Hugging Face, 8. Guides — `content/guides/` in the APK (+5 more)
 
-### Community 16 - "App Skeleton and Main Activity"
-Cohesion: 0.20
-Nodes (6): MainActivity, SkeletonScreen(), Bundle, ComponentActivity, StozharTheme(), Modifier
+### Community 16 - "SkeletonScreen.kt"
+Cohesion: 0.19
+Nodes (15): MainActivity, exportReport(), ExportReportSection(), ExportState, ExportStatusMessage(), Failed, Idle, InProgress (+7 more)
 
 ### Community 17 - "Development Workflow"
 Cohesion: 0.20
@@ -146,9 +156,9 @@ Nodes (7): After changing code or docs, Artifacts, Before coding, Graphify and t
 Cohesion: 0.29
 Nodes (7): AI behavior, Allowed sources, Emergency Guide Policy, Guide metadata and statuses, See also, Topics in scope, Verbatim requirement
 
-### Community 21 - "ADR Template Sections"
-Cohesion: 0.33
-Nodes (6): Alternatives considered, Consequences, Context, Decision, Links, NNNN. Short decision title
+### Community 21 - "RollingLogFile"
+Cohesion: 0.10
+Nodes (11): AppLog, Context, Int, List, String, Int, List, String (+3 more)
 
 ### Community 22 - "Data Sources Wiki"
 Cohesion: 0.33
@@ -158,9 +168,9 @@ Nodes (6): Corrections and caveats found by APP-201, Data Sources, Device and pa
 Cohesion: 0.33
 Nodes (5): Checklist, How to verify, Related task, Screenshots / screen recording, What changed
 
-### Community 24 - "Fixed Decisions and ADR Process"
-Cohesion: 0.40
-Nodes (5): ADR process, Fixed Decisions and ADR Process, Product and platform, Safety and content, Technology
+### Community 24 - "ReportExporter"
+Cohesion: 0.15
+Nodes (10): AppVersion, ExportedReport, String, ReportExporter, String, ReportFormatter, ReportSnapshot, OutputStream (+2 more)
 
 ### Community 68 - "PackVersion"
 Cohesion: 0.12
@@ -178,25 +188,37 @@ Nodes (4): Abi, DeviceProfile, DeviceProfileTest, Long
 Cohesion: 0.24
 Nodes (4): DataSource, SourceType, UpdateSignal, DataSourceTest
 
+### Community 76 - "Owner Builds and Report Export"
+Cohesion: 0.29
+Nodes (7): Alpha build type, Export report, Owner build script, Owner Builds and Report Export, Persistent external signing, See also, Verification
+
+### Community 77 - "owner-build.sh"
+Cohesion: 0.43
+Nodes (5): ensure_parent_dir(), fail(), owner-build.sh script, STOZHAR_SIGNING_PROPERTIES, usage()
+
+### Community 78 - "Shared Domain Contracts"
+Cohesion: 0.33
+Nodes (6): Device and guides, Packs and versions, See also, Shared Domain Contracts, Sources and POI, Tests and boundaries
+
 ## Knowledge Gaps
-- **140 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+135 more)
+- **147 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+142 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **37 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **41 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
+  _High betweenness centrality (0.021) - this node is a cross-community bridge._
 - **Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?**
-  _High betweenness centrality (0.026) - this node is a cross-community bridge._
+  _High betweenness centrality (0.017) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?**
   _`PackVersion` has 4 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PackType`, `SourceType`, `UpdateSignal` to the rest of the system?**
-  _143 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _150 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `index.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.12615384615384614 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.10080645161290322 - nodes in this community are weakly interconnected._
 - **Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?**
   _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
