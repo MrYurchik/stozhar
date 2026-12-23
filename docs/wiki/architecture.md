@@ -66,12 +66,14 @@ packs are downloaded.
 
 ## Repository state
 
-At the time of writing the code modules and Gradle build do not exist yet;
-they are created by APP-002 (environment) and APP-003 (skeleton). This wiki is
-updated alongside each module as it lands.
+The multi-module Gradle skeleton, static checks and CI are in place
+(APP-003, APP-004). `:core:model` now defines the shared domain contracts
+described in [domain-model.md](domain-model.md). This wiki is updated
+alongside each module as it lands.
 
 ## See also
 
 - [decisions.md](decisions.md) — fixed decisions and ADR process
+- [domain-model.md](domain-model.md) — shared `:core:model` contracts
 - [data-sources.md](data-sources.md) — planned sources and update signals
 - [workflow.md](workflow.md) — how changes are built, reviewed and merged

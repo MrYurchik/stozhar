@@ -1,11 +1,11 @@
-# Map Feature and Engine
+# :feature:map Module
 
 > 2 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **:feature:map Module** (1 connections) — `docs/wiki/architecture.md`
-- **MapEngine Interface** (1 connections) — `docs/wiki/architecture.md`
+- **:feature:map Module** (0 connections) — `docs/wiki/architecture.md`
+- **MapEngine Interface** (0 connections) — `docs/wiki/architecture.md`
 
 ## Relationships
 
@@ -18,7 +18,7 @@
 ## Audit Trail
 
 - EXTRACTED: 0 (0%)
-- INFERRED: 2 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

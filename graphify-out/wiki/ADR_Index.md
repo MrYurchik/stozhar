@@ -1,16 +1,32 @@
 # ADR Index
 
-> God node · 4 connections · `docs/adr/README.md`
+> 5 nodes · cohesion 0.67
 
-**Community:** [Project Docs, Decisions and ADRs](Project_Docs%2C_Decisions_and_ADRs.md)
+## Key Concepts
 
-## Connections by Relation
+- **ADR Index** (0 connections) — `docs/adr/README.md`
+- **ADR Template** (0 connections) — `docs/adr/template.md`
+- **Architecture Documentation** (0 connections) — `docs/wiki/architecture.md`
+- **Data Sources Documentation** (0 connections) — `docs/wiki/data-sources.md`
+- **Stozhar LLM Wiki Index** (0 connections) — `docs/wiki/index.md`
 
-### references
-- [Stozhar Agent Manual](Stozhar_Agent_Manual.md) `EXTRACTED`
-- [Stozhar LLM Wiki Index](Stozhar_LLM_Wiki_Index.md) `EXTRACTED`
-- [Fixed Decisions and ADR Process](Fixed_Decisions_and_ADR_Process.md) `EXTRACTED`
-- ADR Template `EXTRACTED`
+## Relationships
+
+- No strong cross-community connections detected
+
+## Source Files
+
+- `docs/adr/README.md`
+- `docs/adr/template.md`
+- `docs/wiki/architecture.md`
+- `docs/wiki/data-sources.md`
+- `docs/wiki/index.md`
+
+## Audit Trail
+
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
+- AMBIGUOUS: 0 (0%)
 
 ---
 
