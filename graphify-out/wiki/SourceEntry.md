@@ -33,12 +33,12 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (15 shared connections)
+- [PackVersion](PackVersion.md) (15 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (4 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (2 shared connections)
 - [OverpassAdapterTest](OverpassAdapterTest.md) (2 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
 - [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)
 
 ## Source Files

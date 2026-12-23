@@ -33,9 +33,9 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (5 shared connections)
+- [PackVersion](PackVersion.md) (5 shared connections)
 - [SourceEntry](SourceEntry.md) (4 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
 
 ## Source Files
 
