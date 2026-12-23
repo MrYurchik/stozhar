@@ -4,12 +4,12 @@
 - cluster-only mode — file stats not available
 
 ## Summary
-- 423 nodes · 511 edges · 80 communities (39 shown, 41 thin omitted)
-- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 29 edges (avg confidence: 0.8)
+- 455 nodes · 546 edges · 81 communities (40 shown, 41 thin omitted)
+- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 29 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f980f4f6`
+- Built from commit: `4ed49c8a`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -36,9 +36,9 @@
 - [[_COMMUNITY_Graphify Knowledge Graph Docs|Graphify Knowledge Graph Docs]]
 - [[_COMMUNITY_Emergency Guide Policy|Emergency Guide Policy]]
 - [[_COMMUNITY_RollingLogFile|RollingLogFile]]
-- [[_COMMUNITY_Data Sources Wiki|Data Sources Wiki]]
-- [[_COMMUNITY_Pull Request Template|Pull Request Template]]
 - [[_COMMUNITY_ReportExporter|ReportExporter]]
+- [[_COMMUNITY_Pull Request Template|Pull Request Template]]
+- [[_COMMUNITY_SensitiveDataFilterTest|SensitiveDataFilterTest]]
 - [[_COMMUNITY_StozharApplication|StozharApplication]]
 - [[_COMMUNITY_check.sh Quality Gate|check.sh Quality Gate]]
 - [[_COMMUNITY_env.sh Toolchain Environment|env.sh Toolchain Environment]]
@@ -72,24 +72,25 @@
 - [[_COMMUNITY_DataSourceTest|DataSourceTest]]
 - [[_COMMUNITY_GuideDomainTest|GuideDomainTest]]
 - [[_COMMUNITY_GuideDomain.kt|GuideDomain.kt]]
-- [[_COMMUNITY_SensitiveDataFilterTest|SensitiveDataFilterTest]]
+- [[_COMMUNITY_Stozhar Shelter Data Sources — Verification Report (APP-304)|Stozhar Shelter Data Sources — Verification Report (APP-304)]]
+- [[_COMMUNITY_Shared Domain Contracts|Shared Domain Contracts]]
 - [[_COMMUNITY_ReportFormatterTest|ReportFormatterTest]]
 - [[_COMMUNITY_Owner Builds and Report Export|Owner Builds and Report Export]]
 - [[_COMMUNITY_owner-build.sh|owner-build.sh]]
-- [[_COMMUNITY_Shared Domain Contracts|Shared Domain Contracts]]
+- [[_COMMUNITY_Shelter Data Sources|Shelter Data Sources]]
 - [[_COMMUNITY_SensitiveDataFilter|SensitiveDataFilter]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `main()` - 15 edges
 2. `PackVersion` - 14 edges
-3. `Stozhar Data Sources — Verification Report (APP-201)` - 13 edges
-4. `info()` - 12 edges
-5. `die()` - 12 edges
-6. `RollingLogFile` - 11 edges
-7. `DataPackTest` - 11 edges
-8. `AGENTS.md — Stozhar Agent Manual` - 11 edges
-9. `Task statuses` - 10 edges
-10. `Development Workflow` - 10 edges
+3. `Stozhar Shelter Data Sources — Verification Report (APP-304)` - 14 edges
+4. `Stozhar Data Sources — Verification Report (APP-201)` - 13 edges
+5. `info()` - 12 edges
+6. `die()` - 12 edges
+7. `RollingLogFile` - 11 edges
+8. `DataPackTest` - 11 edges
+9. `AGENTS.md — Stozhar Agent Manual` - 11 edges
+10. `Task statuses` - 10 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `exportReport()` --calls--> `ReportExporter`  [INFERRED]
@@ -106,7 +107,7 @@
 - **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **ADR Governance Process** — docs_adr_readme_adr_index, docs_adr_template_adr_template, docs_wiki_decisions_decisions_doc [EXTRACTED 0.95]
 
-## Communities (80 total, 41 thin omitted)
+## Communities (81 total, 41 thin omitted)
 
 ### Community 1 - "Status Board and Task Tracking"
 Cohesion: 0.14
@@ -121,8 +122,8 @@ Cohesion: 0.23
 Nodes (21): android_sdk_install(), assert_contains(), create_avd(), die(), download_verified(), info(), install_android_sdk_packages(), install_cmdline_tools() (+13 more)
 
 ### Community 12 - "index.md"
-Cohesion: 0.10
-Nodes (19): Architecture Decision Records, Index, Naming and format, Process, Alternatives considered, Consequences, Context, Decision (+11 more)
+Cohesion: 0.08
+Nodes (25): Architecture Decision Records, Index, Naming and format, Process, Alternatives considered, Consequences, Context, Decision (+17 more)
 
 ### Community 13 - "deploy-local.sh Smoke Script"
 Cohesion: 0.20
@@ -160,17 +161,13 @@ Nodes (7): AI behavior, Allowed sources, Emergency Guide Policy, Guide metadata 
 Cohesion: 0.10
 Nodes (11): AppLog, Context, Int, List, String, Int, List, String (+3 more)
 
-### Community 22 - "Data Sources Wiki"
-Cohesion: 0.33
-Nodes (6): Corrections and caveats found by APP-201, Data Sources, Device and packs, Rules, See also, Verified sources
+### Community 22 - "ReportExporter"
+Cohesion: 0.15
+Nodes (10): AppVersion, ExportedReport, String, ReportExporter, String, ReportFormatter, ReportSnapshot, OutputStream (+2 more)
 
 ### Community 23 - "Pull Request Template"
 Cohesion: 0.33
 Nodes (5): Checklist, How to verify, Related task, Screenshots / screen recording, What changed
-
-### Community 24 - "ReportExporter"
-Cohesion: 0.15
-Nodes (10): AppVersion, ExportedReport, String, ReportExporter, String, ReportFormatter, ReportSnapshot, OutputStream (+2 more)
 
 ### Community 68 - "PackVersion"
 Cohesion: 0.12
@@ -188,37 +185,45 @@ Nodes (4): Abi, DeviceProfile, DeviceProfileTest, Long
 Cohesion: 0.24
 Nodes (4): DataSource, SourceType, UpdateSignal, DataSourceTest
 
-### Community 76 - "Owner Builds and Report Export"
-Cohesion: 0.29
-Nodes (7): Alpha build type, Export report, Owner build script, Owner Builds and Report Export, Persistent external signing, See also, Verification
+### Community 74 - "Stozhar Shelter Data Sources — Verification Report (APP-304)"
+Cohesion: 0.08
+Nodes (24): 1. OSM tags, 2. Official DSNS protective-structures registry, 3. National open data portal data.gov.ua, 4.1 Kyiv city, 4.2 Lviv city (municipal territorial community), 4.3 Zakarpattia oblast (Carpathia open data portal), 4.4 Ternopil oblast, 4.5 Other municipal portals checked (2026-12-23) (+16 more)
 
-### Community 77 - "owner-build.sh"
-Cohesion: 0.43
-Nodes (5): ensure_parent_dir(), fail(), owner-build.sh script, STOZHAR_SIGNING_PROPERTIES, usage()
-
-### Community 78 - "Shared Domain Contracts"
+### Community 75 - "Shared Domain Contracts"
 Cohesion: 0.33
 Nodes (6): Device and guides, Packs and versions, See also, Shared Domain Contracts, Sources and POI, Tests and boundaries
 
+### Community 77 - "Owner Builds and Report Export"
+Cohesion: 0.29
+Nodes (7): Alpha build type, Export report, Owner build script, Owner Builds and Report Export, Persistent external signing, See also, Verification
+
+### Community 78 - "owner-build.sh"
+Cohesion: 0.43
+Nodes (5): ensure_parent_dir(), fail(), owner-build.sh script, STOZHAR_SIGNING_PROPERTIES, usage()
+
+### Community 79 - "Shelter Data Sources"
+Cohesion: 0.33
+Nodes (6): Attribution (APP-703), CP-3 options, Hard rules, See also, Shelter Data Sources, Verified machine-readable sources (2026-12-23)
+
 ## Knowledge Gaps
-- **147 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+142 more)
+- **173 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+168 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **41 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `Stozhar Shelter Data Sources — Verification Report (APP-304)` connect `Stozhar Shelter Data Sources — Verification Report (APP-304)` to `index.md`?**
+  _High betweenness centrality (0.032) - this node is a cross-community bridge._
 - **Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?**
-  _High betweenness centrality (0.021) - this node is a cross-community bridge._
+  _High betweenness centrality (0.023) - this node is a cross-community bridge._
 - **Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?**
-  _High betweenness centrality (0.017) - this node is a cross-community bridge._
+  _High betweenness centrality (0.019) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?**
   _`PackVersion` has 4 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PackType`, `SourceType`, `UpdateSignal` to the rest of the system?**
-  _150 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _176 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `index.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.10080645161290322 - nodes in this community are weakly interconnected._
-- **Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?**
-  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0782051282051282 - nodes in this community are weakly interconnected._

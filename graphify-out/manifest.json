@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "docs/STATUS.md": {
-    "mtime": 1798049191.4165497,
-    "ast_hash": "15c613842c73af7eecb66f1f7b890de4",
+    "mtime": 1798050226.8377492,
+    "ast_hash": "aaebdbe6fd2e26f2a9ea4b7b4096076e",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -35,8 +35,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/data-sources.md": {
-    "mtime": 1798048577.951981,
-    "ast_hash": "51c3e6ad3f5248c3d115573e0b16c6d5",
+    "mtime": 1798050217.448661,
+    "ast_hash": "d499ca07d724f766b6145ea5496695a2",
     "semantic_hash": ""
   },
   "docs/wiki/decisions.md": {
@@ -55,8 +55,8 @@
     "semantic_hash": "af1ec3519c939a8e4f4e01386ee7973f"
   },
   "docs/wiki/index.md": {
-    "mtime": 1798049191.0152905,
-    "ast_hash": "842859a079a832a1015cf96f27888a23",
+    "mtime": 1798050217.448661,
+    "ast_hash": "5686703497a25dcc80ead4ee78823045",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
@@ -297,6 +297,16 @@
   "docs/wiki/domain-model.md": {
     "mtime": 1798048577.951981,
     "ast_hash": "7cce074a2b62f71dc36a9b2747115467",
+    "semantic_hash": ""
+  },
+  "docs/SHELTERS.md": {
+    "mtime": 1798050217.4476612,
+    "ast_hash": "4f222f1ad1d745fbfc19fec2b945105e",
+    "semantic_hash": ""
+  },
+  "docs/wiki/shelters.md": {
+    "mtime": 1798050217.4496613,
+    "ast_hash": "f01c5026ac5926dc54a98b7dab85e2fc",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt": {

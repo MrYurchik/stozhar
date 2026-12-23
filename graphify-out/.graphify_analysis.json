@@ -99,9 +99,16 @@
       "docs_adr_template_decision",
       "docs_adr_template_links",
       "docs_adr_template_nnnn_short_decision_title",
+      "docs_shelters",
       "docs_status",
       "docs_wiki_architecture",
       "docs_wiki_data_sources",
+      "docs_wiki_data_sources_corrections_and_caveats_found_by_app_201",
+      "docs_wiki_data_sources_data_sources",
+      "docs_wiki_data_sources_device_and_packs",
+      "docs_wiki_data_sources_rules",
+      "docs_wiki_data_sources_see_also",
+      "docs_wiki_data_sources_verified_sources",
       "docs_wiki_decisions",
       "docs_wiki_decisions_adr_process",
       "docs_wiki_decisions_fixed_decisions_and_adr_process",
@@ -117,6 +124,7 @@
       "docs_wiki_index_source_of_truth",
       "docs_wiki_index_stozhar_llm_wiki_index",
       "docs_wiki_owner_build",
+      "docs_wiki_shelters",
       "docs_wiki_workflow"
     ],
     "13": [
@@ -266,22 +274,6 @@
       "file"
     ],
     "22": [
-      "docs_wiki_data_sources_corrections_and_caveats_found_by_app_201",
-      "docs_wiki_data_sources_data_sources",
-      "docs_wiki_data_sources_device_and_packs",
-      "docs_wiki_data_sources_rules",
-      "docs_wiki_data_sources_see_also",
-      "docs_wiki_data_sources_verified_sources"
-    ],
-    "23": [
-      "github_pull_request_template",
-      "github_pull_request_template_checklist",
-      "github_pull_request_template_how_to_verify",
-      "github_pull_request_template_related_task",
-      "github_pull_request_template_screenshots_screen_recording",
-      "github_pull_request_template_what_changed"
-    ],
-    "24": [
       "app_src_main_kotlin_ua_stozhar_app_report_reportexporter",
       "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_appversion",
       "app_src_main_kotlin_ua_stozhar_app_report_reportexporter_exportedreport",
@@ -303,6 +295,24 @@
       "outputstream",
       "packageinfo",
       "uri"
+    ],
+    "23": [
+      "github_pull_request_template",
+      "github_pull_request_template_checklist",
+      "github_pull_request_template_how_to_verify",
+      "github_pull_request_template_related_task",
+      "github_pull_request_template_screenshots_screen_recording",
+      "github_pull_request_template_what_changed"
+    ],
+    "24": [
+      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest",
+      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
+      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_collapsescontrolcharactersintospaces",
+      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_keepsnormalmessagesintact",
+      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_leavesversionnumbersuntouched",
+      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactsdecimalcoordinatepairs",
+      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactsgeouri",
+      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactslabeledcoordinates"
     ],
     "25": [
       "app_src_main_kotlin_ua_stozhar_app_stozharapplication",
@@ -533,16 +543,40 @@
       "core_model_src_main_kotlin_ua_stozhar_core_model_guidedomain_guidedomain"
     ],
     "74": [
-      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest",
-      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
-      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_collapsescontrolcharactersintospaces",
-      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_keepsnormalmessagesintact",
-      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_leavesversionnumbersuntouched",
-      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactsdecimalcoordinatepairs",
-      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactsgeouri",
-      "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactslabeledcoordinates"
+      "docs_shelters_1_osm_tags",
+      "docs_shelters_2_official_dsns_protective_structures_registry",
+      "docs_shelters_3_national_open_data_portal_data_gov_ua",
+      "docs_shelters_4_1_kyiv_city",
+      "docs_shelters_4_2_lviv_city_municipal_territorial_community",
+      "docs_shelters_4_3_zakarpattia_oblast_carpathia_open_data_portal",
+      "docs_shelters_4_4_ternopil_oblast",
+      "docs_shelters_4_5_other_municipal_portals_checked_2026_12_23",
+      "docs_shelters_4_municipal_datasets",
+      "docs_shelters_5_regions_and_points_of_invincibility",
+      "docs_shelters_6_ministry_of_communities_barrier_free_monitoring_national_dataset",
+      "docs_shelters_7_coverage_assessment",
+      "docs_shelters_8_licenses_and_attribution",
+      "docs_shelters_9_recommendation_for_cp_3",
+      "docs_shelters_open_questions_for_the_owner_cp_3",
+      "docs_shelters_option_a_recommended_curated_open_data_shelter_layer_clearly_labelled",
+      "docs_shelters_option_b_no_shelter_layer_in_mvp",
+      "docs_shelters_option_c_request_official_dsns_moi_access_first",
+      "docs_shelters_recommended_decision",
+      "docs_shelters_references",
+      "docs_shelters_source_comparison",
+      "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "docs_shelters_tl_dr_for_cp_3",
+      "docs_shelters_verification_commands_reproducible"
     ],
     "75": [
+      "docs_wiki_domain_model_device_and_guides",
+      "docs_wiki_domain_model_packs_and_versions",
+      "docs_wiki_domain_model_see_also",
+      "docs_wiki_domain_model_shared_domain_contracts",
+      "docs_wiki_domain_model_sources_and_poi",
+      "docs_wiki_domain_model_tests_and_boundaries"
+    ],
+    "76": [
       "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest",
       "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest",
       "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatcontainsversiondeviceandlogs",
@@ -551,7 +585,7 @@
       "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatredactscoordinatesinlogs",
       "app_src_test_kotlin_ua_stozhar_app_report_reportformattertest_reportformattertest_formatusesunknownwhendevicemodelisblank"
     ],
-    "76": [
+    "77": [
       "docs_wiki_owner_build_alpha_build_type",
       "docs_wiki_owner_build_export_report",
       "docs_wiki_owner_build_owner_build_script",
@@ -560,7 +594,7 @@
       "docs_wiki_owner_build_see_also",
       "docs_wiki_owner_build_verification"
     ],
-    "77": [
+    "78": [
       "scripts_owner_build",
       "scripts_owner_build_ensure_parent_dir",
       "scripts_owner_build_fail",
@@ -569,15 +603,15 @@
       "scripts_owner_build_stozhar_signing_properties",
       "scripts_owner_build_usage"
     ],
-    "78": [
-      "docs_wiki_domain_model_device_and_guides",
-      "docs_wiki_domain_model_packs_and_versions",
-      "docs_wiki_domain_model_see_also",
-      "docs_wiki_domain_model_shared_domain_contracts",
-      "docs_wiki_domain_model_sources_and_poi",
-      "docs_wiki_domain_model_tests_and_boundaries"
-    ],
     "79": [
+      "docs_wiki_shelters_attribution_app_703",
+      "docs_wiki_shelters_cp_3_options",
+      "docs_wiki_shelters_hard_rules",
+      "docs_wiki_shelters_see_also",
+      "docs_wiki_shelters_shelter_data_sources",
+      "docs_wiki_shelters_verified_machine_readable_sources_2026_12_23"
+    ],
+    "80": [
       "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter",
       "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_kt_string",
       "app_src_main_kotlin_ua_stozhar_app_report_sensitivedatafilter_sensitivedatafilter",
@@ -597,7 +631,7 @@
     "9": 1.0,
     "10": 1.0,
     "11": 0.22666666666666666,
-    "12": 0.10080645161290322,
+    "12": 0.0782051282051282,
     "13": 0.19607843137254902,
     "14": 0.11764705882352941,
     "15": 0.14285714285714285,
@@ -607,9 +641,9 @@
     "19": 0.2857142857142857,
     "20": 0.2857142857142857,
     "21": 0.10344827586206896,
-    "22": 0.3333333333333333,
+    "22": 0.14761904761904762,
     "23": 0.3333333333333333,
-    "24": 0.14761904761904762,
+    "24": 0.25,
     "25": 0.5,
     "26": 1.0,
     "27": 1.0,
@@ -659,12 +693,13 @@
     "71": 0.24444444444444444,
     "72": 0.4,
     "73": 1.0,
-    "74": 0.25,
-    "75": 0.2857142857142857,
+    "74": 0.08333333333333333,
+    "75": 0.3333333333333333,
     "76": 0.2857142857142857,
-    "77": 0.42857142857142855,
-    "78": 0.3333333333333333,
-    "79": 0.5
+    "77": 0.2857142857142857,
+    "78": 0.42857142857142855,
+    "79": 0.3333333333333333,
+    "80": 0.5
   },
   "gods": [
     {
@@ -675,6 +710,11 @@
     {
       "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packversion_packversion",
       "label": "PackVersion",
+      "degree": 14
+    },
+    {
+      "id": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "label": "Stozhar Shelter Data Sources — Verification Report (APP-304)",
       "degree": 14
     },
     {
@@ -711,11 +751,6 @@
       "id": "docs_status_task_statuses",
       "label": "Task statuses",
       "degree": 10
-    },
-    {
-      "id": "docs_wiki_workflow_development_workflow",
-      "label": "Development Workflow",
-      "degree": 10
     }
   ],
   "surprises": [
@@ -745,13 +780,18 @@
   "questions": [
     {
       "type": "bridge_node",
+      "question": "Why does `Stozhar Shelter Data Sources — Verification Report (APP-304)` connect `Stozhar Shelter Data Sources — Verification Report (APP-304)` to `index.md`?",
+      "why": "High betweenness centrality (0.032) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
       "question": "Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?",
-      "why": "High betweenness centrality (0.021) - this node is a cross-community bridge."
+      "why": "High betweenness centrality (0.023) - this node is a cross-community bridge."
     },
     {
       "type": "bridge_node",
       "question": "Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?",
-      "why": "High betweenness centrality (0.017) - this node is a cross-community bridge."
+      "why": "High betweenness centrality (0.019) - this node is a cross-community bridge."
     },
     {
       "type": "verify_inferred",
@@ -761,7 +801,7 @@
     {
       "type": "isolated_nodes",
       "question": "What connects `PackType`, `SourceType`, `UpdateSignal` to the rest of the system?",
-      "why": "150 weakly-connected nodes found - possible documentation gaps or missing edges."
+      "why": "176 weakly-connected nodes found - possible documentation gaps or missing edges."
     },
     {
       "type": "low_cohesion",
@@ -771,12 +811,7 @@
     {
       "type": "low_cohesion",
       "question": "Should `index.md` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.10080645161290322 - nodes in this community are weakly interconnected."
-    },
-    {
-      "type": "low_cohesion",
-      "question": "Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected."
+      "why": "Cohesion score 0.0782051282051282 - nodes in this community are weakly interconnected."
     }
   ]
 }
