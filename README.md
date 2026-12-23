@@ -28,7 +28,34 @@ Early development (pre-alpha). The repository has just been initialized; project
 
 ## Building
 
-Environment setup and build scripts (`scripts/setup.sh`, `scripts/check.sh`) are added in the infrastructure tasks. Build instructions will be documented here as soon as the project skeleton exists.
+### Development environment
+
+On a clean Linux x86_64 machine with KVM (`/dev/kvm`), install the pinned toolchain:
+
+```bash
+./scripts/setup.sh
+source scripts/env.sh
+```
+
+`scripts/setup.sh` installs everything into `${STOZHAR_TOOLS_DIR:-$HOME/.stozhar-dev}` (outside the repository), writes `local.properties`, creates the `stozhar_api37` AVD and verifies that the emulator boots with a cold headless boot. It is idempotent: re-running it skips already installed tools and re-verifies pinned versions.
+
+Requirements: `curl`, `tar`, `unzip`, `sha256sum`, KVM access for the boot check, and about 12 GB of free disk space. Use `--no-boot` to skip the emulator boot check on machines without KVM, or `--verify-boot` to boot the existing AVD without reinstalling anything.
+
+Pinned toolchain:
+
+| Component | Version |
+|---|---|
+| JDK (Eclipse Temurin) | `21.0.13.1+2` |
+| Android command-line tools | `24.0` |
+| Platform-Tools | `37.0.3` |
+| Android platform | `android-37.2` (rev `2.0.0`) |
+| Build-Tools | `37.0.0` |
+| NDK | `30.0.16248370` (r30) |
+| CMake | `3.31.6` |
+| Emulator | `37.3.10` |
+| System image (AVD `stozhar_api37`, device `pixel_7`) | `system-images;android-37.2;default;x86_64` (rev `8.0.0`) |
+
+The script asserts every pinned version after installation, so the toolchain cannot drift silently. Build instructions will be documented here as soon as the project skeleton exists.
 
 ## Contributing
 
