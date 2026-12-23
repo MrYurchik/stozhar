@@ -23,6 +23,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 | [workflow.md](workflow.md) | Roles, branch/PR lifecycle, checks, definition of done, forbidden actions | Starting or handing off any task |
 | [decisions.md](decisions.md) | Immutable project decisions and the ADR process | Proposing a change to the stack, storage, licensing or product shape |
 | [data-sources.md](data-sources.md) | Verified external data sources, update signals and licensing checks (full report in `docs/SOURCES.md`) | Working on downloads, maps, Wikipedia, models or packs |
+| [sources-module.md](sources-module.md) | `:core:sources`: bundled `sources.json`, entry model and HTTP file, Kiwix, Hugging Face and Overpass adapters | Working on version checks, source registry entries or update detection |
 | [guides-policy.md](guides-policy.md) | Verified emergency guide rules, metadata and statuses | Touching guide content, guide format, AI answers about critical topics |
 | [graphify.md](graphify.md) | Graph artifacts, queries, update and export commands | Before coding and after changing code/docs |
 

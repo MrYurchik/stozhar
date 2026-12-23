@@ -70,8 +70,17 @@ agent-facing summary.
   GeoNames / CC BY 4.0, Wikipedia / CC BY-SA 4.0, libkiwix GPLv3, and the
   model license actually chosen in APP-602.
 
+## Registry and adapters
+
+APP-202 turns the verified sources into the bundled
+`core/sources/src/main/assets/sources.json` registry and the adapters in
+`:core:sources`: HTTP file, Kiwix catalogue, Hugging Face, Overpass and
+bundled data. Entry fields, version tokens, checksum handling and retry rules
+are documented in [sources-module.md](sources-module.md).
+
 ## See also
 
 - [SOURCES.md](../SOURCES.md) — full verification report with live headers
+- [sources-module.md](sources-module.md) — bundled registry and adapters
 - [architecture.md](architecture.md) — storage and download architecture
 - [decisions.md](decisions.md) — licensing and offline rules
