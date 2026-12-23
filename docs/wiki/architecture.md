@@ -56,7 +56,7 @@ packs are downloaded.
 - Packs are written to a `.part` file, verified (SHA-256 when the source
   provides it; otherwise size and test opening), then atomically moved into
   place. A failed update leaves the previous version intact.
-- Download, upload and version metadata are kept per source (HTTP file, Kiwix
+- Download and version metadata are kept per source (HTTP file, Kiwix
   catalog, Hugging Face, Overpass).
 - One AI model and one knowledge base serve all topics; the `domain` field
   separates medicine, survival, safety and general content. Topic routing

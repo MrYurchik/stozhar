@@ -54,8 +54,8 @@ two taps or fewer.
   paraphrase or summarize it.
 - For other topics, answers use only retrieved verified context and cite
   sources. If there is no context, the assistant refuses honestly.
-- 30 adversarial questions must not produce invented permissions or
-  procedures (APP-606 acceptance criterion).
+- 30 adversarial questions must not produce invented doses or procedures
+  (APP-606 acceptance criterion).
 
 ## See also
 

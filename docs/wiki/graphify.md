@@ -10,7 +10,7 @@ clone (or a context-free agent) can query it immediately.
 |---|---|
 | `graphify-out/graph.json` | Nodes, edges, confidence, communities |
 | `graphify-out/GRAPH_REPORT.md` | Human-readable audit report: god nodes, communities, questions |
-| `graphify-out/graph.html` | Interactive visualization, works offline in a browser |
+| `graphify-out/graph.html` | Interactive visualization in a browser; loads vis-network from the unpkg CDN, so the first load needs network access |
 | `graphify-out/wiki/index.md` | Graph-generated wiki: links to community and god-node articles |
 | `graphify-out/.graphify_analysis.json` | Communities, cohesion scores, god nodes, surprising connections |
 | `graphify-out/.graphify_labels.json` | Human-readable community labels |
