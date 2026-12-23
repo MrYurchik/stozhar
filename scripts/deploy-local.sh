@@ -1,0 +1,556 @@
+#!/usr/bin/env bash
+#
+# Stozhar: local deploy and smoke test.
+#
+# Builds the debug APK, installs it on a connected emulator or device, launches
+# the main activity, runs the Maestro smoke flow, captures a screenshot and the
+# app logcat, and writes a report to build/reports/smoke/.
+#
+# Usage:
+#   ./scripts/deploy-local.sh <serial>
+#   ./scripts/deploy-local.sh --help
+#
+# The <serial> argument is an adb device serial (see `adb devices`), for
+# example emulator-5554. Every adb call is scoped to that device.
+#
+# Environment variables:
+#   STOZHAR_TOOLS_DIR         toolchain root (default: $HOME/.stozhar-dev)
+#   STOZHAR_SMOKE_REPORT_DIR  report directory (default: <repo>/build/reports/smoke)
+#   STOZHAR_SMOKE_FLOW        Maestro flow file (default: <repo>/.maestro/smoke.yaml)
+#   MAESTRO_BIN               path to the Maestro CLI (auto-detected, else installed)
+#   MAESTRO_VERSION           pinned Maestro CLI version to install (default: 2.14.0)
+#   MAESTRO_SHA256            expected SHA-256 of maestro.zip for that version
+
+set -Eeuo pipefail
+IFS=$'\n\t'
+
+# Pinned Maestro CLI used when the script has to install it automatically.
+DEFAULT_MAESTRO_VERSION='2.14.0'
+DEFAULT_MAESTRO_SHA256='8ec4d45b57d8fe1cabac5063fba93fe8badd1b0768a01918be2c192b28b96500'
+
+APP_ID='ua.stozhar.app.dev'
+MAIN_ACTIVITY="${APP_ID}/ua.stozhar.app.MainActivity"
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+REPO_ROOT="$(cd -- "${SCRIPT_DIR}/.." && pwd)"
+
+usage() {
+    cat <<'EOF'
+Usage: ./scripts/deploy-local.sh <serial>
+
+Build, install, launch and smoke-test Stozhar on a connected Android device
+or emulator.
+
+  <serial>   adb device serial, for example emulator-5554
+
+Steps:
+  1. Build app/build/outputs/apk/debug/app-debug.apk (./gradlew assembleDebug)
+  2. Install the APK with `adb -s <serial> install -r`
+  3. Cold-launch ua.stozhar.app.dev/ua.stozhar.app.MainActivity
+  4. Capture a screenshot
+  5. Run the Maestro smoke flow (.maestro/smoke.yaml)
+  6. Capture the app logcat and the crash buffer
+
+A report is written to build/reports/smoke/ on success and on failure.
+
+Options:
+  -h, --help   show this help
+
+Environment variables:
+  STOZHAR_TOOLS_DIR         toolchain root (default: $HOME/.stozhar-dev)
+  STOZHAR_SMOKE_REPORT_DIR  report directory (default: <repo>/build/reports/smoke)
+  STOZHAR_SMOKE_FLOW        Maestro flow file (default: <repo>/.maestro/smoke.yaml)
+  MAESTRO_BIN               path to the Maestro CLI (auto-detected, else installed)
+  MAESTRO_VERSION           pinned Maestro CLI version to install (default: 2.14.0)
+  MAESTRO_SHA256            expected SHA-256 of maestro.zip for that version
+EOF
+}
+
+SERIAL=''
+while [[ $# -gt 0 ]]; do
+    case "$1" in
+        -h|--help)
+            usage
+            exit 0
+            ;;
+        --)
+            shift
+            while [[ $# -gt 0 ]]; do
+                if [[ -n "${SERIAL}" ]]; then
+                    echo "error: only one device serial may be given" >&2
+                    usage >&2
+                    exit 2
+                fi
+                SERIAL="$1"
+                shift
+            done
+            ;;
+        -*)
+            echo "error: unknown option: $1" >&2
+            usage >&2
+            exit 2
+            ;;
+        *)
+            if [[ -n "${SERIAL}" ]]; then
+                echo "error: only one device serial may be given" >&2
+                usage >&2
+                exit 2
+            fi
+            SERIAL="$1"
+            shift
+            ;;
+    esac
+done
+
+if [[ -z "${SERIAL}" ]]; then
+    echo "error: missing device serial" >&2
+    usage >&2
+    exit 2
+fi
+
+cd "${REPO_ROOT}"
+
+REPORT_DIR="${STOZHAR_SMOKE_REPORT_DIR:-${REPO_ROOT}/build/reports/smoke}"
+MAESTRO_FLOW="${STOZHAR_SMOKE_FLOW:-${REPO_ROOT}/.maestro/smoke.yaml}"
+APK_PATH="${REPO_ROOT}/app/build/outputs/apk/debug/app-debug.apk"
+
+if [[ -z "${REPORT_DIR}" || "${REPORT_DIR}" == '/' ]]; then
+    echo "error: refusing to use '${REPORT_DIR}' as the report directory" >&2
+    exit 2
+fi
+
+mkdir -p -- "${REPORT_DIR}"
+# Remove only artifacts this script owns, so a custom report directory can
+# never wipe unrelated files.
+rm -f -- \
+    "${REPORT_DIR}/build.log" \
+    "${REPORT_DIR}/install.log" \
+    "${REPORT_DIR}/launch.log" \
+    "${REPORT_DIR}/screenshot.png" \
+    "${REPORT_DIR}/maestro.log" \
+    "${REPORT_DIR}/maestro-install.log" \
+    "${REPORT_DIR}/logcat.txt" \
+    "${REPORT_DIR}/logcat-crash.txt" \
+    "${REPORT_DIR}/report.md"
+rm -rf -- "${REPORT_DIR}/maestro"
+
+# ---------------------------------------------------------------------------
+# Report state
+# ---------------------------------------------------------------------------
+START_EPOCH="$(date +%s)"
+START_ISO="$(date -Iseconds)"
+SECONDS=0
+FAILED=0
+FATAL=''
+
+STEP_NAMES=()
+STEP_STATUSES=()
+STEP_TIMES=()
+STEP_NOTES=()
+
+DEVICE_MODEL='unknown'
+DEVICE_RELEASE='unknown'
+DEVICE_SDK='unknown'
+
+record_step() {
+    STEP_NAMES+=("$1")
+    STEP_STATUSES+=("$2")
+    STEP_TIMES+=("$3")
+    STEP_NOTES+=("$4")
+}
+
+fail() {
+    FATAL="$1"
+    echo "error: $1" >&2
+    exit 1
+}
+
+write_report() {
+    local exit_code="$1"
+    local result='PASS'
+    if [[ "${exit_code}" -ne 0 || "${FAILED}" -ne 0 ]]; then
+        result='FAIL'
+    fi
+
+    local end_epoch duration end_iso
+    end_epoch="$(date +%s)"
+    duration="$((end_epoch - START_EPOCH))s"
+    end_iso="$(date -Iseconds)"
+
+    local git_commit='unknown'
+    local git_dirty='unknown'
+    if command -v git >/dev/null 2>&1 && git -C "${REPO_ROOT}" rev-parse --git-dir >/dev/null 2>&1; then
+        git_commit="$(git -C "${REPO_ROOT}" rev-parse --short HEAD 2>/dev/null || echo unknown)"
+        if [[ -n "$(git -C "${REPO_ROOT}" status --porcelain 2>/dev/null)" ]]; then
+            git_dirty='yes'
+        else
+            git_dirty='no'
+        fi
+    fi
+
+    local apk_sha='not built'
+    if [[ -f "${APK_PATH}" ]]; then
+        apk_sha="$(sha256sum "${APK_PATH}" 2>/dev/null | cut -d' ' -f1 || echo unknown)"
+    fi
+
+    local display_report_dir="${REPORT_DIR}"
+    if [[ "${REPORT_DIR}" == "${REPO_ROOT}/"* ]]; then
+        display_report_dir="${REPORT_DIR#"${REPO_ROOT}/"}"
+    fi
+
+    local report_file="${REPORT_DIR}/report.md"
+    {
+        echo '# Stozhar local smoke report'
+        echo
+        echo "- **Result:** ${result}"
+        echo "- **Device:** \`${SERIAL}\` (${DEVICE_MODEL}, Android ${DEVICE_RELEASE}, API ${DEVICE_SDK})"
+        echo "- **Commit:** \`${git_commit}\` (dirty: ${git_dirty})"
+        echo "- **APK:** \`${APK_PATH}\`"
+        echo "- **APK SHA-256:** \`${apk_sha}\`"
+        echo "- **Started:** ${START_ISO}"
+        echo "- **Finished:** ${end_iso}"
+        echo "- **Duration:** ${duration}"
+        echo "- **Report directory:** \`${display_report_dir}\`"
+        if [[ "${result}" == 'FAIL' ]]; then
+            echo "- **Failure:** ${FATAL:-one or more steps failed (exit code ${exit_code})}"
+        fi
+        echo
+        echo '## Steps'
+        echo
+        echo '| Step | Status | Time | Details |'
+        echo '| --- | --- | --- | --- |'
+        local i
+        for i in "${!STEP_NAMES[@]}"; do
+            local status="${STEP_STATUSES[$i]}"
+            if [[ "${status}" == 'passed' ]]; then
+                status='PASS'
+            else
+                status='FAIL'
+            fi
+            printf '| %s | %s | %s | %s |\n' \
+                "${STEP_NAMES[$i]}" "${status}" "${STEP_TIMES[$i]}" "${STEP_NOTES[$i]}"
+        done
+        echo
+        echo '## Artifacts'
+        echo
+        local artifact
+        for artifact in \
+            build.log \
+            install.log \
+            launch.log \
+            screenshot.png \
+            maestro.log \
+            maestro-install.log \
+            logcat.txt \
+            logcat-crash.txt; do
+            if [[ -f "${REPORT_DIR}/${artifact}" ]]; then
+                echo "- \`${display_report_dir}/${artifact}\`"
+            fi
+        done
+        if [[ -d "${REPORT_DIR}/maestro" ]]; then
+            echo "- \`${display_report_dir}/maestro/\` (Maestro test output)"
+        fi
+    } > "${report_file}"
+}
+
+on_exit() {
+    local rc=$?
+    trap - EXIT
+    write_report "${rc}" || true
+    if [[ "${rc}" -eq 0 ]]; then
+        printf 'Smoke test passed. Report: %s\n' "${REPORT_DIR}/report.md"
+    else
+        printf 'Smoke test failed (exit %s). Report: %s\n' "${rc}" "${REPORT_DIR}/report.md" >&2
+    fi
+    exit "${rc}"
+}
+trap on_exit EXIT
+trap 'FATAL="${FATAL:-unexpected failure at line ${LINENO}}"' ERR
+
+# ---------------------------------------------------------------------------
+# Toolchain and prerequisites
+# ---------------------------------------------------------------------------
+echo "==> Checking toolchain"
+if [[ -f "${REPO_ROOT}/scripts/env.sh" ]]; then
+    set +e
+    # shellcheck disable=SC1091
+    source "${REPO_ROOT}/scripts/env.sh"
+    env_rc=$?
+    set -e
+    if [[ "${env_rc}" -ne 0 ]]; then
+        record_step 'Toolchain' 'failed' '0s' 'scripts/env.sh failed'
+        fail "Stozhar dev toolchain is not installed. Run ./scripts/setup.sh first."
+    fi
+fi
+
+command -v adb >/dev/null 2>&1 || {
+    record_step 'Toolchain' 'failed' '0s' 'adb not found on PATH'
+    fail "adb not found on PATH. Run ./scripts/setup.sh and source scripts/env.sh."
+}
+[[ -x "${REPO_ROOT}/gradlew" ]] || {
+    record_step 'Toolchain' 'failed' '0s' 'gradlew is not executable'
+    fail "Gradle wrapper not executable at ${REPO_ROOT}/gradlew"
+}
+[[ -f "${MAESTRO_FLOW}" ]] || {
+    record_step 'Toolchain' 'failed' '0s' 'Maestro flow missing'
+    fail "Maestro flow not found: ${MAESTRO_FLOW}"
+}
+record_step 'Toolchain' 'passed' '0s' 'adb and gradlew available'
+
+# ---------------------------------------------------------------------------
+# Device checks
+# ---------------------------------------------------------------------------
+echo "==> Checking device ${SERIAL}"
+device_start=${SECONDS}
+device_state="$(adb -s "${SERIAL}" get-state 2>/dev/null || true)"
+if [[ "${device_state}" != 'device' ]]; then
+    echo 'Connected devices (adb devices -l):' >&2
+    adb devices -l >&2 || true
+    record_step 'Device' 'failed' "$((SECONDS - device_start))s" "state: ${device_state:-missing}"
+    fail "device '${SERIAL}' is not available (state: ${device_state:-missing})"
+fi
+
+adb -s "${SERIAL}" wait-for-device
+boot_deadline=$((SECONDS + 120))
+while [[ "$(adb -s "${SERIAL}" shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" != '1' ]]; do
+    if ((SECONDS >= boot_deadline)); then
+        record_step 'Device' 'failed' "$((SECONDS - device_start))s" 'boot timeout'
+        fail "device '${SERIAL}' did not finish booting within 120s"
+    fi
+    sleep 2
+done
+
+DEVICE_MODEL="$(adb -s "${SERIAL}" shell getprop ro.product.model 2>/dev/null | tr -d '\r' || true)"
+DEVICE_RELEASE="$(adb -s "${SERIAL}" shell getprop ro.build.version.release 2>/dev/null | tr -d '\r' || true)"
+DEVICE_SDK="$(adb -s "${SERIAL}" shell getprop ro.build.version.sdk 2>/dev/null | tr -d '\r' || true)"
+DEVICE_MODEL="${DEVICE_MODEL:-unknown}"
+DEVICE_RELEASE="${DEVICE_RELEASE:-unknown}"
+DEVICE_SDK="${DEVICE_SDK:-unknown}"
+record_step 'Device' 'passed' "$((SECONDS - device_start))s" "ready (${DEVICE_MODEL}, API ${DEVICE_SDK})"
+
+# ---------------------------------------------------------------------------
+# Build
+# ---------------------------------------------------------------------------
+echo "==> Building debug APK"
+build_start=${SECONDS}
+set +e
+./gradlew --no-daemon --console=plain assembleDebug 2>&1 | tee "${REPORT_DIR}/build.log"
+build_rc=${PIPESTATUS[0]}
+set -e
+build_time="$((SECONDS - build_start))s"
+if [[ "${build_rc}" -ne 0 ]]; then
+    record_step 'Build debug APK' 'failed' "${build_time}" 'see build.log'
+    fail "Gradle assembleDebug failed (exit ${build_rc}), see build.log"
+fi
+if [[ ! -s "${APK_PATH}" ]]; then
+    record_step 'Build debug APK' 'failed' "${build_time}" 'APK missing'
+    fail "debug APK not found at ${APK_PATH}"
+fi
+record_step 'Build debug APK' 'passed' "${build_time}" 'assembleDebug'
+
+# ---------------------------------------------------------------------------
+# Install
+# ---------------------------------------------------------------------------
+echo "==> Installing APK on ${SERIAL}"
+install_start=${SECONDS}
+set +e
+adb -s "${SERIAL}" install -r "${APK_PATH}" > "${REPORT_DIR}/install.log" 2>&1
+install_rc=$?
+set -e
+install_time="$((SECONDS - install_start))s"
+if [[ "${install_rc}" -ne 0 ]] || ! grep -q '^Success' "${REPORT_DIR}/install.log"; then
+    record_step 'Install APK' 'failed' "${install_time}" 'see install.log'
+    fail "adb install failed (exit ${install_rc}), see install.log"
+fi
+record_step 'Install APK' 'passed' "${install_time}" 'adb install -r'
+
+# ---------------------------------------------------------------------------
+# Launch
+# ---------------------------------------------------------------------------
+echo "==> Launching ${MAIN_ACTIVITY} on ${SERIAL}"
+launch_start=${SECONDS}
+adb -s "${SERIAL}" shell am force-stop "${APP_ID}" >/dev/null 2>&1 || true
+adb -s "${SERIAL}" logcat -c >/dev/null 2>&1 || true
+set +e
+adb -s "${SERIAL}" shell am start -W -n "${MAIN_ACTIVITY}" > "${REPORT_DIR}/launch.log" 2>&1
+launch_rc=$?
+set -e
+launch_time="$((SECONDS - launch_start))s"
+if [[ "${launch_rc}" -ne 0 ]] || ! grep -q 'Status: ok' "${REPORT_DIR}/launch.log"; then
+    record_step 'Launch activity' 'failed' "${launch_time}" 'see launch.log'
+    fail "activity ${MAIN_ACTIVITY} did not launch (exit ${launch_rc}), see launch.log"
+fi
+total_time="$(grep -m1 'TotalTime:' "${REPORT_DIR}/launch.log" | sed 's/^[[:space:]]*//' || true)"
+record_step 'Launch activity' 'passed' "${launch_time}" "${total_time:-Status: ok}"
+
+# ---------------------------------------------------------------------------
+# Screenshot
+# ---------------------------------------------------------------------------
+echo "==> Capturing screenshot"
+shot_start=${SECONDS}
+sleep 1
+set +e
+adb -s "${SERIAL}" exec-out screencap -p > "${REPORT_DIR}/screenshot.png" 2>/dev/null
+shot_rc=$?
+set -e
+shot_time="$((SECONDS - shot_start))s"
+if [[ "${shot_rc}" -ne 0 || ! -s "${REPORT_DIR}/screenshot.png" ]]; then
+    record_step 'Screenshot' 'failed' "${shot_time}" 'screencap failed'
+    FAILED=1
+    FATAL="${FATAL:-screencap failed}"
+else
+    record_step 'Screenshot' 'passed' "${shot_time}" 'screenshot.png'
+fi
+
+# ---------------------------------------------------------------------------
+# Maestro smoke flow
+# ---------------------------------------------------------------------------
+install_maestro() {
+    local tools_dir="${STOZHAR_TOOLS_DIR:-${HOME}/.stozhar-dev}"
+    local dest="${tools_dir}/maestro"
+    local version="${MAESTRO_VERSION:-${DEFAULT_MAESTRO_VERSION}}"
+    local expected_sha="${MAESTRO_SHA256:-${DEFAULT_MAESTRO_SHA256}}"
+    local install_log="${REPORT_DIR}/maestro-install.log"
+    local url="https://github.com/mobile-dev-inc/Maestro/releases/download/cli-${version}/maestro.zip"
+
+    local tool
+    for tool in curl unzip sha256sum; do
+        if ! command -v "${tool}" >/dev/null 2>&1; then
+            echo "error: '${tool}' is required to install the Maestro CLI" >&2
+            return 1
+        fi
+    done
+
+    echo "Maestro CLI not found; installing ${version} into ${dest}" >&2
+    mkdir -p -- "${tools_dir}"
+    local tmp
+    tmp="$(mktemp -d "${tools_dir}/.maestro-install.XXXXXX")"
+    {
+        echo "Installing Maestro CLI ${version}"
+        echo "URL: ${url}"
+    } > "${install_log}"
+
+    if ! curl -fsSL --retry 3 -o "${tmp}/maestro.zip" "${url}" >> "${install_log}" 2>&1; then
+        echo "error: failed to download Maestro CLI, see ${install_log}" >&2
+        rm -rf -- "${tmp}"
+        return 1
+    fi
+    if ! (cd "${tmp}" && printf '%s  %s\n' "${expected_sha}" 'maestro.zip' | sha256sum -c -) >> "${install_log}" 2>&1; then
+        echo "error: Maestro CLI checksum mismatch (set MAESTRO_SHA256 for MAESTRO_VERSION ${version}), see ${install_log}" >&2
+        rm -rf -- "${tmp}"
+        return 1
+    fi
+    if ! unzip -q "${tmp}/maestro.zip" -d "${tmp}" >> "${install_log}" 2>&1; then
+        echo "error: failed to unpack Maestro CLI, see ${install_log}" >&2
+        rm -rf -- "${tmp}"
+        return 1
+    fi
+    if [[ ! -x "${tmp}/maestro/bin/maestro" ]]; then
+        echo "error: downloaded archive does not contain maestro/bin/maestro, see ${install_log}" >&2
+        rm -rf -- "${tmp}"
+        return 1
+    fi
+    if [[ "${dest}" != */maestro ]]; then
+        echo "error: unexpected Maestro install directory: ${dest}" >&2
+        rm -rf -- "${tmp}"
+        return 1
+    fi
+    rm -rf -- "${dest}"
+    mkdir -p -- "${dest}"
+    cp -R -- "${tmp}/maestro/." "${dest}/"
+    rm -rf -- "${tmp}"
+    printf '%s\n' "${dest}/bin/maestro"
+}
+
+resolve_maestro() {
+    if [[ -n "${MAESTRO_BIN:-}" ]]; then
+        if [[ ! -x "${MAESTRO_BIN}" ]]; then
+            echo "error: MAESTRO_BIN is not executable: ${MAESTRO_BIN}" >&2
+            return 1
+        fi
+        printf '%s\n' "${MAESTRO_BIN}"
+        return 0
+    fi
+
+    local candidate
+    for candidate in \
+        "$(command -v maestro 2>/dev/null || true)" \
+        "${HOME}/.maestro/bin/maestro" \
+        "${STOZHAR_TOOLS_DIR:-${HOME}/.stozhar-dev}/maestro/bin/maestro"; do
+        if [[ -n "${candidate}" && -x "${candidate}" ]]; then
+            printf '%s\n' "${candidate}"
+            return 0
+        fi
+    done
+
+    install_maestro
+}
+
+echo "==> Running Maestro smoke flow"
+maestro_start=${SECONDS}
+set +e
+maestro_bin="$(resolve_maestro)"
+resolve_rc=$?
+set -e
+if [[ "${resolve_rc}" -ne 0 || -z "${maestro_bin}" ]]; then
+    record_step 'Maestro smoke' 'failed' "$((SECONDS - maestro_start))s" 'Maestro CLI unavailable'
+    FAILED=1
+    FATAL="${FATAL:-Maestro CLI is not available and could not be installed, see maestro-install.log}"
+else
+    mkdir -p -- "${REPORT_DIR}/maestro"
+    set +e
+    MAESTRO_CLI_NO_ANALYTICS=1 \
+    MAESTRO_CLI_ANALYSIS_NOTIFICATION_DISABLED=true \
+        "${maestro_bin}" test \
+        --device "${SERIAL}" \
+        --test-output-dir "${REPORT_DIR}/maestro" \
+        "${MAESTRO_FLOW}" > "${REPORT_DIR}/maestro.log" 2>&1
+    maestro_rc=$?
+    set -e
+    maestro_time="$((SECONDS - maestro_start))s"
+    if [[ "${maestro_rc}" -ne 0 ]]; then
+        record_step 'Maestro smoke' 'failed' "${maestro_time}" 'see maestro.log and maestro/'
+        FAILED=1
+        FATAL="${FATAL:-Maestro smoke flow failed (exit ${maestro_rc}), see maestro.log}"
+    else
+        record_step 'Maestro smoke' 'passed' "${maestro_time}" "$(basename "${MAESTRO_FLOW}")"
+    fi
+fi
+
+# ---------------------------------------------------------------------------
+# Logcat
+# ---------------------------------------------------------------------------
+echo "==> Capturing logcat"
+logcat_start=${SECONDS}
+app_pid="$(adb -s "${SERIAL}" shell pidof "${APP_ID}" 2>/dev/null | tr -d '\r' || true)"
+set +e
+if [[ -n "${app_pid}" ]]; then
+    adb -s "${SERIAL}" logcat -d --pid="${app_pid}" > "${REPORT_DIR}/logcat.txt" 2>&1
+else
+    adb -s "${SERIAL}" logcat -d > "${REPORT_DIR}/logcat.txt" 2>&1
+fi
+logcat_rc=$?
+adb -s "${SERIAL}" logcat -b crash -d > "${REPORT_DIR}/logcat-crash.txt" 2>&1
+crash_rc=$?
+set -e
+if [[ "${logcat_rc}" -ne 0 || "${crash_rc}" -ne 0 ]]; then
+    record_step 'Logcat' 'failed' "$((SECONDS - logcat_start))s" 'logcat dump failed'
+    FAILED=1
+    FATAL="${FATAL:-logcat dump failed}"
+else
+    pid_note="${app_pid:+pid ${app_pid}}"
+    pid_note="${pid_note:-all processes}"
+    record_step 'Logcat' 'passed' "$((SECONDS - logcat_start))s" "${pid_note}, crash buffer captured"
+fi
+
+if grep -q "Process: ${APP_ID}" "${REPORT_DIR}/logcat-crash.txt" 2>/dev/null; then
+    record_step 'Crash check' 'failed' '0s' "crash detected for ${APP_ID}"
+    FAILED=1
+    FATAL="${FATAL:-app crash detected, see logcat-crash.txt}"
+else
+    record_step 'Crash check' 'passed' '0s' 'no crash entries'
+fi
+
+if [[ "${FAILED}" -ne 0 ]]; then
+    exit 1
+fi
