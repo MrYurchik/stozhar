@@ -1,48 +1,48 @@
 # SourceEntry
 
-> 64 nodes · cohesion 0.07
+> 51 nodes · cohesion 0.09
 
 ## Key Concepts
 
 - **SourceEntry** (18 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **DataSource** (16 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
-- **OverpassEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **SourceEntryFactory** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **SourceRegistry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
 - **.httpFileEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **.kiwixEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **.toEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
-- **KiwixEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **.overpassEntry()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **PackType** (8 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
 - **UpdateSignal** (8 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
-- **BundledEntry** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **.huggingFaceEntry()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **SourceRegistryException** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
 - **.bundledEntry()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **.requireText()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **load()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
 - **SourceDto** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
-- **SourceEntry.kt** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **.requireHttpUrl()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **.parse()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
 - **.requireUnique()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
 - **DataSourceTest** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
 - **String** (5 connections)
-- *... and 39 more nodes in this community*
+- **SourceRegistryParser** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **.decode()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **.optionalText()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **SourceRegistry.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- *... and 26 more nodes in this community*
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (8 shared connections)
-- [.fetchRange](fetchRange.md) (5 shared connections)
-- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (4 shared connections)
+- [OverpassEntry](OverpassEntry.md) (10 shared connections)
+- [SourceCheckException](SourceCheckException.md) (3 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
-- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (2 shared connections)
-- [OverpassAdapterTest](OverpassAdapterTest.md) (2 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [create](create.md) (2 shared connections)
+- [HuggingFaceAdapter](HuggingFaceAdapter.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
+- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
+- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
+- [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
 - [LlmEngine](LlmEngine.md) (1 shared connections)
-- [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)
 
 ## Source Files
 
@@ -53,13 +53,11 @@
 - `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
 - `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 283 (87%)
-- INFERRED: 41 (13%)
+- EXTRACTED: 228 (88%)
+- INFERRED: 32 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,6 +1,6 @@
 # LlmEngineTest
 
-> 48 nodes · cohesion 0.14
+> 46 nodes · cohesion 0.15
 
 ## Key Concepts
 
@@ -19,7 +19,6 @@
 - **.flowCancellationAbortsNativeGenerationAndAllowsUnload()** (9 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 - **.generationFailurePropagatesAndResetsState()** (9 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 - **.unloadCancelsAndWaitsForActiveGeneration()** (9 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
-- **LlmConfig** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **.isCancelled()** (8 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 - **Long** (8 connections)
 - **.concurrentGenerationIsRejectedAndStateRecovers()** (7 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
@@ -29,12 +28,13 @@
 - **.reloadAfterUnloadUsesFreshHandle()** (7 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 - **.cancel()** (6 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 - **.cancelWaitsForInFlightUnloadAndSkipsFreedHandle()** (6 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
-- *... and 23 more nodes in this community*
+- **.contextLimitStopReasonIsMapped()** (6 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- *... and 21 more nodes in this community*
 
 ## Relationships
 
-- [LlmEngine](LlmEngine.md) (13 shared connections)
-- [JniLlmBridge](JniLlmBridge.md) (8 shared connections)
+- [LlmEngine](LlmEngine.md) (10 shared connections)
+- [JniLlmBridge](JniLlmBridge.md) (9 shared connections)
 
 ## Source Files
 
@@ -44,8 +44,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 327 (98%)
-- INFERRED: 6 (2%)
+- EXTRACTED: 318 (98%)
+- INFERRED: 5 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

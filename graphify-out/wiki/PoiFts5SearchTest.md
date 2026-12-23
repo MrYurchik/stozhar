@@ -1,6 +1,6 @@
 # PoiFts5SearchTest
 
-> 47 nodes · cohesion 0.08
+> 45 nodes · cohesion 0.09
 
 ## Key Concepts
 
@@ -29,11 +29,11 @@
 - **.treatsFts5OperatorsAsPlainText()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **.findById()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
 - **.getAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- *... and 22 more nodes in this community*
+- *... and 20 more nodes in this community*
 
 ## Relationships
 
-- [GeoPoint](GeoPoint.md) (1 shared connections)
+- [GeoPoint](GeoPoint.md) (2 shared connections)
 - [PoiFts5Schema](PoiFts5Schema.md) (1 shared connections)
 
 ## Source Files
@@ -45,7 +45,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 182 (100%)
+- EXTRACTED: 177 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -22,8 +22,9 @@
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [OverpassEntry](OverpassEntry.md) (1 shared connections)
 
 ## Source Files
 

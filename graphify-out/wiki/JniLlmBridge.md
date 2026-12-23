@@ -1,6 +1,6 @@
 # JniLlmBridge
 
-> 34 nodes · cohesion 0.12
+> 36 nodes · cohesion 0.11
 
 ## Key Concepts
 
@@ -8,6 +8,7 @@
 - **Long** (15 connections)
 - **LlmNativeBridge** (10 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **String** (9 connections)
+- **LlmConfig** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **LlmTokenSink** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **.generate()** (7 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **.nativeGenerate()** (7 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
@@ -28,23 +29,24 @@
 - **ByteArray** (2 connections)
 - **.nativeTrimHeap()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **.trimHeap()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **Int** (2 connections)
-- *... and 9 more nodes in this community*
+- *... and 11 more nodes in this community*
 
 ## Relationships
 
-- [LlmEngineTest](LlmEngineTest.md) (8 shared connections)
-- [LlmEngine](LlmEngine.md) (3 shared connections)
+- [LlmEngineTest](LlmEngineTest.md) (9 shared connections)
+- [LlmEngine](LlmEngine.md) (6 shared connections)
 
 ## Source Files
 
 - `core/llm/build.gradle.kts`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
+- `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 142 (98%)
-- INFERRED: 3 (2%)
+- EXTRACTED: 151 (97%)
+- INFERRED: 4 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---
