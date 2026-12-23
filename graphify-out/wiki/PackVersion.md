@@ -1,10 +1,10 @@
 # PackVersion
 
-> 30 nodes · cohesion 0.12
+> 29 nodes · cohesion 0.12
 
 ## Key Concepts
 
-- **PackVersion** (14 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+- **PackVersion** (29 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 - **DataPackTest** (11 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **.pack()** (10 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **DataPack** (6 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
@@ -27,13 +27,17 @@
 - **.`differsFrom compares version identity`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 - **.`rejects blank value negative size and malformed checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 - **Boolean** (1 connections)
-- **PackType** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
 - **PackState.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
-- *... and 5 more nodes in this community*
+- **PackVersion.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+- *... and 4 more nodes in this community*
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [SourceCheckException](SourceCheckException.md) (11 shared connections)
+- [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
+- [DataSource](DataSource.md) (1 shared connections)
+- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
 
 ## Source Files
 
@@ -45,8 +49,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 94 (92%)
-- INFERRED: 8 (8%)
+- EXTRACTED: 106 (91%)
+- INFERRED: 10 (9%)
 - AMBIGUOUS: 0 (0%)
 
 ---
