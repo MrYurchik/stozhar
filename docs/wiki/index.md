@@ -19,6 +19,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 | Article | What it covers | Read it when |
 |---|---|---|
 | [architecture.md](architecture.md) | Module layout, dependencies, stack, storage and AI direction | Planning a change, adding a module or dependency |
+| [domain-model.md](domain-model.md) | Shared `:core:model` contracts: packs, versions, sources, POI, device and guide domain | Working on models, storage, downloads, maps, guides or AI routing |
 | [workflow.md](workflow.md) | Roles, branch/PR lifecycle, checks, definition of done, forbidden actions | Starting or handing off any task |
 | [decisions.md](decisions.md) | Immutable project decisions and the ADR process | Proposing a change to the stack, storage, licensing or product shape |
 | [data-sources.md](data-sources.md) | Verified external data sources, update signals and licensing checks (full report in `docs/SOURCES.md`) | Working on downloads, maps, Wikipedia, models or packs |

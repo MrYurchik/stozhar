@@ -5,19 +5,19 @@
 ## Key Concepts
 
 - **Development Workflow** (10 connections) — `docs/wiki/workflow.md`
-- **Roles** (1 connections) — `docs/wiki/workflow.md`
-- **Task lifecycle** (1 connections) — `docs/wiki/workflow.md`
 - **Branch and commit rules** (1 connections) — `docs/wiki/workflow.md`
-- **Pull request flow** (1 connections) — `docs/wiki/workflow.md`
-- **Parallel work constraints** (1 connections) — `docs/wiki/workflow.md`
 - **Definition of Done** (1 connections) — `docs/wiki/workflow.md`
-- **Forbidden** (1 connections) — `docs/wiki/workflow.md`
 - **Dependencies and releases** (1 connections) — `docs/wiki/workflow.md`
+- **Forbidden** (1 connections) — `docs/wiki/workflow.md`
+- **Parallel work constraints** (1 connections) — `docs/wiki/workflow.md`
+- **Pull request flow** (1 connections) — `docs/wiki/workflow.md`
+- **Roles** (1 connections) — `docs/wiki/workflow.md`
 - **See also** (1 connections) — `docs/wiki/workflow.md`
+- **Task lifecycle** (1 connections) — `docs/wiki/workflow.md`
 
 ## Relationships
 
-- [Docs Index and References](Docs_Index_and_References.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 

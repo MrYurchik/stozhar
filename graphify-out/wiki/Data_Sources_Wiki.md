@@ -5,15 +5,15 @@
 ## Key Concepts
 
 - **Data Sources** (6 connections) — `docs/wiki/data-sources.md`
-- **Verified sources** (1 connections) — `docs/wiki/data-sources.md`
 - **Corrections and caveats found by APP-201** (1 connections) — `docs/wiki/data-sources.md`
-- **Rules** (1 connections) — `docs/wiki/data-sources.md`
 - **Device and packs** (1 connections) — `docs/wiki/data-sources.md`
+- **Rules** (1 connections) — `docs/wiki/data-sources.md`
 - **See also** (1 connections) — `docs/wiki/data-sources.md`
+- **Verified sources** (1 connections) — `docs/wiki/data-sources.md`
 
 ## Relationships
 
-- [Docs Index and References](Docs_Index_and_References.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 

@@ -7,14 +7,14 @@
 - **Architecture** (6 connections) — `docs/wiki/architecture.md`
 - **Module layout** (2 connections) — `docs/wiki/architecture.md`
 - **Dependency rules** (1 connections) — `docs/wiki/architecture.md`
-- **Technology stack** (1 connections) — `docs/wiki/architecture.md`
 - **Offline and data model** (1 connections) — `docs/wiki/architecture.md`
 - **Repository state** (1 connections) — `docs/wiki/architecture.md`
 - **See also** (1 connections) — `docs/wiki/architecture.md`
+- **Technology stack** (1 connections) — `docs/wiki/architecture.md`
 
 ## Relationships
 
-- [Docs Index and References](Docs_Index_and_References.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 

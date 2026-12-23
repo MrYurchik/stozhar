@@ -9,11 +9,11 @@
 - **SkeletonScreen()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
 - **StozharTheme()** (2 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 - **MainActivity.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **ComponentActivity** (1 connections)
-- **Bundle** (1 connections)
 - **SkeletonScreen.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt`
-- **Modifier** (1 connections)
+- **Bundle** (1 connections)
+- **ComponentActivity** (1 connections)
 - **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- **Modifier** (1 connections)
 
 ## Relationships
 
