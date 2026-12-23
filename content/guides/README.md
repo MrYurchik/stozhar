@@ -73,11 +73,18 @@ with the stored original; only formatting may differ:
 - line endings (`CRLF`/`CR`) and line wrapping;
 - repeated spaces, tabs and blank lines;
 - Markdown block markers: ATX headings (`#`), blockquotes (`>`), unordered
-  and ordered list markers (`-`, `*`, `+`, `1.`), horizontal rules and code
-  fences;
+  and ordered list markers (`-`, `*`, `+`, `1.`), horizontal rules and bare
+  code fences (a line of three or more backticks or tildes with no info
+  string). A fence delimiter line must be standalone: any trailing text after
+  the delimiter is compared as guide text and fails the verbatim check. When
+  the original itself has numbered steps, the guide must keep the exact same
+  ordered-list numbers; changing `1.` to `2.` fails.
 - Markdown inline markers: emphasis (`*`, `_`, `**`, `__`), inline code
   (`` ` ``), links and images (`[text](url)` compares as `text`) and
-  backslash escapes (`\*` compares as `*`).
+  backslash escapes (`\*` compares as `*`). Link destinations are not part of
+  the original text: they must be `http://` or `https://` URLs, and every link
+  emits a warning so the APP-404 dual-agent review verifies it.
+- A leading UTF-8 BOM is ignored on both sides.
 
 Anything else is a failure: changing, adding, removing or reordering a single
 word, number, punctuation mark or letter case makes the check fail with the
@@ -118,9 +125,11 @@ python3 content/guides/tools/verify_guides.py --mode alpha --emit /tmp/guides-al
 python3 content/guides/tools/verify_guides.py --mode release --emit /tmp/guides-release
 ```
 
-Run `./gradlew :app:assembleRelease` to exercise the release gate; any guide
-that is not `source_verified` or whose text differs from its original fails
-the build.
+Run `./gradlew :feature:guides:assembleRelease` or a root
+`./gradlew assembleRelease` to exercise the release gate; any guide that is
+not `source_verified` or whose text differs from its original fails the build
+(`:app:assembleRelease` enforces the same gate once APP-405 wires
+`:feature:guides` into the app).
 
 ## Adding a guide (APP-404 workflow)
 

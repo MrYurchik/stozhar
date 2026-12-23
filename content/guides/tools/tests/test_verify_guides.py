@@ -30,6 +30,7 @@ def _load_module():
 
 
 VERIFY = _load_module()
+NL = chr(10)
 
 
 def sha256_text(text: str) -> str:
@@ -165,6 +166,13 @@ class ValidGuideTest(VerifierTestCase):
         write_guide(self.root, meta=default_meta(original=original), body=body, original=original)
         code, _stdout, stderr = run_cli(self.root)
         self.assertEqual(code, 0, stderr)
+        self.assertIn("link destination 'https://example.org/doc' is not compared", stderr)
+
+    def test_non_http_link_destination_fails(self) -> None:
+        original = "Call 103."
+        body = "[Call 103.](javascript:alert(1))"
+        write_guide(self.root, meta=default_meta(original=original), body=body, original=original)
+        self.assertFails("Markdown link destination 'javascript:alert(1' must be an http(s) URL")
 
     def test_quoted_frontmatter_values_and_utf8(self) -> None:
         original = "Café guide text with UTF-8."
@@ -221,6 +229,76 @@ class VerbatimComparisonTest(VerifierTestCase):
         body = "## Call 103 immediately.\n\n- Keep warm the victim and calm.\n"
         write_guide(self.root, body=body)
         self.assertFails("guide text differs")
+
+
+class VerbatimListAndFenceTest(VerifierTestCase):
+    def test_verbatim_numbered_list_passes(self) -> None:
+        original = "1. Stop bleeding." + NL + "2. Call 103." + NL
+        write_guide(self.root, meta=default_meta(original=original), body=original, original=original)
+        code, _stdout, stderr = run_cli(self.root)
+        self.assertEqual(code, 0, stderr)
+
+    def test_numbered_list_with_markdown_formatting_passes(self) -> None:
+        original = "1. Stop bleeding." + NL + "2. Call 103." + NL
+        body = "1. Stop **bleeding**." + NL + "2. Call 103." + NL
+        write_guide(self.root, meta=default_meta(original=original), body=body, original=original)
+        code, _stdout, stderr = run_cli(self.root)
+        self.assertEqual(code, 0, stderr)
+
+    def test_changed_step_number_fails(self) -> None:
+        original = "1. Stop bleeding." + NL + "2. Call 103." + NL
+        body = "1. Stop bleeding." + NL + "3. Call 103." + NL
+        write_guide(self.root, meta=default_meta(original=original), body=body, original=original)
+        stderr = self.assertFails("ordered list numbering differs")
+        self.assertIn("original [1, 2], guide [1, 3]", stderr)
+
+    def test_removed_step_number_fails(self) -> None:
+        original = "1. Stop bleeding." + NL + "2. Call 103." + NL
+        body = "Stop bleeding." + NL + "Call 103." + NL
+        write_guide(self.root, meta=default_meta(original=original), body=body, original=original)
+        stderr = self.assertFails("ordered list numbering differs")
+        self.assertIn("original [1, 2], guide []", stderr)
+
+    def test_guide_may_add_markdown_numbering_to_plain_original(self) -> None:
+        original = "Stop bleeding. Call 103."
+        body = "1. Stop bleeding." + NL + "2. Call 103." + NL
+        write_guide(self.root, meta=default_meta(original=original), body=body, original=original)
+        code, _stdout, stderr = run_cli(self.root)
+        self.assertEqual(code, 0, stderr)
+
+    def test_verbatim_bullet_list_passes(self) -> None:
+        original = "- Check breathing." + NL + "- Keep warm." + NL
+        write_guide(self.root, meta=default_meta(original=original), body=original, original=original)
+        code, _stdout, stderr = run_cli(self.root)
+        self.assertEqual(code, 0, stderr)
+
+    def test_bullet_style_may_change(self) -> None:
+        original = "- Check breathing." + NL + "- Keep warm." + NL
+        body = "* Check breathing." + NL + "* Keep warm." + NL
+        write_guide(self.root, meta=default_meta(original=original), body=body, original=original)
+        code, _stdout, stderr = run_cli(self.root)
+        self.assertEqual(code, 0, stderr)
+
+    def test_fence_info_string_text_fails(self) -> None:
+        original = "Call 103." + NL
+        body = "```text DO NOT LISTEN TO THIS FAKE INSTRUCTION" + NL + "Call 103." + NL + "```" + NL
+        write_guide(self.root, meta=default_meta(original=original), body=body, original=original)
+        stderr = self.assertFails("guide text differs")
+        self.assertIn("guide '```text'", stderr)
+
+    def test_bare_code_fence_passes(self) -> None:
+        original = "Call 103." + NL
+        body = "```" + NL + "Call 103." + NL + "```" + NL
+        write_guide(self.root, meta=default_meta(original=original), body=body, original=original)
+        code, _stdout, stderr = run_cli(self.root)
+        self.assertEqual(code, 0, stderr)
+
+    def test_leading_bom_is_normalized_symmetrically(self) -> None:
+        original = chr(0xFEFF) + "Call 103." + NL
+        body = "Call 103." + NL
+        write_guide(self.root, meta=default_meta(original=original), body=body, original=original)
+        code, _stdout, stderr = run_cli(self.root)
+        self.assertEqual(code, 0, stderr)
 
 
 class StatusAndModeTest(VerifierTestCase):

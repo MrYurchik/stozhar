@@ -4,12 +4,12 @@
 - cluster-only mode — file stats not available
 
 ## Summary
-- 359 nodes · 410 edges · 76 communities (39 shown, 37 thin omitted)
-- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 21 edges (avg confidence: 0.8)
+- 492 nodes · 719 edges · 76 communities (39 shown, 37 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 21 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a39e8269`
+- Built from commit: `07ed5289`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -35,10 +35,10 @@
 - [[_COMMUNITY_Architecture Overview|Architecture Overview]]
 - [[_COMMUNITY_Graphify Knowledge Graph Docs|Graphify Knowledge Graph Docs]]
 - [[_COMMUNITY_Emergency Guide Policy|Emergency Guide Policy]]
-- [[_COMMUNITY_ADR Template Sections|ADR Template Sections]]
-- [[_COMMUNITY_Data Sources Wiki|Data Sources Wiki]]
+- [[_COMMUNITY_NNNN. Short decision title|NNNN. Short decision title]]
+- [[_COMMUNITY_write_guide|write_guide]]
 - [[_COMMUNITY_Pull Request Template|Pull Request Template]]
-- [[_COMMUNITY_Fixed Decisions and ADR Process|Fixed Decisions and ADR Process]]
+- [[_COMMUNITY_verify_guides.py|verify_guides.py]]
 - [[_COMMUNITY_Application Entry Point|Application Entry Point]]
 - [[_COMMUNITY_check.sh Quality Gate|check.sh Quality Gate]]
 - [[_COMMUNITY_env.sh Toolchain Environment|env.sh Toolchain Environment]]
@@ -63,6 +63,7 @@
 - [[_COMMUNITY_LLM Wiki Index Node|LLM Wiki Index Node]]
 - [[_COMMUNITY_Workflow check.sh Reference|Workflow: check.sh Reference]]
 - [[_COMMUNITY_Workflow deploy-local.sh Reference|Workflow: deploy-local.sh Reference]]
+- [[_COMMUNITY_GenerateGuideAssetsTask|GenerateGuideAssetsTask]]
 - [[_COMMUNITY_Pull Request Template Node|Pull Request Template Node]]
 - [[_COMMUNITY_Offline-First Architecture|Offline-First Architecture]]
 - [[_COMMUNITY_PackVersion|PackVersion]]
@@ -72,19 +73,18 @@
 - [[_COMMUNITY_GuideDomainTest|GuideDomainTest]]
 - [[_COMMUNITY_GuideDomain.kt|GuideDomain.kt]]
 - [[_COMMUNITY_Stozhar Shelter Data Sources — Verification Report (APP-304)|Stozhar Shelter Data Sources — Verification Report (APP-304)]]
-- [[_COMMUNITY_Shared Domain Contracts|Shared Domain Contracts]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `main()` - 15 edges
-2. `PackVersion` - 14 edges
-3. `Stozhar Shelter Data Sources — Verification Report (APP-304)` - 14 edges
-4. `Stozhar Data Sources — Verification Report (APP-201)` - 13 edges
-5. `info()` - 12 edges
-6. `die()` - 12 edges
-7. `DataPackTest` - 11 edges
-8. `AGENTS.md — Stozhar Agent Manual` - 11 edges
-9. `Task statuses` - 10 edges
-10. `Development Workflow` - 10 edges
+1. `write_guide()` - 52 edges
+2. `default_meta()` - 29 edges
+3. `run_cli()` - 27 edges
+4. `main()` - 15 edges
+5. `PackVersion` - 14 edges
+6. `Stozhar Shelter Data Sources — Verification Report (APP-304)` - 14 edges
+7. `verify_guides_directory()` - 13 edges
+8. `Stozhar Data Sources — Verification Report (APP-201)` - 13 edges
+9. `ValidGuideTest` - 12 edges
+10. `VerbatimListAndFenceTest` - 12 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
@@ -113,8 +113,8 @@ Cohesion: 0.23
 Nodes (21): android_sdk_install(), assert_contains(), create_avd(), die(), download_verified(), info(), install_android_sdk_packages(), install_cmdline_tools() (+13 more)
 
 ### Community 12 - "index.md"
-Cohesion: 0.12
-Nodes (14): Architecture Decision Records, Index, Naming and format, Process, Articles, Graph entry points, Source of truth, Stozhar LLM Wiki — Index (+6 more)
+Cohesion: 0.06
+Nodes (34): Adding a guide (APP-404 workflow), Build and CI behavior, Emergency Guides Content, Guide format, Layout, Running the verifier, Stored originals and verbatim comparison, Corrections and caveats found by APP-201 (+26 more)
 
 ### Community 13 - "deploy-local.sh Smoke Script"
 Cohesion: 0.20
@@ -145,24 +145,28 @@ Cohesion: 0.29
 Nodes (7): After changing code or docs, Artifacts, Before coding, Graphify and the Knowledge Graph, How the wiki export works, See also, Troubleshooting
 
 ### Community 20 - "Emergency Guide Policy"
-Cohesion: 0.29
-Nodes (7): AI behavior, Allowed sources, Emergency Guide Policy, Guide metadata and statuses, See also, Topics in scope, Verbatim requirement
+Cohesion: 0.22
+Nodes (9): AI behavior, Allowed sources, Build behavior, Emergency Guide Policy, Format and stored originals (APP-403), Guide metadata and statuses, See also, Topics in scope (+1 more)
 
-### Community 21 - "ADR Template Sections"
-Cohesion: 0.33
-Nodes (6): Alternatives considered, Consequences, Context, Decision, Links, NNNN. Short decision title
+### Community 21 - "NNNN. Short decision title"
+Cohesion: 0.17
+Nodes (10): Architecture Decision Records, Index, Naming and format, Process, Alternatives considered, Consequences, Context, Decision (+2 more)
 
-### Community 22 - "Data Sources Wiki"
-Cohesion: 0.33
-Nodes (6): Corrections and caveats found by APP-201, Data Sources, Device and packs, Rules, See also, Verified sources
+### Community 22 - "write_guide"
+Cohesion: 0.08
+Nodes (14): CoreModelConsistencyTest, default_meta(), MetadataValidationTest, OriginalIntegrityTest, Path, render_guide(), run_cli(), sha256_text() (+6 more)
 
 ### Community 23 - "Pull Request Template"
 Cohesion: 0.33
 Nodes (5): Checklist, How to verify, Related task, Screenshots / screen recording, What changed
 
-### Community 24 - "Fixed Decisions and ADR Process"
-Cohesion: 0.40
-Nodes (5): ADR process, Fixed Decisions and ADR Process, Product and platform, Safety and content, Technology
+### Community 24 - "verify_guides.py"
+Cohesion: 0.09
+Nodes (39): collapse_whitespace(), describe_difference(), emit_assets(), Guide, main(), normalize_markdown(), normalize_newlines(), normalize_original() (+31 more)
+
+### Community 60 - "GenerateGuideAssetsTask"
+Cohesion: 0.25
+Nodes (6): DefaultTask, DirectoryProperty, GenerateGuideAssetsTask, String, Property, RegularFileProperty
 
 ### Community 68 - "PackVersion"
 Cohesion: 0.12
@@ -184,12 +188,8 @@ Nodes (4): DataSource, SourceType, UpdateSignal, DataSourceTest
 Cohesion: 0.08
 Nodes (24): 1. OSM tags, 2. Official DSNS protective-structures registry, 3. National open data portal data.gov.ua, 4.1 Kyiv city, 4.2 Lviv city (municipal territorial community), 4.3 Zakarpattia oblast (Carpathia open data portal), 4.4 Ternopil oblast, 4.5 Other municipal portals checked (2026-12-23) (+16 more)
 
-### Community 75 - "Shared Domain Contracts"
-Cohesion: 0.33
-Nodes (6): Device and guides, Packs and versions, See also, Shared Domain Contracts, Sources and POI, Tests and boundaries
-
 ## Knowledge Gaps
-- **166 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+161 more)
+- **173 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+168 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **37 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -197,16 +197,16 @@ Nodes (6): Device and guides, Packs and versions, See also, Shared Domain Contra
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Stozhar Shelter Data Sources — Verification Report (APP-304)` connect `Stozhar Shelter Data Sources — Verification Report (APP-304)` to `index.md`?**
-  _High betweenness centrality (0.049) - this node is a cross-community bridge._
-- **Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?**
-  _High betweenness centrality (0.035) - this node is a cross-community bridge._
-- **Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?**
   _High betweenness centrality (0.028) - this node is a cross-community bridge._
+- **Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?**
+  _High betweenness centrality (0.020) - this node is a cross-community bridge._
+- **Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?**
+  _High betweenness centrality (0.016) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?**
   _`PackVersion` has 4 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `PackType`, `SourceType`, `UpdateSignal` to the rest of the system?**
-  _169 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `A parsed guide file and its metadata.`, `Result of a verification run.`, `Normalize CRLF and CR line endings to LF.` to the rest of the system?**
+  _192 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `index.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.12169312169312169 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.060129509713228495 - nodes in this community are weakly interconnected._

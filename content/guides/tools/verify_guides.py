@@ -65,18 +65,28 @@ TIMESTAMP_RE = re.compile(
 FIELD_LINE_RE = re.compile(r"^([A-Za-z_][A-Za-z0-9_]*):(?:[ \t]*(.*))?$")
 
 # Markdown formatting that is allowed to differ from the stored original.
+_HEADING_RE = re.compile(r"^#{1,6}[ \t]+")
+_BLOCKQUOTE_RE = re.compile(r"^>[ \t]?")
+_BULLET_RE = re.compile(r"^[-*+][ \t]+")
+_ORDERED_RE = re.compile(r"^(\d{1,9})[.)][ \t]+")
 _BLOCK_PREFIX_RES = (
-    re.compile(r"^#{1,6}[ \t]+"),
-    re.compile(r"^>[ \t]?"),
-    re.compile(r"^[-*+][ \t]+"),
-    re.compile(r"^\d{1,9}[.)][ \t]+"),
+    _HEADING_RE,
+    _BLOCKQUOTE_RE,
+    _BULLET_RE,
+    _ORDERED_RE,
 )
+# Block markers allowed before an ordered list marker (e.g. "> 1. Step").
+_OUTER_PREFIX_RES = (_HEADING_RE, _BLOCKQUOTE_RE, _BULLET_RE)
 _HORIZONTAL_RULE_RE = re.compile(r"^[ \t]*([-*_])(?:[ \t]*\1){2,}[ \t]*$")
-_FENCE_RE = re.compile(r"^[ \t]*(?:```+|~~~+)")
+# Only a bare fence delimiter is formatting. Any info string after the
+# delimiter (for example "```text ...") is compared as guide text so it cannot
+# smuggle instructions or prose past the verbatim check.
+_FENCE_RE = re.compile(r"^[ \t]*(?:```+|~~~+)[ \t]*$")
 _ESCAPE_RE = re.compile(r"\\([!\"#$%&'()*+,\-./:;<=>?@\[\\\]^_`{|}~])")
 _ESCAPE_PLACEHOLDER_RE = re.compile("\ue000(\\d+)\ue001")
+_LINK_RE = re.compile(r"!?\[([^\]\n]+)\]\(([^)\n]*)\)")
 _INLINE_RES = (
-    re.compile(r"!?\[([^\]\n]+)\]\([^)\n]*\)"),
+    _LINK_RE,
     re.compile(r"`([^`\n]+)`"),
     re.compile(r"\*\*(?=\S)(.+?)(?<=\S)\*\*", re.DOTALL),
     re.compile(r"__(?=\S)(.+?)(?<=\S)__", re.DOTALL),
@@ -129,26 +139,56 @@ def _restore_escapes(text: str, saved: list[str]) -> str:
     return _ESCAPE_PLACEHOLDER_RE.sub(lambda m: saved[int(m.group(1))], text)
 
 
+def _strip_block_prefixes(line: str) -> str:
+    """Strip allowed Markdown block markers (headings, quotes, lists) from a line."""
+    stripped = line.lstrip(" \t")
+    previous = None
+    while stripped != previous:
+        previous = stripped
+        for prefix_re in _BLOCK_PREFIX_RES:
+            stripped = prefix_re.sub("", stripped, count=1)
+    return stripped
+
+
+def ordered_list_numbers(text: str) -> list[int]:
+    """Return ordered-list marker numbers found at line starts.
+
+    Outer block markers (heading, blockquote, bullet) are skipped before the
+    ``\\d+[.)]`` marker is matched. Used to keep original step numbers part of
+    the verbatim comparison instead of stripping them as pure formatting.
+    """
+    numbers: list[int] = []
+    for raw_line in normalize_newlines(text).split("\n"):
+        line = raw_line.lstrip(" \t")
+        previous = None
+        while line != previous:
+            previous = line
+            for prefix_re in _OUTER_PREFIX_RES:
+                line = prefix_re.sub("", line, count=1)
+        match = _ORDERED_RE.match(line)
+        if match is not None:
+            numbers.append(int(match.group(1)))
+    return numbers
+
+
 def normalize_markdown(text: str) -> str:
     """Strip allowed Markdown formatting and collapse whitespace.
 
     Only structural Markdown markers are stripped, never words or punctuation.
-    The result is the exact word sequence of the guide body.
+    A leading UTF-8 BOM is ignored. The result is the exact word sequence of
+    the guide body with block prefixes removed (the same removal is applied to
+    the stored original so verbatim numbered and bulleted lists compare equal).
     """
     text = normalize_newlines(text)
+    if text.startswith("\ufeff"):
+        text = text[1:]
     protected, saved = _protect_escapes(text)
 
     lines: list[str] = []
     for line in protected.split("\n"):
         if _HORIZONTAL_RULE_RE.match(line) or _FENCE_RE.match(line):
             continue
-        stripped = line.lstrip(" \t")
-        previous = None
-        while stripped != previous:
-            previous = stripped
-            for prefix_re in _BLOCK_PREFIX_RES:
-                stripped = prefix_re.sub("", stripped, count=1)
-        lines.append(stripped)
+        lines.append(_strip_block_prefixes(line))
     protected = "\n".join(lines)
 
     for _ in range(8):
@@ -164,8 +204,18 @@ def normalize_markdown(text: str) -> str:
 
 
 def normalize_original(text: str) -> str:
-    """Normalize only line endings and whitespace of the stored original."""
-    return collapse_whitespace(normalize_newlines(text))
+    """Normalize line endings, whitespace and allowed block markers.
+
+    Block markers are stripped symmetrically with ``normalize_markdown`` so an
+    exact verbatim copy of a numbered or bulleted original compares equal to
+    its Markdown form. Ordered-list numbering is checked separately by
+    ``ordered_list_numbers`` so changed step numbers still fail.
+    """
+    text = normalize_newlines(text)
+    if text.startswith("\ufeff"):
+        text = text[1:]
+    lines = [_strip_block_prefixes(line) for line in text.split("\n")]
+    return collapse_whitespace("\n".join(lines))
 
 
 def _parse_frontmatter_value(raw: str) -> tuple[str | None, str | None]:
@@ -332,6 +382,33 @@ def describe_difference(expected: str, actual: str) -> str:
     return "texts differ in whitespace"
 
 
+def validate_links(body: str, source: str) -> tuple[list[str], list[str]]:
+    """Validate Markdown link destinations and flag them for content review.
+
+    Link text is compared with the original, but a link destination URL is not
+    part of the plain-text original. Non-http(s) destinations are rejected and
+    every link emits a warning so the APP-404 dual-agent review checks it.
+    """
+    errors: list[str] = []
+    warnings: list[str] = []
+    for match in _LINK_RE.finditer(normalize_newlines(body)):
+        destination = match.group(2).strip()
+        if destination == "":
+            errors.append(f"{source}: Markdown link has an empty destination")
+            continue
+        parts = urlsplit(destination)
+        if parts.scheme not in ("http", "https") or not parts.netloc:
+            errors.append(
+                f"{source}: Markdown link destination {destination!r} must be an http(s) URL",
+            )
+            continue
+        warnings.append(
+            f"{source}: Markdown link destination {destination!r} is not compared with the "
+            "original; verify it in the APP-404 dual-agent review",
+        )
+    return errors, warnings
+
+
 def verify_guides_directory(guides_root: Path) -> Report:
     """Verify every guide under ``guides_root`` and return a report."""
     report = Report()
@@ -370,6 +447,9 @@ def verify_guides_directory(guides_root: Path) -> Report:
         errors = validate_metadata(meta, guide_id, source)
         if body.strip() == "":
             errors.append(f"{source}: guide body is empty")
+        link_errors, link_warnings = validate_links(body, source)
+        errors.extend(link_errors)
+        report.warnings.extend(link_warnings)
         report.errors.extend(errors)
         if errors:
             # Continue with other guides; metadata may be incomplete.
@@ -406,6 +486,14 @@ def verify_guides_directory(guides_root: Path) -> Report:
                 f"{source}: guide text differs from originals/{guide_id}.txt; "
                 f"{describe_difference(expected, actual)}",
             )
+        original_numbers = ordered_list_numbers(original_text)
+        if original_numbers:
+            guide_numbers = ordered_list_numbers(body)
+            if guide_numbers != original_numbers:
+                report.errors.append(
+                    f"{source}: ordered list numbering differs from originals/{guide_id}.txt "
+                    f"(original {original_numbers}, guide {guide_numbers})",
+                )
         if meta["status"] != "source_verified":
             report.warnings.append(
                 f"{source}: status is '{meta['status']}' (not 'source_verified')",
