@@ -1,18 +1,19 @@
 # Stozhar
 
-> God node · 4 connections · `README.md`
+> God node · 7 connections · `README.md`
 
-**Community:** [Project Standards and Onboarding](Project_Standards_and_Onboarding.md)
+**Community:** [README and Project Overview](README_and_Project_Overview.md)
 
 ## Connections by Relation
 
-### conceptually_related_to
-- GPLv3 License Requirement `EXTRACTED`
-- Offline-First Architecture `EXTRACTED`
-
-### references
-- [Stozhar Agent Manual](Stozhar_Agent_Manual.md) `EXTRACTED`
-- [scripts/check.sh](scripts-check.sh.md) `EXTRACTED`
+### contains
+- Building `EXTRACTED`
+- README.md `EXTRACTED`
+- Contributing `EXTRACTED`
+- License `EXTRACTED`
+- Planned features `EXTRACTED`
+- Status `EXTRACTED`
+- Tech stack `EXTRACTED`
 
 ---
 
