@@ -15,7 +15,7 @@ packs are downloaded.
 | `:core:sources` | Source registry and version checks |
 | `:core:download` | Download engine and integrity verification |
 | `:core:device` | Device characteristics and model recommendations |
-| `:core:llm` | llama.cpp integration and JNI bridge |
+| `:core:llm` | llama.cpp integration and JNI bridge (see [local-ai.md](local-ai.md)) |
 | `:core:rag` | Retrieval index, search and topic routing |
 | `:feature:map` | Offline map, geolocation, POI, routes, markers |
 | `:feature:library` | Offline Wikipedia (Kiwix ZIM) reader |
@@ -71,15 +71,17 @@ The multi-module Gradle skeleton, static checks and CI are in place
 described in [domain-model.md](domain-model.md), `:core:database` provides
 Room + BundledSQLiteDriver with FTS5 search and migrations (see
 [database.md](database.md)), `:core:device` detects device capabilities for
-pack and model selection (see [device-profile.md](device-profile.md)), and
+pack and model selection (see [device-profile.md](device-profile.md)),
 `:core:sources` bundles the verified `sources.json` registry plus the
-version-check adapters described in [sources-module.md](sources-module.md).
-`content/guides/` defines the emergency guide format and the verbatim
-verification gate; `:feature:guides` generates variant guide assets (alpha
-hides unverified guides, release fails on unverified or edited text). `:app`
-also provides the minified `alpha` owner build type, external owner signing and
-the diagnostic report export described in [owner-build.md](owner-build.md).
-This wiki is updated alongside each module as it lands.
+version-check adapters described in [sources-module.md](sources-module.md), and
+`:core:llm` adds the llama.cpp JNI engine described in
+[local-ai.md](local-ai.md). `content/guides/` defines the emergency guide format
+and the verbatim verification gate; `:feature:guides` generates variant guide
+assets (alpha hides unverified guides, release fails on unverified or edited
+text). `:app` also provides the minified `alpha` owner build type, external
+owner signing and the diagnostic report export described in
+[owner-build.md](owner-build.md). This wiki is updated alongside each module as
+it lands.
 
 ## See also
 
@@ -90,4 +92,5 @@ This wiki is updated alongside each module as it lands.
 - [sources-module.md](sources-module.md) — bundled source registry and version-check adapters
 - [owner-build.md](owner-build.md) — alpha owner builds, signing and report export
 - [data-sources.md](data-sources.md) — planned sources and update signals
+- [local-ai.md](local-ai.md) — llama.cpp engine details
 - [workflow.md](workflow.md) — how changes are built, reviewed and merged

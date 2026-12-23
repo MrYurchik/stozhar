@@ -6,7 +6,6 @@
 
 - **Task statuses** (10 connections) — `docs/STATUS.md`
 - **Stozhar Status Board** (5 connections) — `docs/STATUS.md`
-- **Status legend** (1 connections) — `docs/STATUS.md`
 - **E0. Infrastructure** (1 connections) — `docs/STATUS.md`
 - **E1. Foundation** (1 connections) — `docs/STATUS.md`
 - **E2. Packs and updates** (1 connections) — `docs/STATUS.md`
@@ -16,8 +15,9 @@
 - **E6. Local AI** (1 connections) — `docs/STATUS.md`
 - **E7. Release** (1 connections) — `docs/STATUS.md`
 - **E8. Post-MVP** (1 connections) — `docs/STATUS.md`
-- **Owner checkpoints** (1 connections) — `docs/STATUS.md`
 - **Notes** (1 connections) — `docs/STATUS.md`
+- **Owner checkpoints** (1 connections) — `docs/STATUS.md`
+- **Status legend** (1 connections) — `docs/STATUS.md`
 
 ## Relationships
 

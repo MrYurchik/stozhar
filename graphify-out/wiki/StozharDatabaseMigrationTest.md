@@ -8,9 +8,9 @@
 - **.queryFirstId()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
 - **.migration1To2CreatesFts5IndexAndBackfillsExistingPois()** (2 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
 - **StozharDatabaseMigrationTest.kt** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
-- **MigrationTestHelper** (1 connections)
-- **.deleteDatabaseFile()** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
 - **String** (1 connections)
+- **.deleteDatabaseFile()** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
+- **MigrationTestHelper** (1 connections)
 
 ## Relationships
 

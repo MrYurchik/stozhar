@@ -30,6 +30,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 | [shelters.md](shelters.md) | Shelter data source verification, CP-3 options and hard exclusions (full report in `docs/SHELTERS.md`) | Working on APP-303, APP-304, APP-305, CP-3 or shelter/POI layers |
 | [guides-policy.md](guides-policy.md) | Verified emergency guide rules, metadata, Markdown format, stored originals, CI/release gate, published guide inventory (full report in `docs/guides-content.md`) | Touching guide content, guide format, AI answers about critical topics |
 | [graphify.md](graphify.md) | Graph artifacts, queries, update and export commands | Before coding and after changing code/docs |
+| [local-ai.md](local-ai.md) | `:core:llm` llama.cpp pin, JNI bridge, engine API, 16 KB pages and tests | Working on local inference, assistant or model tasks |
 
 ## Graph entry points
 
