@@ -18,7 +18,7 @@
 
 ### references
 - [DataSource](DataSource.md) `EXTRACTED`
-- SourceRegistry `EXTRACTED`
+- [SourceRegistry](SourceRegistry.md) `EXTRACTED`
 - .toEntry() `EXTRACTED`
 - PackType `EXTRACTED`
 - .requireUnique() `EXTRACTED`

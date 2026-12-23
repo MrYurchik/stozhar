@@ -30,8 +30,7 @@
 
 ## Relationships
 
-- [DataSource](DataSource.md) (1 shared connections)
-- [SourceCheckException](SourceCheckException.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
 
 ## Source Files
 
