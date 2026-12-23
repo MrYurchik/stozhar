@@ -1,6 +1,6 @@
 # SourceCheckException
 
-> 23 nodes · cohesion 0.23
+> 26 nodes · cohesion 0.19
 
 ## Key Concepts
 
@@ -14,10 +14,12 @@
 - **.notModified()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.conditionalHeaders()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **String** (8 connections)
+- **SourceAdapter** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **parseHttpDate()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **HttpFileSourceAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **contentRangeTotal()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **normalizeEtag()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **SourceAdapter.kt** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **.`normalizes etags and parses http dates`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
@@ -27,16 +29,16 @@
 - **Response** (2 connections)
 - **HttpUrl** (1 connections)
 - **Instant** (1 connections)
+- *... and 1 more nodes in this community*
 
 ## Relationships
 
-- [OverpassAdapter](OverpassAdapter.md) (7 shared connections)
-- [OverpassEntry](OverpassEntry.md) (6 shared connections)
-- [PackVersion](PackVersion.md) (6 shared connections)
-- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (6 shared connections)
-- [SourceEntry](SourceEntry.md) (3 shared connections)
-- [HuggingFaceAdapter](HuggingFaceAdapter.md) (3 shared connections)
-- [create](create.md) (2 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (8 shared connections)
+- [SourceEntry](SourceEntry.md) (7 shared connections)
+- [PackVersion](PackVersion.md) (7 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (7 shared connections)
+- [HuggingFaceAdapter](HuggingFaceAdapter.md) (4 shared connections)
+- [DataSource](DataSource.md) (2 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
 
 ## Source Files
@@ -48,8 +50,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 124 (83%)
-- INFERRED: 25 (17%)
+- EXTRACTED: 136 (84%)
+- INFERRED: 25 (16%)
 - AMBIGUOUS: 0 (0%)
 
 ---

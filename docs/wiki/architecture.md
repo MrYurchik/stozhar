@@ -76,14 +76,17 @@ migrations (see [database.md](database.md)), `:core:device` detects device
 capabilities for pack and model selection (see
 [device-profile.md](device-profile.md)), `:core:sources` bundles the verified
 `sources.json` registry plus the version-check adapters described in
-[sources-module.md](sources-module.md), and `:core:llm` adds the llama.cpp JNI
-engine described in [local-ai.md](local-ai.md). `content/guides/` defines the
-emergency guide format and the verbatim verification gate;
-`:feature:guides` generates variant guide assets (alpha hides unverified
-guides, release fails on unverified or edited text). `:app` also provides the
-minified `alpha` owner build type, external owner signing and the diagnostic
-report export described in [owner-build.md](owner-build.md). This wiki is
-updated alongside each module as it lands.
+[sources-module.md](sources-module.md), `:core:download` provides the
+resumable WorkManager downloader with `.part` staging, atomic replacement and
+integrity verification described in [downloads-module.md](downloads-module.md),
+and `:core:llm` adds the llama.cpp JNI engine described in
+[local-ai.md](local-ai.md). `content/guides/` defines the emergency guide
+format and the verbatim verification gate; `:feature:guides` generates variant
+guide assets (alpha hides unverified guides, release fails on unverified or
+edited text). `:app` also provides the minified `alpha` owner build type,
+external owner signing and the diagnostic report export described in
+[owner-build.md](owner-build.md). This wiki is updated alongside each module
+as it lands.
 
 ## See also
 
@@ -93,6 +96,7 @@ updated alongside each module as it lands.
 - [database.md](database.md) — Room, FTS5 search and migrations
 - [device-profile.md](device-profile.md) — device capability profiler
 - [sources-module.md](sources-module.md) — bundled source registry and version-check adapters
+- [downloads-module.md](downloads-module.md) — resumable downloader, atomic replace and verification
 - [owner-build.md](owner-build.md) — alpha owner builds, signing and report export
 - [data-sources.md](data-sources.md) — planned sources and update signals
 - [local-ai.md](local-ai.md) — llama.cpp engine details

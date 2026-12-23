@@ -1,40 +1,27 @@
 # create
 
-> 11 nodes · cohesion 0.24
+> 5 nodes · cohesion 0.50
 
 ## Key Concepts
 
-- **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **.bundledEntry()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
-- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **SourceAdaptersTest** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
-- **SourceAdapters** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **.`rejects a blank app version for bundled entries`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
-- **SourceAdapters.kt** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **.`dispatches bundled entries to the app version adapter`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
-- **OkHttpClient** (2 connections)
-- **String** (1 connections)
-- **SourceAdaptersTest.kt** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **create()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
+- **DownloadSettings** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
+- **DownloadSettings.kt** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
+- **Boolean** (1 connections)
+- **Context** (1 connections)
 
 ## Relationships
 
-- [OverpassEntry](OverpassEntry.md) (2 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
-- [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
-- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
-- [OverpassAdapter](OverpassAdapter.md) (1 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 28 (78%)
-- INFERRED: 8 (22%)
+- EXTRACTED: 10 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

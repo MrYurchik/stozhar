@@ -1,0 +1,42 @@
+# LlmModels.kt
+
+> 12 nodes · cohesion 0.23
+
+## Key Concepts
+
+- **LlmModels.kt** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **LlmConfig** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **.stopReasonFor()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **LlmException** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **GenerationEvent** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **LlmNativeException** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **Completed** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **StopReason** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **Token** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **.configRejectsInvalidValues()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **RuntimeException** (2 connections)
+- **Int** (1 connections)
+
+## Relationships
+
+- [LlmEngine](LlmEngine.md) (5 shared connections)
+- [LlmEngineTest](LlmEngineTest.md) (5 shared connections)
+- [GenerationParams](GenerationParams.md) (2 shared connections)
+- [JniLlmBridge](JniLlmBridge.md) (2 shared connections)
+- [DataSource](DataSource.md) (1 shared connections)
+
+## Source Files
+
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+
+## Audit Trail
+
+- EXTRACTED: 39 (87%)
+- INFERRED: 6 (13%)
+- AMBIGUOUS: 0 (0%)
+
+---
+
+*Part of the graphify knowledge wiki. See [index](index.md) to navigate.*

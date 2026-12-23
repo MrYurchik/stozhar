@@ -6,7 +6,9 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
 import androidx.sqlite.driver.bundled.BundledSQLiteDriver
+import ua.stozhar.core.database.dao.DownloadDao
 import ua.stozhar.core.database.dao.PoiDao
+import ua.stozhar.core.database.entity.DownloadEntity
 import ua.stozhar.core.database.entity.PoiEntity
 import ua.stozhar.core.database.fts.PoiFts5Callback
 import ua.stozhar.core.database.migration.DatabaseMigrations
@@ -17,6 +19,7 @@ import ua.stozhar.core.database.migration.DatabaseMigrations
  * Schema history:
  * - version 1: relational tables only (`pois`).
  * - version 2: FTS5 search index (`pois_fts`) with sync triggers over `pois`.
+ * - version 3: `downloads` table with the durable state of pack downloads.
  *
  * Room has no FTS5 entity annotations, so the virtual tables and triggers are
  * created by [PoiFts5Callback] on a fresh install and by
@@ -26,7 +29,7 @@ import ua.stozhar.core.database.migration.DatabaseMigrations
  * same SQLite build with FTS5 enabled instead of relying on the OS version.
  */
 @Database(
-    entities = [PoiEntity::class],
+    entities = [PoiEntity::class, DownloadEntity::class],
     version = StozharDatabase.VERSION,
     exportSchema = true,
 )
@@ -34,12 +37,14 @@ import ua.stozhar.core.database.migration.DatabaseMigrations
 abstract class StozharDatabase : RoomDatabase() {
     abstract fun poiDao(): PoiDao
 
+    abstract fun downloadDao(): DownloadDao
+
     companion object {
         /** Default database file name on the device. */
         const val NAME = "stozhar.db"
 
         /** Current schema version; see the class documentation for the history. */
-        const val VERSION = 2
+        const val VERSION = 3
 
         /**
          * Returns a builder wired with the bundled SQLite driver, every known
