@@ -6,9 +6,9 @@
 
 - **JniLlmBridge** (16 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **Long** (15 connections)
-- **LlmNativeBridge** (10 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
+- **LlmNativeBridge** (11 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **String** (9 connections)
-- **LlmTokenSink** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
+- **LlmTokenSink** (9 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **.generate()** (7 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **.nativeGenerate()** (7 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **.generate()** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
@@ -43,7 +43,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 142 (98%)
+- EXTRACTED: 144 (98%)
 - INFERRED: 3 (2%)
 - AMBIGUOUS: 0 (0%)
 

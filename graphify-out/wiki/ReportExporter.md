@@ -1,6 +1,6 @@
 # ReportExporter
 
-> 40 nodes · cohesion 0.08
+> 38 nodes · cohesion 0.08
 
 ## Key Concepts
 
@@ -29,7 +29,7 @@
 - **Modifier** (3 connections)
 - **AppVersion** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
 - **ExportedReport** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
-- *... and 15 more nodes in this community*
+- *... and 13 more nodes in this community*
 
 ## Relationships
 
@@ -46,7 +46,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 120 (94%)
+- EXTRACTED: 118 (94%)
 - INFERRED: 8 (6%)
 - AMBIGUOUS: 0 (0%)
 

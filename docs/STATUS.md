@@ -87,7 +87,7 @@ Last updated: 2026-12-23 (APP-007, APP-102, APP-103, APP-104, APP-202, APP-304, 
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
 | APP-601 | llama.cpp integration | APP-003 | REVIEW | Pinned commit `b13666`, JNI bridge, streaming, cancellation, unload, 16 KB pages; branch `feat/APP-601-llamacpp-jni` |
-| APP-602 | Model benchmark | APP-007, APP-601 | TODO | 50 Ukrainian questions, `docs/MODELS.md` |
+| APP-602 | Model benchmark | APP-007, APP-601 | REVIEW | Branch `feat/APP-602-llm-benchmark`; 50 Ukrainian prompts, `:benchmark-llm` APK, JSON/MD exporter, `docs/MODELS.md` (CP-1 report pending) |
 | APP-603 | Model recommendation | APP-104, APP-202, APP-601 | TODO | RAM thresholds, post-download test |
 | APP-604 | RAG index | APP-103, APP-403, APP-601 | TODO | Chunks, `domain`, FTS5 + embeddings |
 | APP-605 | Topic routing | APP-401, APP-604 | TODO | medicine, survival, safety, general |
