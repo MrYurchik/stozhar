@@ -1,50 +1,34 @@
 # SourceEntry
 
-> 16 nodes · cohesion 0.23
+> God node · 18 connections · `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 
-## Key Concepts
+**Community:** [DataSource](DataSource.md)
 
-- **SourceEntry** (18 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **OverpassEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **KiwixEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **BundledEntry** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **SourceEntry.kt** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **BundledSourceAdapter** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- **.`keeps entry invariants when constructed directly`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **String** (4 connections)
-- **Long** (4 connections)
-- **SourceAdapters** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **SourceAdapters.kt** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **BundledSourceAdapter.kt** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- **String** (1 connections)
+## Connections by Relation
 
-## Relationships
+### contains
+- SourceEntry.kt `EXTRACTED`
 
-- [DataSource](DataSource.md) (15 shared connections)
-- [SourceVersion](SourceVersion.md) (8 shared connections)
-- [.fetchRange](fetchRange.md) (4 shared connections)
-- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
-- [SourceCheckException](SourceCheckException.md) (3 shared connections)
-- [PackVersion](PackVersion.md) (2 shared connections)
-- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
-- [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
-- [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)
+### implements
+- HttpFileEntry `EXTRACTED`
+- OverpassEntry `EXTRACTED`
+- HuggingFaceEntry `EXTRACTED`
+- KiwixEntry `EXTRACTED`
+- BundledEntry `EXTRACTED`
 
-## Source Files
-
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-
-## Audit Trail
-
-- EXTRACTED: 82 (87%)
-- INFERRED: 12 (13%)
-- AMBIGUOUS: 0 (0%)
+### references
+- [DataSource](DataSource.md) `EXTRACTED`
+- SourceRegistry `EXTRACTED`
+- .toEntry() `EXTRACTED`
+- PackType `EXTRACTED`
+- .requireUnique() `EXTRACTED`
+- .check() `EXTRACTED`
+- Long `EXTRACTED`
+- String `EXTRACTED`
+- .byPackType() `EXTRACTED`
+- .byType() `EXTRACTED`
+- .byId() `EXTRACTED`
+- .byPackId() `EXTRACTED`
 
 ---
 

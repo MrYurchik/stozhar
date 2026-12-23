@@ -160,9 +160,9 @@ The leak check records PSS/RSS after each cycle, ignores the first two warm-up
 cycles, and fails if memory grows by more than 8 MB from cycle 2 to cycle 20.
 
 Latest emulator verification (Android 17, `x86_64`, Qwen2.5-0.5B-Instruct
-Q4_K_M): all 5 instrumented tests passed. PSS after cycle 2 was 58,023 kB
-(about 56.7 MB) and grew by 74 kB through cycle 20 (RSS grew by 120 kB), with
-0 cycle failures; cancellation completed in 28 ms.
+Q4_K_M): all 5 instrumented tests passed, 0 skipped, with 0 cycle failures.
+The leak check measured +736 kB PSS and +760 kB RSS growth from warm-up to
+cycle 20, and cancellation completed in 4 ms.
 
 ## See also
 

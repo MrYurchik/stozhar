@@ -5,7 +5,7 @@
 ## Key Concepts
 
 - **Emergency Guide Policy** (7 connections) — `docs/wiki/guides-policy.md`
-- **Guide metadata and statuses** (3 connections) — `docs/wiki/guides-policy.md`
+- **Guide metadata and statuses** (4 connections) — `docs/wiki/guides-policy.md`
 - **Allowed sources** (1 connections) — `docs/wiki/guides-policy.md`
 - **Verbatim requirement** (1 connections) — `docs/wiki/guides-policy.md`
 - **Format and stored originals (APP-403)** (1 connections) — `docs/wiki/guides-policy.md`
@@ -24,7 +24,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 17 (100%)
+- EXTRACTED: 18 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

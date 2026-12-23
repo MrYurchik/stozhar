@@ -1,9 +1,10 @@
 # DataSource
 
-> 56 nodes · cohesion 0.08
+> 52 nodes · cohesion 0.09
 
 ## Key Concepts
 
+- **SourceEntry** (18 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **DataSource** (16 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
 - **SourceEntryFactory** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **SourceRegistry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
@@ -26,36 +27,33 @@
 - **String** (5 connections)
 - **SourceRegistryParser** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
 - **.decode()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
-- **.bundledEntry()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
 - **.optionalText()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **SourceRegistry.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- *... and 31 more nodes in this community*
+- *... and 27 more nodes in this community*
 
 ## Relationships
 
-- [SourceEntry](SourceEntry.md) (15 shared connections)
-- [.fetchRange](fetchRange.md) (2 shared connections)
+- [PackVersion](PackVersion.md) (15 shared connections)
+- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
-- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (2 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
 - [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
-- [LlmEngine](LlmEngine.md) (1 shared connections)
 
 ## Source Files
 
 - `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
 - `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
 - `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
 - `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 224 (86%)
-- INFERRED: 35 (14%)
+- EXTRACTED: 229 (88%)
+- INFERRED: 32 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

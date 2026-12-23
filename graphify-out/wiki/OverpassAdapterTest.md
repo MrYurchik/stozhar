@@ -22,9 +22,8 @@
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (2 shared connections)
+- [PackVersion](PackVersion.md) (3 shared connections)
 - [DataSource](DataSource.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 
