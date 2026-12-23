@@ -159,7 +159,8 @@ Emergency guides are safety-critical content. These rules are not optional.
 - **Verbatim text only**: paraphrasing, shortening, translating, merging
   multiple sources, or adding model knowledge is forbidden.
 - Keep a copy of the original. CI compares the guide text with that copy; only
-  formatting differences are allowed.
+  formatting differences are allowed. Format, stored-original layout and the
+  verification tool are documented in `content/guides/README.md`.
 - A second agent independently verifies step order, numbers, doses,
   contraindications and images.
 - After both checks, the guide gets status `source_verified`. A public release

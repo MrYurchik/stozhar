@@ -45,6 +45,20 @@ if [[ ! -f "${REPO_ROOT}/local.properties" && -z "${ANDROID_SDK_ROOT:-}" ]]; the
     export ANDROID_SDK_ROOT="${ANDROID_HOME}"
 fi
 
+if ! command -v python3 >/dev/null 2>&1; then
+    echo "error: python3 is required to verify guides (content/guides/tools/verify_guides.py)." >&2
+    exit 1
+fi
+
+echo "==> Guide format and verbatim verification"
+PYTHONDONTWRITEBYTECODE=1 python3 \
+    "${REPO_ROOT}/content/guides/tools/verify_guides.py" --mode ci
+
+echo "==> Guide verifier unit tests"
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover \
+    -s "${REPO_ROOT}/content/guides/tools/tests" \
+    -t "${REPO_ROOT}/content/guides/tools"
+
 echo "==> ktlint, detekt, Android Lint, unit tests and debug APK"
 echo "    JAVA_HOME=${JAVA_HOME}"
 echo "    ANDROID_HOME=${ANDROID_HOME}"

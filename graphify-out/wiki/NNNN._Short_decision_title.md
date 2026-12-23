@@ -5,15 +5,15 @@
 ## Key Concepts
 
 - **NNNN. Short decision title** (6 connections) — `docs/adr/template.md`
-- **Alternatives considered** (1 connections) — `docs/adr/template.md`
-- **Consequences** (1 connections) — `docs/adr/template.md`
 - **Context** (1 connections) — `docs/adr/template.md`
 - **Decision** (1 connections) — `docs/adr/template.md`
+- **Alternatives considered** (1 connections) — `docs/adr/template.md`
+- **Consequences** (1 connections) — `docs/adr/template.md`
 - **Links** (1 connections) — `docs/adr/template.md`
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- [decisions.md](decisions.md.md) (1 shared connections)
 
 ## Source Files
 
