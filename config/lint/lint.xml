@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- The launcher icon and the final visual identity arrive with the theme task (APP-101). -->
+    <issue id="MissingApplicationIcon" severity="ignore" />
+    <!-- targetSdk intentionally follows the current Google Play requirement (36) while compileSdk is API 37.2. -->
+    <issue id="OldTargetApi" severity="ignore" />
+    <!-- The skeleton stores no persistent data; explicit backup rules land with :core:database (APP-103). -->
+    <issue id="DataExtractionRules" severity="ignore" />
+</lint>

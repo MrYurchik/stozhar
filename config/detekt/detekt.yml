@@ -1,0 +1,23 @@
+# Detekt configuration for all Stozhar modules.
+# The default rule set is enabled via buildUponDefaultConfig = true;
+# this file only lists project-specific adjustments.
+
+build:
+  maxIssues: 0
+
+config:
+  validation: true
+  warningsAsErrors: false
+
+naming:
+  FunctionNaming:
+    # Jetpack Compose UI functions use PascalCase by convention.
+    ignoreAnnotated:
+      - Composable
+
+style:
+  MagicNumber:
+    # Compose previews, test fixtures and UI dimensions use literal numbers.
+    ignoreAnnotated:
+      - Composable
+      - Preview

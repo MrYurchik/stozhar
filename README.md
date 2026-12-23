@@ -73,6 +73,18 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 adb shell am start -n ua.stozhar.app.dev/ua.stozhar.app.MainActivity
 ```
 
+### Checks and CI
+
+`./scripts/check.sh` runs the full quality gate locally:
+
+- **ktlint** for all Kotlin sources and Gradle build scripts (`.editorconfig`)
+- **detekt** static analysis (`config/detekt/detekt.yml`)
+- **Android Lint** for every module, with warnings treated as errors (`config/lint/lint.xml`)
+- **Unit tests**: `testDebugUnitTest` for Android modules and `test` for pure Kotlin modules
+- **Debug APK** build, written to `app/build/outputs/apk/debug/app-debug.apk`
+
+The same script runs in GitHub Actions (`.github/workflows/ci.yml`) on every push to `main` and every pull request. The workflow fails on any ktlint, detekt, Android Lint or unit-test failure and uploads the debug APK as the `stozhar-debug-apk` artifact.
+
 ### Project layout
 
 | Module | Responsibility |
@@ -94,7 +106,7 @@ All dependency and plugin versions are pinned in `gradle/libs.versions.toml`; th
 
 - Work on a branch from `main`: `feat/APP-123-short-description` or `fix/APP-123-short-description` (Latin characters only).
 - Commits follow [Conventional Commits](https://www.conventionalcommits.org/), e.g. `feat(map): add POI filter [APP-303]`.
-- Run `./scripts/check.sh` before opening a pull request once the script is available.
+- Run `./scripts/check.sh` before opening a pull request; CI runs the same checks.
 - Fill in the pull request template: what changed, how to verify, screenshots for UI changes.
 - All repository docs, code comments, commits and pull requests are in **English**. App UI strings are in **Ukrainian** and live only in `strings.xml`.
 - New dependencies must have a license compatible with GPLv3.
