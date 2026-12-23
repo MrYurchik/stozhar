@@ -4,12 +4,12 @@
 - cluster-only mode — file stats not available
 
 ## Summary
-- 327 nodes · 375 edges · 74 communities (37 shown, 37 thin omitted)
-- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 21 edges (avg confidence: 0.8)
+- 359 nodes · 410 edges · 76 communities (39 shown, 37 thin omitted)
+- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 21 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `56c4f888`
+- Built from commit: `a39e8269`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -71,18 +71,20 @@
 - [[_COMMUNITY_DataSourceTest|DataSourceTest]]
 - [[_COMMUNITY_GuideDomainTest|GuideDomainTest]]
 - [[_COMMUNITY_GuideDomain.kt|GuideDomain.kt]]
+- [[_COMMUNITY_Stozhar Shelter Data Sources — Verification Report (APP-304)|Stozhar Shelter Data Sources — Verification Report (APP-304)]]
+- [[_COMMUNITY_Shared Domain Contracts|Shared Domain Contracts]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `main()` - 15 edges
 2. `PackVersion` - 14 edges
-3. `Stozhar Data Sources — Verification Report (APP-201)` - 13 edges
-4. `info()` - 12 edges
-5. `die()` - 12 edges
-6. `DataPackTest` - 11 edges
-7. `AGENTS.md — Stozhar Agent Manual` - 11 edges
-8. `Task statuses` - 10 edges
-9. `Development Workflow` - 10 edges
-10. `deploy-local.sh script` - 9 edges
+3. `Stozhar Shelter Data Sources — Verification Report (APP-304)` - 14 edges
+4. `Stozhar Data Sources — Verification Report (APP-201)` - 13 edges
+5. `info()` - 12 edges
+6. `die()` - 12 edges
+7. `DataPackTest` - 11 edges
+8. `AGENTS.md — Stozhar Agent Manual` - 11 edges
+9. `Task statuses` - 10 edges
+10. `Development Workflow` - 10 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
@@ -96,7 +98,7 @@
 - **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **ADR Governance Process** — docs_adr_readme_adr_index, docs_adr_template_adr_template, docs_wiki_decisions_decisions_doc [EXTRACTED 0.95]
 
-## Communities (74 total, 37 thin omitted)
+## Communities (76 total, 37 thin omitted)
 
 ### Community 1 - "Status Board and Task Tracking"
 Cohesion: 0.14
@@ -111,8 +113,8 @@ Cohesion: 0.23
 Nodes (21): android_sdk_install(), assert_contains(), create_avd(), die(), download_verified(), info(), install_android_sdk_packages(), install_cmdline_tools() (+13 more)
 
 ### Community 12 - "index.md"
-Cohesion: 0.13
-Nodes (14): Architecture Decision Records, Index, Naming and format, Process, Device and guides, Packs and versions, See also, Shared Domain Contracts (+6 more)
+Cohesion: 0.12
+Nodes (14): Architecture Decision Records, Index, Naming and format, Process, Articles, Graph entry points, Source of truth, Stozhar LLM Wiki — Index (+6 more)
 
 ### Community 13 - "deploy-local.sh Smoke Script"
 Cohesion: 0.20
@@ -178,25 +180,33 @@ Nodes (4): Abi, DeviceProfile, DeviceProfileTest, Long
 Cohesion: 0.24
 Nodes (4): DataSource, SourceType, UpdateSignal, DataSourceTest
 
+### Community 74 - "Stozhar Shelter Data Sources — Verification Report (APP-304)"
+Cohesion: 0.08
+Nodes (24): 1. OSM tags, 2. Official DSNS protective-structures registry, 3. National open data portal data.gov.ua, 4.1 Kyiv city, 4.2 Lviv city (municipal territorial community), 4.3 Zakarpattia oblast (Carpathia open data portal), 4.4 Ternopil oblast, 4.5 Other municipal portals checked (2026-12-23) (+16 more)
+
+### Community 75 - "Shared Domain Contracts"
+Cohesion: 0.33
+Nodes (6): Device and guides, Packs and versions, See also, Shared Domain Contracts, Sources and POI, Tests and boundaries
+
 ## Knowledge Gaps
-- **140 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+135 more)
+- **166 isolated node(s):** `PackType`, `SourceType`, `UpdateSignal`, `Abi`, `GuideDomain` (+161 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **37 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `Stozhar Shelter Data Sources — Verification Report (APP-304)` connect `Stozhar Shelter Data Sources — Verification Report (APP-304)` to `index.md`?**
+  _High betweenness centrality (0.049) - this node is a cross-community bridge._
 - **Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
+  _High betweenness centrality (0.035) - this node is a cross-community bridge._
 - **Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?**
-  _High betweenness centrality (0.026) - this node is a cross-community bridge._
+  _High betweenness centrality (0.028) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?**
   _`PackVersion` has 4 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PackType`, `SourceType`, `UpdateSignal` to the rest of the system?**
-  _143 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _169 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `index.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.12615384615384614 - nodes in this community are weakly interconnected._
-- **Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?**
-  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.12169312169312169 - nodes in this community are weakly interconnected._

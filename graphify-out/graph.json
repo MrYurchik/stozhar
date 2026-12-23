@@ -2387,6 +2387,281 @@
       "community_name": "README and Project Overview"
     },
     {
+      "label": "SHELTERS.md",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "shelters.md",
+      "id": "docs_shelters",
+      "community_name": "index.md"
+    },
+    {
+      "label": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "stozhar shelter data sources \u2014 verification report (app-304)",
+      "id": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "TL;DR for CP-3",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "tl;dr for cp-3",
+      "id": "docs_shelters_tl_dr_for_cp_3",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "Source comparison",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L63",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "source comparison",
+      "id": "docs_shelters_source_comparison",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "1. OSM tags",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L80",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "1. osm tags",
+      "id": "docs_shelters_1_osm_tags",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "2. Official DSNS protective-structures registry",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L153",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "2. official dsns protective-structures registry",
+      "id": "docs_shelters_2_official_dsns_protective_structures_registry",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "3. National open data portal data.gov.ua",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L195",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "3. national open data portal data.gov.ua",
+      "id": "docs_shelters_3_national_open_data_portal_data_gov_ua",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "4. Municipal datasets",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L285",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "4. municipal datasets",
+      "id": "docs_shelters_4_municipal_datasets",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "4.1 Kyiv city",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L287",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "4.1 kyiv city",
+      "id": "docs_shelters_4_1_kyiv_city",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "4.2 Lviv city (municipal territorial community)",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L342",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "4.2 lviv city (municipal territorial community)",
+      "id": "docs_shelters_4_2_lviv_city_municipal_territorial_community",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "4.3 Zakarpattia oblast (Carpathia open data portal)",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L371",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "4.3 zakarpattia oblast (carpathia open data portal)",
+      "id": "docs_shelters_4_3_zakarpattia_oblast_carpathia_open_data_portal",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "4.4 Ternopil oblast",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L386",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "4.4 ternopil oblast",
+      "id": "docs_shelters_4_4_ternopil_oblast",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "4.5 Other municipal portals checked (2026-12-23)",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L394",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "4.5 other municipal portals checked (2026-12-23)",
+      "id": "docs_shelters_4_5_other_municipal_portals_checked_2026_12_23",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "5. Regions and Points of Invincibility",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L407",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "5. regions and points of invincibility",
+      "id": "docs_shelters_5_regions_and_points_of_invincibility",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "6. Ministry of Communities barrier-free monitoring (national dataset)",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L444",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "6. ministry of communities barrier-free monitoring (national dataset)",
+      "id": "docs_shelters_6_ministry_of_communities_barrier_free_monitoring_national_dataset",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "7. Coverage assessment",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L485",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "7. coverage assessment",
+      "id": "docs_shelters_7_coverage_assessment",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "8. Licenses and attribution",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L506",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "8. licenses and attribution",
+      "id": "docs_shelters_8_licenses_and_attribution",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "9. Recommendation for CP-3",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L526",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "9. recommendation for cp-3",
+      "id": "docs_shelters_9_recommendation_for_cp_3",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "Option A (recommended): curated open-data shelter layer, clearly labelled",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L531",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "option a (recommended): curated open-data shelter layer, clearly labelled",
+      "id": "docs_shelters_option_a_recommended_curated_open_data_shelter_layer_clearly_labelled",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "Option B: no shelter layer in MVP",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L564",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "option b: no shelter layer in mvp",
+      "id": "docs_shelters_option_b_no_shelter_layer_in_mvp",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "Option C: request official DSNS/MoI access first",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L570",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "option c: request official dsns/moi access first",
+      "id": "docs_shelters_option_c_request_official_dsns_moi_access_first",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "Recommended decision",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L578",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "recommended decision",
+      "id": "docs_shelters_recommended_decision",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "Open questions for the owner (CP-3)",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L586",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "open questions for the owner (cp-3)",
+      "id": "docs_shelters_open_questions_for_the_owner_cp_3",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "Verification commands (reproducible)",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L597",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "verification commands (reproducible)",
+      "id": "docs_shelters_verification_commands_reproducible",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
+      "label": "References",
+      "file_type": "document",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L646",
+      "_origin": "ast",
+      "community": 74,
+      "norm_label": "references",
+      "id": "docs_shelters_references",
+      "community_name": "Stozhar Shelter Data Sources \u2014 Verification Report (APP-304)"
+    },
+    {
       "label": "SOURCES.md",
       "file_type": "document",
       "source_file": "docs/SOURCES.md",
@@ -2984,7 +3259,7 @@
       "label": "Device and packs",
       "file_type": "document",
       "source_file": "docs/wiki/data-sources.md",
-      "source_location": "L63",
+      "source_location": "L68",
       "_origin": "ast",
       "community": 22,
       "norm_label": "device and packs",
@@ -2995,7 +3270,7 @@
       "label": "See also",
       "file_type": "document",
       "source_file": "docs/wiki/data-sources.md",
-      "source_location": "L73",
+      "source_location": "L78",
       "_origin": "ast",
       "community": 22,
       "norm_label": "see also",
@@ -3085,10 +3360,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "shared domain contracts",
       "id": "docs_wiki_domain_model_shared_domain_contracts",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "Packs and versions",
@@ -3096,10 +3371,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L11",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "packs and versions",
       "id": "docs_wiki_domain_model_packs_and_versions",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "Sources and POI",
@@ -3107,10 +3382,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L40",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "sources and poi",
       "id": "docs_wiki_domain_model_sources_and_poi",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "Device and guides",
@@ -3118,10 +3393,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L63",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "device and guides",
       "id": "docs_wiki_domain_model_device_and_guides",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "Tests and boundaries",
@@ -3129,10 +3404,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L77",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "tests and boundaries",
       "id": "docs_wiki_domain_model_tests_and_boundaries",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "See also",
@@ -3140,10 +3415,10 @@
       "source_file": "docs/wiki/domain-model.md",
       "source_location": "L85",
       "_origin": "ast",
-      "community": 12,
+      "community": 75,
       "norm_label": "see also",
       "id": "docs_wiki_domain_model_see_also",
-      "community_name": "index.md"
+      "community_name": "Shared Domain Contracts"
     },
     {
       "label": "graphify.md",
@@ -3358,7 +3633,7 @@
       "label": "Graph entry points",
       "file_type": "document",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L29",
+      "source_location": "L30",
       "_origin": "ast",
       "community": 12,
       "norm_label": "graph entry points",
@@ -3369,11 +3644,88 @@
       "label": "Source of truth",
       "file_type": "document",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L41",
+      "source_location": "L42",
       "_origin": "ast",
       "community": 12,
       "norm_label": "source of truth",
       "id": "docs_wiki_index_source_of_truth",
+      "community_name": "index.md"
+    },
+    {
+      "label": "shelters.md",
+      "file_type": "document",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "shelters.md",
+      "id": "docs_wiki_shelters",
+      "community_name": "index.md"
+    },
+    {
+      "label": "Shelter Data Sources",
+      "file_type": "document",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "shelter data sources",
+      "id": "docs_wiki_shelters_shelter_data_sources",
+      "community_name": "index.md"
+    },
+    {
+      "label": "Hard rules",
+      "file_type": "document",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "hard rules",
+      "id": "docs_wiki_shelters_hard_rules",
+      "community_name": "index.md"
+    },
+    {
+      "label": "Verified machine-readable sources (2026-12-23)",
+      "file_type": "document",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "verified machine-readable sources (2026-12-23)",
+      "id": "docs_wiki_shelters_verified_machine_readable_sources_2026_12_23",
+      "community_name": "index.md"
+    },
+    {
+      "label": "CP-3 options",
+      "file_type": "document",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L51",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "cp-3 options",
+      "id": "docs_wiki_shelters_cp_3_options",
+      "community_name": "index.md"
+    },
+    {
+      "label": "Attribution (APP-703)",
+      "file_type": "document",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L62",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "attribution (app-703)",
+      "id": "docs_wiki_shelters_attribution_app_703",
+      "community_name": "index.md"
+    },
+    {
+      "label": "See also",
+      "file_type": "document",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L76",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "see also",
+      "id": "docs_wiki_shelters_see_also",
       "community_name": "index.md"
     },
     {
@@ -6697,6 +7049,266 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters",
+      "target": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/data-sources.md",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_data_sources",
+      "target": "docs_shelters"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_shelters",
+      "target": "docs_shelters"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_1_osm_tags"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L153",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_2_official_dsns_protective_structures_registry"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L195",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_3_national_open_data_portal_data_gov_ua"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L285",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_4_municipal_datasets"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L407",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_5_regions_and_points_of_invincibility"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L444",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_6_ministry_of_communities_barrier_free_monitoring_national_dataset"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L485",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_7_coverage_assessment"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L506",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_8_licenses_and_attribution"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L526",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_9_recommendation_for_cp_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L646",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_references"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L63",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_source_comparison"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_tl_dr_for_cp_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L597",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_stozhar_shelter_data_sources_verification_report_app_304",
+      "target": "docs_shelters_verification_commands_reproducible"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L287",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_4_municipal_datasets",
+      "target": "docs_shelters_4_1_kyiv_city"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L342",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_4_municipal_datasets",
+      "target": "docs_shelters_4_2_lviv_city_municipal_territorial_community"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L371",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_4_municipal_datasets",
+      "target": "docs_shelters_4_3_zakarpattia_oblast_carpathia_open_data_portal"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L386",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_4_municipal_datasets",
+      "target": "docs_shelters_4_4_ternopil_oblast"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L394",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_4_municipal_datasets",
+      "target": "docs_shelters_4_5_other_municipal_portals_checked_2026_12_23"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L586",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_9_recommendation_for_cp_3",
+      "target": "docs_shelters_open_questions_for_the_owner_cp_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L531",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_9_recommendation_for_cp_3",
+      "target": "docs_shelters_option_a_recommended_curated_open_data_shelter_layer_clearly_labelled"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L564",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_9_recommendation_for_cp_3",
+      "target": "docs_shelters_option_b_no_shelter_layer_in_mvp"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L570",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_9_recommendation_for_cp_3",
+      "target": "docs_shelters_option_c_request_official_dsns_moi_access_first"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/SHELTERS.md",
+      "source_location": "L578",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_shelters_9_recommendation_for_cp_3",
+      "target": "docs_shelters_recommended_decision"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "docs/SOURCES.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -6848,7 +7460,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L45",
+      "source_location": "L46",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -7185,6 +7797,16 @@
       "target": "docs_wiki_architecture"
     },
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L81",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_shelters",
+      "target": "docs_wiki_architecture"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
@@ -7258,11 +7880,21 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/data-sources.md",
-      "source_location": "L77",
+      "source_location": "L83",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_data_sources",
       "target": "docs_wiki_decisions"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/data-sources.md",
+      "source_location": "L63",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_data_sources",
+      "target": "docs_wiki_shelters"
     },
     {
       "relation": "references",
@@ -7298,7 +7930,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/data-sources.md",
-      "source_location": "L63",
+      "source_location": "L68",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_data_sources_data_sources",
@@ -7318,7 +7950,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/data-sources.md",
-      "source_location": "L73",
+      "source_location": "L78",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_data_sources_data_sources",
@@ -7598,7 +8230,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L26",
+      "source_location": "L27",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -7678,6 +8310,16 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_index",
+      "target": "docs_wiki_shelters"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/index.md",
       "source_location": "L23",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -7698,7 +8340,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L29",
+      "source_location": "L30",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index_stozhar_llm_wiki_index",
@@ -7708,11 +8350,71 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L41",
+      "source_location": "L42",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index_stozhar_llm_wiki_index",
       "target": "docs_wiki_index_source_of_truth"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_shelters",
+      "target": "docs_wiki_shelters_shelter_data_sources"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L62",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_shelters_shelter_data_sources",
+      "target": "docs_wiki_shelters_attribution_app_703"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_shelters_shelter_data_sources",
+      "target": "docs_wiki_shelters_cp_3_options"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_shelters_shelter_data_sources",
+      "target": "docs_wiki_shelters_hard_rules"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_shelters_shelter_data_sources",
+      "target": "docs_wiki_shelters_see_also"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/shelters.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_shelters_shelter_data_sources",
+      "target": "docs_wiki_shelters_verified_machine_readable_sources_2026_12_23"
     },
     {
       "relation": "contains",
@@ -7875,5 +8577,5 @@
       "source_file": "docs/wiki/decisions.md"
     }
   ],
-  "built_at_commit": "56c4f88805720f7c088a73e73389b071c16ee06c"
+  "built_at_commit": "a39e8269649fb99b959bcc634751224a9b3165b0"
 }
