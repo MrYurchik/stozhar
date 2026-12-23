@@ -25,13 +25,13 @@
 
 ## Relationships
 
-- [InMemoryDownloadStore](InMemoryDownloadStore.md) (8 shared connections)
-- [.persistOutcome](persistOutcome.md) (5 shared connections)
+- [PackUpdateChecker](PackUpdateChecker.md) (8 shared connections)
+- [String](String.md) (5 shared connections)
 - [DownloadSpec](DownloadSpec.md) (3 shared connections)
 - [PauseControl](PauseControl.md) (3 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
-- [.runDownload](runDownload.md) (1 shared connections)
+- [DownloadStore](DownloadStore.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [UpdateCheckWork](UpdateCheckWork.md) (1 shared connections)
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)

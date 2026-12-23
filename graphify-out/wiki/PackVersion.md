@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **PackVersion** (31 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+- **PackVersion** (33 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 - **DataPackTest** (11 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **.pack()** (10 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **DataPack** (6 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
@@ -52,8 +52,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 104 (90%)
-- INFERRED: 11 (10%)
+- EXTRACTED: 106 (91%)
+- INFERRED: 11 (9%)
 - AMBIGUOUS: 0 (0%)
 
 ---

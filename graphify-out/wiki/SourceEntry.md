@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **SourceEntry** (18 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **SourceEntry** (22 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **OverpassEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
 - **KiwixEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
@@ -29,7 +29,7 @@
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (3 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
 - [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
 - [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)
@@ -43,8 +43,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 82 (87%)
-- INFERRED: 12 (13%)
+- EXTRACTED: 86 (88%)
+- INFERRED: 12 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

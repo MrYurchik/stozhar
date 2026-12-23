@@ -1,6 +1,6 @@
-# .enqueue
+# DownloadDao
 
-> 10 nodes · cohesion 0.40
+> 9 nodes · cohesion 0.40
 
 ## Key Concepts
 
@@ -13,11 +13,10 @@
 - **Boolean** (2 connections)
 - **Context** (2 connections)
 - **ExistingWorkPolicy** (1 connections)
-- **OneTimeWorkRequest** (1 connections)
 
 ## Relationships
 
-- [.runDownload](runDownload.md) (2 shared connections)
+- [UpdateCheckWork](UpdateCheckWork.md) (2 shared connections)
 
 ## Source Files
 
@@ -25,7 +24,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 38 (100%)
+- EXTRACTED: 37 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

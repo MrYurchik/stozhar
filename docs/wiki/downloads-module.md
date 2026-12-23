@@ -33,10 +33,15 @@ intact.
 | `AndroidNetworkMonitor.kt` | `ConnectivityManager`-backed `NetworkMonitor` |
 | `DownloadNotifications.kt` | Channel, ongoing foreground progress and result notifications (Ukrainian strings from `res/values/strings.xml`) |
 | `DownloadWorker.kt` | `CoroutineWorker` + `DownloadWork` request builder (unique work per pack, network constraint, backoff) |
-| `DownloadRuntime.kt` | Process-wide dependencies (engine, store, settings, notifications, running pause controls) |
+| `DownloadRuntime.kt` | Process-wide dependencies (engine, store, settings, notifications, update checker, running pause controls) |
 | `DownloadCoordinator.kt` | Public API for the packs screen: `enqueue`, `pause`, `resume`, `retry`, `cancel`, `observe`, `setWifiOnly` |
+| `PackUpdateInfo.kt` | Update check models: `PackUpdateStatus`, `PackUpdateInfo` (with `toDownloadSpec()`), `UpdateCheckSummary`, `UpdateCheckPolicy` (no auto-download by default) |
+| `UpdateCheckStore.kt` | `UpdateCheckStore` interface + `SharedPreferencesUpdateCheckStore` for persisting snapshots without a Room migration |
+| `PackUpdateChecker.kt` | Delegates metadata checks to `:core:sources` (`HEAD` / conditional ETag / Last-Modified), compares with installed versions, never auto-downloads |
+| `UpdateCheckFormatter.kt` | Formats Ukrainian status labels (`Доступне оновлення`, `Актуальна версія`, `Не вдалося перевірити оновлення`), dates (`dd.MM.yyyy`) and byte sizes |
+| `UpdateCheckWorker.kt` | `UpdateCheckWorker` + `UpdateCheckWork` for periodic (daily, unmetered by default) and manual one-time WorkManager update checks |
 
-Dependencies: `:core:model`, `:core:database`, OkHttp, WorkManager
+Dependencies: `:core:model`, `:core:database`, `:core:sources`, OkHttp, WorkManager
 (`work-runtime-ktx`), `androidx.core-ktx`, coroutines. All are GPLv3-compatible
 (Apache-2.0 / MIT). MockWebServer is test-only.
 

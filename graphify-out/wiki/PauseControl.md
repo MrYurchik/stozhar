@@ -1,25 +1,24 @@
 # PauseControl
 
-> 42 nodes · cohesion 0.09
+> 41 nodes · cohesion 0.09
 
 ## Key Concepts
 
 - **PauseControl** (16 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
-- **createDefault()** (13 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
+- **createDefault()** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **DownloadRuntime** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
-- **String** (9 connections)
+- **String** (8 connections)
 - **DownloadPolicy.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
-- **DownloadRuntime.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
-- **NetworkStatus** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- **NetworkStatus** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- **DownloadRuntime.kt** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **AndroidNetworkMonitor** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt`
-- **Context** (5 connections)
-- **userAgent()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **versionName()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **.blockReason()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
 - **.beginRun()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **.invalidateRun()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **.isCurrentRun()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **from()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
+- **Context** (4 connections)
 - **packageVersionName()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **FileFreeSpaceChecker** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
 - **NetworkMonitor** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
@@ -29,19 +28,20 @@
 - **Long** (3 connections)
 - **.usableBytes()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
 - **FreeSpaceChecker** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
-- *... and 17 more nodes in this community*
+- **.usableBytes()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
+- *... and 16 more nodes in this community*
 
 ## Relationships
 
 - [TransferSession](TransferSession.md) (5 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (3 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (3 shared connections)
-- [.runDownload](runDownload.md) (3 shared connections)
-- [.persistOutcome](persistOutcome.md) (1 shared connections)
+- [UpdateCheckWork](UpdateCheckWork.md) (3 shared connections)
+- [String](String.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 - [DownloadSpec](DownloadSpec.md) (1 shared connections)
 - [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 
 ## Source Files
 
@@ -52,8 +52,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 155 (92%)
-- INFERRED: 14 (8%)
+- EXTRACTED: 148 (91%)
+- INFERRED: 15 (9%)
 - AMBIGUOUS: 0 (0%)
 
 ---

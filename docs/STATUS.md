@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-103, APP-104, APP-202, APP-203, APP-304, APP-403, APP-404, APP-601).
+Last updated: 2026-12-24 (APP-203 merged, APP-204 in review).
 
 ### E0. Infrastructure
 
@@ -44,8 +44,8 @@ Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-103, APP-104, APP-202, 
 |---|---|---|---|---|
 | APP-201 | Source research | APP-001 | REVIEW | Report `docs/SOURCES.md`; live verification done, PR open |
 | APP-202 | Source registry | APP-102, APP-201 | REVIEW | Branch `feat/APP-202-sources-registry`; `sources.json` registry and HTTP file, Kiwix, Hugging Face, Overpass adapters, PR open |
-| APP-203 | Downloader | APP-103, APP-202 | REVIEW | Branch `feat/APP-203-downloader`; `:core:download` resumable WorkManager downloader (pause, resume, retry, free space, Wi-Fi-only, notifications, `.part`, atomic replace, SHA-256 or size+open check) plus `downloads` table (schema v3), unit and migration tests, PR open |
-| APP-204 | Update check | APP-203 | TODO | Periodic and manual, ETag comparison |
+| APP-203 | Downloader | APP-103, APP-202 | DONE | Resumable WorkManager downloader, `.part`, atomic replace, schema v3; PR #21 merged (`e9404f9`) |
+| APP-204 | Update check | APP-203 | REVIEW | Branch `feat/APP-204-update-checker`; periodic and manual update checks via `:core:sources`, date/size formatting, `Доступне оновлення` label/notification, no auto-download, PR open |
 | APP-205 | Packs screen | APP-101, APP-203, APP-204 | TODO | Download, pause, update, delete |
 | APP-206 | First-run wizard | APP-104, APP-205 | TODO | Minimal, Recommended, Full sets |
 
