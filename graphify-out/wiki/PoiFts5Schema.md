@@ -5,14 +5,14 @@
 ## Key Concepts
 
 - **PoiFts5Schema** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **.create()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
 - **.onCreate()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
+- **.create()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
+- **PoiFts5Callback** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
+- **.rebuild()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
 - **SQLiteConnection** (3 connections)
 - **SupportSQLiteDatabase** (3 connections)
-- **.rebuild()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **PoiFts5Callback** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **RoomDatabase** (2 connections)
 - **PoiFts5Schema.kt** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
+- **RoomDatabase** (2 connections)
 - **List** (1 connections)
 - **String** (1 connections)
 

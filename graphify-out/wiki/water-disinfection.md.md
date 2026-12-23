@@ -1,10 +1,10 @@
-# core:llm Build
+# water-disinfection.md
 
 > 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `core/llm/build.gradle.kts`
+- **water-disinfection.md** (0 connections) — `content/guides/guides/water-disinfection.md`
 
 ## Relationships
 
@@ -12,7 +12,7 @@
 
 ## Source Files
 
-- `core/llm/build.gradle.kts`
+- `content/guides/guides/water-disinfection.md`
 
 ## Audit Trail
 

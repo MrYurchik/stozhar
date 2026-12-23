@@ -7,12 +7,12 @@
 - **OverpassAdapterTest** (14 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
 - **.entry()** (11 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
 - **.enqueueOk()** (7 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
-- **.setUp()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
 - **.`posts the probe query and returns the data timestamp as version`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
-- **.`retries with backoff and fails over to the next endpoint`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
-- **.`retries when the same endpoint answers valid data after a bad payload`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
-- **.`skips retries for a permanent client error and tries the next endpoint`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
 - **.`rejects a data timestamp that is not an instant`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`retries when the same endpoint answers valid data after a bad payload`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`retries with backoff and fails over to the next endpoint`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.setUp()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`skips retries for a permanent client error and tries the next endpoint`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
 - **MockWebServer** (2 connections)
 - **String** (2 connections)
 - **.`fails when every endpoint fails`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
@@ -22,8 +22,8 @@
 
 ## Relationships
 
-- [PackVersion](PackVersion.md) (3 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [SourceVersion](SourceVersion.md) (2 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
 
 ## Source Files
 
