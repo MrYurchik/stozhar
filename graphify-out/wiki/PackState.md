@@ -1,50 +1,57 @@
 # PackState
 
-> 15 nodes · cohesion 0.18
+> 23 nodes · cohesion 0.15
 
 ## Key Concepts
 
 - **PackState** (17 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
-- **StozharTypeConverters** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
-- **fromSpec()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **String** (4 connections)
-- **.fromPackState()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
-- **.fromPoiCategory()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
-- **.toPackState()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
-- **.toPoiCategory()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **DownloadNotifications** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.resultNotification()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.foregroundInfo()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.progressNotification()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.notifyFinished()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **String** (6 connections)
+- **.progressNotificationId()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.progressText()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.resultNotificationId()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.resultContentIntent()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **Long** (3 connections)
 - **.onState()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **PoiCategory** (3 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
-- **DownloadRecord.kt** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **Poi.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
-- **StozharTypeConverters.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
-- **Long** (1 connections)
+- **.canPostNotifications()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **Int** (2 connections)
+- **Notification** (2 connections)
+- **.createChannel()** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **Boolean** (1 connections)
+- **Context** (1 connections)
+- **ForegroundInfo** (1 connections)
 - **PackState.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
+- **NotificationManagerCompat** (1 connections)
+- **PendingIntent** (1 connections)
 
 ## Relationships
 
-- [DownloadNotifications](DownloadNotifications.md) (4 shared connections)
-- [DownloadRecord](DownloadRecord.md) (3 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (3 shared connections)
+- [DownloadRecord](DownloadRecord.md) (6 shared connections)
+- [resolveFailureMessage](resolveFailureMessage.md) (3 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
-- [DownloadSpec](DownloadSpec.md) (1 shared connections)
+- [GeoPoint](GeoPoint.md) (2 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
-- [DownloadDao](DownloadDao.md) (1 shared connections)
-- [DownloadStore](DownloadStore.md) (1 shared connections)
+- [.persistOutcome](persistOutcome.md) (1 shared connections)
+- [.runDownload](runDownload.md) (1 shared connections)
+- [InMemoryDownloadStore](InMemoryDownloadStore.md) (1 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
-- [GeoPoint](GeoPoint.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
 - `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
 - `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
-- `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 56 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 98 (99%)
+- INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

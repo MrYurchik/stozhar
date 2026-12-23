@@ -34,11 +34,10 @@
 ## Relationships
 
 - [OverpassAdapter](OverpassAdapter.md) (8 shared connections)
+- [SourceEntry](SourceEntry.md) (7 shared connections)
 - [PackVersion](PackVersion.md) (7 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (7 shared connections)
-- [SourceEntry](SourceEntry.md) (5 shared connections)
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (4 shared connections)
-- [create](create.md) (2 shared connections)
 - [DataSource](DataSource.md) (2 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
 

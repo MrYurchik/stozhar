@@ -34,10 +34,12 @@
 ## Relationships
 
 - [PauseControl](PauseControl.md) (5 shared connections)
-- [DownloadSpec](DownloadSpec.md) (3 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (3 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (3 shared connections)
+- [DownloadSpec](DownloadSpec.md) (2 shared connections)
 - [PackState](PackState.md) (2 shared connections)
+- [.persistOutcome](persistOutcome.md) (2 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [StozharDatabaseMigrationTest](StozharDatabaseMigrationTest.md) (1 shared connections)
 
 ## Source Files

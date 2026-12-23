@@ -1,10 +1,10 @@
-# core:ui Build
+# StozharTypography.kt
 
 > 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `core/ui/build.gradle.kts`
+- **StozharTypography.kt** (0 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTypography.kt`
 
 ## Relationships
 
@@ -12,7 +12,7 @@
 
 ## Source Files
 
-- `core/ui/build.gradle.kts`
+- `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTypography.kt`
 
 ## Audit Trail
 

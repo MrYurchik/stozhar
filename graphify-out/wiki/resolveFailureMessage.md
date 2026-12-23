@@ -12,7 +12,7 @@
 
 ## Relationships
 
-- [DownloadNotifications](DownloadNotifications.md) (3 shared connections)
+- [PackState](PackState.md) (3 shared connections)
 
 ## Source Files
 

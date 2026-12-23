@@ -1,6 +1,6 @@
 # PoiFts5SearchTest
 
-> 58 nodes · cohesion 0.06
+> 56 nodes · cohesion 0.07
 
 ## Key Concepts
 
@@ -29,13 +29,12 @@
 - **.persistsIndexedPoisAcrossDatabaseReopen()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **.requiresAllTermsAndSearchesAcrossNameAndAddress()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **.returnsEmptyResultsForBlankOrUnknownText()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- *... and 33 more nodes in this community*
+- *... and 31 more nodes in this community*
 
 ## Relationships
 
-- [GeoPoint](GeoPoint.md) (1 shared connections)
-- [DownloadDao](DownloadDao.md) (1 shared connections)
-- [DownloadResumeInstrumentedTest](DownloadResumeInstrumentedTest.md) (1 shared connections)
+- [GeoPoint](GeoPoint.md) (2 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
 
 ## Source Files
 
@@ -47,7 +46,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 215 (100%)
+- EXTRACTED: 210 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

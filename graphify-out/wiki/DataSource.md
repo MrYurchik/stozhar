@@ -40,7 +40,7 @@
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
 - [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
-- [create](create.md) (1 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
 - [LlmModels.kt](LlmModels.kt.md) (1 shared connections)
 

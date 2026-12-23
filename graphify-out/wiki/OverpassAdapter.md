@@ -21,10 +21,9 @@
 ## Relationships
 
 - [SourceCheckException](SourceCheckException.md) (8 shared connections)
-- [SourceEntry](SourceEntry.md) (4 shared connections)
+- [SourceEntry](SourceEntry.md) (5 shared connections)
 - [OverpassAdapterTest](OverpassAdapterTest.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
-- [create](create.md) (1 shared connections)
 
 ## Source Files
 

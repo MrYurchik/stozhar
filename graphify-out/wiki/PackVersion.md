@@ -35,13 +35,12 @@
 
 - [SourceCheckException](SourceCheckException.md) (7 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
 - [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
 - [DataSource](DataSource.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
-- [create](create.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 
 ## Source Files

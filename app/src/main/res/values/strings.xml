@@ -1,6 +1,42 @@
 <resources>
     <string name="app_name">Стожар</string>
-    <string name="skeleton_placeholder">Каркас застосунку</string>
+
+    <!-- Bottom navigation tabs -->
+    <string name="tab_home">Головна</string>
+    <string name="tab_map">Карта</string>
+    <string name="tab_library">Бібліотека</string>
+    <string name="tab_assistant">Помічник</string>
+    <string name="tab_tools">Інструменти</string>
+
+    <!-- Home screen -->
+    <string name="home_intro">Офлайн-довідник для виживання. Карти, маршрути, Wikipedia, перевірені інструкції та локальний помічник працюють без інтернету після завантаження пакетів.</string>
+    <string name="home_export_hint">Діагностичний звіт містить версію застосунку, модель пристрою та журнал подій — без координат, міток і тексту чату.</string>
+    <string name="home_about_action">Про додаток</string>
+
+    <!-- Placeholder screens for sections implemented in later tasks -->
+    <string name="section_in_development">Розділ у розробці</string>
+    <string name="map_placeholder">Тут з’являться офлайн-карта України, маршрути та точки інтересу.</string>
+    <string name="library_placeholder">Тут з’явиться офлайн-бібліотека Wikipedia та збережені матеріали.</string>
+    <string name="assistant_placeholder">Тут з’явиться локальний AI-помічник, який працює без інтернету.</string>
+    <string name="tools_placeholder">Тут з’являться компас, ліхтарик із SOS, координати та інші інструменти.</string>
+
+    <!-- About screen -->
+    <string name="about_title">Про додаток</string>
+    <string name="action_back">Назад</string>
+    <string name="about_version_format">Версія: %1$s</string>
+    <string name="about_version_unknown">Версія: невідомо</string>
+    <string name="about_license_heading">Ліцензія</string>
+    <string name="about_license_name">GNU General Public License v3.0 (GPLv3)</string>
+    <string name="about_license_description">Застосунок є вільним програмним забезпеченням і поширюється на умовах ліцензії GPLv3.</string>
+    <string name="about_open_license">Відкрити текст ліцензії</string>
+    <string name="about_source_heading">Вихідний код</string>
+    <string name="about_source_description">Публічний репозиторій проєкту на GitHub:</string>
+    <string name="about_open_source">Відкрити вихідний код на GitHub</string>
+    <string name="about_link_error">Не вдалося відкрити посилання. Перевірте, чи є на пристрої браузер.</string>
+    <string name="source_repository_url" translatable="false">https://github.com/MrYurchik/stozhar</string>
+    <string name="license_url" translatable="false">https://github.com/MrYurchik/stozhar/blob/main/LICENSE</string>
+
+    <!-- Diagnostic report export (APP-007) -->
     <string name="export_report">Експортувати звіт</string>
     <string name="export_report_in_progress">Експорт звіту…</string>
     <string name="export_report_saved">Звіт збережено: %1$s</string>
