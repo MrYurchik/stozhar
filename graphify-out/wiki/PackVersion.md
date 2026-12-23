@@ -21,11 +21,11 @@
 - **.differsFrom()** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 - **.`failed update keeps installed version and requires error message`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **.`stores a valid local path`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **String** (2 connections)
 - **.`accepts a full version descriptor`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 - **.`accepts optional fields and uppercase checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 - **.`differsFrom compares version identity`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 - **.`rejects blank value negative size and malformed checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-- **String** (2 connections)
 - **Boolean** (1 connections)
 - **PackType** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
 - **PackState.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`

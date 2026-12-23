@@ -1,11 +1,12 @@
-# Application Entry Point
+# StozharApplication
 
-> 3 nodes · cohesion 0.67
+> 4 nodes · cohesion 0.50
 
 ## Key Concepts
 
-- **StozharApplication** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt`
+- **StozharApplication** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt`
 - **StozharApplication.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt`
+- **.onCreate()** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt`
 - **Application** (1 connections)
 
 ## Relationships
@@ -18,7 +19,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 4 (100%)
+- EXTRACTED: 6 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
