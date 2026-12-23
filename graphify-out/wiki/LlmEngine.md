@@ -1,16 +1,14 @@
 # LlmEngine
 
-> 45 nodes · cohesion 0.09
+> 41 nodes · cohesion 0.10
 
 ## Key Concepts
 
 - **LlmEngine** (22 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **GenerationParams** (14 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **LlmEngineInstrumentedTest** (12 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **.generate()** (12 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 - **.requireModel()** (8 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **LlmModels.kt** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **LlmConfig** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **.twentyLoadUnloadCyclesDoNotLeak()** (6 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **Generation** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 - **.chunkedPromptAndContextLimit()** (5 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
@@ -29,24 +27,25 @@
 - **.releaseLoadedHandle()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 - **GenerationEvent** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **Long** (3 connections)
-- *... and 20 more nodes in this community*
+- **.isCancelled()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **Boolean** (3 connections)
+- *... and 16 more nodes in this community*
 
 ## Relationships
 
 - [LlmEngineTest](LlmEngineTest.md) (13 shared connections)
-- [JniLlmBridge](JniLlmBridge.md) (5 shared connections)
+- [JniLlmBridge](JniLlmBridge.md) (3 shared connections)
 
 ## Source Files
 
 - `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 - `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 176 (86%)
-- INFERRED: 28 (14%)
+- EXTRACTED: 156 (88%)
+- INFERRED: 22 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

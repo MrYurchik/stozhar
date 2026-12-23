@@ -66,17 +66,21 @@ packs are downloaded.
 
 ## Repository state
 
-The multi-module Gradle skeleton, static checks, CI, local deploy scripts and
-the `:core:model` shared domain contracts described in
-[domain-model.md](domain-model.md) are in place (APP-003, APP-004, APP-005,
-APP-102). APP-601 adds the `:core:llm` llama.cpp JNI engine. Feature and
-remaining core modules land task by task; this wiki is updated alongside each
-module.
+The multi-module Gradle skeleton, static checks and CI are in place
+(APP-003, APP-004). `:core:model` defines the shared domain contracts
+described in [domain-model.md](domain-model.md), and `:core:device` detects
+device capabilities for pack and model selection
+(see [device-profile.md](device-profile.md)). `:core:llm` adds the llama.cpp
+JNI engine described in [local-ai.md](local-ai.md). `:app` also provides the
+minified `alpha` owner build type, external owner signing and the diagnostic
+report export described in [owner-build.md](owner-build.md). This wiki is
+updated alongside each module as it lands.
 
 ## See also
 
 - [decisions.md](decisions.md) — fixed decisions and ADR process
 - [domain-model.md](domain-model.md) — shared `:core:model` contracts
+- [owner-build.md](owner-build.md) — alpha owner builds, signing and report export
 - [data-sources.md](data-sources.md) — planned sources and update signals
 - [local-ai.md](local-ai.md) — llama.cpp engine details
 - [workflow.md](workflow.md) — how changes are built, reviewed and merged

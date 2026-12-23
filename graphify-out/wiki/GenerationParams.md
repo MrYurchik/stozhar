@@ -2,7 +2,7 @@
 
 > God node · 14 connections · `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 
-**Community:** [LlmEngine](LlmEngine.md)
+**Community:** [LlmEngineTest](LlmEngineTest.md)
 
 ## Connections by Relation
 

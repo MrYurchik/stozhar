@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "docs/STATUS.md": {
-    "mtime": 1798050106.3759253,
-    "ast_hash": "6be712597d4ed0319d2b5d60ce339644",
+    "mtime": 1798053153.1634727,
+    "ast_hash": "fa3be460f3e0f5fbe85d1a5e9107c0f7",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -30,13 +30,13 @@
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798050106.3769252,
-    "ast_hash": "76de28c74687bb4838faf048eebb15d0",
+    "mtime": 1798053153.1620781,
+    "ast_hash": "51e801a5a80ea2f7e0275a841756e569",
     "semantic_hash": ""
   },
   "docs/wiki/data-sources.md": {
-    "mtime": 1798050106.3769252,
-    "ast_hash": "51c3e6ad3f5248c3d115573e0b16c6d5",
+    "mtime": 1798053136.2589555,
+    "ast_hash": "d499ca07d724f766b6145ea5496695a2",
     "semantic_hash": ""
   },
   "docs/wiki/decisions.md": {
@@ -55,8 +55,8 @@
     "semantic_hash": "af1ec3519c939a8e4f4e01386ee7973f"
   },
   "docs/wiki/index.md": {
-    "mtime": 1798050106.3769252,
-    "ast_hash": "b0b62342d497a70b506716b16d21360e",
+    "mtime": 1798053136.2609553,
+    "ast_hash": "25945352eec0071bf562dbb55f7fddbd",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
@@ -70,8 +70,8 @@
     "semantic_hash": "af18693b2233db2aaa9efad52e654e73"
   },
   "app/build.gradle.kts": {
-    "mtime": 1798050048.8065443,
-    "ast_hash": "8ff6eb04e6e679d9e1e175911b8aee91",
+    "mtime": 1798053136.227955,
+    "ast_hash": "ac7749ad185175c582d3ae6eb9d545c2",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt": {
@@ -80,13 +80,13 @@
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/SkeletonScreen.kt": {
-    "mtime": 1798050048.8081975,
-    "ast_hash": "bb520862c119a53020df21d25439d2b9",
+    "mtime": 1798053136.2349553,
+    "ast_hash": "a25e8abf0d8d058c3ff696c321c9c9c6",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt": {
-    "mtime": 1798050048.8081975,
-    "ast_hash": "bd687324c44c6efbe742e2148349061e",
+    "mtime": 1798053136.2379553,
+    "ast_hash": "52d85c4f20eedb738721d281093717f3",
     "semantic_hash": ""
   },
   "build.gradle.kts": {
@@ -100,8 +100,8 @@
     "semantic_hash": ""
   },
   "core/device/build.gradle.kts": {
-    "mtime": 1798050048.8089588,
-    "ast_hash": "5456aa1337d8c03ca93fa50d96cb2048",
+    "mtime": 1798053136.2499554,
+    "ast_hash": "6b44af7ad7431fe2c20c9d7bc444059d",
     "semantic_hash": ""
   },
   "core/download/build.gradle.kts": {
@@ -295,8 +295,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/domain-model.md": {
-    "mtime": 1798050048.8136365,
-    "ast_hash": "7cce074a2b62f71dc36a9b2747115467",
+    "mtime": 1798053136.2599554,
+    "ast_hash": "1cf62dde69d01892f0db576ac3a0dc73",
     "semantic_hash": ""
   },
   "core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt": {
@@ -337,6 +337,111 @@
   "docs/wiki/local-ai.md": {
     "mtime": 1798050412.469771,
     "ast_hash": "01657b7aa76632df0743b6dcf3d299ec",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt": {
+    "mtime": 1798053136.2379553,
+    "ast_hash": "58a2d288ee31b44607bfc7d816cf325c",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt": {
+    "mtime": 1798053136.2390032,
+    "ast_hash": "885fa6b83b3a3798831fef0ae3c27149",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt": {
+    "mtime": 1798053136.2390032,
+    "ast_hash": "df8ce8d33727774fc7bdd75ac848d388",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt": {
+    "mtime": 1798053136.2390032,
+    "ast_hash": "d0220a06c797b60e2c5d04caf851caf2",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt": {
+    "mtime": 1798053136.2390032,
+    "ast_hash": "8ad76e893422f1bd55129a6893b894ee",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/report/SensitiveDataFilter.kt": {
+    "mtime": 1798053136.2396095,
+    "ast_hash": "4284b0d1f6f26d70ae0fc96c84e8d0a6",
+    "semantic_hash": ""
+  },
+  "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt": {
+    "mtime": 1798053136.2424793,
+    "ast_hash": "3f957696050118420f9a4d9083bafba8",
+    "semantic_hash": ""
+  },
+  "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt": {
+    "mtime": 1798053136.2428796,
+    "ast_hash": "2a40b4ac4fc376624648b4df3269365e",
+    "semantic_hash": ""
+  },
+  "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt": {
+    "mtime": 1798053136.2479553,
+    "ast_hash": "76b4901c36d799fc89caa89f26323520",
+    "semantic_hash": ""
+  },
+  "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt": {
+    "mtime": 1798053136.2514691,
+    "ast_hash": "929fb0f384687b43164a0a6a2c259df0",
+    "semantic_hash": ""
+  },
+  "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt": {
+    "mtime": 1798053136.2518778,
+    "ast_hash": "3e514bba63b586ed7cbcba9bd7b944ea",
+    "semantic_hash": ""
+  },
+  "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt": {
+    "mtime": 1798053136.2518778,
+    "ast_hash": "ac4ac167a214caff2437c43ce2733222",
+    "semantic_hash": ""
+  },
+  "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt": {
+    "mtime": 1798053136.2519553,
+    "ast_hash": "70e2f9b769f692b0266ae3de03d4aae8",
+    "semantic_hash": ""
+  },
+  "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt": {
+    "mtime": 1798053136.2519553,
+    "ast_hash": "1d1607d114751b11d74c93d1dbf57b6d",
+    "semantic_hash": ""
+  },
+  "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt": {
+    "mtime": 1798053136.2534134,
+    "ast_hash": "fa58f5f35a0d76ec3332f39166e86c3c",
+    "semantic_hash": ""
+  },
+  "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt": {
+    "mtime": 1798053136.253774,
+    "ast_hash": "45ddeb5d5893077b8cb9bdf4130710bd",
+    "semantic_hash": ""
+  },
+  "scripts/owner-build.sh": {
+    "mtime": 1798053136.3099558,
+    "ast_hash": "8d8f699399d4cd4f68cf075bc163c94e",
+    "semantic_hash": ""
+  },
+  "docs/SHELTERS.md": {
+    "mtime": 1798053136.2539554,
+    "ast_hash": "4f222f1ad1d745fbfc19fec2b945105e",
+    "semantic_hash": ""
+  },
+  "docs/wiki/device-profile.md": {
+    "mtime": 1798053136.2599554,
+    "ast_hash": "6ca74bac5a188001dea3bd9c34d2f750",
+    "semantic_hash": ""
+  },
+  "docs/wiki/owner-build.md": {
+    "mtime": 1798053136.2619555,
+    "ast_hash": "2624bb40fdcbac26fe68bd529fc3954f",
+    "semantic_hash": ""
+  },
+  "docs/wiki/shelters.md": {
+    "mtime": 1798053136.2629554,
+    "ast_hash": "f01c5026ac5926dc54a98b7dab85e2fc",
     "semantic_hash": ""
   }
 }

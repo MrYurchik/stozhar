@@ -12,7 +12,7 @@
 
 ## Relationships
 
-- [decisions.md](decisions.md.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 
