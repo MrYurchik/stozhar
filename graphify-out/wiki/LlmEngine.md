@@ -34,7 +34,7 @@
 ## Relationships
 
 - [LlmEngineTest](LlmEngineTest.md) (10 shared connections)
-- [JniLlmBridge](JniLlmBridge.md) (6 shared connections)
+- [BenchmarkReportFormatter](BenchmarkReportFormatter.md) (6 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
@@ -46,8 +46,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 171 (85%)
-- INFERRED: 31 (15%)
+- EXTRACTED: 172 (85%)
+- INFERRED: 30 (15%)
 - AMBIGUOUS: 0 (0%)
 
 ---

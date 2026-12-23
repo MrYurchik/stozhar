@@ -1,4 +1,4 @@
-# HuggingFaceAdapter
+# FakeBenchmarkBridge
 
 > 16 nodes · cohesion 0.25
 
@@ -24,10 +24,10 @@
 ## Relationships
 
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
-- [SourceCheckException](SourceCheckException.md) (3 shared connections)
-- [OverpassEntry](OverpassEntry.md) (2 shared connections)
+- [.fetchRange](fetchRange.md) (3 shared connections)
+- [BenchmarkActivity](BenchmarkActivity.md) (2 shared connections)
 - [SourceEntry](SourceEntry.md) (2 shared connections)
-- [create](create.md) (1 shared connections)
+- [BenchmarkRunner](BenchmarkRunner.md) (1 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files

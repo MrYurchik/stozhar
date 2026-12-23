@@ -8,6 +8,8 @@ import android.os.BatteryManager
 import android.os.Build
 import android.os.Debug
 import android.os.PowerManager
+import java.io.File
+import java.io.IOException
 
 /**
  * Android implementation of [BenchmarkMetricsSampler] using public platform
@@ -82,16 +84,61 @@ class AndroidBenchmarkMetricsSampler(
     }
 
     private fun readTotalRssKb(debugMemory: Debug.MemoryInfo): Long {
-        val stat = debugMemory.memoryStats[TOTAL_RSS_KEY]?.toLongOrNull()
-        return stat ?: debugMemory.totalPrivateDirty.toLong() + debugMemory.totalSharedDirty.toLong()
+        val procRss = readProcessRssKb(SMAPS_ROLLUP_FILE, STATUS_FILE)
+        if (procRss > 0L) {
+            return procRss
+        }
+        return debugMemory.totalPrivateDirty.toLong() + debugMemory.totalSharedDirty.toLong()
     }
 
-    private companion object {
-        const val INVALID_VALUE = -1
-        const val TENTHS_OF_DEGREE = 10f
-        const val PERCENT_MULTIPLIER = 100
-        const val THERMAL_STATUS_NONE_COMPAT = 0
-        const val TOTAL_RSS_KEY = "total-rss"
-        const val UNKNOWN = "unknown"
+    internal companion object {
+        private const val INVALID_VALUE = -1
+        private const val TENTHS_OF_DEGREE = 10f
+        private const val PERCENT_MULTIPLIER = 100
+        private const val THERMAL_STATUS_NONE_COMPAT = 0
+        private const val UNKNOWN = "unknown"
+        private const val RSS_PREFIX = "Rss:"
+        private const val VM_RSS_PREFIX = "VmRSS:"
+        private val SMAPS_ROLLUP_FILE = File("/proc/self/smaps_rollup")
+        private val STATUS_FILE = File("/proc/self/status")
+
+        /**
+         * Reads total process RSS (including clean file-backed mmap pages) from
+         * `/proc/self/smaps_rollup` (`Rss:`), falling back to `/proc/self/status` (`VmRSS:`).
+         */
+        internal fun readProcessRssKb(
+            smapsRollupFile: File,
+            statusFile: File,
+        ): Long {
+            val smapsRss = readProcValueKb(smapsRollupFile, RSS_PREFIX)
+            if (smapsRss > 0L) {
+                return smapsRss
+            }
+            return readProcValueKb(statusFile, VM_RSS_PREFIX)
+        }
+
+        internal fun readProcValueKb(
+            file: File,
+            prefix: String,
+        ): Long =
+            try {
+                file.useLines { lines -> parseProcValueKb(lines, prefix) }
+            } catch (_: IOException) {
+                0L
+            }
+
+        internal fun parseProcValueKb(
+            lines: Sequence<String>,
+            prefix: String,
+        ): Long =
+            lines
+                .firstOrNull { it.startsWith(prefix) }
+                ?.substringAfter(':')
+                ?.trim()
+                ?.substringBefore(' ')
+                ?.substringBefore('\t')
+                ?.toLongOrNull()
+                ?.takeIf { it >= 0L }
+                ?: 0L
     }
 }

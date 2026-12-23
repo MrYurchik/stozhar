@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-103, APP-104, APP-202, APP-304, APP-403, APP-404, APP-601).
+Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-103, APP-104, APP-202, APP-304, APP-403, APP-404, APP-601, APP-602).
 
 ### E0. Infrastructure
 

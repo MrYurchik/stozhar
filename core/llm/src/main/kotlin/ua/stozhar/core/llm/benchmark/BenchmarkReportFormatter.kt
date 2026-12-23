@@ -68,10 +68,12 @@ object BenchmarkReportFormatter {
                 val temp = model.maxBatteryTempCelsius?.let { formatOne(it.toDouble()) } ?: "n/a"
                 val ttft = model.avgTtftMs?.let { formatOne(it) } ?: "n/a"
                 appendLine(
-                    "| ${model.displayName} | ${formatOne(model.modelFileSizeBytes / BYTES_PER_MIB)} | " +
+                    "| ${escapeMarkdownCell(model.displayName)} | " +
+                        "${formatOne(model.modelFileSizeBytes / BYTES_PER_MIB)} | " +
                         "${model.loadDurationMs} | ${formatTwo(model.avgTokensPerSecond)} | " +
                         "${formatTwo(model.medianTokensPerSecond)} | $ttft | " +
-                        "${formatOne(model.peakPssKb / KB_PER_MIB)} | ${model.maxThermalStatusLabel} | " +
+                        "${formatOne(model.peakPssKb / KB_PER_MIB)} | " +
+                        "${escapeMarkdownCell(model.maxThermalStatusLabel)} | " +
                         "$temp | ${model.completedPrompts}/${model.failedPrompts} |",
                 )
             }
@@ -266,3 +268,5 @@ private fun formatOne(value: Double): String = String.format(Locale.US, "%.1f", 
 private fun formatTwo(value: Double): String = String.format(Locale.US, "%.2f", value)
 
 private fun formatMiB(value: Double): String = formatOne(value)
+
+private fun escapeMarkdownCell(raw: String): String = raw.replace("|", "\\|").replace("\n", " ")

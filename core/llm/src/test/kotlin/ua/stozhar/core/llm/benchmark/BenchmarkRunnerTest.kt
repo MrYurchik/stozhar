@@ -141,6 +141,7 @@ class BenchmarkRunnerTest {
             if (calls == failOnCall) {
                 throw LlmNativeException("decode failed")
             }
+            Thread.sleep(2L)
             sink.onToken("Привіт".toByteArray(Charsets.UTF_8))
             return NativeGenerationResult(stopCode = 0, generatedTokens = 10)
         }

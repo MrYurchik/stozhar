@@ -77,12 +77,33 @@ class BenchmarkReportExporter(
         if (!baseDir.isDirectory && !baseDir.mkdirs()) {
             throw IOException("could not create benchmark report directory: ${baseDir.absolutePath}")
         }
-        val file = File(baseDir, fileName)
+        val file = nextAvailableFile(baseDir, fileName)
         file.writeText(content, Charsets.UTF_8)
         return SavedFile(
             displayPath = file.absolutePath,
             uri = Uri.fromFile(file),
         )
+    }
+
+    private fun nextAvailableFile(
+        dir: File,
+        fileName: String,
+    ): File {
+        val initial = File(dir, fileName)
+        if (!initial.exists()) {
+            return initial
+        }
+        val dotIndex = fileName.lastIndexOf('.')
+        val stem = if (dotIndex > 0) fileName.substring(0, dotIndex) else fileName
+        val suffix = if (dotIndex > 0) fileName.substring(dotIndex) else ""
+        var index = 1
+        while (true) {
+            val candidate = File(dir, "$stem-$index$suffix")
+            if (!candidate.exists()) {
+                return candidate
+            }
+            index += 1
+        }
     }
 
     @RequiresApi(Build.VERSION_CODES.Q)
@@ -122,7 +143,9 @@ class BenchmarkReportExporter(
             checkNotNull(stream) { "could not open output stream for $uri" }
             stream.use { it.write(content.toByteArray(Charsets.UTF_8)) }
             val ready = ContentValues().apply { put(MediaStore.Downloads.IS_PENDING, 0) }
-            resolver.update(uri, ready, null, null)
+            check(resolver.update(uri, ready, null, null) > 0) {
+                "MediaStore failed to publish benchmark report: $uri"
+            }
         } catch (error: IOException) {
             resolver.delete(uri, null, null)
             throw error

@@ -55,6 +55,9 @@ class BenchmarkActivity : Activity() {
 
     private var selectedModelFile: File? = null
     private var activeJob: Job? = null
+    private var isExporting: Boolean = false
+    private var lastRunConfig: LlmConfig = LlmConfig()
+    private var lastRunParams: GenerationParams = GenerationParams()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -116,34 +119,45 @@ class BenchmarkActivity : Activity() {
     }
 
     private fun copySelectedModel(uri: Uri) {
+        activeJob?.cancel()
         views.statusText.text = getString(R.string.status_copying)
         updateButtons(running = true)
-        scope.launch {
-            try {
-                val copied =
-                    withContext(Dispatchers.IO) {
-                        val fileName = resolveDisplayName(applicationContext, uri) ?: DEFAULT_MODEL_NAME
-                        val target = File(modelsDirectory(applicationContext), fileName)
-                        contentResolver.openInputStream(uri)?.use { input ->
-                            target.outputStream().use { output -> input.copyTo(output) }
-                        } ?: throw IOException("Cannot open selected file")
-                        target
-                    }
-                selectedModelFile = copied
-                views.selectedModelText.text = copied.name
-                views.statusText.text = getString(R.string.status_idle)
-                discoverLocalModels()
-            } catch (error: IOException) {
-                views.statusText.text =
-                    getString(R.string.status_failed, error.message ?: error::class.java.simpleName)
-            } finally {
-                updateButtons(running = false)
+        activeJob =
+            scope.launch {
+                try {
+                    val copied = withContext(Dispatchers.IO) { copyModelAtomically(applicationContext, uri) }
+                    selectedModelFile = copied
+                    views.selectedModelText.text = copied.name
+                    views.statusText.text = getString(R.string.status_idle)
+                    discoverLocalModels()
+                } catch (cancelled: CancellationException) {
+                    views.statusText.text = getString(R.string.status_cancelled)
+                    throw cancelled
+                } catch (error: IOException) {
+                    showFailure(error)
+                } catch (error: SecurityException) {
+                    showFailure(error)
+                } catch (error: IllegalArgumentException) {
+                    showFailure(error)
+                } finally {
+                    activeJob = null
+                    updateButtons(running = false)
+                }
             }
-        }
+    }
+
+    private fun showFailure(error: Throwable) {
+        if (isDestroyed || isFinishing) return
+        views.statusText.text =
+            getString(R.string.status_failed, error.message ?: error::class.java.simpleName)
     }
 
     private fun startBenchmark(prompts: List<BenchmarkPrompt>) {
         val modelFile = selectedModelFile ?: return
+        activeJob?.cancel()
+        val options = BenchmarkRunOptions(prompts = prompts)
+        lastRunConfig = options.config
+        lastRunParams = options.params
         views.progressBar.max = prompts.size
         views.progressBar.progress = 0
         views.progressBar.visibility = View.VISIBLE
@@ -156,7 +170,7 @@ class BenchmarkActivity : Activity() {
                     val summary =
                         runner.runModel(
                             modelFile = modelFile,
-                            options = BenchmarkRunOptions(prompts = prompts),
+                            options = options,
                             onProgress = { progress -> runOnUiThread { renderProgress(progress) } },
                         )
                     completedSummaries.add(summary)
@@ -178,6 +192,7 @@ class BenchmarkActivity : Activity() {
                     views.statusText.text =
                         getString(R.string.status_failed, error.message ?: error::class.java.simpleName)
                 } finally {
+                    activeJob = null
                     views.progressBar.visibility = View.INVISIBLE
                     updateButtons(running = false)
                 }
@@ -185,6 +200,7 @@ class BenchmarkActivity : Activity() {
     }
 
     private fun renderProgress(progress: BenchmarkProgress) {
+        if (isDestroyed || isFinishing) return
         views.progressBar.progress = progress.promptIndex
         views.statusText.text =
             getString(
@@ -210,10 +226,13 @@ class BenchmarkActivity : Activity() {
     }
 
     private fun exportReports() {
+        if (isExporting) return
         if (completedSummaries.isEmpty()) {
             views.statusText.text = getString(R.string.status_export_empty)
             return
         }
+        isExporting = true
+        updateButtons(running = activeJob?.isActive == true)
         val report =
             BenchmarkReport(
                 schemaVersion = BenchmarkReport.SCHEMA_VERSION,
@@ -221,29 +240,35 @@ class BenchmarkActivity : Activity() {
                 appVersion = appVersionLabel(applicationContext),
                 llamaCppVersion = engine.nativeVersion,
                 device = sampler.sampleDevice(),
-                config = LlmConfig(),
-                generationParams = GenerationParams(),
+                config = lastRunConfig,
+                generationParams = lastRunParams,
                 models = completedSummaries.toList(),
             )
         scope.launch {
             try {
                 val saved = withContext(Dispatchers.IO) { exporter.export(report) }
-                views.statusText.text =
-                    getString(R.string.status_exported, saved.jsonDisplayPath, saved.markdownDisplayPath)
+                if (!isDestroyed && !isFinishing) {
+                    views.statusText.text =
+                        getString(R.string.status_exported, saved.jsonDisplayPath, saved.markdownDisplayPath)
+                }
             } catch (error: IOException) {
-                views.statusText.text =
-                    getString(R.string.status_failed, error.message ?: error::class.java.simpleName)
+                showFailure(error)
+            } catch (error: SecurityException) {
+                showFailure(error)
+            } finally {
+                isExporting = false
+                updateButtons(running = activeJob?.isActive == true)
             }
         }
     }
 
     private fun updateButtons(running: Boolean) {
         val hasModel = selectedModelFile != null
-        views.pickModelButton.isEnabled = !running
-        views.runQuickButton.isEnabled = !running && hasModel
-        views.runFullButton.isEnabled = !running && hasModel
+        views.pickModelButton.isEnabled = !running && !isExporting
+        views.runQuickButton.isEnabled = !running && !isExporting && hasModel
+        views.runFullButton.isEnabled = !running && !isExporting && hasModel
         views.cancelButton.isEnabled = running
-        views.exportButton.isEnabled = !running && completedSummaries.isNotEmpty()
+        views.exportButton.isEnabled = !running && !isExporting && completedSummaries.isNotEmpty()
     }
 
     private data class BenchmarkViews(
@@ -277,13 +302,13 @@ class BenchmarkActivity : Activity() {
 
     private companion object {
         const val REQUEST_PICK_MODEL = 1001
-        const val DEFAULT_MODEL_NAME = "model.gguf"
         const val KB_PER_MIB = 1024.0
     }
 }
 
 private const val MODELS_DIR = "models"
-private const val GGUF_EXT = "gguf"
+private const val GGUF_EXT = ".gguf"
+private const val TMP_SUFFIX = ".tmp"
 private const val UNKNOWN = "unknown"
 
 private fun modelsDirectory(context: Context): File =
@@ -291,6 +316,52 @@ private fun modelsDirectory(context: Context): File =
 
 private fun listGgufModels(dir: File): List<File> =
     dir.listFiles { file -> file.isFile && file.name.endsWith(GGUF_EXT, ignoreCase = true) }?.toList().orEmpty()
+
+private fun copyModelAtomically(
+    context: Context,
+    uri: Uri,
+): File {
+    val dir = modelsDirectory(context)
+    val rawName = resolveDisplayName(context, uri) ?: throw IllegalArgumentException("Missing file name")
+    val fileName = sanitizeModelFileName(rawName)
+    val canonicalDir = dir.canonicalPath + File.separator
+    val target = File(dir, fileName)
+    require(target.canonicalPath.startsWith(canonicalDir)) { "Invalid model file path" }
+    val tempFile = File(dir, "$fileName$TMP_SUFFIX")
+    require(tempFile.canonicalPath.startsWith(canonicalDir)) { "Invalid temp model file path" }
+    var succeeded = false
+    try {
+        context.contentResolver.openInputStream(uri)?.use { input ->
+            tempFile.outputStream().use { output -> input.copyTo(output) }
+        } ?: throw IOException("Cannot open selected file")
+        moveTempToTarget(tempFile, target)
+        succeeded = true
+        return target
+    } finally {
+        if (!succeeded) {
+            tempFile.delete()
+        }
+    }
+}
+
+private fun moveTempToTarget(
+    tempFile: File,
+    target: File,
+) {
+    if (target.exists() && !target.delete()) {
+        throw IOException("Cannot replace existing model file")
+    }
+    if (!tempFile.renameTo(target)) {
+        throw IOException("Cannot finalize copied model file")
+    }
+}
+
+private fun sanitizeModelFileName(rawName: String): String {
+    val leaf = rawName.substringAfterLast('/').substringAfterLast('\\').trim()
+    require(leaf.isNotEmpty() && leaf != "." && leaf != "..") { "Invalid model file name" }
+    require(leaf.endsWith(GGUF_EXT, ignoreCase = true)) { "Only .gguf model files are supported" }
+    return leaf
+}
 
 private fun resolveDisplayName(
     context: Context,

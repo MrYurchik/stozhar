@@ -25,7 +25,7 @@
 
 ## Relationships
 
-- [HuggingFaceAdapter](HuggingFaceAdapter.md) (3 shared connections)
+- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (3 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files

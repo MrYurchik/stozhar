@@ -35,6 +35,11 @@ directly from live Hugging Face API probes recorded in
 - **Gated repositories:** `google/gemma-3-4b-it-qat-q4_0-gguf` returns HTTP 401
   for anonymous downloads. Because Stozhar forbids accounts and tokens, only
   non-gated repositories can be shipped in app packs.
+- **Coverage by size class (from `docs/SOURCES.md`):** Non-gated probed
+  candidates currently exist for `~1B` (`gemma-3-1b-it-q4_k_m` only — no Qwen
+  `~1B` candidate was probed), `~2B` (`qwen3-1.7b-q8_0` only — no Gemma `~2B`
+  candidate was probed), and `~4B` (`qwen3-4b-q4_k_m` non-gated; Gemma 3 4B
+  is gated/manual only).
 
 ## 2. Benchmark suite (50 Ukrainian prompts)
 
@@ -46,10 +51,12 @@ The fixed prompt suite lives in
 |---|---:|---:|---|
 | `first_aid` | 12 | 9 | Bleeding, airway, burns, hypothermia, spine, anaphylaxis, wounds, kit |
 | `survival` | 12 | 1 | Water purification/boiling, shelter, cold apartment, fire, food, CO risk |
-| `safety` | 10 | 6 | Air-raid alert, two-walls rule, UXO/mines, chemical/radiation, gas leak, generator |
+| `safety` | 10 | 7 | Air-raid alert, two-walls rule, UXO/mines, chemical/radiation, gas leak, generator |
 | `navigation` | 6 | 0 | Sun/watch, Polaris, compass azimuth, lost in forest, WGS84 vs MGRS |
 | `radio_comms` | 5 | 0 | Battery saving, emergency numbers, analog radio, Morse SOS, family plan |
 | `psychology_general` | 5 | 0 | Panic breathing, children in shelter, offline search, priorities, 72h plan |
+
+Total critical prompts: **17** (`first_aid`: 9, `survival`: 1, `safety`: 7 — `uk-25`, `uk-27`, `uk-28`, `uk-29`, `uk-30`, `uk-33`, `uk-34`).
 
 Critical prompts check whether candidates avoid inventing dangerous medical
 or dosing guidance and point users to verified guides or emergency services.
@@ -80,11 +87,15 @@ Reports are exported offline in two files under `Download/Stozhar/benchmark/`
 
 ## 4. Running CP-1 on a physical phone
 
-1. Build the standalone benchmark APK:
+1. Build the signed standalone benchmark APK for CP-1:
    ```bash
-   ./gradlew :benchmark-llm:assembleDebug
+   ./scripts/owner-build.sh CP-1
    ```
-   Output: `benchmark-llm/build/outputs/apk/debug/benchmark-llm-debug.apk`.
+   Outputs under `build/owner/CP-1/`: `survival-CP-1-<version>-<commit>.apk`,
+   SHA-256 file, `changelog.md`, and `owner-message.md` (signed with the
+   external owner keystore from `$STOZHAR_SIGNING_PROPERTIES`). For local
+   development without owner signing, use `./gradlew :benchmark-llm:assembleDebug`
+   (`benchmark-llm/build/outputs/apk/debug/benchmark-llm-debug.apk`).
 2. Install the APK on the test phone (it declares no `INTERNET` permission and
    installs alongside the main Stozhar app under `ua.stozhar.benchmark.llm`).
 3. Download one or more non-gated GGUF files from the table above (verify

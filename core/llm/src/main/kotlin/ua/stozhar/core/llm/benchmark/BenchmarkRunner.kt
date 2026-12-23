@@ -104,6 +104,7 @@ class BenchmarkRunner(
         var generatedTokens = 0
         var durationMs = 0L
         var errorMessage: String? = null
+        var sawCompleted = false
 
         try {
             engine.generate(prompt.question, params).collect { event ->
@@ -116,6 +117,7 @@ class BenchmarkRunner(
                     }
 
                     is GenerationEvent.Completed -> {
+                        sawCompleted = true
                         stopReason = event.stopReason
                         generatedTokens = event.generatedTokens
                         durationMs = event.durationMs
@@ -130,11 +132,9 @@ class BenchmarkRunner(
             durationMs = nanosToMillis(clockNanos() - startedNanos)
         }
 
-        val memoryAfter = sampler.sampleMemory()
-        val thermalAfter = sampler.sampleThermal()
-        val ttftMs = firstTokenNanos?.let { nanosToMillis(it - startedNanos) }
-        val tps = BenchmarkMetrics.computeTokensPerSecond(generatedTokens, durationMs)
-
+        val resolvedError = errorMessage ?: MISSING_COMPLETION_ERROR.takeIf { !sawCompleted }
+        val resolvedDuration =
+            if (errorMessage == null && !sawCompleted) nanosToMillis(clockNanos() - startedNanos) else durationMs
         return PromptBenchmarkResult(
             promptId = prompt.id,
             category = prompt.category,
@@ -142,14 +142,14 @@ class BenchmarkRunner(
             answerText = answer.toString(),
             stopReason = stopReason,
             generatedTokens = generatedTokens,
-            durationMs = durationMs,
-            ttftMs = ttftMs,
-            tokensPerSecond = tps,
+            durationMs = resolvedDuration,
+            ttftMs = firstTokenNanos?.let { nanosToMillis(it - startedNanos) },
+            tokensPerSecond = BenchmarkMetrics.computeTokensPerSecond(generatedTokens, resolvedDuration),
             memoryBefore = memoryBefore,
-            memoryAfter = memoryAfter,
+            memoryAfter = sampler.sampleMemory(),
             thermalBefore = thermalBefore,
-            thermalAfter = thermalAfter,
-            errorMessage = errorMessage,
+            thermalAfter = sampler.sampleThermal(),
+            errorMessage = resolvedError,
         )
     }
 
@@ -205,5 +205,6 @@ class BenchmarkRunner(
 
     companion object {
         private const val NANOS_PER_MILLI = 1_000_000L
+        private const val MISSING_COMPLETION_ERROR = "Generation ended without completion event"
     }
 }

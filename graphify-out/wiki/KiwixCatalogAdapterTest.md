@@ -31,7 +31,7 @@
 ## Relationships
 
 - [SourceEntry](SourceEntry.md) (1 shared connections)
-- [OverpassEntry](OverpassEntry.md) (1 shared connections)
+- [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
 
 ## Source Files
 

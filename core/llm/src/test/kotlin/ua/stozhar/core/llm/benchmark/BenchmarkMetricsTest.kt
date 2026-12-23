@@ -2,12 +2,55 @@ package ua.stozhar.core.llm.benchmark
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
+import org.junit.Rule
 import org.junit.Test
+import org.junit.rules.TemporaryFolder
 import ua.stozhar.core.llm.GenerationParams
 import ua.stozhar.core.llm.LlmConfig
 import ua.stozhar.core.llm.StopReason
 
 class BenchmarkMetricsTest {
+    @get:Rule
+    val tempFolder = TemporaryFolder()
+
+    @Test
+    fun parsesProcRssFromSmapsRollupWithStatusFallback() {
+        val smaps =
+            tempFolder.newFile("smaps_rollup").apply {
+                writeText(
+                    """
+                    555555554000-7ffffffff000 ---p 00000000 00:00 0 [rollup]
+                    Rss:              154320 kB
+                    Pss:               98112 kB
+                    """.trimIndent(),
+                )
+            }
+        val status =
+            tempFolder.newFile("status").apply {
+                writeText(
+                    """
+                    Name:	stozhar
+                    VmRSS:	  123456 kB
+                    """.trimIndent(),
+                )
+            }
+        assertEquals(154_320L, AndroidBenchmarkMetricsSampler.readProcessRssKb(smaps, status))
+
+        val emptySmaps = tempFolder.newFile("smaps_empty").apply { writeText("Pss: 100 kB\n") }
+        assertEquals(123_456L, AndroidBenchmarkMetricsSampler.readProcessRssKb(emptySmaps, status))
+
+        val badStatus = tempFolder.newFile("status_bad").apply { writeText("VmRSS: not-a-number kB\n") }
+        assertEquals(0L, AndroidBenchmarkMetricsSampler.readProcessRssKb(emptySmaps, badStatus))
+    }
+
+    @Test
+    fun escapesPipeInMarkdownTableCells() {
+        val base = sampleReport()
+        val report = base.copy(models = listOf(base.models.first().copy(displayName = "Qwen|3 4B")))
+        val md = BenchmarkReportFormatter.formatMarkdown(report)
+        assertTrue(md.contains("| Qwen\\|3 4B |"))
+    }
+
     @Test
     fun computesTokensPerSecondAndHandlesEdgeCases() {
         assertEquals(20.0, BenchmarkMetrics.computeTokensPerSecond(40, 2000L), 0.001)

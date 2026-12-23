@@ -2,8 +2,9 @@
 #
 # Stozhar: build an owner checkpoint APK and its handoff artifacts.
 #
-# Builds a minified, arm64-v8a "alpha" APK (application id ua.stozhar.app.alpha)
-# signed with a persistent key stored outside the repository, then writes:
+# Builds a signed arm64-v8a owner checkpoint APK with a persistent key stored
+# outside the repository (`:app:assembleAlpha` / `ua.stozhar.app.alpha`, or
+# `:benchmark-llm:assembleRelease` / `ua.stozhar.benchmark.llm` for CP-1), then writes:
 #
 #   survival-CP-N-<version>-<commit>.apk
 #   survival-CP-N-<version>-<commit>.apk.sha256
@@ -351,20 +352,31 @@ rm -f -- \
     "${OUT_DIR}/survival-${CP}-"*.apk \
     "${OUT_DIR}/survival-${CP}-"*.apk.sha256
 
-echo "==> Building alpha APK (${CP}, versionCode ${VERSION_CODE}, commit ${COMMIT_SHORT})"
+if [[ "${CP}" == 'CP-1' ]]; then
+    APK_LABEL='benchmark'
+    GRADLE_TASK=':benchmark-llm:assembleRelease'
+    BUILT_APK="${REPO_ROOT}/benchmark-llm/build/outputs/apk/release/benchmark-llm-release.apk"
+    EXPECTED_PACKAGE='ua.stozhar.benchmark.llm'
+else
+    APK_LABEL='alpha'
+    GRADLE_TASK=':app:assembleAlpha'
+    BUILT_APK="${REPO_ROOT}/app/build/outputs/apk/alpha/app-alpha.apk"
+    EXPECTED_PACKAGE='ua.stozhar.app.alpha'
+fi
+
+echo "==> Building ${APK_LABEL} APK (${CP}, ${GRADLE_TASK}, versionCode ${VERSION_CODE}, commit ${COMMIT_SHORT})"
 set +e
-./gradlew --console=plain :app:assembleAlpha \
+./gradlew --console=plain "${GRADLE_TASK}" \
     -Pstozhar.versionCode="${VERSION_CODE}" \
     2>&1 | tee "${OUT_DIR}/build.log"
 build_rc="${PIPESTATUS[0]}"
 set -e
 if [[ "${build_rc}" -ne 0 ]]; then
-    fail "Gradle :app:assembleAlpha failed (exit ${build_rc}); see ${OUT_DIR}/build.log"
+    fail "Gradle ${GRADLE_TASK} failed (exit ${build_rc}); see ${OUT_DIR}/build.log"
 fi
 
-BUILT_APK="${REPO_ROOT}/app/build/outputs/apk/alpha/app-alpha.apk"
 if [[ ! -s "${BUILT_APK}" ]]; then
-    fail "alpha APK not found at ${BUILT_APK}"
+    fail "${APK_LABEL} APK not found at ${BUILT_APK}"
 fi
 
 # ---------------------------------------------------------------------------
@@ -385,8 +397,8 @@ if [[ -z "${PACKAGE_LINE}" ]]; then
     fail "could not read package metadata from ${BUILT_APK}"
 fi
 case "${PACKAGE_LINE}" in
-    *"name='ua.stozhar.app.alpha'"*) ;;
-    *) fail "alpha APK has unexpected package: ${PACKAGE_LINE}" ;;
+    *"name='${EXPECTED_PACKAGE}'"*) ;;
+    *) fail "${APK_LABEL} APK has unexpected package: ${PACKAGE_LINE}" ;;
 esac
 VERSION_NAME="$(printf '%s\n' "${PACKAGE_LINE}" | sed -n "s/.*versionName='\([^']*\)'.*/\1/p")"
 ACTUAL_VERSION_CODE="$(printf '%s\n' "${PACKAGE_LINE}" | sed -n "s/.*versionCode='\([0-9]*\)'.*/\1/p")"
