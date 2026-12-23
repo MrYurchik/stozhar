@@ -1,0 +1,6 @@
+<resources>
+    <!-- Compose draws the UI; the platform theme only controls the launch window. -->
+    <style name="Theme.Stozhar" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

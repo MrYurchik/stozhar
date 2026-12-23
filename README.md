@@ -55,7 +55,40 @@ Pinned toolchain:
 | Emulator | `37.3.10` |
 | System image (AVD `stozhar_api37`, device `pixel_7`) | `system-images;android-37.2;default;x86_64` (rev `8.0.0`) |
 
-The script asserts every pinned version after installation, so the toolchain cannot drift silently. Build instructions will be documented here as soon as the project skeleton exists.
+The script asserts every pinned version after installation, so the toolchain cannot drift silently.
+
+### Building the app
+
+```bash
+source scripts/env.sh
+./gradlew assembleDebug
+```
+
+The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk` with application ID `ua.stozhar.app.dev` (the debug build type appends `.dev` so it can be installed next to a release build); release builds use `ua.stozhar.app`.
+
+Install and launch it on a running emulator or device:
+
+```bash
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+adb shell am start -n ua.stozhar.app.dev/ua.stozhar.app.MainActivity
+```
+
+### Project layout
+
+| Module | Responsibility |
+|---|---|
+| `:app` | application entry point, navigation, Hilt DI wiring |
+| `:core:model` | shared models and contracts (pure Kotlin, no Android UI dependencies) |
+| `:core:ui` | theme and reusable Compose components |
+| `:core:database` | Room, FTS5, bundled SQLite |
+| `:core:sources` | data sources and version checks |
+| `:core:download` | downloads, resume and integrity checks |
+| `:core:device` | device profile and model recommendations |
+| `:core:llm` | llama.cpp integration and JNI bridge |
+| `:core:rag` | retrieval index, search and topic routing |
+| `:feature:map`, `:feature:library`, `:feature:guides`, `:feature:tools`, `:feature:assistant`, `:feature:packs` | feature screens; feature modules never depend on each other |
+
+All dependency and plugin versions are pinned in `gradle/libs.versions.toml`; the Gradle wrapper uses a checksummed Gradle distribution. `minSdk` is 28, `compileSdk` is Android API 37.2, and `targetSdk` is 36 (the current Google Play requirement).
 
 ## Contributing
 
