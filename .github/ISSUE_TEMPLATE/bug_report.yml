@@ -1,0 +1,85 @@
+name: Bug report
+description: Report a problem with Stozhar
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug. Please fill in as much detail as you can.
+        Do not include secrets, signing keys or personal data.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: A clear and concise description of the problem.
+      placeholder: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps that lead to the problem.
+      placeholder: |
+        1. Go to ...
+        2. Tap ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What actually happened?
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: App version / commit
+      description: Version shown in "About" or the git commit hash.
+      placeholder: e.g. alpha 0.1.0 (abc1234)
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      description: Phone model, Android version and RAM, or emulator profile.
+      placeholder: e.g. Pixel 7, Android 15, 8 GB RAM / emulator 4 GB
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Network state
+      description: Was the device in airplane mode when the problem happened?
+      options:
+        - Airplane mode (fully offline)
+        - Online
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: logcat
+    attributes:
+      label: Logcat
+      description: Relevant logcat output around the failure.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, screen recording or additional context
+      description: Drag images or videos here and add any other context about the problem.
+    validations:
+      required: false
