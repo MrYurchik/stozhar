@@ -1110,6 +1110,1095 @@
       "community_name": "core:database Build"
     },
     {
+      "label": "PoiFts5SearchTest.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "poifts5searchtest.kt",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "PoiFts5SearchTest",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L28",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "poifts5searchtest",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "Context",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "context",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_context",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".setUp()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L34",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".setup()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_setup",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".tearDown()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L42",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".teardown()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_teardown",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".findsUkrainianPoiByNameWithCaseInsensitivePrefix()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L48",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".findsukrainianpoibynamewithcaseinsensitiveprefix()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_findsukrainianpoibynamewithcaseinsensitiveprefix",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".findsUkrainianPoiByAddress()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L63",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".findsukrainianpoibyaddress()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_findsukrainianpoibyaddress",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".requiresAllTermsAndSearchesAcrossNameAndAddress()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L72",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".requiresalltermsandsearchesacrossnameandaddress()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requiresalltermsandsearchesacrossnameandaddress",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".doesNotMixUkrainianAndLatinTokens()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L82",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".doesnotmixukrainianandlatintokens()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_doesnotmixukrainianandlatintokens",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".returnsEmptyResultsForBlankOrUnknownText()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L91",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".returnsemptyresultsforblankorunknowntext()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_returnsemptyresultsforblankorunknowntext",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".treatsFts5OperatorsAsPlainText()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L101",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".treatsfts5operatorsasplaintext()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_treatsfts5operatorsasplaintext",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".keepsFts5IndexInSyncOnUpdateAndDelete()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L115",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".keepsfts5indexinsynconupdateanddelete()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_keepsfts5indexinsynconupdateanddelete",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".persistsIndexedPoisAcrossDatabaseReopen()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L133",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".persistsindexedpoisacrossdatabasereopen()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_persistsindexedpoisacrossdatabasereopen",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".observesSearchResultsAsFlow()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L145",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".observessearchresultsasflow()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_observessearchresultsasflow",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".search()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L154",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".search()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "string",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_string",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "List",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "list",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_list",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".requireQuery()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L156",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".requirequery()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requirequery",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "SupportSQLiteQuery",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "supportsqlitequery",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_supportsqlitequery",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".samplePois()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L159",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".samplepois()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".pharmacy()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L189",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".pharmacy()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_pharmacy",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "StozharDatabaseMigrationTest.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 85,
+      "norm_label": "stozhardatabasemigrationtest.kt",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest",
+      "community_name": "StozharDatabaseMigrationTest"
+    },
+    {
+      "label": "StozharDatabaseMigrationTest",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L26",
+      "_origin": "ast",
+      "community": 85,
+      "norm_label": "stozhardatabasemigrationtest",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest",
+      "community_name": "StozharDatabaseMigrationTest"
+    },
+    {
+      "label": "MigrationTestHelper",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 85,
+      "norm_label": "migrationtesthelper",
+      "id": "migrationtesthelper",
+      "community_name": "StozharDatabaseMigrationTest"
+    },
+    {
+      "label": ".deleteDatabaseFile()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L40",
+      "_origin": "ast",
+      "community": 85,
+      "norm_label": ".deletedatabasefile()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_deletedatabasefile",
+      "community_name": "StozharDatabaseMigrationTest"
+    },
+    {
+      "label": ".migration1To2CreatesFts5IndexAndBackfillsExistingPois()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L49",
+      "_origin": "ast",
+      "community": 85,
+      "norm_label": ".migration1to2createsfts5indexandbackfillsexistingpois()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_migration1to2createsfts5indexandbackfillsexistingpois",
+      "community_name": "StozharDatabaseMigrationTest"
+    },
+    {
+      "label": ".queryFirstId()",
+      "file_type": "code",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L77",
+      "_origin": "ast",
+      "community": 85,
+      "norm_label": ".queryfirstid()",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_queryfirstid",
+      "community_name": "StozharDatabaseMigrationTest"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 85,
+      "norm_label": "string",
+      "id": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_kt_string",
+      "community_name": "StozharDatabaseMigrationTest"
+    },
+    {
+      "label": "StozharDatabase.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "stozhardatabase.kt",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "StozharDatabase",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L28",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "stozhardatabase",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "RoomDatabase",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "roomdatabase",
+      "id": "roomdatabase",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": ".poiDao()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L35",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": ".poidao()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase_poidao",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "builder()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L48",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "builder()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_builder",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "Context",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "context",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_kt_context",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "string",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_kt_string",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "create()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L60",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "create()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_create",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "StozharTypeConverters.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": "stozhartypeconverters.kt",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": "StozharTypeConverters",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": "stozhartypeconverters",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": ".fromPoiCategory()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": ".frompoicategory()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters_frompoicategory",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": "string",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_kt_string",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": ".toPoiCategory()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt",
+      "source_location": "L17",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": ".topoicategory()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters_topoicategory",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": "PoiDao.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "poidao.kt",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "PoiDao",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L20",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "poidao",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".upsert()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L22",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".upsert()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_upsert",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".upsertAll()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".upsertall()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_upsertall",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "List",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "list",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_list",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".findById()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L28",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".findbyid()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_findbyid",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "string",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_string",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".getAll()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L31",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".getall()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_getall",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".count()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L34",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".count()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_count",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "Int",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "int",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_int",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".deleteAll()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L37",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".deleteall()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_deleteall",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".deleteById()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L40",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".deletebyid()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_deletebyid",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".search()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L43",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".search()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_search",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "SupportSQLiteQuery",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "supportsqlitequery",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_supportsqlitequery",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": ".observeSearch()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L46",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": ".observesearch()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_observesearch",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "Flow",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "flow",
+      "id": "flow",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "PoiEntity.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": "poientity.kt",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": "PoiEntity",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 19,
+      "norm_label": "poientity",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity",
+      "community_name": "PoiFts5SearchTest"
+    },
+    {
+      "label": "toModel()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt",
+      "source_location": "L30",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": "tomodel()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_tomodel",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": "toEntity()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt",
+      "source_location": "L43",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": "toentity()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_toentity",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": "PoiFts5Schema.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "poifts5schema.kt",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "PoiFts5Schema",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L22",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "poifts5schema",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "List",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "list",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_kt_list",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "string",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_kt_string",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": ".create()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L64",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": ".create()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema_create",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "SQLiteConnection",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "sqliteconnection",
+      "id": "sqliteconnection",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "SupportSQLiteDatabase",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "supportsqlitedatabase",
+      "id": "supportsqlitedatabase",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": ".rebuild()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L80",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": ".rebuild()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema_rebuild",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "PoiFts5Callback",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L104",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "poifts5callback",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5callback",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": ".onCreate()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L105",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": ".oncreate()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5callback_oncreate",
+      "community_name": "StozharDatabase"
+    },
+    {
+      "label": "DatabaseMigrations.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "databasemigrations.kt",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_migration_databasemigrations",
+      "community_name": "DatabaseMigrations"
+    },
+    {
+      "label": "DatabaseMigrations",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt",
+      "source_location": "L15",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "databasemigrations",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_migration_databasemigrations_databasemigrations",
+      "community_name": "DatabaseMigrations"
+    },
+    {
+      "label": "Migration",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "migration",
+      "id": "migration",
+      "community_name": "DatabaseMigrations"
+    },
+    {
+      "label": "Array",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 89,
+      "norm_label": "array",
+      "id": "array",
+      "community_name": "DatabaseMigrations"
+    },
+    {
+      "label": "FtsQuery.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/FtsQuery.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 90,
+      "norm_label": "ftsquery.kt",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery",
+      "community_name": "FtsQuery"
+    },
+    {
+      "label": "FtsQuery",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/FtsQuery.kt",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 90,
+      "norm_label": "ftsquery",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery_ftsquery",
+      "community_name": "FtsQuery"
+    },
+    {
+      "label": ".match()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/FtsQuery.kt",
+      "source_location": "L20",
+      "_origin": "ast",
+      "community": 90,
+      "norm_label": ".match()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery_ftsquery_match",
+      "community_name": "FtsQuery"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 90,
+      "norm_label": "string",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery_kt_string",
+      "community_name": "FtsQuery"
+    },
+    {
+      "label": "PoiSearch.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 87,
+      "norm_label": "poisearch.kt",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch",
+      "community_name": ".query"
+    },
+    {
+      "label": "PoiSearch",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 87,
+      "norm_label": "poisearch",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_poisearch",
+      "community_name": ".query"
+    },
+    {
+      "label": ".query()",
+      "file_type": "code",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 87,
+      "norm_label": ".query()",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_poisearch_query",
+      "community_name": ".query"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 87,
+      "norm_label": "string",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_kt_string",
+      "community_name": ".query"
+    },
+    {
+      "label": "Int",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 87,
+      "norm_label": "int",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_kt_int",
+      "community_name": ".query"
+    },
+    {
+      "label": "SupportSQLiteQuery",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 87,
+      "norm_label": "supportsqlitequery",
+      "id": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_kt_supportsqlitequery",
+      "community_name": ".query"
+    },
+    {
+      "label": "PoiEntityTest.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": "poientitytest.kt",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": "PoiEntityTest",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt",
+      "source_location": "L10",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": "poientitytest",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": ".`round trips a poi through the database entity`()",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": ".`round trips a poi through the database entity`()",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest_round_trips_a_poi_through_the_database_entity",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": ".`keeps optional fields empty when the source has none`()",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt",
+      "source_location": "L28",
+      "_origin": "ast",
+      "community": 69,
+      "norm_label": ".`keeps optional fields empty when the source has none`()",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest_keeps_optional_fields_empty_when_the_source_has_none",
+      "community_name": "GeoPoint"
+    },
+    {
+      "label": "FtsQueryTest.kt",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 83,
+      "norm_label": "ftsquerytest.kt",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest",
+      "community_name": "FtsQueryTest"
+    },
+    {
+      "label": "FtsQueryTest",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 83,
+      "norm_label": "ftsquerytest",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest",
+      "community_name": "FtsQueryTest"
+    },
+    {
+      "label": ".`quotes a single term and matches it as a prefix`()",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L8",
+      "_origin": "ast",
+      "community": 83,
+      "norm_label": ".`quotes a single term and matches it as a prefix`()",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_quotes_a_single_term_and_matches_it_as_a_prefix",
+      "community_name": "FtsQueryTest"
+    },
+    {
+      "label": ".`quotes every term and makes only the last one a prefix`()",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 83,
+      "norm_label": ".`quotes every term and makes only the last one a prefix`()",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_quotes_every_term_and_makes_only_the_last_one_a_prefix",
+      "community_name": "FtsQueryTest"
+    },
+    {
+      "label": ".`collapses newlines and tabs between terms`()",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L18",
+      "_origin": "ast",
+      "community": 83,
+      "norm_label": ".`collapses newlines and tabs between terms`()",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_collapses_newlines_and_tabs_between_terms",
+      "community_name": "FtsQueryTest"
+    },
+    {
+      "label": ".`returns null for blank input`()",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L23",
+      "_origin": "ast",
+      "community": 83,
+      "norm_label": ".`returns null for blank input`()",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_returns_null_for_blank_input",
+      "community_name": "FtsQueryTest"
+    },
+    {
+      "label": ".`drops terms without letters or digits`()",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L29",
+      "_origin": "ast",
+      "community": 83,
+      "norm_label": ".`drops terms without letters or digits`()",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_drops_terms_without_letters_or_digits",
+      "community_name": "FtsQueryTest"
+    },
+    {
+      "label": ".`neutralizes FTS5 operators by quoting them`()",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L35",
+      "_origin": "ast",
+      "community": 83,
+      "norm_label": ".`neutralizes fts5 operators by quoting them`()",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_neutralizes_fts5_operators_by_quoting_them",
+      "community_name": "FtsQueryTest"
+    },
+    {
+      "label": ".`escapes embedded double quotes`()",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L43",
+      "_origin": "ast",
+      "community": 83,
+      "norm_label": ".`escapes embedded double quotes`()",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_escapes_embedded_double_quotes",
+      "community_name": "FtsQueryTest"
+    },
+    {
+      "label": ".`keeps latin and apostrophes inside terms`()",
+      "file_type": "code",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L48",
+      "_origin": "ast",
+      "community": 83,
+      "norm_label": ".`keeps latin and apostrophes inside terms`()",
+      "id": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_keeps_latin_and_apostrophes_inside_terms",
+      "community_name": "FtsQueryTest"
+    },
+    {
       "label": "build.gradle.kts",
       "file_type": "code",
       "source_file": "core/device/build.gradle.kts",
@@ -4631,10 +5720,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 88,
       "norm_label": "nnnn. short decision title",
       "id": "docs_adr_template_nnnn_short_decision_title",
-      "community_name": "index.md"
+      "community_name": "NNNN. Short decision title"
     },
     {
       "label": "Context",
@@ -4642,10 +5731,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 12,
+      "community": 88,
       "norm_label": "context",
       "id": "docs_adr_template_context",
-      "community_name": "index.md"
+      "community_name": "NNNN. Short decision title"
     },
     {
       "label": "Decision",
@@ -4653,10 +5742,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 12,
+      "community": 88,
       "norm_label": "decision",
       "id": "docs_adr_template_decision",
-      "community_name": "index.md"
+      "community_name": "NNNN. Short decision title"
     },
     {
       "label": "Alternatives considered",
@@ -4664,10 +5753,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 12,
+      "community": 88,
       "norm_label": "alternatives considered",
       "id": "docs_adr_template_alternatives_considered",
-      "community_name": "index.md"
+      "community_name": "NNNN. Short decision title"
     },
     {
       "label": "Consequences",
@@ -4675,10 +5764,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L21",
       "_origin": "ast",
-      "community": 12,
+      "community": 88,
       "norm_label": "consequences",
       "id": "docs_adr_template_consequences",
-      "community_name": "index.md"
+      "community_name": "NNNN. Short decision title"
     },
     {
       "label": "Links",
@@ -4686,10 +5775,10 @@
       "source_file": "docs/adr/template.md",
       "source_location": "L26",
       "_origin": "ast",
-      "community": 12,
+      "community": 88,
       "norm_label": "links",
       "id": "docs_adr_template_links",
-      "community_name": "index.md"
+      "community_name": "NNNN. Short decision title"
     },
     {
       "label": "architecture.md",
@@ -4772,7 +5861,7 @@
       "label": "See also",
       "file_type": "document",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L78",
+      "source_location": "L79",
       "_origin": "ast",
       "community": 18,
       "norm_label": "see also",
@@ -4796,10 +5885,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 83,
+      "community": 12,
       "norm_label": "data sources",
       "id": "docs_wiki_data_sources_data_sources",
-      "community_name": "Data Sources"
+      "community_name": "index.md"
     },
     {
       "label": "Verified sources",
@@ -4807,10 +5896,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L9",
       "_origin": "ast",
-      "community": 83,
+      "community": 12,
       "norm_label": "verified sources",
       "id": "docs_wiki_data_sources_verified_sources",
-      "community_name": "Data Sources"
+      "community_name": "index.md"
     },
     {
       "label": "Corrections and caveats found by APP-201",
@@ -4818,10 +5907,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L22",
       "_origin": "ast",
-      "community": 83,
+      "community": 12,
       "norm_label": "corrections and caveats found by app-201",
       "id": "docs_wiki_data_sources_corrections_and_caveats_found_by_app_201",
-      "community_name": "Data Sources"
+      "community_name": "index.md"
     },
     {
       "label": "Rules",
@@ -4829,10 +5918,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L45",
       "_origin": "ast",
-      "community": 83,
+      "community": 12,
       "norm_label": "rules",
       "id": "docs_wiki_data_sources_rules",
-      "community_name": "Data Sources"
+      "community_name": "index.md"
     },
     {
       "label": "Device and packs",
@@ -4840,10 +5929,10 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L68",
       "_origin": "ast",
-      "community": 83,
+      "community": 12,
       "norm_label": "device and packs",
       "id": "docs_wiki_data_sources_device_and_packs",
-      "community_name": "Data Sources"
+      "community_name": "index.md"
     },
     {
       "label": "See also",
@@ -4851,10 +5940,120 @@
       "source_file": "docs/wiki/data-sources.md",
       "source_location": "L78",
       "_origin": "ast",
-      "community": 83,
+      "community": 12,
       "norm_label": "see also",
       "id": "docs_wiki_data_sources_see_also",
-      "community_name": "Data Sources"
+      "community_name": "index.md"
+    },
+    {
+      "label": "database.md",
+      "file_type": "document",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "database.md",
+      "id": "docs_wiki_database",
+      "community_name": "index.md"
+    },
+    {
+      "label": "Database (`:core:database`)",
+      "file_type": "document",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 84,
+      "norm_label": "database (`:core:database`)",
+      "id": "docs_wiki_database_database_core_database",
+      "community_name": "Database (`:core:database`)"
+    },
+    {
+      "label": "Stack",
+      "file_type": "document",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "community": 84,
+      "norm_label": "stack",
+      "id": "docs_wiki_database_stack",
+      "community_name": "Database (`:core:database`)"
+    },
+    {
+      "label": "Why the bundled driver is mandatory",
+      "file_type": "document",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 84,
+      "norm_label": "why the bundled driver is mandatory",
+      "id": "docs_wiki_database_why_the_bundled_driver_is_mandatory",
+      "community_name": "Database (`:core:database`)"
+    },
+    {
+      "label": "Schema",
+      "file_type": "document",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 84,
+      "norm_label": "schema",
+      "id": "docs_wiki_database_schema",
+      "community_name": "Database (`:core:database`)"
+    },
+    {
+      "label": "FTS5 table and triggers",
+      "file_type": "document",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L41",
+      "_origin": "ast",
+      "community": 84,
+      "norm_label": "fts5 table and triggers",
+      "id": "docs_wiki_database_fts5_table_and_triggers",
+      "community_name": "Database (`:core:database`)"
+    },
+    {
+      "label": "Search",
+      "file_type": "document",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L71",
+      "_origin": "ast",
+      "community": 84,
+      "norm_label": "search",
+      "id": "docs_wiki_database_search",
+      "community_name": "Database (`:core:database`)"
+    },
+    {
+      "label": "Migrations",
+      "file_type": "document",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L83",
+      "_origin": "ast",
+      "community": 84,
+      "norm_label": "migrations",
+      "id": "docs_wiki_database_migrations",
+      "community_name": "Database (`:core:database`)"
+    },
+    {
+      "label": "Tests",
+      "file_type": "document",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L108",
+      "_origin": "ast",
+      "community": 84,
+      "norm_label": "tests",
+      "id": "docs_wiki_database_tests",
+      "community_name": "Database (`:core:database`)"
+    },
+    {
+      "label": "Consumers",
+      "file_type": "document",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L133",
+      "_origin": "ast",
+      "community": 84,
+      "norm_label": "consumers",
+      "id": "docs_wiki_database_consumers",
+      "community_name": "Database (`:core:database`)"
     },
     {
       "label": "decisions.md",
@@ -5115,10 +6314,10 @@
       "source_file": "docs/wiki/graphify.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "graphify and the knowledge graph",
       "id": "docs_wiki_graphify_graphify_and_the_knowledge_graph",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "Artifacts",
@@ -5126,10 +6325,10 @@
       "source_file": "docs/wiki/graphify.md",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "artifacts",
       "id": "docs_wiki_graphify_artifacts",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "Before coding",
@@ -5137,10 +6336,10 @@
       "source_file": "docs/wiki/graphify.md",
       "source_location": "L20",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "before coding",
       "id": "docs_wiki_graphify_before_coding",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "After changing code or docs",
@@ -5148,10 +6347,10 @@
       "source_file": "docs/wiki/graphify.md",
       "source_location": "L42",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "after changing code or docs",
       "id": "docs_wiki_graphify_after_changing_code_or_docs",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "How the wiki export works",
@@ -5159,10 +6358,10 @@
       "source_file": "docs/wiki/graphify.md",
       "source_location": "L61",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "how the wiki export works",
       "id": "docs_wiki_graphify_how_the_wiki_export_works",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "Troubleshooting",
@@ -5170,10 +6369,10 @@
       "source_file": "docs/wiki/graphify.md",
       "source_location": "L68",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "troubleshooting",
       "id": "docs_wiki_graphify_troubleshooting",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "See also",
@@ -5181,10 +6380,10 @@
       "source_file": "docs/wiki/graphify.md",
       "source_location": "L82",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "see also",
       "id": "docs_wiki_graphify_see_also",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "guides-policy.md",
@@ -5203,10 +6402,10 @@
       "source_file": "docs/wiki/guides-policy.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 20,
+      "community": 12,
       "norm_label": "emergency guide policy",
       "id": "docs_wiki_guides_policy_emergency_guide_policy",
-      "community_name": "Emergency Guide Policy"
+      "community_name": "index.md"
     },
     {
       "label": "Allowed sources",
@@ -5214,10 +6413,10 @@
       "source_file": "docs/wiki/guides-policy.md",
       "source_location": "L6",
       "_origin": "ast",
-      "community": 20,
+      "community": 12,
       "norm_label": "allowed sources",
       "id": "docs_wiki_guides_policy_allowed_sources",
-      "community_name": "Emergency Guide Policy"
+      "community_name": "index.md"
     },
     {
       "label": "Verbatim requirement",
@@ -5225,10 +6424,10 @@
       "source_file": "docs/wiki/guides-policy.md",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 20,
+      "community": 12,
       "norm_label": "verbatim requirement",
       "id": "docs_wiki_guides_policy_verbatim_requirement",
-      "community_name": "Emergency Guide Policy"
+      "community_name": "index.md"
     },
     {
       "label": "Guide metadata and statuses",
@@ -5236,10 +6435,10 @@
       "source_file": "docs/wiki/guides-policy.md",
       "source_location": "L26",
       "_origin": "ast",
-      "community": 20,
+      "community": 12,
       "norm_label": "guide metadata and statuses",
       "id": "docs_wiki_guides_policy_guide_metadata_and_statuses",
-      "community_name": "Emergency Guide Policy"
+      "community_name": "index.md"
     },
     {
       "label": "Topics in scope",
@@ -5247,10 +6446,10 @@
       "source_file": "docs/wiki/guides-policy.md",
       "source_location": "L45",
       "_origin": "ast",
-      "community": 20,
+      "community": 12,
       "norm_label": "topics in scope",
       "id": "docs_wiki_guides_policy_topics_in_scope",
-      "community_name": "Emergency Guide Policy"
+      "community_name": "index.md"
     },
     {
       "label": "AI behavior",
@@ -5258,10 +6457,10 @@
       "source_file": "docs/wiki/guides-policy.md",
       "source_location": "L51",
       "_origin": "ast",
-      "community": 20,
+      "community": 12,
       "norm_label": "ai behavior",
       "id": "docs_wiki_guides_policy_ai_behavior",
-      "community_name": "Emergency Guide Policy"
+      "community_name": "index.md"
     },
     {
       "label": "See also",
@@ -5269,10 +6468,10 @@
       "source_file": "docs/wiki/guides-policy.md",
       "source_location": "L60",
       "_origin": "ast",
-      "community": 20,
+      "community": 12,
       "norm_label": "see also",
       "id": "docs_wiki_guides_policy_see_also",
-      "community_name": "Emergency Guide Policy"
+      "community_name": "index.md"
     },
     {
       "label": "index.md",
@@ -5311,7 +6510,7 @@
       "label": "Graph entry points",
       "file_type": "document",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L32",
+      "source_location": "L33",
       "_origin": "ast",
       "community": 12,
       "norm_label": "graph entry points",
@@ -5322,7 +6521,7 @@
       "label": "Source of truth",
       "file_type": "document",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L44",
+      "source_location": "L45",
       "_origin": "ast",
       "community": 12,
       "norm_label": "source of truth",
@@ -5346,10 +6545,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "owner builds and report export",
       "id": "docs_wiki_owner_build_owner_builds_and_report_export",
-      "community_name": "index.md"
+      "community_name": "Owner Builds and Report Export"
     },
     {
       "label": "Alpha build type",
@@ -5357,10 +6556,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "alpha build type",
       "id": "docs_wiki_owner_build_alpha_build_type",
-      "community_name": "index.md"
+      "community_name": "Owner Builds and Report Export"
     },
     {
       "label": "Persistent external signing",
@@ -5368,10 +6567,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L22",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "persistent external signing",
       "id": "docs_wiki_owner_build_persistent_external_signing",
-      "community_name": "index.md"
+      "community_name": "Owner Builds and Report Export"
     },
     {
       "label": "Owner build script",
@@ -5379,10 +6578,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L47",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "owner build script",
       "id": "docs_wiki_owner_build_owner_build_script",
-      "community_name": "index.md"
+      "community_name": "Owner Builds and Report Export"
     },
     {
       "label": "Export report",
@@ -5390,10 +6589,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L79",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "export report",
       "id": "docs_wiki_owner_build_export_report",
-      "community_name": "index.md"
+      "community_name": "Owner Builds and Report Export"
     },
     {
       "label": "Verification",
@@ -5401,10 +6600,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L100",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "verification",
       "id": "docs_wiki_owner_build_verification",
-      "community_name": "index.md"
+      "community_name": "Owner Builds and Report Export"
     },
     {
       "label": "See also",
@@ -5412,10 +6611,10 @@
       "source_file": "docs/wiki/owner-build.md",
       "source_location": "L110",
       "_origin": "ast",
-      "community": 12,
+      "community": 86,
       "norm_label": "see also",
       "id": "docs_wiki_owner_build_see_also",
-      "community_name": "index.md"
+      "community_name": "Owner Builds and Report Export"
     },
     {
       "label": "shelters.md",
@@ -5434,10 +6633,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "shelter data sources",
       "id": "docs_wiki_shelters_shelter_data_sources",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "Hard rules",
@@ -5445,10 +6644,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L9",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "hard rules",
       "id": "docs_wiki_shelters_hard_rules",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "Verified machine-readable sources (2026-12-23)",
@@ -5456,10 +6655,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L30",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "verified machine-readable sources (2026-12-23)",
       "id": "docs_wiki_shelters_verified_machine_readable_sources_2026_12_23",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "CP-3 options",
@@ -5467,10 +6666,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L51",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "cp-3 options",
       "id": "docs_wiki_shelters_cp_3_options",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "Attribution (APP-703)",
@@ -5478,10 +6677,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L62",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "attribution (app-703)",
       "id": "docs_wiki_shelters_attribution_app_703",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "See also",
@@ -5489,10 +6688,10 @@
       "source_file": "docs/wiki/shelters.md",
       "source_location": "L76",
       "_origin": "ast",
-      "community": 19,
+      "community": 12,
       "norm_label": "see also",
       "id": "docs_wiki_shelters_see_also",
-      "community_name": "Graphify and the Knowledge Graph"
+      "community_name": "index.md"
     },
     {
       "label": "workflow.md",
@@ -7395,6 +8594,1592 @@
       "confidence_score": 1.0,
       "source": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest",
       "target": "app_src_test_kotlin_ua_stozhar_app_report_sensitivedatafiltertest_sensitivedatafiltertest_redactslabeledcoordinates"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L30",
+      "weight": 1.0,
+      "context": "field",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_context"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L82",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_doesnotmixukrainianandlatintokens"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L63",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_findsukrainianpoibyaddress"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_findsukrainianpoibynamewithcaseinsensitiveprefix"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L115",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_keepsfts5indexinsynconupdateanddelete"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L145",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_observessearchresultsasflow"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L133",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_persistsindexedpoisacrossdatabasereopen"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L189",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_pharmacy"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L156",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requirequery"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L72",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requiresalltermsandsearchesacrossnameandaddress"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L91",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_returnsemptyresultsforblankorunknowntext"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L159",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L154",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_setup"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L42",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_teardown"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L101",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_treatsfts5operatorsasplaintext"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L32",
+      "weight": 1.0,
+      "context": "field",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L31",
+      "weight": 1.0,
+      "context": "field",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_findsukrainianpoibynamewithcaseinsensitiveprefix",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L53",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_findsukrainianpoibynamewithcaseinsensitiveprefix",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_findsukrainianpoibyaddress",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L68",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_findsukrainianpoibyaddress",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L75",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requiresalltermsandsearchesacrossnameandaddress",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L77",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requiresalltermsandsearchesacrossnameandaddress",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L85",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_doesnotmixukrainianandlatintokens",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L87",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_doesnotmixukrainianandlatintokens",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L94",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_returnsemptyresultsforblankorunknowntext",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L98",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_returnsemptyresultsforblankorunknowntext",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L104",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_treatsfts5operatorsasplaintext",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L106",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_treatsfts5operatorsasplaintext",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L120",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_keepsfts5indexinsynconupdateanddelete",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_pharmacy"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L118",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_keepsfts5indexinsynconupdateanddelete",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L121",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_keepsfts5indexinsynconupdateanddelete",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L136",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_persistsindexedpoisacrossdatabasereopen",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L142",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_persistsindexedpoisacrossdatabasereopen",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L150",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_observessearchresultsasflow",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requirequery"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L148",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_observessearchresultsasflow",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L154",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_list"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L154",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_string"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L154",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requirequery"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L154",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_search",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L189",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_pharmacy",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L156",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requirequery",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L159",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_list"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L156",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_requirequery",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_kt_supportsqlitequery"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L161",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_pharmacy"
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L159",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_samplepois",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt",
+      "source_location": "L189",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_poifts5searchtest_poifts5searchtest_pharmacy",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_deletedatabasefile"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_migration1to2createsfts5indexandbackfillsexistingpois"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L77",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_queryfirstid"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L31",
+      "weight": 1.0,
+      "context": "field",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest",
+      "target": "migrationtesthelper"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_migration1to2createsfts5indexandbackfillsexistingpois",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_queryfirstid"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt",
+      "source_location": "L77",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_stozhardatabasemigrationtest_queryfirstid",
+      "target": "core_database_src_androidtest_kotlin_ua_stozhar_core_database_stozhardatabasemigrationtest_kt_string"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_builder"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_create"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L48",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_builder",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L60",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_create",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L35",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase_poidao"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase",
+      "target": "roomdatabase"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L104",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5callback",
+      "target": "roomdatabase"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L35",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase_poidao",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L48",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_builder",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_kt_context"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L48",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_builder",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_kt_string"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L63",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_create",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_builder"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L60",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_create",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_kt_context"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
+      "source_location": "L60",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_create",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_kt_string"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters_frompoicategory"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters_topoicategory"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt",
+      "source_location": "L14",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters_frompoicategory",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt",
+      "source_location": "L14",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters_frompoicategory",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_poi_poicategory"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters_topoicategory",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhartypeconverters_stozhartypeconverters_topoicategory",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_poi_poicategory"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_count"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_deleteall"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_deletebyid"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_findbyid"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_getall"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L46",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_observesearch"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_search"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_upsert"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_upsertall"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L22",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_upsert",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_upsertall",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_list"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_upsertall",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L31",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_getall",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_list"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L46",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_observesearch",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_list"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_search",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_list"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_findbyid",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_findbyid",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L40",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_deletebyid",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L31",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_getall",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L34",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_count",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_int"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_search",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_supportsqlitequery"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_search",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L46",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_observesearch",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_kt_supportsqlitequery"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L46",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_observesearch",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt",
+      "source_location": "L46",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_poidao_poidao_observesearch",
+      "target": "flow"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_toentity"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_tomodel"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_toentity",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_poientity"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_tomodel",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_geopoint"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_poientity_tomodel",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_poi_poi"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L104",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5callback"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L34",
+      "weight": 1.0,
+      "context": "field",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_kt_list"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L34",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_kt_string"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L69",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema_create"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L91",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema_rebuild"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L106",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5callback_oncreate",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema_create"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L64",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema_create",
+      "target": "sqliteconnection"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L69",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema_create",
+      "target": "supportsqlitedatabase"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L105",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5callback_oncreate",
+      "target": "sqliteconnection"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L80",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema_rebuild",
+      "target": "sqliteconnection"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L109",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5callback_oncreate",
+      "target": "supportsqlitedatabase"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L91",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5schema_rebuild",
+      "target": "supportsqlitedatabase"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt",
+      "source_location": "L109",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5callback",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_fts_poifts5schema_poifts5callback_oncreate"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_migration_databasemigrations",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_migration_databasemigrations_databasemigrations"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt",
+      "source_location": "L35",
+      "weight": 1.0,
+      "context": "field",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_migration_databasemigrations_databasemigrations",
+      "target": "array"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt",
+      "source_location": "L35",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_migration_databasemigrations_databasemigrations",
+      "target": "migration"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/FtsQuery.kt",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery_ftsquery"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/FtsQuery.kt",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery_ftsquery",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery_ftsquery_match"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/FtsQuery.kt",
+      "source_location": "L20",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery_ftsquery_match",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_search_ftsquery_kt_string"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_poisearch"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_poisearch",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_poisearch_query"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_poisearch_query",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_kt_int"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_poisearch_query",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_kt_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_poisearch_query",
+      "target": "core_database_src_main_kotlin_ua_stozhar_core_database_search_poisearch_kt_supportsqlitequery"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest_keeps_optional_fields_empty_when_the_source_has_none"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest_round_trips_a_poi_through_the_database_entity"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest_round_trips_a_poi_through_the_database_entity",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_geopoint"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest_round_trips_a_poi_through_the_database_entity",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_poi_poi"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest_keeps_optional_fields_empty_when_the_source_has_none",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint_geopoint"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_entity_poientitytest_poientitytest_keeps_optional_fields_empty_when_the_source_has_none",
+      "target": "core_model_src_main_kotlin_ua_stozhar_core_model_poi_poi"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_collapses_newlines_and_tabs_between_terms"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_drops_terms_without_letters_or_digits"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_escapes_embedded_double_quotes"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_keeps_latin_and_apostrophes_inside_terms"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L35",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_neutralizes_fts5_operators_by_quoting_them"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_quotes_a_single_term_and_matches_it_as_a_prefix"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_quotes_every_term_and_makes_only_the_last_one_a_prefix"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest",
+      "target": "core_database_src_test_kotlin_ua_stozhar_core_database_search_ftsquerytest_ftsquerytest_returns_null_for_blank_input"
     },
     {
       "relation": "contains",
@@ -11435,7 +14220,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L48",
+      "source_location": "L49",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -11725,7 +14510,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L83",
+      "source_location": "L85",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -11735,7 +14520,17 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L80",
+      "source_location": "L73",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_architecture",
+      "target": "docs_wiki_database"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/architecture.md",
+      "source_location": "L81",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -11745,7 +14540,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L73",
+      "source_location": "L74",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -11765,7 +14560,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L75",
+      "source_location": "L76",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -11775,7 +14570,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L84",
+      "source_location": "L86",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture",
@@ -11835,7 +14630,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/architecture.md",
-      "source_location": "L78",
+      "source_location": "L79",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_architecture_architecture",
@@ -11905,7 +14700,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -11964,6 +14759,106 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_database",
+      "target": "docs_wiki_database_database_core_database"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/index.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_index",
+      "target": "docs_wiki_database"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L133",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_database_database_core_database",
+      "target": "docs_wiki_database_consumers"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L83",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_database_database_core_database",
+      "target": "docs_wiki_database_migrations"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_database_database_core_database",
+      "target": "docs_wiki_database_schema"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L71",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_database_database_core_database",
+      "target": "docs_wiki_database_search"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_database_database_core_database",
+      "target": "docs_wiki_database_stack"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L108",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_database_database_core_database",
+      "target": "docs_wiki_database_tests"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_database_stack",
+      "target": "docs_wiki_database_why_the_bundled_driver_is_mandatory"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/wiki/database.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_wiki_database_schema",
+      "target": "docs_wiki_database_fts5_table_and_triggers"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "docs/wiki/decisions.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -11985,7 +14880,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L26",
+      "source_location": "L27",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -12055,7 +14950,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -12325,7 +15220,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L29",
+      "source_location": "L30",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -12405,7 +15300,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -12415,7 +15310,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L28",
+      "source_location": "L29",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -12425,7 +15320,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L24",
+      "source_location": "L25",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index",
@@ -12445,7 +15340,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L32",
+      "source_location": "L33",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index_stozhar_llm_wiki_index",
@@ -12455,7 +15350,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/wiki/index.md",
-      "source_location": "L44",
+      "source_location": "L45",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "docs_wiki_index_stozhar_llm_wiki_index",
@@ -12762,5 +15657,5 @@
       "source_file": "docs/wiki/decisions.md"
     }
   ],
-  "built_at_commit": "d25040a5f4b229d50c5f84f903058543e2513231"
+  "built_at_commit": "d28e7106bd9ccf5673d0a191065c11246c126b53"
 }

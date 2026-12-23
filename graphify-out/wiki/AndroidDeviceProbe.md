@@ -6,15 +6,15 @@
 
 - **AndroidDeviceProbe** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
 - **.read()** (5 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
+- **.readCpuFeatures()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
 - **.readMemory()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
 - **.readStorage()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
-- **.readCpuFeatures()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
-- **AndroidDeviceProbe.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
 - **ActivityManager** (1 connections)
-- **Pair** (1 connections)
+- **AndroidDeviceProbe.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
 - **Long** (1 connections)
 - **Set** (1 connections)
 - **String** (1 connections)
+- **Pair** (1 connections)
 
 ## Relationships
 
