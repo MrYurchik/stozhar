@@ -87,30 +87,14 @@
     ],
     "12": [
       "agents",
-      "docs_adr_readme",
-      "docs_adr_readme_architecture_decision_records",
-      "docs_adr_readme_index",
-      "docs_adr_readme_naming_and_format",
-      "docs_adr_readme_process",
-      "docs_adr_template",
       "docs_status",
       "docs_wiki_architecture",
       "docs_wiki_data_sources",
-      "docs_wiki_decisions",
       "docs_wiki_domain_model",
-      "docs_wiki_domain_model_device_and_guides",
-      "docs_wiki_domain_model_packs_and_versions",
-      "docs_wiki_domain_model_see_also",
-      "docs_wiki_domain_model_shared_domain_contracts",
-      "docs_wiki_domain_model_sources_and_poi",
-      "docs_wiki_domain_model_tests_and_boundaries",
       "docs_wiki_graphify",
       "docs_wiki_guides_policy",
       "docs_wiki_index",
-      "docs_wiki_index_articles",
-      "docs_wiki_index_graph_entry_points",
-      "docs_wiki_index_source_of_truth",
-      "docs_wiki_index_stozhar_llm_wiki_index",
+      "docs_wiki_local_ai",
       "docs_wiki_workflow"
     ],
     "13": [
@@ -202,38 +186,171 @@
       "docs_wiki_architecture_technology_stack"
     ],
     "19": [
-      "docs_wiki_graphify_after_changing_code_or_docs",
-      "docs_wiki_graphify_artifacts",
-      "docs_wiki_graphify_before_coding",
-      "docs_wiki_graphify_graphify_and_the_knowledge_graph",
-      "docs_wiki_graphify_how_the_wiki_export_works",
-      "docs_wiki_graphify_see_also",
-      "docs_wiki_graphify_troubleshooting"
+      "atomic",
+      "core_llm_src_main_cpp_stozhar_llm_jni",
+      "core_llm_src_main_cpp_stozhar_llm_jni_abort_callback",
+      "core_llm_src_main_cpp_stozhar_llm_jni_build_sampler",
+      "core_llm_src_main_cpp_stozhar_llm_jni_cpp_string",
+      "core_llm_src_main_cpp_stozhar_llm_jni_ensure_backend_initialized",
+      "core_llm_src_main_cpp_stozhar_llm_jni_generatingguard",
+      "core_llm_src_main_cpp_stozhar_llm_jni_generatingguard_generatingguard",
+      "core_llm_src_main_cpp_stozhar_llm_jni_generatingguard_session",
+      "core_llm_src_main_cpp_stozhar_llm_jni_java_ua_stozhar_core_llm_jnillmbridge_nativecancel",
+      "core_llm_src_main_cpp_stozhar_llm_jni_java_ua_stozhar_core_llm_jnillmbridge_nativegenerate",
+      "core_llm_src_main_cpp_stozhar_llm_jni_java_ua_stozhar_core_llm_jnillmbridge_nativeload",
+      "core_llm_src_main_cpp_stozhar_llm_jni_java_ua_stozhar_core_llm_jnillmbridge_nativeresetcancel",
+      "core_llm_src_main_cpp_stozhar_llm_jni_java_ua_stozhar_core_llm_jnillmbridge_nativetrimheap",
+      "core_llm_src_main_cpp_stozhar_llm_jni_java_ua_stozhar_core_llm_jnillmbridge_nativeunload",
+      "core_llm_src_main_cpp_stozhar_llm_jni_java_ua_stozhar_core_llm_jnillmbridge_nativeversion",
+      "core_llm_src_main_cpp_stozhar_llm_jni_jni_onload",
+      "core_llm_src_main_cpp_stozhar_llm_jni_jstring_to_utf8",
+      "core_llm_src_main_cpp_stozhar_llm_jni_log_callback",
+      "core_llm_src_main_cpp_stozhar_llm_jni_pack_result",
+      "core_llm_src_main_cpp_stozhar_llm_jni_process_chunk",
+      "core_llm_src_main_cpp_stozhar_llm_jni_samplerguard",
+      "core_llm_src_main_cpp_stozhar_llm_jni_samplerguard_sampler",
+      "core_llm_src_main_cpp_stozhar_llm_jni_samplerguard_samplerguard",
+      "core_llm_src_main_cpp_stozhar_llm_jni_session",
+      "core_llm_src_main_cpp_stozhar_llm_jni_session_batch",
+      "core_llm_src_main_cpp_stozhar_llm_jni_session_cancel_requested",
+      "core_llm_src_main_cpp_stozhar_llm_jni_session_ctx",
+      "core_llm_src_main_cpp_stozhar_llm_jni_session_generating",
+      "core_llm_src_main_cpp_stozhar_llm_jni_session_model",
+      "core_llm_src_main_cpp_stozhar_llm_jni_session_n_batch",
+      "core_llm_src_main_cpp_stozhar_llm_jni_session_n_ctx",
+      "core_llm_src_main_cpp_stozhar_llm_jni_session_session",
+      "core_llm_src_main_cpp_stozhar_llm_jni_session_vocab",
+      "core_llm_src_main_cpp_stozhar_llm_jni_throw_native_exception",
+      "core_llm_src_main_cpp_stozhar_llm_jni_token_to_piece",
+      "core_llm_src_main_cpp_stozhar_llm_jni_tokenemitter",
+      "core_llm_src_main_cpp_stozhar_llm_jni_tokenemitter_append",
+      "core_llm_src_main_cpp_stozhar_llm_jni_tokenemitter_emit",
+      "core_llm_src_main_cpp_stozhar_llm_jni_tokenemitter_env",
+      "core_llm_src_main_cpp_stozhar_llm_jni_tokenemitter_failed",
+      "core_llm_src_main_cpp_stozhar_llm_jni_tokenemitter_flush",
+      "core_llm_src_main_cpp_stozhar_llm_jni_tokenemitter_pending",
+      "core_llm_src_main_cpp_stozhar_llm_jni_tokenemitter_sink",
+      "core_llm_src_main_cpp_stozhar_llm_jni_utf8_complete_prefix_len",
+      "javavm",
+      "jfloat",
+      "jint",
+      "jlong",
+      "jnienv",
+      "jniexport",
+      "jobject",
+      "jstring",
+      "llama_batch_ext",
+      "llama_context",
+      "llama_model",
+      "llama_sampler",
+      "llama_token",
+      "llama_vocab"
     ],
     "20": [
-      "docs_wiki_guides_policy_ai_behavior",
-      "docs_wiki_guides_policy_allowed_sources",
-      "docs_wiki_guides_policy_emergency_guide_policy",
-      "docs_wiki_guides_policy_guide_metadata_and_statuses",
-      "docs_wiki_guides_policy_see_also",
-      "docs_wiki_guides_policy_topics_in_scope",
-      "docs_wiki_guides_policy_verbatim_requirement"
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_kt_long",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_kt_string",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_llmengineinstrumentedtest",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_llmengineinstrumentedtest_cancelstopsactivegeneration",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_llmengineinstrumentedtest_chunkedpromptandcontextlimit",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_llmengineinstrumentedtest_copymodelthroughshell",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_llmengineinstrumentedtest_generatestextfromprompt",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_llmengineinstrumentedtest_readprocvaluekb",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_llmengineinstrumentedtest_readpsskb",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_llmengineinstrumentedtest_readrsskb",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_llmengineinstrumentedtest_requiremodel",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_llmengineinstrumentedtest_twentyloadunloadcyclesdonotleak",
+      "core_llm_src_androidtest_kotlin_ua_stozhar_core_llm_llmengineinstrumentedtest_llmengineinstrumentedtest_ukrainianpromptstreamsvalidutf8",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_generation",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_generation_iscancelled",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_kt_boolean",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_kt_int",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_kt_long",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_kt_string",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine_begingeneration",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine_cancel",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine_cancelgeneration",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine_endgeneration",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine_generate",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine_load",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine_releaseloadedhandle",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine_stopreasonfor",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine_trimheap",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine_unload",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_completed",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_generationevent",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_generationparams",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_llmconfig",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_llmexception",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_stopreason",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_token",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_configrejectsinvalidvalues",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_generationparamsrejectinvalidvalues",
+      "file",
+      "flow",
+      "runtimeexception"
     ],
     "21": [
-      "docs_adr_template_alternatives_considered",
-      "docs_adr_template_consequences",
-      "docs_adr_template_context",
-      "docs_adr_template_decision",
-      "docs_adr_template_links",
-      "docs_adr_template_nnnn_short_decision_title"
+      "class",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_llmnativeexception",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_nativegenerationresult",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge_cancel",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge_generate",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge_iscancelled",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge_load",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge_registerhandle",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge_resetcancel",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge_trimheap",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge_unload",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge_version",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_kt_boolean",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_kt_long",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_kt_string",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_assertfailswith",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_begingenerationclearsstalecancelflag",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_cancelbeforenativegeneratestartsisnotlost",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_cancelwaitsforinflightunloadandskipsfreedhandle",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_concurrentgenerationisrejectedandstaterecovers",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_contextlimitstopreasonismapped",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_enginewithfake",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_externalcancelproducescancelledcompletion",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_flowcancellationabortsnativegenerationandallowsunload",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_generatebeforeloadfails",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_generatestreamstokensandcompletes",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_generationfailurepropagatesandresetsstate",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_loadandunloadtracknativehandle",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_loadfailureresetsbusyflag",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_loadrejectsmissingmodelfile",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_reloadafterunloadusesfreshhandle",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_trimheapdelegatestobridge",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_unloadcancelsandwaitsforactivegeneration",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest_withmodelfile",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_queuedispatcher",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_queuedispatcher_dispatch",
+      "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_queuedispatcher_runall",
+      "coroutinecontext",
+      "coroutinedispatcher",
+      "pair",
+      "runnable",
+      "throwable",
+      "unit"
     ],
     "22": [
-      "docs_wiki_data_sources_corrections_and_caveats_found_by_app_201",
-      "docs_wiki_data_sources_data_sources",
-      "docs_wiki_data_sources_device_and_packs",
-      "docs_wiki_data_sources_rules",
-      "docs_wiki_data_sources_see_also",
-      "docs_wiki_data_sources_verified_sources"
+      "docs_wiki_local_ai_16_kb_memory_pages",
+      "docs_wiki_local_ai_generation_flow",
+      "docs_wiki_local_ai_jni_bridge",
+      "docs_wiki_local_ai_kotlin_api",
+      "docs_wiki_local_ai_local_ai_engine_core_llm",
+      "docs_wiki_local_ai_native_build",
+      "docs_wiki_local_ai_pinned_llama_cpp",
+      "docs_wiki_local_ai_see_also",
+      "docs_wiki_local_ai_tests"
     ],
     "23": [
       "github_pull_request_template",
@@ -244,11 +361,12 @@
       "github_pull_request_template_what_changed"
     ],
     "24": [
-      "docs_wiki_decisions_adr_process",
-      "docs_wiki_decisions_fixed_decisions_and_adr_process",
-      "docs_wiki_decisions_product_and_platform",
-      "docs_wiki_decisions_safety_and_content",
-      "docs_wiki_decisions_technology"
+      "docs_wiki_domain_model_device_and_guides",
+      "docs_wiki_domain_model_packs_and_versions",
+      "docs_wiki_domain_model_see_also",
+      "docs_wiki_domain_model_shared_domain_contracts",
+      "docs_wiki_domain_model_sources_and_poi",
+      "docs_wiki_domain_model_tests_and_boundaries"
     ],
     "25": [
       "app_src_main_kotlin_ua_stozhar_app_stozharapplication",
@@ -291,7 +409,40 @@
       "core_download_build_gradle"
     ],
     "37": [
-      "core_llm_build_gradle"
+      "bytearray",
+      "core_llm_build_gradle",
+      "core_llm_build_gradle_kts_string",
+      "core_llm_build_gradle_sha256",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_cancel",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_generate",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_load",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_nativecancel",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_nativegenerate",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_nativeload",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_nativeresetcancel",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_nativetrimheap",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_nativeunload",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_nativeversion",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_resetcancel",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_trimheap",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_unload",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge_version",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_kt_int",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_kt_long",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_kt_string",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_cancel",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_generate",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_load",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_resetcancel",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_trimheap",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_unload",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmnativebridge_version",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmtokensink",
+      "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_llmtokensink_ontoken",
+      "float"
     ],
     "38": [
       "core_model_build_gradle"
@@ -407,13 +558,13 @@
       "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_rejects_invalid_invariants",
       "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest_stores_a_valid_local_path",
       "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_kt_long",
+      "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_kt_string",
       "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest",
       "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest",
       "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_accepts_a_full_version_descriptor",
       "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_accepts_optional_fields_and_uppercase_checksum",
       "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_differsfrom_compares_version_identity",
-      "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_rejects_blank_value_negative_size_and_malformed_checksum",
-      "string"
+      "core_model_src_test_kotlin_ua_stozhar_core_model_packversiontest_packversiontest_rejects_blank_value_negative_size_and_malformed_checksum"
     ],
     "69": [
       "core_model_src_main_kotlin_ua_stozhar_core_model_geopoint",
@@ -474,6 +625,62 @@
     "73": [
       "core_model_src_main_kotlin_ua_stozhar_core_model_guidedomain",
       "core_model_src_main_kotlin_ua_stozhar_core_model_guidedomain_guidedomain"
+    ],
+    "74": [
+      "docs_adr_readme",
+      "docs_adr_readme_architecture_decision_records",
+      "docs_adr_readme_index",
+      "docs_adr_readme_naming_and_format",
+      "docs_adr_readme_process",
+      "docs_adr_template",
+      "docs_wiki_decisions"
+    ],
+    "75": [
+      "docs_wiki_graphify_after_changing_code_or_docs",
+      "docs_wiki_graphify_artifacts",
+      "docs_wiki_graphify_before_coding",
+      "docs_wiki_graphify_graphify_and_the_knowledge_graph",
+      "docs_wiki_graphify_how_the_wiki_export_works",
+      "docs_wiki_graphify_see_also",
+      "docs_wiki_graphify_troubleshooting"
+    ],
+    "76": [
+      "docs_wiki_guides_policy_ai_behavior",
+      "docs_wiki_guides_policy_allowed_sources",
+      "docs_wiki_guides_policy_emergency_guide_policy",
+      "docs_wiki_guides_policy_guide_metadata_and_statuses",
+      "docs_wiki_guides_policy_see_also",
+      "docs_wiki_guides_policy_topics_in_scope",
+      "docs_wiki_guides_policy_verbatim_requirement"
+    ],
+    "77": [
+      "docs_adr_template_alternatives_considered",
+      "docs_adr_template_consequences",
+      "docs_adr_template_context",
+      "docs_adr_template_decision",
+      "docs_adr_template_links",
+      "docs_adr_template_nnnn_short_decision_title"
+    ],
+    "78": [
+      "docs_wiki_data_sources_corrections_and_caveats_found_by_app_201",
+      "docs_wiki_data_sources_data_sources",
+      "docs_wiki_data_sources_device_and_packs",
+      "docs_wiki_data_sources_rules",
+      "docs_wiki_data_sources_see_also",
+      "docs_wiki_data_sources_verified_sources"
+    ],
+    "79": [
+      "docs_wiki_decisions_adr_process",
+      "docs_wiki_decisions_fixed_decisions_and_adr_process",
+      "docs_wiki_decisions_product_and_platform",
+      "docs_wiki_decisions_safety_and_content",
+      "docs_wiki_decisions_technology"
+    ],
+    "80": [
+      "docs_wiki_index_articles",
+      "docs_wiki_index_graph_entry_points",
+      "docs_wiki_index_source_of_truth",
+      "docs_wiki_index_stozhar_llm_wiki_index"
     ]
   },
   "cohesion": {
@@ -489,19 +696,19 @@
     "9": 1.0,
     "10": 1.0,
     "11": 0.22666666666666666,
-    "12": 0.12615384615384614,
+    "12": 0.5111111111111111,
     "13": 0.19607843137254902,
     "14": 0.11764705882352941,
     "15": 0.14285714285714285,
     "16": 0.2,
     "17": 0.2,
     "18": 0.2857142857142857,
-    "19": 0.2857142857142857,
-    "20": 0.2857142857142857,
-    "21": 0.3333333333333333,
-    "22": 0.3333333333333333,
+    "19": 0.06896551724137931,
+    "20": 0.09393939393939393,
+    "21": 0.1468599033816425,
+    "22": 0.2222222222222222,
     "23": 0.3333333333333333,
-    "24": 0.4,
+    "24": 0.3333333333333333,
     "25": 0.6666666666666666,
     "26": 1.0,
     "27": 1.0,
@@ -514,7 +721,7 @@
     "34": 1.0,
     "35": 1.0,
     "36": 1.0,
-    "37": 1.0,
+    "37": 0.11942959001782531,
     "38": 1.0,
     "39": 1.0,
     "40": 1.0,
@@ -550,81 +757,92 @@
     "70": 0.23636363636363636,
     "71": 0.24444444444444444,
     "72": 0.4,
-    "73": 1.0
+    "73": 1.0,
+    "74": 0.3333333333333333,
+    "75": 0.2857142857142857,
+    "76": 0.2857142857142857,
+    "77": 0.3333333333333333,
+    "78": 0.3333333333333333,
+    "79": 0.4,
+    "80": 0.5
   },
   "gods": [
+    {
+      "id": "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmengine_llmengine",
+      "label": "LlmEngine",
+      "degree": 22
+    },
+    {
+      "id": "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_llmenginetest",
+      "label": "LlmEngineTest",
+      "degree": 22
+    },
+    {
+      "id": "core_llm_src_test_kotlin_ua_stozhar_core_llm_llmenginetest_fakenativebridge",
+      "label": "FakeNativeBridge",
+      "degree": 20
+    },
+    {
+      "id": "core_llm_src_main_cpp_stozhar_llm_jni_session",
+      "label": "Session",
+      "degree": 18
+    },
+    {
+      "id": "core_llm_src_main_cpp_stozhar_llm_jni_java_ua_stozhar_core_llm_jnillmbridge_nativegenerate",
+      "label": "Java_ua_stozhar_core_llm_JniLlmBridge_nativeGenerate()",
+      "degree": 16
+    },
+    {
+      "id": "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_jnillmbridge",
+      "label": "JniLlmBridge",
+      "degree": 16
+    },
+    {
+      "id": "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmnativebridge_nativegenerationresult",
+      "label": "NativeGenerationResult",
+      "degree": 15
+    },
     {
       "id": "scripts_setup_main",
       "label": "main()",
       "degree": 15
     },
     {
-      "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packversion_packversion",
-      "label": "PackVersion",
+      "id": "core_llm_src_main_kotlin_ua_stozhar_core_llm_llmmodels_generationparams",
+      "label": "GenerationParams",
       "degree": 14
     },
     {
-      "id": "docs_sources_stozhar_data_sources_verification_report_app_201",
-      "label": "Stozhar Data Sources — Verification Report (APP-201)",
-      "degree": 13
-    },
-    {
-      "id": "scripts_setup_info",
-      "label": "info()",
-      "degree": 12
-    },
-    {
-      "id": "scripts_setup_die",
-      "label": "die()",
-      "degree": 12
-    },
-    {
-      "id": "core_model_src_test_kotlin_ua_stozhar_core_model_datapacktest_datapacktest",
-      "label": "DataPackTest",
-      "degree": 11
-    },
-    {
-      "id": "agents_agents_md_stozhar_agent_manual",
-      "label": "AGENTS.md — Stozhar Agent Manual",
-      "degree": 11
-    },
-    {
-      "id": "docs_status_task_statuses",
-      "label": "Task statuses",
-      "degree": 10
-    },
-    {
-      "id": "docs_wiki_workflow_development_workflow",
-      "label": "Development Workflow",
-      "degree": 10
-    },
-    {
-      "id": "scripts_deploy_local_sh__entry",
-      "label": "deploy-local.sh script",
-      "degree": 9
+      "id": "core_model_src_main_kotlin_ua_stozhar_core_model_packversion_packversion",
+      "label": "PackVersion",
+      "degree": 14
     }
   ],
-  "surprises": [],
   "questions": [
     {
       "type": "bridge_node",
       "question": "Why does `AGENTS.md — Stozhar Agent Manual` connect `Agent Manual: Roles and Process` to `index.md`?",
-      "why": "High betweenness centrality (0.033) - this node is a cross-community bridge."
+      "why": "High betweenness centrality (0.014) - this node is a cross-community bridge."
     },
     {
       "type": "bridge_node",
-      "question": "Why does `Stozhar Status Board` connect `Status Board and Task Tracking` to `index.md`?",
-      "why": "High betweenness centrality (0.026) - this node is a cross-community bridge."
+      "question": "Why does `LlmEngine` connect `LlmEngine` to `LlmEngineTest`?",
+      "why": "High betweenness centrality (0.012) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `FakeNativeBridge` connect `LlmEngineTest` to `LlmEngine`, `JniLlmBridge`?",
+      "why": "High betweenness centrality (0.012) - this node is a cross-community bridge."
     },
     {
       "type": "verify_inferred",
-      "question": "Are the 4 inferred relationships involving `PackVersion` (e.g. with `.`accepts a full version descriptor`()` and `.`accepts optional fields and uppercase checksum`()`) actually correct?",
-      "why": "`PackVersion` has 4 INFERRED edges - model-reasoned connections that need verification."
+      "question": "Are the 5 inferred relationships involving `LlmEngine` (e.g. with `.cancelStopsActiveGeneration()` and `.chunkedPromptAndContextLimit()`) actually correct?",
+      "why": "`LlmEngine` has 5 INFERRED edges - model-reasoned connections that need verification."
     },
     {
       "type": "isolated_nodes",
-      "question": "What connects `PackType`, `SourceType`, `UpdateSignal` to the rest of the system?",
-      "why": "143 weakly-connected nodes found - possible documentation gaps or missing edges."
+      "question": "What connects `model`, `ctx`, `vocab` to the rest of the system?",
+      "why": "164 weakly-connected nodes found - possible documentation gaps or missing edges."
     },
     {
       "type": "low_cohesion",
@@ -633,13 +851,54 @@
     },
     {
       "type": "low_cohesion",
-      "question": "Should `index.md` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.12615384615384614 - nodes in this community are weakly interconnected."
-    },
-    {
-      "type": "low_cohesion",
       "question": "Should `Agent Manual: Roles and Process` be split into smaller, more focused modules?",
       "why": "Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected."
+    }
+  ],
+  "surprises": [
+    {
+      "source": "FakeNativeBridge",
+      "target": "GenerationParams",
+      "source_files": [
+        "core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt",
+        "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "FakeNativeBridge",
+      "target": "LlmTokenSink",
+      "source_files": [
+        "core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt",
+        "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "FakeNativeBridge",
+      "target": "LlmNativeBridge",
+      "source_files": [
+        "core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt",
+        "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "implements",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "FakeNativeBridge",
+      "target": "NativeGenerationResult",
+      "source_files": [
+        "core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt",
+        "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "cross-file semantic connection"
     }
   ]
 }

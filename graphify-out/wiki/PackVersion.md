@@ -1,6 +1,6 @@
 # PackVersion
 
-> 29 nodes · cohesion 0.12
+> 30 nodes · cohesion 0.12
 
 ## Key Concepts
 
@@ -21,6 +21,7 @@
 - **.differsFrom()** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 - **.`failed update keeps installed version and requires error message`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **.`stores a valid local path`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **String** (2 connections)
 - **.`accepts a full version descriptor`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 - **.`accepts optional fields and uppercase checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 - **.`differsFrom compares version identity`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
@@ -28,8 +29,7 @@
 - **Boolean** (1 connections)
 - **PackType** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
 - **PackState.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
-- **PackVersion.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
-- *... and 4 more nodes in this community*
+- *... and 5 more nodes in this community*
 
 ## Relationships
 
@@ -45,7 +45,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 92 (92%)
+- EXTRACTED: 94 (92%)
 - INFERRED: 8 (8%)
 - AMBIGUOUS: 0 (0%)
 

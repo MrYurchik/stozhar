@@ -1,28 +1,47 @@
 # stozhar_llm_jni.cpp
 
-> 7 nodes · cohesion 0.29
+> 59 nodes · cohesion 0.07
 
 ## Key Concepts
 
-- **Graphify and the Knowledge Graph** (7 connections) — `docs/wiki/graphify.md`
-- **After changing code or docs** (1 connections) — `docs/wiki/graphify.md`
-- **Artifacts** (1 connections) — `docs/wiki/graphify.md`
-- **Before coding** (1 connections) — `docs/wiki/graphify.md`
-- **How the wiki export works** (1 connections) — `docs/wiki/graphify.md`
-- **See also** (1 connections) — `docs/wiki/graphify.md`
-- **Troubleshooting** (1 connections) — `docs/wiki/graphify.md`
+- **stozhar_llm_jni.cpp** (24 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **Session** (18 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **Java_ua_stozhar_core_llm_JniLlmBridge_nativeGenerate()** (16 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **TokenEmitter** (11 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **JNIEnv** (10 connections)
+- **Java_ua_stozhar_core_llm_JniLlmBridge_nativeLoad()** (9 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **JNIEXPORT** (8 connections)
+- **jobject** (8 connections)
+- **build_sampler()** (6 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **Java_ua_stozhar_core_llm_JniLlmBridge_nativeUnload()** (6 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **jstring_to_utf8()** (6 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **string** (5 connections)
+- **Java_ua_stozhar_core_llm_JniLlmBridge_nativeCancel()** (5 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **Java_ua_stozhar_core_llm_JniLlmBridge_nativeResetCancel()** (5 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **throw_native_exception()** (5 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **token_to_piece()** (5 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **jlong** (5 connections)
+- **GeneratingGuard** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **Java_ua_stozhar_core_llm_JniLlmBridge_nativeTrimHeap()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **Java_ua_stozhar_core_llm_JniLlmBridge_nativeVersion()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **process_chunk()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **SamplerGuard** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **.append()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **.flush()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- **utf8_complete_prefix_len()** (4 connections) — `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
+- *... and 34 more nodes in this community*
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docs/wiki/graphify.md`
+- `core/llm/src/main/cpp/stozhar_llm_jni.cpp`
 
 ## Audit Trail
 
-- EXTRACTED: 13 (100%)
+- EXTRACTED: 236 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

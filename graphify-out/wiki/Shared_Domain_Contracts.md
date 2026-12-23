@@ -1,14 +1,15 @@
 # Shared Domain Contracts
 
-> 5 nodes · cohesion 0.40
+> 6 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **Fixed Decisions and ADR Process** (5 connections) — `docs/wiki/decisions.md`
-- **ADR process** (1 connections) — `docs/wiki/decisions.md`
-- **Product and platform** (1 connections) — `docs/wiki/decisions.md`
-- **Safety and content** (1 connections) — `docs/wiki/decisions.md`
-- **Technology** (1 connections) — `docs/wiki/decisions.md`
+- **Shared Domain Contracts** (6 connections) — `docs/wiki/domain-model.md`
+- **Device and guides** (1 connections) — `docs/wiki/domain-model.md`
+- **Packs and versions** (1 connections) — `docs/wiki/domain-model.md`
+- **See also** (1 connections) — `docs/wiki/domain-model.md`
+- **Sources and POI** (1 connections) — `docs/wiki/domain-model.md`
+- **Tests and boundaries** (1 connections) — `docs/wiki/domain-model.md`
 
 ## Relationships
 
@@ -16,11 +17,11 @@
 
 ## Source Files
 
-- `docs/wiki/decisions.md`
+- `docs/wiki/domain-model.md`
 
 ## Audit Trail
 
-- EXTRACTED: 9 (100%)
+- EXTRACTED: 11 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

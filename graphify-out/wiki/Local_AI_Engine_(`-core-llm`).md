@@ -1,15 +1,18 @@
 # Local AI Engine (`:core:llm`)
 
-> 6 nodes · cohesion 0.33
+> 9 nodes · cohesion 0.22
 
 ## Key Concepts
 
-- **Data Sources** (6 connections) — `docs/wiki/data-sources.md`
-- **Corrections and caveats found by APP-201** (1 connections) — `docs/wiki/data-sources.md`
-- **Device and packs** (1 connections) — `docs/wiki/data-sources.md`
-- **Rules** (1 connections) — `docs/wiki/data-sources.md`
-- **See also** (1 connections) — `docs/wiki/data-sources.md`
-- **Verified sources** (1 connections) — `docs/wiki/data-sources.md`
+- **Local AI Engine (`:core:llm`)** (8 connections) — `docs/wiki/local-ai.md`
+- **Native build** (2 connections) — `docs/wiki/local-ai.md`
+- **16 KB memory pages** (1 connections) — `docs/wiki/local-ai.md`
+- **Generation flow** (1 connections) — `docs/wiki/local-ai.md`
+- **JNI bridge** (1 connections) — `docs/wiki/local-ai.md`
+- **Kotlin API** (1 connections) — `docs/wiki/local-ai.md`
+- **Pinned llama.cpp** (1 connections) — `docs/wiki/local-ai.md`
+- **See also** (1 connections) — `docs/wiki/local-ai.md`
+- **Tests** (1 connections) — `docs/wiki/local-ai.md`
 
 ## Relationships
 
@@ -17,11 +20,11 @@
 
 ## Source Files
 
-- `docs/wiki/data-sources.md`
+- `docs/wiki/local-ai.md`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
+- EXTRACTED: 17 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
