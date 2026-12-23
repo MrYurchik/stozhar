@@ -87,6 +87,34 @@ Allowed statuses:
   rules during Gradle builds.
 - The app shows the source, source date and a link to the original.
 
+### Verified guide content (APP-404)
+
+Seven guides are published with `status: source_verified`. Each one is a
+verbatim copy of a single current MoH or DSNS document; sources are never
+merged.
+
+| Guide id | Topic | Publisher | Domain |
+|---|---|---|---|
+| `first-aid-basic` | Basic pre-medical aid for civilians | MoH | `medicine` |
+| `shelling-safety` | Shelling and bombardment response | DSNS | `safety` |
+| `blackout-safety` | Cooking, food storage and alternative power during a blackout | DSNS | `survival` |
+| `cbrn-radiation-chemical` | Radiation and chemical threat, evacuation rules | DSNS | `safety` |
+| `mine-safety` | Mine and explosive-hazard safety | DSNS | `safety` |
+| `water-disinfection` | Water disinfection and water-borne disease prevention | MoH | `survival` |
+| `warmth-hypothermia` | Hypothermia and frostbite first aid and prevention | DSNS | `medicine` |
+
+The source URL, publication and revision dates, checksums, verified numbers
+and doses, image findings and the two verification passes are recorded in
+[`docs/guides-content.md`](../../docs/guides-content.md). To change guide text
+you must change the source choice or obtain an updated original — never edit
+the wording to "fix" a typo in the source, and never relax the verifier.
+
+No PDF-derived guide is published: DSNS regional PDF memos sit behind a
+Cloudflare challenge and the Ukrainian TCCC materials are slide decks or a
+bilingual PDF with layout-dependent text layers. PLAN.md section 7 requires an
+owner decision for ambiguous PDF recognition, so a PDF source needs owner
+approval before it becomes a guide.
+
 ## Topics in scope
 
 Pre-medical aid, shelling/attack response, blackout, chemical and radiation

@@ -2,7 +2,7 @@
 
 > God node · 29 connections · `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 
-**Community:** [PackVersion](PackVersion.md)
+**Community:** [KiwixCatalogAdapter](KiwixCatalogAdapter.md)
 
 ## Connections by Relation
 

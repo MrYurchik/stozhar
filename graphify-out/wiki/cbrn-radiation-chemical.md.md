@@ -1,4 +1,4 @@
-# NNNN. Short decision title
+# cbrn-radiation-chemical.md
 
 > 12 nodes · cohesion 0.18
 
