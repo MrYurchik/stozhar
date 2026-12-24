@@ -34,7 +34,7 @@
 ## Relationships
 
 - [ZimItem](ZimItem.md) (14 shared connections)
-- [ZimBackend.kt](ZimBackend.kt.md) (10 shared connections)
+- [.toEntity](toEntity.md) (10 shared connections)
 - [FakeArchiveHandle](FakeArchiveHandle.md) (8 shared connections)
 - [ZimArchive](ZimArchive.md) (5 shared connections)
 - [ZimLibraryDataSource](ZimLibraryDataSource.md) (3 shared connections)

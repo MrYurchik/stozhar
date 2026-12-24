@@ -31,10 +31,10 @@
 
 ## Relationships
 
-- [DataSource](DataSource.md) (8 shared connections)
-- [SourceCheckException](SourceCheckException.md) (5 shared connections)
-- [OverpassEntry](OverpassEntry.md) (5 shared connections)
-- [PackType](PackType.md) (5 shared connections)
+- [DownloadRecord](DownloadRecord.md) (8 shared connections)
+- [PackVersion](PackVersion.md) (5 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (5 shared connections)
+- [DataSource](DataSource.md) (5 shared connections)
 - [PackUpdateChecker](PackUpdateChecker.md) (4 shared connections)
 - [SourceRegistryException](SourceRegistryException.md) (4 shared connections)
 - [create](create.md) (3 shared connections)

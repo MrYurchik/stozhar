@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **MapEngineState** (15 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
+- **MapEngineState** (18 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
 - **MapEngine** (13 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
 - **MapEngine.kt** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
 - **MapDefaults** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
@@ -34,7 +34,7 @@
 - [MapsforgeMapEngine](MapsforgeMapEngine.md) (4 shared connections)
 - [MapScreenContent](MapScreenContent.md) (2 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)
-- [MapReadyViewport](MapReadyViewport.md) (1 shared connections)
+- [MapPositionControls.kt](MapPositionControls.kt.md) (1 shared connections)
 
 ## Source Files
 
@@ -42,7 +42,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 78 (100%)
+- EXTRACTED: 81 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

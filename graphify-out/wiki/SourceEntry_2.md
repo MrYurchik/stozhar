@@ -11,7 +11,7 @@
 
 ### implements
 - HttpFileEntry `EXTRACTED`
-- [OverpassEntry](OverpassEntry.md) `EXTRACTED`
+- OverpassEntry `EXTRACTED`
 - BundledEntry `EXTRACTED`
 - HuggingFaceEntry `EXTRACTED`
 - KiwixEntry `EXTRACTED`
@@ -22,7 +22,7 @@
 - [OnboardingViewModel](OnboardingViewModel.md) `EXTRACTED`
 - SourceRegistry `EXTRACTED`
 - .sampleRegistry() `EXTRACTED`
-- [PackType](PackType.md) `EXTRACTED`
+- PackType `EXTRACTED`
 - .toEntry() `EXTRACTED`
 - .mapItems() `EXTRACTED`
 - .selectEntries() `EXTRACTED`

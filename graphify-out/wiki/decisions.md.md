@@ -26,7 +26,7 @@
 ## Relationships
 
 - [index.md](index.md.md) (2 shared connections)
-- [data-sources.md](data-sources.md.md) (1 shared connections)
+- [Data Sources](Data_Sources.md) (1 shared connections)
 - [Emergency Guides Content](Emergency_Guides_Content.md) (1 shared connections)
 
 ## Source Files

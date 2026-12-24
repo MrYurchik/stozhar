@@ -26,7 +26,7 @@
 ## Relationships
 
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (3 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 
 ## Source Files
 

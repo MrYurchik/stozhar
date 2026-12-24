@@ -1,31 +1,36 @@
 # .toEntity
 
-> 9 nodes · cohesion 0.36
+> 12 nodes · cohesion 0.26
 
 ## Key Concepts
 
-- **.toEntity()** (5 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **GuideIndexParser** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **.parseIndex()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **GuideIndexParser.kt** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **GuideIndexEntry** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **String** (3 connections)
-- **.stripFrontmatter()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **GuideIndexDocument** (1 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **List** (1 connections)
+- **ZimBackend.kt** (15 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **.open()** (7 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **createSearcher()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **readArchiveInfo()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **LibkiwixRuntime** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **Archive** (4 connections)
+- **ZimRuntime** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **.open()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **ensureNativeLoaded()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **Searcher** (3 connections)
+- **metadataOrNull()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **Context** (2 connections)
 
 ## Relationships
 
-- [GuideEntity](GuideEntity.md) (1 shared connections)
+- [ZimItem](ZimItem.md) (12 shared connections)
+- [executeSearch](executeSearch.md) (10 shared connections)
+- [ZimArchive](ZimArchive.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 27 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 55 (96%)
+- INFERRED: 2 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

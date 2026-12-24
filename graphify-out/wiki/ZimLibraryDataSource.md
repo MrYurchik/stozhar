@@ -34,7 +34,7 @@
 ## Relationships
 
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (9 shared connections)
-- [LibraryResource](LibraryResource.md) (5 shared connections)
+- [Int](Int.md) (5 shared connections)
 - [LibraryArchive](LibraryArchive.md) (5 shared connections)
 - [ZimArchive](ZimArchive.md) (4 shared connections)
 - [executeSearch](executeSearch.md) (3 shared connections)

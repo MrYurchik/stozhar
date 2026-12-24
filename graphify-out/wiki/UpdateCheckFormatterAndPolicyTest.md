@@ -35,7 +35,7 @@
 
 - [UpdateCheckSummary](UpdateCheckSummary.md) (3 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
-- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
+- [PoiRepository](PoiRepository.md) (1 shared connections)
 
 ## Source Files
 

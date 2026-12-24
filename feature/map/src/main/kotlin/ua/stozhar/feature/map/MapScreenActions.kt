@@ -24,6 +24,8 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import org.mapsforge.map.android.view.MapView
+import ua.stozhar.core.model.Poi
+import ua.stozhar.core.model.PoiCategory
 import ua.stozhar.core.ui.theme.StozharDimens
 
 /**
@@ -40,6 +42,12 @@ internal data class MapScreenActions(
     val onPinAtCenter: () -> Unit = {},
     val onCancelManualPinMode: () -> Unit = {},
     val onClearManualPin: () -> Unit = {},
+    val onTogglePoiLayer: () -> Unit = {},
+    val onTogglePoiCategory: (PoiCategory) -> Unit = {},
+    val onSelectPoi: (Poi) -> Unit = {},
+    val onShowPoiOnMap: (Poi) -> Unit = {},
+    val onClosePoiDetails: () -> Unit = {},
+    val onRetryPoiImport: () -> Unit = {},
     val attachMapView: (MapView) -> Unit = {},
     val detachMapView: () -> Unit = {},
 )

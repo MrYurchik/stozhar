@@ -5,7 +5,7 @@
 ## Key Concepts
 
 - **LocationModels.kt** (14 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **LocationFix** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **LocationFix** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **PositionStateControllerTest** (9 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
 - **GpsStatus** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **.dispatchLocation()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
@@ -33,9 +33,9 @@
 
 ## Relationships
 
-- [PositionStateController](PositionStateController.md) (8 shared connections)
+- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (8 shared connections)
 - [MapScreenContent](MapScreenContent.md) (4 shared connections)
-- [MapReadyViewport](MapReadyViewport.md) (3 shared connections)
+- [MapPositionControls.kt](MapPositionControls.kt.md) (3 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)
 
 ## Source Files
@@ -47,8 +47,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 88 (78%)
-- INFERRED: 25 (22%)
+- EXTRACTED: 88 (77%)
+- INFERRED: 26 (23%)
 - AMBIGUOUS: 0 (0%)
 
 ---

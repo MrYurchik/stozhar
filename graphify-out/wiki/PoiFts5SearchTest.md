@@ -5,20 +5,21 @@
 ## Key Concepts
 
 - **PoiFts5SearchTest** (19 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- **PoiDao** (16 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
+- **PoiEntity** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
 - **.search()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **.samplePois()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **PoiDao** (12 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- **PoiEntity** (11 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
-- **StozharDatabase** (9 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **StozharDatabase** (10 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
 - **.requireQuery()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **.pharmacy()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **builder()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
 - **create()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **List** (5 connections)
+- **String** (5 connections)
 - **.observeSearch()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
 - **GuideFts5Schema** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
 - **PoiFts5Schema** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
 - **.keepsFts5IndexInSyncOnUpdateAndDelete()** (4 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **List** (4 connections)
 - **.search()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
 - **.create()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
 - **.onCreate()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
@@ -28,7 +29,6 @@
 - **.findsUkrainianPoiByAddress()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **.requiresAllTermsAndSearchesAcrossNameAndAddress()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **.doesNotMixUkrainianAndLatinTokens()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.returnsEmptyResultsForBlankOrUnknownText()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - *... and 42 more nodes in this community*
 
 ## Relationships
@@ -49,7 +49,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 243 (100%)
+- EXTRACTED: 257 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -14,7 +14,7 @@
 
 ## Relationships
 
-- [BenchmarkModels.kt](BenchmarkModels.kt.md) (1 shared connections)
+- [PoiDao](PoiDao.md) (1 shared connections)
 
 ## Source Files
 

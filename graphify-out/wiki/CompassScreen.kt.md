@@ -24,7 +24,7 @@
 
 - [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (3 shared connections)
 - [CompassUiState](CompassUiState.md) (2 shared connections)
-- [ToolsScreen](ToolsScreen.md) (1 shared connections)
+- [PoiLayerController](PoiLayerController.md) (1 shared connections)
 - [drawCompassFace](drawCompassFace.md) (1 shared connections)
 
 ## Source Files

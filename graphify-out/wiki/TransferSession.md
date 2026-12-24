@@ -26,9 +26,9 @@
 - **.pumpBody()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.install()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **AttemptOutcome** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.prepare()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.partSize()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.reportedDownloaded()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
-- **.pausedOutcome()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - *... and 67 more nodes in this community*
 
 ## Relationships
@@ -52,7 +52,7 @@
 ## Audit Trail
 
 - EXTRACTED: 552 (99%)
-- INFERRED: 5 (1%)
+- INFERRED: 7 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

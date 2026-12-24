@@ -34,7 +34,7 @@
 ## Relationships
 
 - [LlmEngineTest](LlmEngineTest.md) (6 shared connections)
-- [LlmConfig](LlmConfig.md) (4 shared connections)
+- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (4 shared connections)
 - [GenerationParams](GenerationParams.md) (2 shared connections)
 - [LlmEngine](LlmEngine.md) (1 shared connections)
 

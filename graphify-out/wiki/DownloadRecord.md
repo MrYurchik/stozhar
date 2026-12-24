@@ -1,59 +1,62 @@
 # DownloadRecord
 
-> 24 nodes · cohesion 0.13
+> 30 nodes · cohesion 0.11
 
 ## Key Concepts
 
-- **DownloadRecord** (51 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **DownloadStore** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **String** (6 connections)
-- **fromSpec()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **.updateState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.updateAttempts()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **RoomDownloadStoreMappingTest** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
-- **.find()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **Long** (3 connections)
-- **.updateProgress()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **DownloadRecord.kt** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **.upsert()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.delete()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **Flow** (2 connections)
-- **.`record survives a round trip through the room entity`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
-- **.`entity from an older schema without total bytes falls back to expected size`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
-- **Float** (1 connections)
-- **Long** (1 connections)
-- **DownloadStore.kt** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **Int** (1 connections)
-- **List** (1 connections)
-- **RoomDownloadStoreMappingTest.kt** (1 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
+- **DataSource** (25 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
+- **.sampleRegistry()** (13 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
+- **OnboardingBundleCalculatorTest** (10 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
+- **.httpEntry()** (7 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
+- **PacksStateMapperTest** (7 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
+- **.hfEntry()** (6 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
+- **DataSourceTest** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
+- **.kiwixEntry()** (5 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
+- **.mapEntry()** (5 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
+- **.`uses live update size when available and excludes installed packs`()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
+- **.`merges installed pack with available update and disk size`()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
+- **.`overpass entry is flagged query-only and disables download and update`()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
+- **DataSource.kt** (3 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
+- **.`all installed bundle requires zero extra storage`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
+- **.`all unknown size downloadable bundle requires headroom storage`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
+- **String** (3 connections)
+- **.`downloading and paused actions match lifecycle state`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
+- **SourceType** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
+- **.`accepts remote sources with URL and metadata`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
+- **.`allows bundled source without URL`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
+- **.`rejects blank id and missing remote URL`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
+- **.`computes sizes from source entries and tracks unknown kiwix sizes`()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
+- **.`blocks bundles exceeding free storage at exact boundary`()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
+- **Long** (2 connections)
+- **DataSourceTest.kt** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
+- *... and 5 more nodes in this community*
 
 ## Relationships
 
-- [RoomDownloadStore](RoomDownloadStore.md) (7 shared connections)
-- [PackState](PackState.md) (6 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (5 shared connections)
-- [DataSource](DataSource.md) (5 shared connections)
-- [DownloadSpec](DownloadSpec.md) (4 shared connections)
-- [.run](run.md) (4 shared connections)
-- [.runDownload](runDownload.md) (4 shared connections)
-- [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
-- [PacksGateway](PacksGateway.md) (2 shared connections)
-- [FakeOnboardingGateway](FakeOnboardingGateway.md) (2 shared connections)
-- [FakePacksGateway](FakePacksGateway.md) (2 shared connections)
-- [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (8 shared connections)
+- [DataSource](DataSource.md) (7 shared connections)
+- [DownloadStore](DownloadStore.md) (5 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
+- [PackVersion](PackVersion.md) (2 shared connections)
+- [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (1 shared connections)
+- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
+- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
+- [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
+- [create](create.md) (1 shared connections)
+- [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
+- [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
+- `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
+- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
+- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 110 (92%)
-- INFERRED: 10 (8%)
+- EXTRACTED: 88 (68%)
+- INFERRED: 42 (32%)
 - AMBIGUOUS: 0 (0%)
 
 ---

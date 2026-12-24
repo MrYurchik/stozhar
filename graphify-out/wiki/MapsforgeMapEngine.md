@@ -4,15 +4,15 @@
 
 ## Key Concepts
 
-- **MapsforgeMapEngine** (19 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **MapsforgeMapEngine** (20 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **MapsforgeLayerHolder** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **.attachOfflineLayer()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **MapsforgeMapEngine.kt** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **ManagedTileRendererLayer** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **configureMapView()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **resolveRenderTheme()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **.attachMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **.detachMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **configureMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **openMapFile()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **MapViewHost()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
 - **MapView** (4 connections)
@@ -33,13 +33,12 @@
 
 ## Relationships
 
-- [PositionStateController](PositionStateController.md) (5 shared connections)
+- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (5 shared connections)
 - [MapEngineState](MapEngineState.md) (4 shared connections)
 - [MapEngineStateController](MapEngineStateController.md) (4 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)
-- [MapReadyViewport](MapReadyViewport.md) (1 shared connections)
+- [MapPositionControls.kt](MapPositionControls.kt.md) (1 shared connections)
 - [MapScreenContent](MapScreenContent.md) (1 shared connections)
-- [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (1 shared connections)
 - [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (1 shared connections)
 
 ## Source Files
@@ -49,8 +48,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 139 (96%)
-- INFERRED: 6 (4%)
+- EXTRACTED: 140 (97%)
+- INFERRED: 5 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

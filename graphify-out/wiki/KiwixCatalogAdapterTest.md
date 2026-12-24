@@ -30,7 +30,7 @@
 
 ## Relationships
 
-- [DataSource](DataSource.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files

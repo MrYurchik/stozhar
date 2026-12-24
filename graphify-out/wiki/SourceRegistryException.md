@@ -19,7 +19,7 @@
 ## Relationships
 
 - [SourceEntry](SourceEntry.md) (4 shared connections)
-- [PackType](PackType.md) (2 shared connections)
+- [DataSource](DataSource.md) (2 shared connections)
 - [LlmEngine](LlmEngine.md) (1 shared connections)
 - [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
 - [FakePacksGateway](FakePacksGateway.md) (1 shared connections)

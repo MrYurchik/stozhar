@@ -21,7 +21,7 @@
 
 ## Relationships
 
-- [OnboardingModels.kt](OnboardingModels.kt.md) (3 shared connections)
+- [.nearest](nearest.md) (3 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
 - [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)

@@ -1,4 +1,4 @@
-# data-sources.md
+# Data Sources
 
 > 19 nodes · cohesion 0.12
 
@@ -27,7 +27,7 @@
 ## Relationships
 
 - [index.md](index.md.md) (9 shared connections)
-- [On-Device LLM Candidates and Benchmark (`APP-602` / `CP-1`)](On-Device_LLM_Candidates_and_Benchmark_%28%60APP-602%60_-_%60CP-1%60%29.md) (1 shared connections)
+- [PositionStateController](PositionStateController.md) (1 shared connections)
 - [Stozhar Shelter Data Sources — Verification Report (APP-304)](Stozhar_Shelter_Data_Sources_%E2%80%94_Verification_Report_%28APP-304%29.md) (1 shared connections)
 - [Stozhar Data Sources — Verification Report (APP-201)](Stozhar_Data_Sources_%E2%80%94_Verification_Report_%28APP-201%29.md) (1 shared connections)
 - [decisions.md](decisions.md.md) (1 shared connections)

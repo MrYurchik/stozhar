@@ -39,7 +39,7 @@
 - [FakePacksGateway](FakePacksGateway.md) (2 shared connections)
 - [UpdateCheckSummary](UpdateCheckSummary.md) (1 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [DownloadStore](DownloadStore.md) (1 shared connections)
 
 ## Source Files
 

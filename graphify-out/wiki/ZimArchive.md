@@ -37,7 +37,7 @@
 - [executeSearch](executeSearch.md) (5 shared connections)
 - [ZimLibraryDataSource](ZimLibraryDataSource.md) (4 shared connections)
 - [FakeArchiveHandle](FakeArchiveHandle.md) (2 shared connections)
-- [ZimBackend.kt](ZimBackend.kt.md) (1 shared connections)
+- [.toEntity](toEntity.md) (1 shared connections)
 
 ## Source Files
 

@@ -33,9 +33,9 @@
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (6 shared connections)
+- [DownloadStore](DownloadStore.md) (6 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
-- [GuideDomain](GuideDomain.md) (2 shared connections)
+- [StozharTypeConverters](StozharTypeConverters.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadDao](DownloadDao.md) (1 shared connections)
@@ -43,7 +43,7 @@
 - [.runDownload](runDownload.md) (1 shared connections)
 - [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
+- [DataPackTest](DataPackTest.md) (1 shared connections)
 
 ## Source Files
 

@@ -1,4 +1,4 @@
-# OnboardingPrefs
+# DownloadCoordinator
 
 > 5 nodes · cohesion 0.50
 

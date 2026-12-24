@@ -37,7 +37,7 @@
 - [MapsforgeMapEngine](MapsforgeMapEngine.md) (4 shared connections)
 - [GeoPoint](GeoPoint.md) (3 shared connections)
 - [MapScreenContent](MapScreenContent.md) (3 shared connections)
-- [MapReadyViewport](MapReadyViewport.md) (1 shared connections)
+- [MapPositionControls.kt](MapPositionControls.kt.md) (1 shared connections)
 
 ## Source Files
 

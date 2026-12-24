@@ -1,57 +1,30 @@
 # PositionStateController
 
-> 41 nodes · cohesion 0.08
+> 8 nodes · cohesion 0.25
 
 ## Key Concepts
 
-- **PositionStateController** (24 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
-- **AndroidGpsLocationSource** (14 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **MapScreen()** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **buildMapScreenActions()** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
-- **MapScreen.kt** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **MapScreenEffects()** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **GpsLocationCallbacks** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **.startListening()** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **.start()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **createLocationSource()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
-- **handleRequestGps()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
-- **.onUnavailable()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **MapPositionBindings.kt** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
-- **handleLocationResume()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
-- **.onPermissionDenied()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **AndroidGpsLocationSource.kt** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **.onSearching()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **.onProviderDisabled()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **LocationManager** (2 connections)
-- **Boolean** (2 connections)
-- **.hasLocationPermission()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **.stop()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **Modifier** (2 connections)
-- **MapLoadingState()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **.onUnavailable()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
-- *... and 16 more nodes in this community*
+- **On-Device LLM Candidates and Benchmark (`APP-602` / `CP-1`)** (7 connections) — `docs/MODELS.md`
+- **1. Candidate matrix (verified 2026-12-23 in `docs/SOURCES.md`)** (2 connections) — `docs/MODELS.md`
+- **Licensing notes** (1 connections) — `docs/MODELS.md`
+- **2. Benchmark suite (50 Ukrainian prompts)** (1 connections) — `docs/MODELS.md`
+- **3. Metrics collected per prompt and model** (1 connections) — `docs/MODELS.md`
+- **4. Running CP-1 on a physical phone** (1 connections) — `docs/MODELS.md`
+- **5. CP-1 device results (pending)** (1 connections) — `docs/MODELS.md`
+- **6. Final selection and RAM thresholds (pending CP-1)** (1 connections) — `docs/MODELS.md`
 
 ## Relationships
 
-- [MapScreenContent](MapScreenContent.md) (9 shared connections)
-- [LocationModels.kt](LocationModels.kt.md) (8 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (5 shared connections)
-- [MapPackLocator](MapPackLocator.md) (2 shared connections)
-- [MapReadyViewport](MapReadyViewport.md) (1 shared connections)
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
-- [GeoPoint](GeoPoint.md) (1 shared connections)
+- [Data Sources](Data_Sources.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
+- `docs/MODELS.md`
 
 ## Audit Trail
 
-- EXTRACTED: 143 (92%)
-- INFERRED: 12 (8%)
+- EXTRACTED: 15 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

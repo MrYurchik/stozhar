@@ -26,8 +26,8 @@
 
 - [LlmEngine](LlmEngine.md) (7 shared connections)
 - [LlmEngineTest](LlmEngineTest.md) (5 shared connections)
-- [LlmConfig](LlmConfig.md) (2 shared connections)
-- [BenchmarkRunner](BenchmarkRunner.md) (2 shared connections)
+- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (2 shared connections)
+- [BenchmarkModels.kt](BenchmarkModels.kt.md) (2 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (2 shared connections)
 - [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
 - [.sampleReport](sampleReport.md) (1 shared connections)

@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (7 shared connections)
+- [DownloadStore](DownloadStore.md) (7 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)

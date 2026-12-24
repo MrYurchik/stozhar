@@ -35,7 +35,7 @@
 - [PackItemUiModel](PackItemUiModel.md) (2 shared connections)
 - [AndroidPacksGateway](AndroidPacksGateway.md) (2 shared connections)
 - [SourceEntry](SourceEntry.md) (2 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [DownloadStore](DownloadStore.md) (2 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
 - [PacksScreenContent](PacksScreenContent.md) (1 shared connections)
 - [UpdateCheckSummary](UpdateCheckSummary.md) (1 shared connections)

@@ -34,11 +34,11 @@
 ## Relationships
 
 - [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (10 shared connections)
-- [InMemorySharedPreferences](InMemorySharedPreferences.md) (10 shared connections)
+- [InMemorySharedPreferences](InMemorySharedPreferences.md) (9 shared connections)
 - [PackUpdateChecker](PackUpdateChecker.md) (6 shared connections)
-- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (3 shared connections)
+- [PoiRepository](PoiRepository.md) (3 shared connections)
 - [AndroidPacksGateway](AndroidPacksGateway.md) (3 shared connections)
-- [DataSource](DataSource.md) (3 shared connections)
+- [DownloadRecord](DownloadRecord.md) (3 shared connections)
 - [.completeUpdate](completeUpdate.md) (3 shared connections)
 - [PackState](PackState.md) (2 shared connections)
 - [UpdateCheckFormatter](UpdateCheckFormatter.md) (2 shared connections)

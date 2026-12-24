@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [ToolsScreen](ToolsScreen.md) (1 shared connections)
+- [PoiLayerController](PoiLayerController.md) (1 shared connections)
 
 ## Source Files
 
