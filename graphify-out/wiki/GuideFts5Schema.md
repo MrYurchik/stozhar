@@ -1,4 +1,4 @@
-# Shelter Data Sources
+# GuideFts5Schema
 
 > 6 nodes · cohesion 0.33
 

@@ -21,7 +21,7 @@
 
 - [SectionPlaceholderScreen](SectionPlaceholderScreen.md) (2 shared connections)
 - [ReportExporter](ReportExporter.md) (1 shared connections)
-- [Community 115](Community_115.md) (1 shared connections)
+- [SourceRegistryException](SourceRegistryException.md) (1 shared connections)
 
 ## Source Files
 

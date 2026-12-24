@@ -23,7 +23,7 @@
 ## Relationships
 
 - [DownloadRecord](DownloadRecord.md) (2 shared connections)
-- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (1 shared connections)
 
 ## Source Files
 
