@@ -1,4 +1,4 @@
-# formatAppVersion
+# OnboardingBundleUiModel
 
 > 10 nodes · cohesion 0.27
 
@@ -17,7 +17,7 @@
 
 ## Relationships
 
-- [AboutScreen](AboutScreen.md) (2 shared connections)
+- [ControllerHarness](ControllerHarness.md) (2 shared connections)
 
 ## Source Files
 

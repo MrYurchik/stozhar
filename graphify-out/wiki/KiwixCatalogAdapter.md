@@ -1,6 +1,6 @@
 # KiwixCatalogAdapter
 
-> 22 nodes · cohesion 0.20
+> 23 nodes · cohesion 0.20
 
 ## Key Concepts
 
@@ -23,6 +23,7 @@
 - **.resolveUrl()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
 - **Element** (3 connections)
 - **List** (2 connections)
+- **Document** (2 connections)
 - **Boolean** (1 connections)
 - **Instant** (1 connections)
 - **DocumentBuilder** (1 connections)
@@ -39,7 +40,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 105 (95%)
+- EXTRACTED: 107 (95%)
 - INFERRED: 6 (5%)
 - AMBIGUOUS: 0 (0%)
 

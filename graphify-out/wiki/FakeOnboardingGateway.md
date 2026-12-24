@@ -1,4 +1,4 @@
-# GuideFts5Schema
+# FakeOnboardingGateway
 
 > 6 nodes · cohesion 0.33
 

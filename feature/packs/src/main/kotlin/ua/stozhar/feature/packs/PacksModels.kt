@@ -99,6 +99,7 @@ data class PacksScreenActions(
     val onDismissDelete: () -> Unit,
     val onConfirmDelete: () -> Unit,
     val onDismissMessage: () -> Unit,
+    val onOpenOnboarding: (() -> Unit)? = null,
 )
 
 /** Transient feedback message shown in a banner on the packs screen. */

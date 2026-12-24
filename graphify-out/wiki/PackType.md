@@ -1,18 +1,18 @@
-# DataSource
+# PackType
 
 > 48 nodes · cohesion 0.09
 
 ## Key Concepts
 
-- **DataSource** (20 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
+- **DataSource** (25 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
 - **SourceRegistry** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **PackType** (11 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
 - **SourceEntryFactory** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **.httpFileEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **.kiwixEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **.toEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
-- **PackType** (9 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
+- **SourceRegistryException** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
 - **.overpassEntry()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
-- **SourceRegistryException** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
 - **UpdateSignal** (8 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
 - **.huggingFaceEntry()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **.bundledEntry()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
@@ -34,7 +34,7 @@
 ## Relationships
 
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (13 shared connections)
-- [GuideDomain](GuideDomain.md) (2 shared connections)
+- [StozharTypeConverters](StozharTypeConverters.md) (2 shared connections)
 - [SourceCheckException](SourceCheckException.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
@@ -55,8 +55,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 211 (85%)
-- INFERRED: 37 (15%)
+- EXTRACTED: 213 (83%)
+- INFERRED: 43 (17%)
 - AMBIGUOUS: 0 (0%)
 
 ---
