@@ -1,4 +1,4 @@
-# QueueDispatcher
+# ControllerHarness
 
 > 5 nodes · cohesion 0.29
 

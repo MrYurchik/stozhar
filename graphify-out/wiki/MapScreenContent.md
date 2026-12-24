@@ -1,26 +1,40 @@
 # MapScreenContent
 
-> 4 nodes · cohesion 0.50
+> 12 nodes · cohesion 0.19
 
 ## Key Concepts
 
-- **StozharFontScaleTest** (4 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
-- **StozharFontScaleTest.kt** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
-- **.aboutScreenRemainsReachableAtDoubleFontScale()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
-- **.bottomTabsRemainVisibleAndSwitchableAtDoubleFontScale()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
+- **StozharNavHost()** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharTheme()** (7 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **StozharApp.kt** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **.setDoubleFontScaleContent()** (3 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
+- **MainActivity** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **Modifier** (2 connections)
+- **NavHostController** (2 connections)
+- **MainActivity.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **ComponentActivity** (1 connections)
+- **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 
 ## Relationships
 
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (1 shared connections)
+- [MapEngineState](MapEngineState.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [AboutScreen](AboutScreen.md) (1 shared connections)
 
 ## Source Files
 
 - `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
+- `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 7 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 27 (63%)
+- INFERRED: 16 (37%)
 - AMBIGUOUS: 0 (0%)
 
 ---

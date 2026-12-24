@@ -31,7 +31,7 @@
 ## Relationships
 
 - [DataSource](DataSource.md) (1 shared connections)
-- [MapEngineStateController](MapEngineStateController.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 
 ## Source Files
 

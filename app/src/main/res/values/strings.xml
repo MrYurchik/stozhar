@@ -11,6 +11,7 @@
     <!-- Home screen -->
     <string name="home_intro">Офлайн-довідник для виживання. Карти, маршрути, Wikipedia, перевірені інструкції та локальний помічник працюють без інтернету після завантаження пакетів.</string>
     <string name="home_export_hint">Діагностичний звіт містить версію застосунку, модель пристрою та журнал подій — без координат, міток і тексту чату.</string>
+    <string name="home_guides_action">Екстрені інструкції</string>
     <string name="home_about_action">Про додаток</string>
 
     <!-- Placeholder screens for sections implemented in later tasks -->

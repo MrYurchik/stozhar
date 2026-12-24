@@ -1,39 +1,36 @@
 # SourceEntry
 
-> 17 nodes · cohesion 0.25
+> 11 nodes · cohesion 0.45
 
 ## Key Concepts
 
-- **.writeFile()** (13 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifierTest** (12 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **sha256Hex()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.zipBytes()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **ByteArray** (4 connections)
-- **.`accepts file matching the expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`accepts uppercase expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`open check rejects non zip garbage only when it is unreadable`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`opens a zip archive when no checksum is published`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`rejects a missing or empty file`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`rejects a truncated zip archive detected by the open check`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`reports a checksum mismatch with both digests`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifierTest.kt** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`opens a plain file when no checksum is published`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`reports a size mismatch before hashing`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **String** (2 connections)
-- **File** (1 connections)
+- **AboutScreen()** (10 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **AboutScreen.kt** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **Modifier** (6 connections)
+- **LicenseCard()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **SourceCard()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **AboutSection()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **AboutHeader()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **LinkErrorMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **rememberAppVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **String** (3 connections)
+- **AppVersion** (1 connections)
 
 ## Relationships
 
-- [.writeFile](writeFile.md) (1 shared connections)
+- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (2 shared connections)
+- [GeoPoint](GeoPoint.md) (2 shared connections)
+- [EmergencyNumbersBar](EmergencyNumbersBar.md) (1 shared connections)
+- [MapScreenContent](MapScreenContent.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 68 (99%)
-- INFERRED: 1 (1%)
+- EXTRACTED: 50 (89%)
+- INFERRED: 6 (11%)
 - AMBIGUOUS: 0 (0%)
 
 ---

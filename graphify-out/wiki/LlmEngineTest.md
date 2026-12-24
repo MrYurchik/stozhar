@@ -1,6 +1,6 @@
 # LlmEngineTest
 
-> 37 nodes · cohesion 0.20
+> 36 nodes · cohesion 0.20
 
 ## Key Concepts
 
@@ -29,14 +29,14 @@
 - **.cancel()** (6 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 - **.cancelWaitsForInFlightUnloadAndSkipsFreedHandle()** (6 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 - **.contextLimitStopReasonIsMapped()** (6 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
-- *... and 12 more nodes in this community*
+- *... and 11 more nodes in this community*
 
 ## Relationships
 
 - [JniLlmBridge](JniLlmBridge.md) (6 shared connections)
 - [GenerationParams](GenerationParams.md) (5 shared connections)
-- [LlmConfig](LlmConfig.md) (5 shared connections)
-- [QueueDispatcher](QueueDispatcher.md) (4 shared connections)
+- [MapsforgeMapEngine](MapsforgeMapEngine.md) (5 shared connections)
+- [ControllerHarness](ControllerHarness.md) (4 shared connections)
 - [LlmEngine](LlmEngine.md) (3 shared connections)
 
 ## Source Files
@@ -46,7 +46,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 299 (99%)
+- EXTRACTED: 298 (99%)
 - INFERRED: 3 (1%)
 - AMBIGUOUS: 0 (0%)
 

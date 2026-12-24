@@ -1,13 +1,12 @@
 # StozharThemeTest
 
-> 9 nodes · cohesion 0.36
+> 8 nodes · cohesion 0.36
 
 ## Key Concepts
 
 - **StozharThemeTest** (6 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
 - **.assertContrastAtLeast()** (5 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
 - **.contrastRatio()** (4 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
-- **Color** (3 connections)
 - **Double** (2 connections)
 - **.`background and base surfaces are pure black`()** (2 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
 - **.`foreground text keeps WCAG AA contrast on its container`()** (2 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
@@ -24,7 +23,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 26 (100%)
+- EXTRACTED: 23 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

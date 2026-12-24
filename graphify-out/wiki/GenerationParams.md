@@ -26,7 +26,7 @@
 
 - [LlmEngine](LlmEngine.md) (6 shared connections)
 - [LlmEngineTest](LlmEngineTest.md) (5 shared connections)
-- [LlmConfig](LlmConfig.md) (2 shared connections)
+- [MapsforgeMapEngine](MapsforgeMapEngine.md) (2 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (2 shared connections)
 
 ## Source Files

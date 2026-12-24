@@ -1,40 +1,27 @@
 # LlmConfig
 
-> 12 nodes · cohesion 0.23
+> 5 nodes · cohesion 0.90
 
 ## Key Concepts
 
-- **LlmConfig** (12 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **LlmModels.kt** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **.stopReasonFor()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **LlmException** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **LlmNativeException** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **GenerationEvent** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **Completed** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **StopReason** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **Token** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **.configRejectsInvalidValues()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
-- **RuntimeException** (2 connections)
-- **Int** (1 connections)
+- **DownloadNotifications.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **resolveFailureMessage()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **FailureMessage** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **Http** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **Resource** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
 
 ## Relationships
 
-- [LlmEngine](LlmEngine.md) (5 shared connections)
-- [LlmEngineTest](LlmEngineTest.md) (5 shared connections)
-- [GenerationParams](GenerationParams.md) (2 shared connections)
-- [JniLlmBridge](JniLlmBridge.md) (2 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [PackState](PackState.md) (3 shared connections)
 
 ## Source Files
 
-- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 42 (84%)
-- INFERRED: 8 (16%)
+- EXTRACTED: 23 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

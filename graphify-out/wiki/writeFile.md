@@ -36,7 +36,7 @@
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 
 ## Source Files

@@ -6,18 +6,28 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavGraph.Companion.findStartDestination
+import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavHostController
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
 import ua.stozhar.app.R
 import ua.stozhar.app.ui.AboutScreen
 import ua.stozhar.app.ui.HomeScreen
 import ua.stozhar.app.ui.SectionPlaceholderScreen
+import ua.stozhar.feature.guides.data.GuideAssetRepository
+import ua.stozhar.feature.guides.ui.GuideDetailScreen
+import ua.stozhar.feature.guides.ui.GuidesScreen
+import ua.stozhar.feature.guides.ui.GuidesViewModel
 import ua.stozhar.feature.map.MapScreen
 
 /**
@@ -56,6 +66,7 @@ fun StozharApp(modifier: Modifier = Modifier) {
     ) { innerPadding ->
         StozharNavHost(
             navController = navController,
+            onGuidesClick = { navController.navigate(GUIDES_ROUTE) },
             onAboutClick = { navController.navigate(ABOUT_ROUTE) },
             modifier =
                 Modifier
@@ -68,9 +79,13 @@ fun StozharApp(modifier: Modifier = Modifier) {
 @Composable
 private fun StozharNavHost(
     navController: NavHostController,
+    onGuidesClick: () -> Unit,
     onAboutClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    val context = LocalContext.current
+    val guidesRepository = remember(context) { GuidesRepositoryProvider.get(context) }
+
     NavHost(
         navController = navController,
         startDestination = StozharTopLevelDestination.HOME.route,
@@ -78,6 +93,7 @@ private fun StozharNavHost(
     ) {
         composable(StozharTopLevelDestination.HOME.route) {
             HomeScreen(
+                onGuidesClick = onGuidesClick,
                 onAboutClick = onAboutClick,
                 modifier = Modifier.testTag("screen_home"),
             )
@@ -85,27 +101,8 @@ private fun StozharNavHost(
         composable(StozharTopLevelDestination.MAP.route) {
             MapScreen(modifier = Modifier.testTag("screen_map"))
         }
-        composable(StozharTopLevelDestination.LIBRARY.route) {
-            SectionPlaceholderScreen(
-                titleRes = R.string.tab_library,
-                bodyRes = R.string.library_placeholder,
-                modifier = Modifier.testTag("screen_library"),
-            )
-        }
-        composable(StozharTopLevelDestination.ASSISTANT.route) {
-            SectionPlaceholderScreen(
-                titleRes = R.string.tab_assistant,
-                bodyRes = R.string.assistant_placeholder,
-                modifier = Modifier.testTag("screen_assistant"),
-            )
-        }
-        composable(StozharTopLevelDestination.TOOLS.route) {
-            SectionPlaceholderScreen(
-                titleRes = R.string.tab_tools,
-                bodyRes = R.string.tools_placeholder,
-                modifier = Modifier.testTag("screen_tools"),
-            )
-        }
+        addGuidesDestinations(navController = navController, guidesRepository = guidesRepository)
+        addPlaceholderDestinations()
         composable(ABOUT_ROUTE) {
             AboutScreen(
                 onBack = {
@@ -117,5 +114,63 @@ private fun StozharNavHost(
                 modifier = Modifier.testTag("screen_about"),
             )
         }
+    }
+}
+
+private fun NavGraphBuilder.addGuidesDestinations(
+    navController: NavHostController,
+    guidesRepository: GuideAssetRepository,
+) {
+    composable(GUIDES_ROUTE) {
+        val guidesViewModel: GuidesViewModel =
+            viewModel(factory = remember(guidesRepository) { GuidesViewModel.Factory(guidesRepository) })
+        GuidesScreen(
+            viewModel = guidesViewModel,
+            onGuideClick = { guideId -> navController.navigate(guideDetailRoute(guideId)) },
+            onBack = {
+                if (navController.currentDestination?.route == GUIDES_ROUTE) {
+                    navController.popBackStack()
+                }
+            },
+        )
+    }
+    composable(
+        route = GUIDE_DETAIL_ROUTE,
+        arguments = listOf(navArgument(GUIDE_DETAIL_ARG) { type = NavType.StringType }),
+    ) { entry ->
+        val guideId = entry.arguments?.getString(GUIDE_DETAIL_ARG).orEmpty()
+        GuideDetailScreen(
+            guideId = guideId,
+            repository = guidesRepository,
+            onBack = {
+                if (navController.currentDestination?.route == GUIDE_DETAIL_ROUTE) {
+                    navController.popBackStack()
+                }
+            },
+        )
+    }
+}
+
+private fun NavGraphBuilder.addPlaceholderDestinations() {
+    composable(StozharTopLevelDestination.LIBRARY.route) {
+        SectionPlaceholderScreen(
+            titleRes = R.string.tab_library,
+            bodyRes = R.string.library_placeholder,
+            modifier = Modifier.testTag("screen_library"),
+        )
+    }
+    composable(StozharTopLevelDestination.ASSISTANT.route) {
+        SectionPlaceholderScreen(
+            titleRes = R.string.tab_assistant,
+            bodyRes = R.string.assistant_placeholder,
+            modifier = Modifier.testTag("screen_assistant"),
+        )
+    }
+    composable(StozharTopLevelDestination.TOOLS.route) {
+        SectionPlaceholderScreen(
+            titleRes = R.string.tab_tools,
+            bodyRes = R.string.tools_placeholder,
+            modifier = Modifier.testTag("screen_tools"),
+        )
     }
 }

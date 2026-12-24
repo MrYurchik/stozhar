@@ -1,4 +1,4 @@
-# openExternalLink
+# EmergencyNumbersBar
 
 > 5 nodes · cohesion 0.40
 
@@ -12,7 +12,7 @@
 
 ## Relationships
 
-- [AboutScreen](AboutScreen.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 

@@ -18,8 +18,8 @@
 - .toSpec() `EXTRACTED`
 
 ### references
-- .persistOutcome() `EXTRACTED`
 - .run() `EXTRACTED`
+- .persistOutcome() `EXTRACTED`
 - .runDownload() `EXTRACTED`
 - .find() `EXTRACTED`
 - .upsert() `EXTRACTED`

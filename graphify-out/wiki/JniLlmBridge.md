@@ -35,7 +35,7 @@
 
 - [LlmEngineTest](LlmEngineTest.md) (6 shared connections)
 - [GenerationParams](GenerationParams.md) (2 shared connections)
-- [LlmConfig](LlmConfig.md) (2 shared connections)
+- [MapsforgeMapEngine](MapsforgeMapEngine.md) (2 shared connections)
 - [LlmEngine](LlmEngine.md) (1 shared connections)
 
 ## Source Files
