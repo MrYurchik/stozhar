@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Стожар Тест ШІ</string>
+    <string name="screen_title">Тестування локальних моделей (CP-1)</string>
+    <string name="screen_subtitle">50 українських питань • офлайн • відповіді, tok/s, RAM, нагрів</string>
+    <string name="label_model">Обрана модель (GGUF):</string>
+    <string name="model_not_selected">Файл GGUF ще не обрано</string>
+    <string name="action_pick_model">Обрати GGUF-файл</string>
+    <string name="action_run_full">Запустити всі 50 питань</string>
+    <string name="action_run_quick">Швидкий тест (5 питань)</string>
+    <string name="action_cancel">Скасувати</string>
+    <string name="action_export">Експортувати звіт (JSON + MD)</string>
+    <string name="status_idle">Готово до тестування. Оберіть .gguf файл моделі.</string>
+    <string name="status_copying">Копіювання моделі у внутрішнє сховище…</string>
+    <string name="status_running">Виконується %1$d/%2$d (%3$s)…</string>
+    <string name="status_progress_detail">Останній tok/s: %1$s | PSS: %2$.1f МіБ | Нагрів: %3$s | Батарея: %4$s °C</string>
+    <string name="status_done">Готово: %1$d виконано, %2$d помилок. Середній tok/s: %3$.2f, пік PSS: %4$.1f МіБ, макс. нагрів: %5$s.</string>
+    <string name="status_cancelled">Тестування скасовано користувачем.</string>
+    <string name="status_failed">Помилка: %1$s</string>
+    <string name="status_exported">Звіт збережено:
+%1$s
+%2$s</string>
+    <string name="status_export_empty">Спочатку завершіть щонайменше один тест моделі.</string>
+    <string name="models_discovered">Знайдено локальних файлів: %1$d</string>
+    <string name="value_na">н/д</string>
+</resources>
