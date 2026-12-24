@@ -1,52 +1,55 @@
 # MapsforgeMapEngine
 
-> 43 nodes · cohesion 0.11
+> 36 nodes · cohesion 0.10
 
 ## Key Concepts
 
-- **.writeFile()** (13 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifierTest** (12 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifier.kt** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.verify()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.verifyChecksum()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.openAndProbe()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **VerificationOutcome** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **File** (6 connections)
-- **.of()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **FileOpenCheck** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **DefaultFileVerifier** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **sha256Hex()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **ByteArray** (5 connections)
-- **.canOpen()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **IntegrityFailure** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **Unreadable** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **Valid** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **Invalid** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **FileVerifier** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.verify()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.toHex()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.readFully()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.hasZipHeader()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **ByteArray** (4 connections)
-- **.zipBytes()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- *... and 18 more nodes in this community*
+- **MapsforgeMapEngine** (20 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **MapsforgeLayerHolder** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **.attachOfflineLayer()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **MapsforgeMapEngine.kt** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **ManagedTileRendererLayer** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **resolveRenderTheme()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **.attachMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **.detachMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **configureMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **openMapFile()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **MapViewHost()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **MapView** (4 connections)
+- **.setZoom()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **MapDataStore** (4 connections)
+- **.destroyLayerAndCache()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **.cleanupFailedAttach()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **toEngineError()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **Context** (3 connections)
+- **.setCenter()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **Int** (3 connections)
+- **.panBy()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **.loadMap()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **File** (2 connections)
+- **.zoomIn()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **.zoomOut()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- *... and 11 more nodes in this community*
 
 ## Relationships
 
-- [DownloadSpec](DownloadSpec.md) (2 shared connections)
-- [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
-- [PauseControl](PauseControl.md) (1 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
+- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (5 shared connections)
+- [MapEngineState](MapEngineState.md) (4 shared connections)
+- [MapEngineStateController](MapEngineStateController.md) (4 shared connections)
+- [.writeFile](writeFile.md) (2 shared connections)
+- [PositionState](PositionState.md) (1 shared connections)
+- [MapScreenContent](MapScreenContent.md) (1 shared connections)
+- [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 197 (98%)
-- INFERRED: 4 (2%)
+- EXTRACTED: 140 (97%)
+- INFERRED: 5 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

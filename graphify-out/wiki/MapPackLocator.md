@@ -23,7 +23,7 @@
 ## Relationships
 
 - [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (2 shared connections)
-- [Poi](Poi.md) (1 shared connections)
+- [.writeFile](writeFile.md) (1 shared connections)
 
 ## Source Files
 

@@ -34,14 +34,14 @@
 ## Relationships
 
 - [.run](run.md) (5 shared connections)
-- [DownloadStore](DownloadStore.md) (5 shared connections)
+- [DownloadRecord](DownloadRecord.md) (5 shared connections)
 - [DownloadSpec](DownloadSpec.md) (4 shared connections)
 - [PauseControl](PauseControl.md) (2 shared connections)
 - [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (2 shared connections)
 - [.runDownload](runDownload.md) (1 shared connections)
 - [TransferSession](TransferSession.md) (1 shared connections)
-- [.enqueue](enqueue.md) (1 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (1 shared connections)
+- [.storageStats](storageStats.md) (1 shared connections)
+- [.spec](spec.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 

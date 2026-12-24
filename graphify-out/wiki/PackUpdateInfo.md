@@ -38,11 +38,11 @@
 - [PackUpdateChecker](PackUpdateChecker.md) (6 shared connections)
 - [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (3 shared connections)
 - [AndroidPacksGateway](AndroidPacksGateway.md) (3 shared connections)
-- [.sampleRegistry](sampleRegistry.md) (3 shared connections)
+- [DownloadCoordinator](DownloadCoordinator.md) (3 shared connections)
 - [.completeUpdate](completeUpdate.md) (3 shared connections)
 - [PackState](PackState.md) (2 shared connections)
 - [UpdateCheckFormatter](UpdateCheckFormatter.md) (2 shared connections)
-- [UpdateCheckSummary](UpdateCheckSummary.md) (2 shared connections)
+- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (2 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
 

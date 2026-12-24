@@ -30,8 +30,8 @@
 
 ## Relationships
 
-- [.sampleRegistry](sampleRegistry.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
+- [SourceRegistry](SourceRegistry.md) (1 shared connections)
 
 ## Source Files
 

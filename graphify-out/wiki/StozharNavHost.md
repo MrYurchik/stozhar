@@ -20,7 +20,7 @@
 
 - [StozharBottomBar](StozharBottomBar.md) (2 shared connections)
 - [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
-- [.onCreate](onCreate.md) (1 shared connections)
+- [Community 241](Community_241.md) (1 shared connections)
 - [AboutScreen](AboutScreen.md) (1 shared connections)
 - [HomeScreen.kt](HomeScreen.kt.md) (1 shared connections)
 - [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (1 shared connections)

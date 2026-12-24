@@ -19,7 +19,7 @@
 
 ## Relationships
 
-- [DownloadStore](DownloadStore.md) (4 shared connections)
+- [DownloadRecord](DownloadRecord.md) (4 shared connections)
 - [PauseControl](PauseControl.md) (3 shared connections)
 - [CoordinatesUiState](CoordinatesUiState.md) (2 shared connections)
 - [.run](run.md) (2 shared connections)

@@ -35,12 +35,12 @@
 
 - [DownloadRunnerTest](DownloadRunnerTest.md) (4 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (4 shared connections)
-- [DownloadStore](DownloadStore.md) (4 shared connections)
+- [DownloadRecord](DownloadRecord.md) (4 shared connections)
 - [TransferSession](TransferSession.md) (3 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (2 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [.spec](spec.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
-- [create](create.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 - [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 

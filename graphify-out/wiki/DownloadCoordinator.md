@@ -1,4 +1,4 @@
-# .sampleRegistry
+# DownloadCoordinator
 
 > 30 nodes · cohesion 0.11
 
@@ -33,16 +33,16 @@
 
 ## Relationships
 
-- [SourceEntry](SourceEntry.md) (8 shared connections)
+- [SourceRegistry](SourceRegistry.md) (8 shared connections)
 - [PackType](PackType.md) (7 shared connections)
-- [DownloadStore](DownloadStore.md) (5 shared connections)
+- [DownloadRecord](DownloadRecord.md) (5 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
-- [SourceVersion](SourceVersion.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (2 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (1 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
 - [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
-- [create](create.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 - [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
 - [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
 

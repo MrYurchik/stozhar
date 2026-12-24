@@ -1,4 +1,4 @@
-# UpdateCheckSummary
+# PackUpdateInfo.kt
 
 > 27 nodes · cohesion 0.10
 

@@ -20,13 +20,13 @@
 
 ## Relationships
 
-- [BenchmarkRunner](BenchmarkRunner.md) (5 shared connections)
+- [BenchmarkModels.kt](BenchmarkModels.kt.md) (5 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (4 shared connections)
 - [LlmEngineTest](LlmEngineTest.md) (4 shared connections)
 - [LlmEngine](LlmEngine.md) (3 shared connections)
 - [GenerationParams](GenerationParams.md) (2 shared connections)
 - [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
-- [BenchmarkModels.kt](BenchmarkModels.kt.md) (1 shared connections)
+- [.sampleReport](sampleReport.md) (1 shared connections)
 
 ## Source Files
 

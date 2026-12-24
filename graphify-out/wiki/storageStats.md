@@ -1,4 +1,4 @@
-# .enqueue
+# .storageStats
 
 > 12 nodes · cohesion 0.23
 

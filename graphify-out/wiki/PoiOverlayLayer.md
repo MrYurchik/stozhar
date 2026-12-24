@@ -20,9 +20,9 @@
 
 ## Relationships
 
-- [BenchmarkRunner](BenchmarkRunner.md) (7 shared connections)
+- [BenchmarkModels.kt](BenchmarkModels.kt.md) (7 shared connections)
 - [BenchmarkReportFormatter](BenchmarkReportFormatter.md) (2 shared connections)
-- [BenchmarkModels.kt](BenchmarkModels.kt.md) (2 shared connections)
+- [.sampleReport](sampleReport.md) (2 shared connections)
 - [BenchmarkActivity](BenchmarkActivity.md) (2 shared connections)
 - [AndroidBenchmarkMetricsSampler](AndroidBenchmarkMetricsSampler.md) (1 shared connections)
 - [BenchmarkCandidates](BenchmarkCandidates.md) (1 shared connections)

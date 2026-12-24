@@ -32,8 +32,8 @@
 - [OnboardingScreenContent](OnboardingScreenContent.md) (2 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
-- [DownloadStore](DownloadStore.md) (1 shared connections)
+- [SourceRegistry](SourceRegistry.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 
 ## Source Files
 

@@ -35,10 +35,10 @@
 
 - [PackUpdateInfo](PackUpdateInfo.md) (10 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
-- [.enqueue](enqueue.md) (1 shared connections)
+- [SourceRegistry](SourceRegistry.md) (2 shared connections)
+- [.storageStats](storageStats.md) (1 shared connections)
 - [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
-- [DownloadStore](DownloadStore.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 
 ## Source Files
 

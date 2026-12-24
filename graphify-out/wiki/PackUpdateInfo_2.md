@@ -23,7 +23,7 @@
 - .`toDownloadSpec returns null when required fields are missing`() `INFERRED`
 
 ### contains
-- PackUpdateInfo.kt `EXTRACTED`
+- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) `EXTRACTED`
 
 ### method
 - .toDownloadSpec() `EXTRACTED`

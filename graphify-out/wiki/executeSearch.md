@@ -20,7 +20,7 @@
 ## Relationships
 
 - [ZimItem](ZimItem.md) (12 shared connections)
-- [ZimSuggestion](ZimSuggestion.md) (10 shared connections)
+- [String](String.md) (10 shared connections)
 - [ZimArchive](ZimArchive.md) (1 shared connections)
 
 ## Source Files

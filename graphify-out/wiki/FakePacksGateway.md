@@ -35,14 +35,14 @@
 
 - [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (3 shared connections)
 - [PacksModels.kt](PacksModels.kt.md) (3 shared connections)
-- [DownloadStore](DownloadStore.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
 - [AndroidPacksGateway](AndroidPacksGateway.md) (2 shared connections)
 - [PacksViewModel](PacksViewModel.md) (1 shared connections)
-- [.sampleRegistry](sampleRegistry.md) (1 shared connections)
-- [SourceVersion](SourceVersion.md) (1 shared connections)
+- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
+- [SourceCheckException](SourceCheckException.md) (1 shared connections)
 - [PacksGateway](PacksGateway.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [SourceRegistry](SourceRegistry.md) (1 shared connections)
 - [GuidesViewModel](GuidesViewModel.md) (1 shared connections)
 
 ## Source Files

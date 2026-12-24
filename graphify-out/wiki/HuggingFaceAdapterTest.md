@@ -26,7 +26,7 @@
 ## Relationships
 
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (3 shared connections)
-- [.sampleRegistry](sampleRegistry.md) (1 shared connections)
+- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
 
 ## Source Files
 

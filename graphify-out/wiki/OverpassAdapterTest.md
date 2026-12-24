@@ -22,8 +22,8 @@
 
 ## Relationships
 
-- [OverpassEntry](OverpassEntry.md) (3 shared connections)
-- [.sampleRegistry](sampleRegistry.md) (1 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (3 shared connections)
+- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
 
 ## Source Files
 

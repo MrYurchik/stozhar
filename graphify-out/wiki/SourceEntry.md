@@ -1,61 +1,41 @@
 # SourceEntry
 
-> 24 nodes · cohesion 0.15
+> 11 nodes · cohesion 0.24
 
 ## Key Concepts
 
-- **SourceEntry** (34 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **SourceRegistry** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- **KiwixEntry** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **BundledEntry** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **load()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- **SourceEntry.kt** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **BundledSourceAdapter** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- **String** (5 connections)
-- **.`keeps entry invariants when constructed directly`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- **String** (4 connections)
-- **Long** (4 connections)
-- **SourceRegistry.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- **.byType()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- **.byPackType()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- **parse()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- **.byId()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- **.byPackId()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- **.`bundled entry stays installed and disables download and delete`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
-- **List** (2 connections)
-- **BundledSourceAdapter.kt** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- **Map** (1 connections)
-- **InputStream** (1 connections)
-- **AssetManager** (1 connections)
+- **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **.bundledEntry()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **SourceAdaptersTest** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **SourceAdapters** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **OkHttpClient** (3 connections)
+- **.`rejects a blank app version for bundled entries`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **SourceAdapters.kt** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **.`dispatches bundled entries to the app version adapter`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **String** (1 connections)
+- **SourceAdaptersTest.kt** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
 
 ## Relationships
 
-- [.sampleRegistry](sampleRegistry.md) (8 shared connections)
-- [SourceVersion](SourceVersion.md) (5 shared connections)
-- [OverpassEntry](OverpassEntry.md) (5 shared connections)
-- [PackType](PackType.md) (5 shared connections)
-- [PackUpdateChecker](PackUpdateChecker.md) (4 shared connections)
-- [GuidesViewModel](GuidesViewModel.md) (4 shared connections)
-- [create](create.md) (3 shared connections)
-- [HuggingFaceAdapter](HuggingFaceAdapter.md) (2 shared connections)
-- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
-- [PacksGateway](PacksGateway.md) (2 shared connections)
+- [SourceRegistry](SourceRegistry.md) (3 shared connections)
 - [SourceCheckException](SourceCheckException.md) (2 shared connections)
-- [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (2 shared connections)
+- [PackVersion](PackVersion.md) (1 shared connections)
+- [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (1 shared connections)
+- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 128 (93%)
-- INFERRED: 10 (7%)
+- EXTRACTED: 28 (76%)
+- INFERRED: 9 (24%)
 - AMBIGUOUS: 0 (0%)
 
 ---

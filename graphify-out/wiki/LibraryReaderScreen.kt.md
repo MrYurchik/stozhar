@@ -36,7 +36,7 @@
 - [DataSource](DataSource.md) (4 shared connections)
 - [LibraryResource](LibraryResource.md) (3 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (2 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (2 shared connections)
 - [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (1 shared connections)
 

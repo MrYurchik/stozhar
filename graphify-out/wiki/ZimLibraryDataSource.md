@@ -37,7 +37,7 @@
 - [LibraryResource](LibraryResource.md) (5 shared connections)
 - [LibraryScreen.kt](LibraryScreen.kt.md) (5 shared connections)
 - [ZimArchive](ZimArchive.md) (4 shared connections)
-- [ZimSuggestion](ZimSuggestion.md) (3 shared connections)
+- [String](String.md) (3 shared connections)
 - [LibraryBookmark](LibraryBookmark.md) (2 shared connections)
 - [ZimItem](ZimItem.md) (1 shared connections)
 - [drawCompassFace](drawCompassFace.md) (1 shared connections)
