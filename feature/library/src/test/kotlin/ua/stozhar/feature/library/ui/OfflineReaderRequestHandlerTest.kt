@@ -87,6 +87,10 @@ class OfflineReaderRequestHandlerTest {
             OfflineReaderResponse.HttpError(403, "Forbidden"),
             handler.handle("http://stozhar.zim.evil.example/A/x.html"),
         )
+        assertEquals(
+            OfflineReaderResponse.HttpError(403, "Forbidden"),
+            handler.handle("http://stozhar.zim/I/css/app.css"),
+        )
     }
 
     @Test

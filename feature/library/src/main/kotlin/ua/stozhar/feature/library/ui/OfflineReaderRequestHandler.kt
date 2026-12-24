@@ -49,7 +49,12 @@ internal class OfflineReaderRequestHandler(
         if (LibraryUrlResolver.isInlineLocalUrl(url)) {
             return OfflineReaderResponse.PassThrough
         }
-        val path = LibraryUrlResolver.extractZimPath(url)
+        val path =
+            if (LibraryUrlResolver.isSyntheticOriginUrl(url)) {
+                LibraryUrlResolver.extractZimPath(url)
+            } else {
+                null
+            }
         return when {
             path == null -> rejectNonArchiveUrl(url)
             path == currentPath -> OfflineReaderResponse.Document(articleHtml)
