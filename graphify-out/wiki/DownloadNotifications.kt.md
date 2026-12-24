@@ -1,4 +1,4 @@
-# SectionPlaceholderScreen
+# DownloadNotifications.kt
 
 > 9 nodes · cohesion 0.28
 
@@ -16,8 +16,8 @@
 
 ## Relationships
 
-- [AboutScreen](AboutScreen.md) (2 shared connections)
-- [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
+- [FakePacksGateway](FakePacksGateway.md) (2 shared connections)
+- [.writeFile](writeFile.md) (2 shared connections)
 
 ## Source Files
 

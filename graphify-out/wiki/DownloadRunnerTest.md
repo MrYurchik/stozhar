@@ -33,7 +33,7 @@
 - [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
 - [.runDownload](runDownload.md) (1 shared connections)
 - [TransferSession](TransferSession.md) (1 shared connections)
-- [.writeFile](writeFile.md) (1 shared connections)
+- [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 
 ## Source Files

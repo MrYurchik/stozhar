@@ -1,38 +1,36 @@
 # FakePacksGateway
 
-> 15 nodes · cohesion 0.22
+> 11 nodes · cohesion 0.45
 
 ## Key Concepts
 
-- **DownloadCoordinator** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **String** (5 connections)
-- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.resume()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.cancel()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.enqueue()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.pause()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.retry()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.setWifiOnly()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **Boolean** (2 connections)
-- **Flow** (2 connections)
-- **DownloadCoordinator.kt** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **Context** (1 connections)
-- **List** (1 connections)
+- **AboutScreen()** (10 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **AboutScreen.kt** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **Modifier** (6 connections)
+- **LicenseCard()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **SourceCard()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **AboutSection()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **AboutHeader()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **LinkErrorMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **rememberAppVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **String** (3 connections)
+- **AppVersion** (1 connections)
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
-- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
+- [DownloadNotifications.kt](DownloadNotifications.kt.md) (2 shared connections)
+- [DeviceCapabilityProfilerTest](DeviceCapabilityProfilerTest.md) (2 shared connections)
+- [drawCompassFace](drawCompassFace.md) (1 shared connections)
+- [DownloadDao](DownloadDao.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 49 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 50 (89%)
+- INFERRED: 6 (11%)
 - AMBIGUOUS: 0 (0%)
 
 ---

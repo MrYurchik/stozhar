@@ -1,0 +1,57 @@
+# Tools: Coordinates Converter (`:core:model`, `:feature:tools`)
+
+APP-503 implements an offline WGS84 <-> MGRS coordinates converter with one-tap
+copying. The pure Kotlin conversion math lives in `:core:model` so map, search,
+and marker features can reuse it without Android dependencies. The UI lives as
+the third tab (**Координати**) inside `ToolsScreen` in `:feature:tools`.
+
+## Components
+
+| File | Responsibility |
+|---|---|
+| `core/model/.../MgrsConverter.kt` | `MgrsCoordinate` and `MgrsConverter` (WGS84 <-> MGRS, UTM zone calculation with Norway/Svalbard exceptions, WGS84 decimal/DMS formatting and parsing) |
+| `core/model/src/test/.../MgrsConverterTest.kt` | Unit tests covering Ukrainian reference points, global points, precision truncation, special zones, polar rejection, invalid strings, and WGS84 parsing |
+| `feature/tools/.../coordinates/CoordinatesState.kt` | `CoordinateInputMode`, `CopiedCoordinate`, `CoordinatesUiState`, and pure transition helpers (`withConvertedInput`, `withInputMode`, `withPrecision`) |
+| `feature/tools/.../coordinates/CoordinatesScreen.kt` | Stateful `CoordinatesScreen` (Android `ClipboardManager`) and stateless OLED `CoordinatesContent` UI |
+| `feature/tools/src/test/.../coordinates/CoordinatesStateTest.kt` | Unit tests for default state, mode switching, error states, polar handling, and precision changes |
+| `feature/tools/.../ToolsScreen.kt` | Hosts `COMPASS`, `FLASHLIGHT`, and `COORDINATES` tabs |
+
+## Conversion details
+
+- **Ellipsoid & projection**: WGS84 ellipsoid with standard transverse Mercator
+  (UTM) series expansion (Snyder, USGS Professional Paper 1395), sub-centimeter
+  accuracy inside each 6-degree zone.
+- **Supported latitude range**: `[-80.0, 84.0)` (MGRS bands `C` through `X`,
+  omitting `I` and `O`). Polar UPS zones (`A`, `B`, `Y`, `Z`) are rejected by
+  `toMgrsOrNull` / `fromMgrsOrNull`.
+- **UTM exceptions**: handles Norway (`32V`) and Svalbard (`31X`, `33X`, `35X`,
+  `37X`).
+- **Precision**: `toMgrs(point, precision)` truncates (floors) easting and
+  northing into the containing grid square (`0..5`, where `5` is 1 m). Decoding
+  returns the center of the encoded grid square.
+- **Zero runtime dependencies**: `:core:model` uses only Kotlin stdlib, `java.util.Locale`,
+  and `kotlin.math`.
+- **Reference accuracy**: `MgrsConverterTest.matchesReferenceMgrsVectors` asserts
+  exact 1 m MGRS strings for 14 global points (including Kyiv, Lviv, Odesa,
+  Kharkiv, Uzhhorod and Simferopol) against vectors generated with the
+  GEOTRANS-based Python `mgrs` library, plus round-trip decoding within 1 m.
+
+## UI & accessibility
+
+- All user-visible strings are in Ukrainian in
+  `feature/tools/src/main/res/values/strings.xml`.
+- Pure-black OLED theme and `56 dp` minimum touch targets from `:core:ui`.
+- Pre-populated with Kyiv (Maidan Nezalezhnosti, `50.45010, 30.52340`) as an
+  offline example.
+- Offers three copyable output cards: WGS84 decimal, WGS84 DMS, and MGRS
+  (`100 m`, `10 m`, `1 m` precision selectors).
+- One-tap copy uses Android `ClipboardManager` and displays a polite `liveRegion`
+  confirmation banner.
+- Requires no runtime permissions and no network access.
+
+## See also
+
+- [domain-model.md](domain-model.md) — `:core:model` contracts
+- [tools-compass.md](tools-compass.md) — Compass tool in `:feature:tools`
+- [tools-flashlight.md](tools-flashlight.md) — Flashlight & SOS Morse tool in `:feature:tools`
+- [architecture.md](architecture.md) — module layout and dependency rules

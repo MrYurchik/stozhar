@@ -51,6 +51,10 @@ Package: `ua.stozhar.core.model`.
   `[-180, 180]`; invalid values throw `IllegalArgumentException`.
   `isValidLatitude`, `isValidLongitude` and `ofOrNull` support parsing
   external data without exceptions.
+- **`MgrsCoordinate` / `MgrsConverter`** — pure Kotlin WGS84 <-> MGRS
+  converter, UTM zone calculator (with Norway/Svalbard exceptions), and
+  WGS84 decimal/DMS formatter and parser. Supports latitude bands `C..X`
+  (`[-80, 84)`), precision `0..5`, and zero external dependencies.
 - **`Poi`** — a point of interest.
   Fields: `id`, `name`, `category`, `location`, optional `sourceId`,
   `address`, `phone`, `openingHours`.

@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [DeviceCapabilityProfilerTest](DeviceCapabilityProfilerTest.md) (1 shared connections)
+- [AndroidDeviceProbe](AndroidDeviceProbe.md) (1 shared connections)
 
 ## Source Files
 

@@ -12,7 +12,7 @@
 
 ## Relationships
 
-- [AboutScreen](AboutScreen.md) (1 shared connections)
+- [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
 
 ## Source Files
 

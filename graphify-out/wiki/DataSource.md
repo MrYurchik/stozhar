@@ -34,8 +34,8 @@
 ## Relationships
 
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (13 shared connections)
-- [GuideDomain](GuideDomain.md) (2 shared connections)
-- [SourceVersion](SourceVersion.md) (2 shared connections)
+- [StozharTypeConverters](StozharTypeConverters.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)

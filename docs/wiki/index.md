@@ -39,6 +39,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 | [local-ai.md](local-ai.md) | `:core:llm` llama.cpp pin, JNI bridge, engine API, 16 KB pages and tests | Working on local inference, assistant or model tasks |
 | [tools-compass.md](tools-compass.md) | `:feature:tools` offline compass, sensor accuracy, calibration prompt and missing-magnetometer fallback | Working on the Tools tab, compass or sensor-backed tools |
 | [tools-flashlight.md](tools-flashlight.md) | `:feature:tools` offline flashlight, ITU SOS Morse timing, lifecycle-safe torch control and `ToolsScreen` tab host | Working on the Tools tab, flashlight, SOS signaling or CameraManager torch |
+| [tools-coordinates.md](tools-coordinates.md) | `:core:model` & `:feature:tools` offline WGS84 <-> MGRS converter with one-tap copy | Working on coordinate conversion, MGRS formatting/parsing or the Tools tab |
 
 ## Graph entry points
 
