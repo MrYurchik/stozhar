@@ -124,8 +124,10 @@ This matches `DownloadRuntime` (`filesDir/packs`) and the
   manual pin mode/clear callbacks, the POI filter panel, detail card, status
   states, nearest POI list, the hidden-controls-while-expanded layout contract
   (right-edge nearest-row taps open the detail card and collapse the panel),
-  detail-card suppression while the panel is open, and capped viewport-count
-  labels; `PoiRepositoryTest` imports a Mapsforge v5 `.poi` fixture through the
+  re-tapping the already-selected nearest row while the panel is open
+  (collapses the panel and restores the detail card), detail-card suppression
+  while the panel is open, and capped viewport-count labels;
+  `PoiRepositoryTest` imports a Mapsforge v5 `.poi` fixture through the
   bundled SQLite driver into Room and verifies nearest-POI ranking on Kyiv test
   coordinates, category filters, viewport bounds, truncation reporting,
   idempotent re-import and the missing-pack state.

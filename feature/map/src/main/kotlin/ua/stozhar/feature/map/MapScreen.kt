@@ -334,9 +334,11 @@ private fun MapReadyViewport(
 ) {
     var poiPanelExpanded by rememberSaveable { mutableStateOf(false) }
     // Selecting a POI (nearest row or map marker) collapses the panel so the
-    // detail card is never drawn over a half-visible filter panel.
-    LaunchedEffect(poiState.selectedPoi?.id) {
-        if (poiState.selectedPoi != null) {
+    // detail card is never drawn over a half-visible filter panel. Keyed on the
+    // selection event rather than the selected id so re-selecting the
+    // already-selected POI still collapses the panel.
+    LaunchedEffect(poiState.selectionEvent) {
+        if (poiState.selectionEvent > 0L) {
             poiPanelExpanded = false
         }
     }
@@ -425,7 +427,12 @@ private fun MapTopOverlays(
             onExpandedChange = onPoiPanelExpandedChange,
             onTogglePoiLayer = actions.onTogglePoiLayer,
             onToggleCategory = actions.onTogglePoiCategory,
-            onSelectPoi = actions.onSelectPoi,
+            onSelectPoi = { poi ->
+                // Collapse from the tap itself so re-selecting the current POI
+                // cannot leave the panel expanded over the detail card.
+                onPoiPanelExpandedChange(false)
+                actions.onSelectPoi(poi)
+            },
             onRetryImport = actions.onRetryPoiImport,
             panelMaxHeight = panelMaxHeight,
         )

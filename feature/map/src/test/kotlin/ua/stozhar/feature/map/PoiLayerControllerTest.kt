@@ -108,6 +108,30 @@ class PoiLayerControllerTest {
     }
 
     @Test
+    fun reSelectingTheSamePoiBumpsSelectionEvent() {
+        val controller = PoiLayerController()
+        val initialEvent = controller.state.value.selectionEvent
+
+        controller.selectPoi(pharmacy)
+        val firstEvent = controller.state.value.selectionEvent
+        assertTrue(firstEvent > initialEvent)
+
+        // Re-selecting the same POI keeps the selection but still emits a new
+        // event, so the map UI can collapse the filter panel on the re-tap.
+        controller.selectPoi(pharmacy)
+        assertEquals(pharmacy, controller.state.value.selectedPoi)
+        assertTrue(controller.state.value.selectionEvent > firstEvent)
+
+        val eventAfterSelect = controller.state.value.selectionEvent
+        controller.selectPoi(null)
+        assertNull(controller.state.value.selectedPoi)
+        assertEquals(eventAfterSelect, controller.state.value.selectionEvent)
+
+        controller.selectPoi(null)
+        assertEquals(eventAfterSelect, controller.state.value.selectionEvent)
+    }
+
+    @Test
     fun tracksTruncatedViewportFlagUntilClustersAreClearedOrReplaced() {
         val controller = PoiLayerController()
 

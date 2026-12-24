@@ -120,6 +120,12 @@ data class PoiLayerState(
     val selectedPoi: Poi? = null,
     val nearest: List<PoiDistance> = emptyList(),
     val isViewportTruncated: Boolean = false,
+    /**
+     * Monotonic counter bumped on every non-null selection, including
+     * re-selecting the already-selected POI, so observers can react to the
+     * selection action even when [selectedPoi] does not change.
+     */
+    val selectionEvent: Long = 0L,
 ) {
     /** Number of POIs represented by the clusters of the current viewport. */
     val visiblePoiCount: Int get() = clusters.sumOf { cluster -> cluster.count }

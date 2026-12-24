@@ -568,6 +568,55 @@ class MapScreenTest {
     }
 
     @Test
+    fun poiNearestRowRetapOfSelectedPoiCollapsesPanelAndShowsDetailCard() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        AndroidGraphicFactory.createInstance(app)
+        val pharmacy = poi("poi/pharmacy", "Аптека «Дніпро»", PoiCategory.PHARMACY, 50.4510, 30.5234)
+        var poiState by
+            mutableStateOf(
+                PoiLayerState(
+                    status = PoiLayerStatus.Ready(importedCount = 7),
+                    selectedPoi = pharmacy,
+                    nearest = listOf(PoiDistance(pharmacy, distanceMeters = 100.0)),
+                ),
+            )
+
+        composeRule.setContent {
+            StozharTheme {
+                MapScreenContent(
+                    state = readyState(),
+                    poiState = poiState,
+                    actions =
+                        MapScreenActions(
+                            onSelectPoi = { poi -> poiState = poiState.copy(selectedPoi = poi) },
+                            onClosePoiDetails = { poiState = poiState.copy(selectedPoi = null) },
+                        ),
+                )
+            }
+        }
+
+        // POI A is already selected and its detail card is visible.
+        composeRule.onNodeWithTag("poi_detail_card").assertIsDisplayed()
+
+        // Expanding the panel hides the card without dropping the selection.
+        composeRule.onNodeWithTag("poi_panel_toggle").performClick()
+        composeRule.onNodeWithTag("poi_filter_panel").assertIsDisplayed()
+        composeRule.onNodeWithTag("poi_detail_card").assertDoesNotExist()
+
+        // Tapping the already-selected POI's nearest row again must collapse
+        // the panel and bring the card back, even though the selected id does
+        // not change. (The map-marker re-tap path goes through
+        // PoiLayerController.selectPoi and cannot be driven from
+        // MapScreenContent tests; PoiLayerControllerTest covers its event.)
+        composeRule.onAllNodesWithTag("poi_nearest_item")[0].performClick()
+        composeRule.waitForIdle()
+
+        assertEquals(pharmacy, poiState.selectedPoi)
+        composeRule.onNodeWithTag("poi_filter_panel").assertDoesNotExist()
+        composeRule.onNodeWithTag("poi_detail_card").assertIsDisplayed()
+    }
+
+    @Test
     fun poiPanelExpandedHidesDetailCardUntilCategoryIsToggledOff() {
         val app = ApplicationProvider.getApplicationContext<Application>()
         AndroidGraphicFactory.createInstance(app)

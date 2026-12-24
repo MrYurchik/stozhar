@@ -74,8 +74,20 @@ class PoiLayerController {
         }
     }
 
+    /**
+     * Selects [poi], or clears the selection with `null`.
+     *
+     * Every non-null selection bumps [PoiLayerState.selectionEvent] so
+     * re-selecting the already-selected POI still emits new state and remains
+     * observable by the UI.
+     */
     fun selectPoi(poi: Poi?) {
-        _state.update { current -> current.copy(selectedPoi = poi) }
+        _state.update { current ->
+            current.copy(
+                selectedPoi = poi,
+                selectionEvent = if (poi != null) current.selectionEvent + 1 else current.selectionEvent,
+            )
+        }
     }
 
     fun setNearest(nearest: List<PoiDistance>) {
