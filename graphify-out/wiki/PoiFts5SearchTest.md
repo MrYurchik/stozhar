@@ -33,8 +33,8 @@
 
 ## Relationships
 
-- [GuideEntity](GuideEntity.md) (2 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [Community 69](Community_69.md) (2 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
 
 ## Source Files
 

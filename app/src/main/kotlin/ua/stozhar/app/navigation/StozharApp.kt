@@ -29,6 +29,7 @@ import ua.stozhar.feature.guides.ui.GuideDetailScreen
 import ua.stozhar.feature.guides.ui.GuidesScreen
 import ua.stozhar.feature.guides.ui.GuidesViewModel
 import ua.stozhar.feature.map.MapScreen
+import ua.stozhar.feature.tools.compass.CompassScreen
 
 /**
  * Root composable: bottom navigation between the five top-level tabs plus the
@@ -103,6 +104,11 @@ private fun StozharNavHost(
         }
         addGuidesDestinations(navController = navController, guidesRepository = guidesRepository)
         addPlaceholderDestinations()
+        composable(StozharTopLevelDestination.TOOLS.route) {
+            CompassScreen(
+                modifier = Modifier.testTag("screen_tools"),
+            )
+        }
         composable(ABOUT_ROUTE) {
             AboutScreen(
                 onBack = {
@@ -164,13 +170,6 @@ private fun NavGraphBuilder.addPlaceholderDestinations() {
             titleRes = R.string.tab_assistant,
             bodyRes = R.string.assistant_placeholder,
             modifier = Modifier.testTag("screen_assistant"),
-        )
-    }
-    composable(StozharTopLevelDestination.TOOLS.route) {
-        SectionPlaceholderScreen(
-            titleRes = R.string.tab_tools,
-            bodyRes = R.string.tools_placeholder,
-            modifier = Modifier.testTag("screen_tools"),
         )
     }
 }

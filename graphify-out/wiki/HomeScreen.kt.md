@@ -20,8 +20,8 @@
 ## Relationships
 
 - [SectionPlaceholderScreen](SectionPlaceholderScreen.md) (2 shared connections)
-- [ReportExporter](ReportExporter.md) (1 shared connections)
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- [Community 22](Community_22.md) (1 shared connections)
+- [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
 
 ## Source Files
 

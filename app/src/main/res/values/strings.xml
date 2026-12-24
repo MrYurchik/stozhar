@@ -17,8 +17,7 @@
     <!-- Placeholder screens for sections implemented in later tasks -->
     <string name="section_in_development">Розділ у розробці</string>
     <string name="library_placeholder">Тут з’явиться офлайн-бібліотека Wikipedia та збережені матеріали.</string>
-    <string name="assistant_placeholder">Тут з’явиться локальний AI-помічник, який працює без інтернету.</string>
-    <string name="tools_placeholder">Тут з’являться компас, ліхтарик із SOS, координати та інші інструменти.</string>
+    <string name="assistant_placeholder">Тут з’являться локальний AI-помічник, який працює без інтернету.</string>
 
     <!-- About screen -->
     <string name="about_title">Про додаток</string>
