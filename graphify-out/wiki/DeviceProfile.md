@@ -31,7 +31,7 @@
 
 ## Relationships
 
-- [GeoPoint](GeoPoint.md) (7 shared connections)
+- [.nearest](nearest.md) (7 shared connections)
 - [NearestPoiSearchTest](NearestPoiSearchTest.md) (6 shared connections)
 - [BenchmarkMetrics](BenchmarkMetrics.md) (5 shared connections)
 - [create](create.md) (5 shared connections)

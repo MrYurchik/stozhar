@@ -91,6 +91,47 @@ private fun CoordinatesUiState.withParsedPoint(
     )
 }
 
+/**
+ * Rebuilds a [CoordinatesUiState] from the user-editable fields persisted
+ * across Activity recreation (rotation, font-scale change, «Don't keep
+ * activities»).
+ *
+ * [inputText], [inputMode] and [precision] are saved; the derived fields
+ * (parsed point, formatted outputs, error message) are recomputed so the
+ * restored state is identical to typing the same input. The transient copy
+ * confirmation is intentionally cleared.
+ *
+ * When the resolved [point] is supplied, the outputs are derived from it
+ * instead of re-parsing [inputText]. That keeps the restored state exactly
+ * equal to the state before recreation even when a precision change rewrote an
+ * MGRS input to a truncated grid reference while the full-precision point was
+ * still kept for the WGS84 outputs.
+ */
+fun restoreCoordinatesUiState(
+    inputMode: CoordinateInputMode,
+    inputText: String,
+    precision: Int,
+    point: GeoPoint? = null,
+): CoordinatesUiState {
+    val safePrecision = precision.coerceIn(0, MgrsCoordinate.MAX_PRECISION)
+    val empty =
+        CoordinatesUiState(
+            inputMode = inputMode,
+            inputText = inputText,
+            precision = safePrecision,
+            point = null,
+            wgs84Decimal = "",
+            wgs84Dms = "",
+            mgrs = "",
+            errorMessageRes = null,
+            copiedCoordinate = null,
+        )
+    if (point != null) {
+        return empty.withParsedPoint(point, safePrecision)
+    }
+    return empty.withConvertedInput(input = inputText, mode = inputMode, precision = safePrecision)
+}
+
 private fun invalidInputError(mode: CoordinateInputMode): Int =
     when (mode) {
         CoordinateInputMode.WGS84 -> R.string.coordinates_error_invalid_wgs84

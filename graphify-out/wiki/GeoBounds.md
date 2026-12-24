@@ -1,4 +1,4 @@
-# Community 254
+# GeoBounds
 
 > 12 nodes · cohesion 0.26
 

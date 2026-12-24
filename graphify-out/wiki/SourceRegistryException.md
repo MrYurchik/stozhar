@@ -1,42 +1,31 @@
 # SourceRegistryException
 
-> 18 nodes · cohesion 0.28
+> 9 nodes · cohesion 0.22
 
 ## Key Concepts
 
-- **drawCompassFace()** (11 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
-- **CompassDial.kt** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
-- **CompassDial()** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
-- **drawCardinalLabels()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
-- **Offset** (7 connections)
-- **Float** (6 connections)
-- **drawUprightCardinalLabel()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
-- **drawNorthMarker()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
-- **rememberCardinalDialLabels()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
-- **drawDegreeTicks()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
-- **CardinalDialLabel** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
-- **CompassDialColors** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
-- **List** (3 connections)
-- **Color** (3 connections)
-- **TextMeasurer** (2 connections)
-- **Modifier** (1 connections)
-- **TextLayoutResult** (1 connections)
-- **Int** (1 connections)
+- **Алгоритм дій під час обстрілів** (5 connections) — `content/guides/guides/shelling-safety.md`
+- **shelling-safety.md** (4 connections) — `content/guides/guides/shelling-safety.md`
+- **Види обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **Правила поведінки під час обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **У приміщенні** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **У транспорті** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **На вулиці** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **Дії після обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **Чого не можна робити під час обстрілів та бомбардувань** (1 connections) — `content/guides/guides/shelling-safety.md`
 
 ## Relationships
 
-- [Community 256](Community_256.md) (1 shared connections)
-- [ZIM Engine (`:core:zim`)](ZIM_Engine_%28%60-core-zim%60%29.md) (1 shared connections)
-- [QueueDispatcher](QueueDispatcher.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- `content/guides/guides/shelling-safety.md`
 
 ## Audit Trail
 
-- EXTRACTED: 87 (97%)
-- INFERRED: 3 (3%)
+- EXTRACTED: 16 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

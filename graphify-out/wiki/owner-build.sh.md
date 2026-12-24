@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **GeoPoint** (66 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
+- **GeoPoint** (67 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
 - **Poi** (25 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
 - **ofOrNull()** (5 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
 - **GeoPointTest** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/GeoPointTest.kt`
@@ -37,7 +37,7 @@
 - [GuidesScreen.kt](GuidesScreen.kt.md) (3 shared connections)
 - [PositionStateController](PositionStateController.md) (2 shared connections)
 - [StozharNavigationTest](StozharNavigationTest.md) (2 shared connections)
-- [.query](query.md) (2 shared connections)
+- [ZimSuggestion](ZimSuggestion.md) (2 shared connections)
 - [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (1 shared connections)
 - [.onCreate](onCreate.md) (1 shared connections)
 - [ExternalLinkConfirmationDialog](ExternalLinkConfirmationDialog.md) (1 shared connections)
@@ -56,7 +56,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 121 (75%)
+- EXTRACTED: 122 (75%)
 - INFERRED: 41 (25%)
 - AMBIGUOUS: 0 (0%)
 

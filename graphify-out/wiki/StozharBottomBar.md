@@ -40,7 +40,7 @@
 - [__init__.py](__init__.py.md) (1 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [PoiTagMapperTest](PoiTagMapperTest.md) (1 shared connections)
-- [GeoPoint](GeoPoint.md) (1 shared connections)
+- [.nearest](nearest.md) (1 shared connections)
 
 ## Source Files
 

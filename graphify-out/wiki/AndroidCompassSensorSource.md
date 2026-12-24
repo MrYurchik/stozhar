@@ -37,7 +37,7 @@
 - [OnboardingGateway](OnboardingGateway.md) (4 shared connections)
 - [DeviceProfile](DeviceProfile.md) (4 shared connections)
 - [PoiRepositoryTest](PoiRepositoryTest.md) (3 shared connections)
-- [GeoPoint](GeoPoint.md) (2 shared connections)
+- [.nearest](nearest.md) (2 shared connections)
 - [__init__.py](__init__.py.md) (2 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
 - [Community 262](Community_262.md) (1 shared connections)

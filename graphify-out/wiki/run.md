@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [String](String.md) (3 shared connections)
+- [DownloadSpec](DownloadSpec.md) (3 shared connections)
 - [create](create.md) (1 shared connections)
 
 ## Source Files

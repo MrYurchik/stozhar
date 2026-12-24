@@ -31,7 +31,7 @@
 ## Relationships
 
 - [GuidesScreen.kt](GuidesScreen.kt.md) (5 shared connections)
-- [.query](query.md) (4 shared connections)
+- [ZimSuggestion](ZimSuggestion.md) (4 shared connections)
 - [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (2 shared connections)
 - [owner-build.sh](owner-build.sh.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)

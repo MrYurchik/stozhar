@@ -1,4 +1,4 @@
-# GeoPoint
+# .nearest
 
 > 26 nodes · cohesion 0.14
 

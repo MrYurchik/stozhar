@@ -31,7 +31,7 @@
 - [.onCreate](onCreate.md) (2 shared connections)
 - [StozharNavigationTest](StozharNavigationTest.md) (2 shared connections)
 - [owner-build.sh](owner-build.sh.md) (1 shared connections)
-- [.query](query.md) (1 shared connections)
+- [ZimSuggestion](ZimSuggestion.md) (1 shared connections)
 
 ## Source Files
 

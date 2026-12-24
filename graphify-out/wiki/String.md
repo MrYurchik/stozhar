@@ -1,43 +1,42 @@
 # String
 
-> 14 nodes · cohesion 0.30
+> 18 nodes · cohesion 0.28
 
 ## Key Concepts
 
-- **OverpassEntry** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **OverpassAdapter** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.queryEndpoint()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.executeQuery()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.parseResponse()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.parseTimestamp()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **EndpointFailure** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **OverpassAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **String** (4 connections)
-- **IOException** (2 connections)
-- **OverpassResponseDto** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **Instant** (1 connections)
-- **Osm3sDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **drawCompassFace()** (11 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDial.kt** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDial()** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawCardinalLabels()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **Offset** (7 connections)
+- **Float** (6 connections)
+- **drawUprightCardinalLabel()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawNorthMarker()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **rememberCardinalDialLabels()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawDegreeTicks()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CardinalDialLabel** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDialColors** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **List** (3 connections)
+- **Color** (3 connections)
+- **TextMeasurer** (2 connections)
+- **Modifier** (1 connections)
+- **TextLayoutResult** (1 connections)
+- **Int** (1 connections)
 
 ## Relationships
 
-- [Task statuses](Task_statuses.md) (8 shared connections)
-- [ReportFormatterTest](ReportFormatterTest.md) (5 shared connections)
-- [.run](run.md) (3 shared connections)
-- [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
-- [Community 262](Community_262.md) (1 shared connections)
-- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
-- [create](create.md) (1 shared connections)
+- [Community 256](Community_256.md) (1 shared connections)
+- [ZIM Engine (`:core:zim`)](ZIM_Engine_%28%60-core-zim%60%29.md) (1 shared connections)
+- [QueueDispatcher](QueueDispatcher.md) (1 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 70 (93%)
-- INFERRED: 5 (7%)
+- EXTRACTED: 87 (97%)
+- INFERRED: 3 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

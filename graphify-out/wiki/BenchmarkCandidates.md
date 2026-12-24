@@ -37,7 +37,7 @@
 - [OnboardingModels.kt](OnboardingModels.kt.md) (5 shared connections)
 - [QueueDispatcher](QueueDispatcher.md) (4 shared connections)
 - [DownloadPolicy.kt](DownloadPolicy.kt.md) (2 shared connections)
-- [Community 254](Community_254.md) (1 shared connections)
+- [GeoBounds](GeoBounds.md) (1 shared connections)
 
 ## Source Files
 

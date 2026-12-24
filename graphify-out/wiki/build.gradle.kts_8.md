@@ -26,7 +26,7 @@
 - [QueueDispatcher](QueueDispatcher.md) (5 shared connections)
 - [DatabaseMigrations](DatabaseMigrations.md) (4 shared connections)
 - [GuideIndexParserTest](GuideIndexParserTest.md) (3 shared connections)
-- [LibraryResource](LibraryResource.md) (3 shared connections)
+- [Int](Int.md) (3 shared connections)
 - [Packs Management Screen (`:feature:packs`)](Packs_Management_Screen_%28%60-feature-packs%60%29.md) (1 shared connections)
 - [Shelter Data Sources](Shelter_Data_Sources.md) (1 shared connections)
 - [BenchmarkPromptsTest](BenchmarkPromptsTest.md) (1 shared connections)

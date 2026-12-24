@@ -37,7 +37,7 @@
 - [QueueDispatcher](QueueDispatcher.md) (2 shared connections)
 - [SourceVersion](SourceVersion.md) (2 shared connections)
 - [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
-- [LibraryResource](LibraryResource.md) (2 shared connections)
+- [Int](Int.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [Packs Management Screen (`:feature:packs`)](Packs_Management_Screen_%28%60-feature-packs%60%29.md) (1 shared connections)
 

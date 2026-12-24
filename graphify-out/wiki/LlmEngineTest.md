@@ -4,8 +4,8 @@
 
 ## Key Concepts
 
-- **deploy-local.sh** (17 connections) — `scripts/deploy-local.sh`
-- **deploy-local.sh script** (9 connections) — `scripts/deploy-local.sh`
+- **deploy-local.sh** (20 connections) — `scripts/deploy-local.sh`
+- **deploy-local.sh script** (10 connections) — `scripts/deploy-local.sh`
 - **activity_is_focused()** (4 connections) — `scripts/deploy-local.sh`
 - **wait_for_app_drawn()** (4 connections) — `scripts/deploy-local.sh`
 - **wait_for_app_focus()** (3 connections) — `scripts/deploy-local.sh`
@@ -14,13 +14,13 @@
 - **fail()** (2 connections) — `scripts/deploy-local.sh`
 - **write_report()** (2 connections) — `scripts/deploy-local.sh`
 - **on_exit()** (2 connections) — `scripts/deploy-local.sh`
+- **app_activity_records()** (2 connections) — `scripts/deploy-local.sh`
 - **wait_for_process_exit()** (2 connections) — `scripts/deploy-local.sh`
 - **app_has_drawn()** (2 connections) — `scripts/deploy-local.sh`
 - **launch_metadata_ok()** (2 connections) — `scripts/deploy-local.sh`
 - **install_maestro()** (2 connections) — `scripts/deploy-local.sh`
 - **resolve_maestro()** (2 connections) — `scripts/deploy-local.sh`
 - **app_pids()** (1 connections) — `scripts/deploy-local.sh`
-- **app_activity_records()** (1 connections) — `scripts/deploy-local.sh`
 - **parse_launch_field()** (1 connections) — `scripts/deploy-local.sh`
 
 ## Relationships
@@ -33,7 +33,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 60 (100%)
+- EXTRACTED: 65 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

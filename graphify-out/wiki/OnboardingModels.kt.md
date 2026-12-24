@@ -34,7 +34,7 @@
 ## Relationships
 
 - [AtomicReplaceTest](AtomicReplaceTest.md) (14 shared connections)
-- [Community 254](Community_254.md) (10 shared connections)
+- [GeoBounds](GeoBounds.md) (10 shared connections)
 - [DownloadPolicy.kt](DownloadPolicy.kt.md) (8 shared connections)
 - [BenchmarkCandidates](BenchmarkCandidates.md) (5 shared connections)
 - [QueueDispatcher](QueueDispatcher.md) (3 shared connections)

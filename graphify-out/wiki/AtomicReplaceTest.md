@@ -34,7 +34,7 @@
 ## Relationships
 
 - [OnboardingModels.kt](OnboardingModels.kt.md) (14 shared connections)
-- [Community 254](Community_254.md) (12 shared connections)
+- [GeoBounds](GeoBounds.md) (12 shared connections)
 - [BenchmarkCandidates](BenchmarkCandidates.md) (6 shared connections)
 - [DownloadPolicy.kt](DownloadPolicy.kt.md) (5 shared connections)
 - [QueueDispatcher](QueueDispatcher.md) (1 shared connections)

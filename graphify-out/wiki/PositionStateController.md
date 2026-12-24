@@ -35,7 +35,7 @@
 
 - [owner-build.sh](owner-build.sh.md) (2 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (1 shared connections)
-- [GeoPoint](GeoPoint.md) (1 shared connections)
+- [.nearest](nearest.md) (1 shared connections)
 - [PackLabels](PackLabels.md) (1 shared connections)
 
 ## Source Files
