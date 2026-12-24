@@ -88,12 +88,28 @@ internal class MapEngineStateController<Handle>(
         _state.value = MapEngineState.Loading
         loadJob =
             scope.launch {
-                val openResult = withContext(ioDispatcher) { backend.openMap(mapFile) }
-                if (loadGeneration.get() != generation || !isActive) {
-                    if (openResult is MapOpenResult.Opened) backend.closeHandle(openResult.handle)
-                    return@launch
+                var unownedHandle: Handle? = null
+                try {
+                    val openResult =
+                        withContext(ioDispatcher) {
+                            val result = backend.openMap(mapFile)
+                            if (result is MapOpenResult.Opened) {
+                                if (loadGeneration.get() != generation) {
+                                    backend.closeHandle(result.handle)
+                                    return@withContext null
+                                }
+                                unownedHandle = result.handle
+                            }
+                            result
+                        } ?: return@launch
+                    if (loadGeneration.get() != generation || !isActive) {
+                        return@launch
+                    }
+                    unownedHandle = null
+                    applyOpenResult(openResult)
+                } finally {
+                    unownedHandle?.let(backend::closeHandle)
                 }
-                applyOpenResult(openResult)
             }
     }
 
