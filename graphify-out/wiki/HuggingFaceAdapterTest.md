@@ -26,7 +26,7 @@
 ## Relationships
 
 - [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
-- [PackType](PackType.md) (1 shared connections)
+- [DataSource](DataSource.md) (1 shared connections)
 
 ## Source Files
 

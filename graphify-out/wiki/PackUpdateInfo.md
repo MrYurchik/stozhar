@@ -26,7 +26,7 @@
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (3 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
-- [PackType](PackType.md) (1 shared connections)
+- [DataSource](DataSource.md) (1 shared connections)
 
 ## Source Files
 

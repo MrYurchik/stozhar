@@ -16,7 +16,7 @@
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [.runDownload](runDownload.md) (2 shared connections)
 
 ## Source Files
 

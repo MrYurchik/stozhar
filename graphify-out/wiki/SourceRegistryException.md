@@ -1,12 +1,12 @@
-# SourceRegistry
+# SourceRegistryException
 
 > 12 nodes · cohesion 0.19
 
 ## Key Concepts
 
 - **StozharNavHost()** (14 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharTheme()** (10 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 - **StozharApp.kt** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **StozharTheme()** (7 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 - **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
 - **NavHostController** (4 connections)
@@ -33,8 +33,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 35 (66%)
-- INFERRED: 18 (34%)
+- EXTRACTED: 35 (62%)
+- INFERRED: 21 (38%)
 - AMBIGUOUS: 0 (0%)
 
 ---
