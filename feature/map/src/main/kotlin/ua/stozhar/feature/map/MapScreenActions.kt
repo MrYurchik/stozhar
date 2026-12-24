@@ -35,6 +35,11 @@ internal data class MapScreenActions(
     val onZoomIn: () -> Unit = {},
     val onZoomOut: () -> Unit = {},
     val onToggleTheme: (MapTheme) -> Unit = {},
+    val onRequestGps: () -> Unit = {},
+    val onToggleManualPinMode: () -> Unit = {},
+    val onPinAtCenter: () -> Unit = {},
+    val onCancelManualPinMode: () -> Unit = {},
+    val onClearManualPin: () -> Unit = {},
     val attachMapView: (MapView) -> Unit = {},
     val detachMapView: () -> Unit = {},
 )

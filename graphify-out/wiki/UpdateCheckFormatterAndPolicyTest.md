@@ -1,4 +1,4 @@
-# FakePacksGateway
+# UpdateCheckFormatterAndPolicyTest
 
 > 15 nodes · cohesion 0.22
 
@@ -22,8 +22,8 @@
 
 ## Relationships
 
-- [DownloadStore](DownloadStore.md) (2 shared connections)
-- [DownloadSpec](DownloadSpec.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
 
 ## Source Files
 

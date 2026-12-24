@@ -29,7 +29,7 @@
 
 ## Relationships
 
-- [DownloadStore](DownloadStore.md) (6 shared connections)
+- [DownloadRecord](DownloadRecord.md) (6 shared connections)
 - [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (3 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [GuideEntity](GuideEntity.md) (2 shared connections)
@@ -37,7 +37,7 @@
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 - [.run](run.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [.runDownload](runDownload.md) (1 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (1 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 
