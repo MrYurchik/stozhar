@@ -4,6 +4,7 @@ import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -80,11 +81,16 @@ internal class MapEngineStateController<Handle>(
     private var currentPosition: MapCameraPosition =
         MapCameraPosition(center = MapDefaults.UkraineCenter, zoomLevel = MapDefaults.DEFAULT_ZOOM)
     private var activeMapFile: File? = null
+    private var retainedHandle: Handle? = null
 
     fun loadMap(mapFile: File) {
         val generation = loadGeneration.incrementAndGet()
         loadJob?.cancel()
         loadJob = null
+        retainedHandle?.let { stale ->
+            retainedHandle = null
+            backend.closeHandle(stale)
+        }
         _state.value = MapEngineState.Loading
         loadJob =
             scope.launch {
@@ -108,14 +114,36 @@ internal class MapEngineStateController<Handle>(
                     unownedHandle = null
                     applyOpenResult(openResult)
                 } finally {
-                    unownedHandle?.let(backend::closeHandle)
+                    val handleToClose = unownedHandle
+                    unownedHandle = null
+                    if (handleToClose != null) {
+                        withContext(NonCancellable + ioDispatcher) {
+                            backend.closeHandle(handleToClose)
+                        }
+                    }
                 }
             }
     }
 
-    /** Attaches the currently selected map file to a newly attached view. */
+    /**
+     * Synchronously attaches a retained unattached map handle to a newly
+     * attached view without emitting [MapEngineState.Loading] or re-opening
+     * the map file.
+     */
     fun attachActiveMapIfPresent() {
-        activeMapFile?.let(::loadMap)
+        val file = activeMapFile
+        val handle = retainedHandle
+        if (file != null && handle != null && backend.hasAttachedView()) {
+            retainedHandle = null
+            val attachError = backend.attachHandle(handle, currentTheme)
+            if (attachError != null) {
+                activeMapFile = null
+                backend.destroyLayer()
+                _state.value = attachError
+            } else {
+                _state.value = readyState(file, currentPosition, currentTheme)
+            }
+        }
     }
 
     fun onViewPositionChanged(
@@ -160,12 +188,20 @@ internal class MapEngineStateController<Handle>(
 
     fun release() {
         cancelPendingLoad()
+        retainedHandle?.let { stale ->
+            retainedHandle = null
+            backend.closeHandle(stale)
+        }
         backend.destroyLayer()
         activeMapFile = null
         _state.value = MapEngineState.Idle
     }
 
     private fun applyOpenResult(result: MapOpenResult<Handle>) {
+        retainedHandle?.let { stale ->
+            retainedHandle = null
+            backend.closeHandle(stale)
+        }
         when (result) {
             is MapOpenResult.Missing -> {
                 activeMapFile = null
@@ -184,18 +220,13 @@ internal class MapEngineStateController<Handle>(
                     currentPosition.copy(
                         zoomLevel = MapDefaults.clampZoom(currentPosition.zoomLevel, minZoomLevel, maxZoomLevel),
                     )
-                if (backend.hasAttachedView()) {
-                    val attachError = backend.attachHandle(result.handle, currentTheme)
-                    if (attachError != null) {
-                        activeMapFile = null
-                        _state.value = attachError
-                        return
-                    }
-                } else {
-                    backend.closeHandle(result.handle)
-                }
+                retainedHandle = result.handle
                 activeMapFile = result.file
-                _state.value = readyState(result.file, currentPosition, currentTheme)
+                if (backend.hasAttachedView()) {
+                    attachActiveMapIfPresent()
+                } else {
+                    _state.value = readyState(result.file, currentPosition, currentTheme)
+                }
             }
         }
     }

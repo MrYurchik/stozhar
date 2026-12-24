@@ -154,6 +154,7 @@ private class MapsforgeLayerHolder {
                     view.model.frameBufferModel.overdrawFactor,
                     true,
                 )
+            tileCache = cache
             val layer =
                 ManagedTileRendererLayer(
                     tileCache = cache,
@@ -163,7 +164,6 @@ private class MapsforgeLayerHolder {
                     initialRenderTheme = resolveRenderTheme(context, theme),
                 )
             mapDataStore = store
-            tileCache = cache
             tileLayer = layer
             view.layerManager.layers.add(layer)
             view.layerManager.redrawLayers()

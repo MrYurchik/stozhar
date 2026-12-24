@@ -1,7 +1,10 @@
 package ua.stozhar.feature.map
 
 import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Runnable
+import kotlinx.coroutines.launch
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -165,6 +168,107 @@ class MapEngineControllerTest {
         assertEquals(MapEngineState.Idle, harness.controller.state.value)
     }
 
+    @Test
+    fun attachActiveMapIfPresentAttachesRetainedHandleWithoutLoadingOrReopening() {
+        val mapFile = File("/tmp/ukraine.map")
+        val handle = FakeHandle("h1")
+        val harness =
+            ControllerHarness(
+                openResult = MapOpenResult.Opened(mapFile, handle),
+                hasView = false,
+            )
+
+        harness.controller.loadMap(mapFile)
+        harness.drainAll()
+        assertTrue(harness.controller.state.value is MapEngineState.Ready)
+        assertEquals(1, harness.openCalls)
+        assertEquals(0, harness.attachCalls)
+        assertFalse(handle.closed)
+
+        val transitions = mutableListOf<MapEngineState>()
+        val collector =
+            CoroutineScope(Dispatchers.Unconfined).launch {
+                harness.controller.state.collect { transitions.add(it) }
+            }
+        try {
+            harness.hasView = true
+            harness.controller.attachActiveMapIfPresent()
+            harness.drainAll()
+        } finally {
+            collector.cancel()
+        }
+
+        assertFalse(transitions.any { it is MapEngineState.Loading })
+        assertEquals(1, harness.openCalls)
+        assertEquals(1, harness.attachCalls)
+        assertFalse(handle.closed)
+        assertEquals(mapFile.absolutePath, (harness.controller.state.value as MapEngineState.Ready).mapFilePath)
+
+        // Calling again with no retained handle must neither re-open nor emit Loading.
+        harness.controller.attachActiveMapIfPresent()
+        assertEquals(1, harness.openCalls)
+        assertEquals(1, harness.attachCalls)
+        assertTrue(harness.controller.state.value is MapEngineState.Ready)
+    }
+
+    @Test
+    fun attachActiveMapIfPresentSetsErrorAndCleansUpOnFailure() {
+        val mapFile = File("/tmp/ukraine.map")
+        val attachFailure = MapEngineState.Error("layer init failed")
+        val harness =
+            ControllerHarness(
+                openResult = MapOpenResult.Opened(mapFile, FakeHandle("h1")),
+                hasView = false,
+                attachError = attachFailure,
+            )
+
+        harness.controller.loadMap(mapFile)
+        harness.drainAll()
+        assertTrue(harness.controller.state.value is MapEngineState.Ready)
+
+        harness.hasView = true
+        harness.controller.attachActiveMapIfPresent()
+
+        assertEquals(attachFailure, harness.controller.state.value)
+        assertEquals(1, harness.openCalls)
+        assertEquals(1, harness.attachCalls)
+        assertTrue(harness.destroyCalls >= 1)
+    }
+
+    @Test
+    fun releaseAndSupersededLoadCloseRetainedUnattachedHandle() {
+        val firstFile = File("/tmp/first.map")
+        val secondFile = File("/tmp/second.map")
+        val firstHandle = FakeHandle("first")
+        val secondHandle = FakeHandle("second")
+        val harness =
+            ControllerHarness(
+                hasView = false,
+                openProvider = { file ->
+                    if (file == firstFile) {
+                        MapOpenResult.Opened(file, firstHandle)
+                    } else {
+                        MapOpenResult.Opened(file, secondHandle)
+                    }
+                },
+            )
+
+        harness.controller.loadMap(firstFile)
+        harness.drainAll()
+        assertFalse(firstHandle.closed)
+
+        // Superseded load must close the unattached retained handle.
+        harness.controller.loadMap(secondFile)
+        assertTrue(firstHandle.closed)
+        harness.drainAll()
+        assertFalse(secondHandle.closed)
+
+        // Release must close the unattached retained handle.
+        harness.controller.release()
+        assertTrue(secondHandle.closed)
+        assertEquals(MapEngineState.Idle, harness.controller.state.value)
+    }
+
     private data class FakeHandle(
         val id: String,
         var closed: Boolean = false,
@@ -191,7 +295,7 @@ class MapEngineControllerTest {
 
     private class ControllerHarness(
         openResult: MapOpenResult<FakeHandle>? = null,
-        hasView: Boolean = false,
+        var hasView: Boolean = false,
         attachError: MapEngineState.Error? = null,
         openProvider: ((File) -> MapOpenResult<FakeHandle>)? = null,
     ) {
