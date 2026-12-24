@@ -1,0 +1,97 @@
+package ua.stozhar.feature.map
+
+import android.content.Context
+
+/** Creates a platform-only [AndroidGpsLocationSource] wired to [positionController]. */
+internal fun createLocationSource(
+    context: Context,
+    positionController: PositionStateController,
+): AndroidGpsLocationSource =
+    AndroidGpsLocationSource(
+        context = context,
+        callbacks =
+            object : GpsLocationCallbacks {
+                override fun onPermissionDenied() = positionController.onPermissionDenied()
+
+                override fun onSearching() = positionController.onSearching()
+
+                override fun onProviderDisabled() = positionController.onProviderDisabled()
+
+                override fun onProviderEnabled() = positionController.onProviderEnabled()
+
+                override fun onUnavailable(reason: String) = positionController.onUnavailable(reason)
+
+                override fun onLocationFix(fix: LocationFix) = positionController.onLocationFix(fix)
+            },
+    )
+
+/** Starts or stops GPS tracking when the host screen resumes based on live permissions. */
+internal fun handleLocationResume(
+    locationSource: AndroidGpsLocationSource,
+    positionController: PositionStateController,
+) {
+    val status = positionController.state.value.gpsStatus
+    if (locationSource.hasLocationPermission()) {
+        locationSource.start()
+    } else if (status is GpsStatus.Tracking || status is GpsStatus.Searching) {
+        locationSource.stop()
+        positionController.onPermissionDenied()
+    }
+}
+
+/** Builds stateless UI callbacks connecting [MapScreenContent] to map and GPS engines. */
+internal fun buildMapScreenActions(
+    engine: MapsforgeMapEngine,
+    locator: MapPackLocator,
+    positionController: PositionStateController,
+    locationSource: AndroidGpsLocationSource,
+    requestPermissions: () -> Unit,
+): MapScreenActions =
+    MapScreenActions(
+        onRetry = { engine.loadMap(locator.ukraineMapFile()) },
+        onZoomIn = engine::zoomIn,
+        onZoomOut = engine::zoomOut,
+        onToggleTheme = { currentTheme ->
+            val next = if (currentTheme == MapTheme.DARK) MapTheme.LIGHT else MapTheme.DARK
+            engine.setTheme(next)
+        },
+        onRequestGps = {
+            handleRequestGps(engine, positionController, locationSource, requestPermissions)
+        },
+        onToggleManualPinMode = {
+            val enabled = !positionController.state.value.isManualPinMode
+            positionController.setManualPinMode(enabled)
+        },
+        onPinAtCenter = {
+            val center =
+                (engine.state.value as? MapEngineState.Ready)?.position?.center
+                    ?: MapDefaults.UkraineCenter
+            positionController.placeManualPosition(center)
+        },
+        onCancelManualPinMode = { positionController.setManualPinMode(false) },
+        onClearManualPin = { positionController.clearManualPosition() },
+        attachMapView = engine::attachMapView,
+        detachMapView = engine::detachMapView,
+    )
+
+private fun handleRequestGps(
+    engine: MapsforgeMapEngine,
+    positionController: PositionStateController,
+    locationSource: AndroidGpsLocationSource,
+    requestPermissions: () -> Unit,
+) {
+    if (!locationSource.hasLocationPermission()) {
+        requestPermissions()
+        return
+    }
+    positionController.clearManualPosition()
+    positionController.setFollowGps(true)
+    locationSource.start()
+    val currentFix = (positionController.state.value.gpsStatus as? GpsStatus.Tracking)?.fix ?: return
+    engine.setCenter(currentFix.point)
+    val currentZoom = (engine.state.value as? MapEngineState.Ready)?.position?.zoomLevel
+    if (currentZoom != null && currentZoom < PositionDefaults.FOCUS_ZOOM_LEVEL) {
+        engine.setZoom(PositionDefaults.FOCUS_ZOOM_LEVEL)
+    }
+    positionController.setFollowGps(false)
+}
