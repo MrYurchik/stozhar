@@ -34,10 +34,10 @@
 ## Relationships
 
 - [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (5 shared connections)
-- [MapEngineState](MapEngineState.md) (4 shared connections)
+- [MapEngine](MapEngine.md) (4 shared connections)
 - [MapEngineStateController](MapEngineStateController.md) (4 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)
-- [PositionState](PositionState.md) (1 shared connections)
+- [MapScreen](MapScreen.md) (1 shared connections)
 - [MapScreenContent](MapScreenContent.md) (1 shared connections)
 - [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (1 shared connections)
 - [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (1 shared connections)

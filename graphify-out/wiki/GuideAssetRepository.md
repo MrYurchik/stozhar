@@ -25,7 +25,7 @@
 - [.run](run.md) (1 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)
 - [GuideDetailScreen.kt](GuideDetailScreen.kt.md) (1 shared connections)
-- [GuideDomain](GuideDomain.md) (1 shared connections)
+- [.query](query.md) (1 shared connections)
 
 ## Source Files
 

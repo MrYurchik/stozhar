@@ -23,7 +23,7 @@
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (4 shared connections)
+- [SourceCheckException](SourceCheckException.md) (4 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
 - [SourceEntry](SourceEntry.md) (2 shared connections)
 - [create](create.md) (1 shared connections)

@@ -37,7 +37,7 @@
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
-- [createDefault](createDefault.md) (1 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 - [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 

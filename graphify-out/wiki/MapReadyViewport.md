@@ -1,4 +1,4 @@
-# MapPositionControls.kt
+# MapReadyViewport
 
 > 17 nodes · cohesion 0.29
 
@@ -28,7 +28,7 @@
 - [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (4 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (4 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)
-- [Int](Int.md) (1 shared connections)
+- [LibraryResource](LibraryResource.md) (1 shared connections)
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (1 shared connections)
 
 ## Source Files

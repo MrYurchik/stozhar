@@ -1,4 +1,4 @@
-# OverpassEntry
+# OverpassAdapter
 
 > 14 nodes · cohesion 0.30
 
@@ -21,7 +21,7 @@
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (8 shared connections)
+- [SourceCheckException](SourceCheckException.md) (8 shared connections)
 - [SourceEntry](SourceEntry.md) (5 shared connections)
 - [OverpassAdapterTest](OverpassAdapterTest.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)

@@ -290,8 +290,8 @@
     "semantic_hash": "df839169a9d00d1817290e7c3f84ee4e"
   },
   "docs/wiki/domain-model.md": {
-    "mtime": 1798138655.8569949,
-    "ast_hash": "15d766834246aa7267212a9b2cbae249",
+    "mtime": 1798141025.8571851,
+    "ast_hash": "a96bcb95c1ddb11be8f7e3fc52560987",
     "semantic_hash": ""
   },
   "docs/SHELTERS.md": {
@@ -1580,13 +1580,13 @@
     "semantic_hash": ""
   },
   "core/model/src/main/kotlin/ua/stozhar/core/model/MgrsConverter.kt": {
-    "mtime": 1798138707.3565984,
-    "ast_hash": "769856d94b885fe6e6408e4f6a8d2ad9",
+    "mtime": 1798141016.5153942,
+    "ast_hash": "91addb93636cba9c2c324b35c81c12a9",
     "semantic_hash": ""
   },
   "core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt": {
-    "mtime": 1798138692.8341272,
-    "ast_hash": "86de3156cdcc3c08ec2cf44f8dc6bc47",
+    "mtime": 1798141047.889597,
+    "ast_hash": "f3c45a5879b8aa6ac31c5f5b8cf911f5",
     "semantic_hash": ""
   },
   "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/coordinates/CoordinatesScreen.kt": {
@@ -1605,8 +1605,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/tools-coordinates.md": {
-    "mtime": 1798138655.8498745,
-    "ast_hash": "e29af5880616bc700dd8fc95b4546e61",
+    "mtime": 1798141025.8560972,
+    "ast_hash": "3600977c8534deafbd0e80a76c2fc957",
     "semantic_hash": ""
   }
 }

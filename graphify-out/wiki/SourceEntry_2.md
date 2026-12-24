@@ -11,7 +11,7 @@
 
 ### implements
 - HttpFileEntry `EXTRACTED`
-- [OverpassEntry](OverpassEntry.md) `EXTRACTED`
+- OverpassEntry `EXTRACTED`
 - BundledEntry `EXTRACTED`
 - HuggingFaceEntry `EXTRACTED`
 - KiwixEntry `EXTRACTED`

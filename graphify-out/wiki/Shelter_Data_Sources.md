@@ -13,7 +13,7 @@
 
 ## Relationships
 
-- [GuideDomain](GuideDomain.md) (1 shared connections)
+- [.query](query.md) (1 shared connections)
 
 ## Source Files
 

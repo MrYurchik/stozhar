@@ -36,7 +36,7 @@
 - [PackUpdateInfo](PackUpdateInfo.md) (10 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (2 shared connections)
 - [SourceEntry](SourceEntry.md) (2 shared connections)
-- [PauseControl](PauseControl.md) (1 shared connections)
+- [DownloadPolicy.kt](DownloadPolicy.kt.md) (1 shared connections)
 - [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
 - [DownloadStore](DownloadStore.md) (1 shared connections)
 

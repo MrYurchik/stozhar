@@ -25,7 +25,7 @@
 
 - [DeviceCapabilityProfilerTest](DeviceCapabilityProfilerTest.md) (3 shared connections)
 - [RollingLogFile](RollingLogFile.md) (1 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
+- [DeviceProfile](DeviceProfile.md) (1 shared connections)
 
 ## Source Files
 

@@ -28,7 +28,7 @@
 - [PackUpdateInfo](PackUpdateInfo.md) (6 shared connections)
 - [SourceEntry](SourceEntry.md) (4 shared connections)
 - [PackVersion](PackVersion.md) (3 shared connections)
-- [createDefault](createDefault.md) (1 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
 - [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (1 shared connections)
 - [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
 - [.run](run.md) (1 shared connections)

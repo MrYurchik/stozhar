@@ -14,7 +14,7 @@
 
 ## Relationships
 
-- [createDefault](createDefault.md) (1 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
 
 ## Source Files
 

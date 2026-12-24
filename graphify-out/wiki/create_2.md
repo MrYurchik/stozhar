@@ -19,11 +19,11 @@
 ## Relationships
 
 - [SourceEntry](SourceEntry.md) (3 shared connections)
-- [SourceVersion](SourceVersion.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
-- [SourceCheckException](SourceCheckException.md) (1 shared connections)
-- [OverpassEntry](OverpassEntry.md) (1 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (1 shared connections)
 - [DownloadSpec](DownloadSpec.md) (1 shared connections)
 - [DataSource](DataSource.md) (1 shared connections)
 

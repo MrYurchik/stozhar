@@ -40,7 +40,7 @@
 - [AndroidPacksGateway](AndroidPacksGateway.md) (2 shared connections)
 - [PacksViewModel](PacksViewModel.md) (1 shared connections)
 - [DataSource](DataSource.md) (1 shared connections)
-- [SourceVersion](SourceVersion.md) (1 shared connections)
+- [SourceCheckException](SourceCheckException.md) (1 shared connections)
 - [PacksGateway](PacksGateway.md) (1 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
 - [GuidesViewModel](GuidesViewModel.md) (1 shared connections)

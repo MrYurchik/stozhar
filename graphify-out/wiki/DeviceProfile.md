@@ -1,30 +1,45 @@
 # DeviceProfile
 
-> 8 nodes · cohesion 0.29
+> 14 nodes · cohesion 0.21
 
 ## Key Concepts
 
-- **DeviceProfileTest** (6 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
-- **.profile()** (4 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
-- **.`covers common ram capacities`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
-- **.`accepts optional fields as absent`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
-- **.`rejects inconsistent measurements`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
-- **DeviceProfileTest.kt** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
-- **Long** (1 connections)
-- **.`resolves android abi names`()** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **DeviceProfile** (11 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- **DeviceCapabilityProfiler** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.toProfile()** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.resolveAbi()** (5 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.sanitizeCpuFeatures()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.profile()** (3 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **Abi** (3 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- **String** (2 connections)
+- **DeviceProfile.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- **.readDeviceProfile()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **.readDeviceProfile()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
+- **DeviceCapabilityProfiler.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **List** (1 connections)
+- **Set** (1 connections)
 
 ## Relationships
 
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (3 shared connections)
+- [DeviceCapabilityProfilerTest](DeviceCapabilityProfilerTest.md) (3 shared connections)
+- [DeviceProfileTest](DeviceProfileTest.md) (3 shared connections)
+- [AndroidDeviceProbe](AndroidDeviceProbe.md) (1 shared connections)
+- [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (1 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
+- [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
+- [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
 
 ## Source Files
 
-- `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 16 (84%)
-- INFERRED: 3 (16%)
+- EXTRACTED: 45 (92%)
+- INFERRED: 4 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

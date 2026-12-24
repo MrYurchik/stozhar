@@ -30,7 +30,7 @@
 - [GuideAssetRepository](GuideAssetRepository.md) (2 shared connections)
 - [GuideDetailScreen.kt](GuideDetailScreen.kt.md) (2 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
-- [GuideDomain](GuideDomain.md) (1 shared connections)
+- [.query](query.md) (1 shared connections)
 - [.toEntity](toEntity.md) (1 shared connections)
 - [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)
 

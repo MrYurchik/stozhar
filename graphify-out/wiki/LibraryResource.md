@@ -1,4 +1,4 @@
-# Int
+# LibraryResource
 
 > 16 nodes · cohesion 0.17
 
@@ -28,8 +28,8 @@
 - [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (3 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (3 shared connections)
 - [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
-- [LibraryBookmark](LibraryBookmark.md) (1 shared connections)
-- [MapPositionControls.kt](MapPositionControls.kt.md) (1 shared connections)
+- [LibraryPreferencesStore](LibraryPreferencesStore.md) (1 shared connections)
+- [MapReadyViewport](MapReadyViewport.md) (1 shared connections)
 
 ## Source Files
 

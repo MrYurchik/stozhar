@@ -35,7 +35,7 @@
 
 - [GenerationParams](GenerationParams.md) (7 shared connections)
 - [LlmEngineTest](LlmEngineTest.md) (5 shared connections)
-- [LlmConfig](LlmConfig.md) (3 shared connections)
+- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (3 shared connections)
 - [BenchmarkModels.kt](BenchmarkModels.kt.md) (2 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (1 shared connections)
 - [GuidesViewModel](GuidesViewModel.md) (1 shared connections)

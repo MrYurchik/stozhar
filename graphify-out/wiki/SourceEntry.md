@@ -32,8 +32,8 @@
 ## Relationships
 
 - [DataSource](DataSource.md) (8 shared connections)
-- [SourceVersion](SourceVersion.md) (5 shared connections)
-- [OverpassEntry](OverpassEntry.md) (5 shared connections)
+- [SourceCheckException](SourceCheckException.md) (5 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (5 shared connections)
 - [PackType](PackType.md) (5 shared connections)
 - [PackUpdateChecker](PackUpdateChecker.md) (4 shared connections)
 - [GuidesViewModel](GuidesViewModel.md) (4 shared connections)
@@ -41,7 +41,7 @@
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (2 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
 - [PacksGateway](PacksGateway.md) (2 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (2 shared connections)
 - [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (2 shared connections)
 
 ## Source Files

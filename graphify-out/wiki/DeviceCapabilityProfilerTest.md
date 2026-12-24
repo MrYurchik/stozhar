@@ -22,7 +22,7 @@
 ## Relationships
 
 - [AndroidDeviceProbe](AndroidDeviceProbe.md) (3 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (3 shared connections)
+- [DeviceProfile](DeviceProfile.md) (3 shared connections)
 
 ## Source Files
 

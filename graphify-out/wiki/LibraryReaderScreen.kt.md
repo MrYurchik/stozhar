@@ -33,10 +33,10 @@
 
 ## Relationships
 
-- [MapPositionControls.kt](MapPositionControls.kt.md) (4 shared connections)
-- [Int](Int.md) (3 shared connections)
+- [MapReadyViewport](MapReadyViewport.md) (4 shared connections)
+- [LibraryResource](LibraryResource.md) (3 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (2 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (2 shared connections)
 - [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (1 shared connections)
 

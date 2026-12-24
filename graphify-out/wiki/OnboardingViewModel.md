@@ -34,7 +34,7 @@
 - [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (1 shared connections)
 - [OnboardingFeedbackVisibilityTest](OnboardingFeedbackVisibilityTest.md) (1 shared connections)
 - [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
+- [DeviceProfile](DeviceProfile.md) (1 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
 - [PacksViewModel](PacksViewModel.md) (1 shared connections)
 - [OnboardingScreenContent](OnboardingScreenContent.md) (1 shared connections)

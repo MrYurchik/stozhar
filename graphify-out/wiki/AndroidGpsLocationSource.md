@@ -37,7 +37,7 @@
 - [LocationModels.kt](LocationModels.kt.md) (8 shared connections)
 - [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (5 shared connections)
 - [MapPackLocator](MapPackLocator.md) (2 shared connections)
-- [PositionState](PositionState.md) (1 shared connections)
+- [MapScreen](MapScreen.md) (1 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)
 - [GeoPoint](GeoPoint.md) (1 shared connections)
 

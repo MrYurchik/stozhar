@@ -33,11 +33,11 @@
 
 ## Relationships
 
-- [MapEngineState](MapEngineState.md) (5 shared connections)
+- [MapEngine](MapEngine.md) (5 shared connections)
 - [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (4 shared connections)
 - [GeoPoint](GeoPoint.md) (3 shared connections)
 - [MapScreenContent](MapScreenContent.md) (3 shared connections)
-- [PositionState](PositionState.md) (1 shared connections)
+- [MapScreen](MapScreen.md) (1 shared connections)
 
 ## Source Files
 
