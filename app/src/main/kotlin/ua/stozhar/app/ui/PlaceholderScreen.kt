@@ -32,3 +32,25 @@ fun SectionPlaceholderScreen(
         )
     }
 }
+
+/**
+ * Assistant tab notice shown while battery saver mode (APP-504) disables
+ * local AI. Explains why the assistant is unavailable and how to turn it back
+ * on; it replaces the development placeholder immediately after the toggle.
+ */
+@Composable
+fun LocalAiDisabledScreen(modifier: Modifier = Modifier) {
+    StozharScreenColumn(modifier = modifier) {
+        ScreenHeading(text = stringResource(R.string.tab_assistant))
+        Text(
+            text = stringResource(R.string.assistant_power_save_title),
+            style = MaterialTheme.typography.titleMedium,
+            color = MaterialTheme.colorScheme.primary,
+        )
+        Text(
+            text = stringResource(R.string.assistant_power_save_body),
+            style = MaterialTheme.typography.bodyLarge,
+            color = MaterialTheme.colorScheme.onBackground,
+        )
+    }
+}

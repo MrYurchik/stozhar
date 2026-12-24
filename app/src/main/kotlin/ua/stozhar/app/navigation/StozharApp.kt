@@ -5,11 +5,14 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavGraphBuilder
@@ -24,7 +27,10 @@ import ua.stozhar.app.R
 import ua.stozhar.app.links.openExternalLink
 import ua.stozhar.app.ui.AboutScreen
 import ua.stozhar.app.ui.HomeScreen
+import ua.stozhar.app.ui.LocalAiDisabledScreen
 import ua.stozhar.app.ui.SectionPlaceholderScreen
+import ua.stozhar.core.ui.motion.LocalAnimationsEnabled
+import ua.stozhar.core.ui.power.PowerSaveSettings
 import ua.stozhar.feature.guides.data.GuideAssetRepository
 import ua.stozhar.feature.guides.ui.GuideDetailScreen
 import ua.stozhar.feature.guides.ui.GuidesScreen
@@ -39,60 +45,78 @@ import ua.stozhar.feature.tools.ToolsScreen
 /**
  * Root composable: bottom navigation between the five top-level tabs plus the
  * About screen opened from Home.
+ *
+ * Battery saver mode (APP-504) is observed here too: while it is on, the
+ * navigation graph skips transition animations and [LocalAnimationsEnabled]
+ * is provided as `false` to every screen.
  */
 @Composable
 fun StozharApp(modifier: Modifier = Modifier) {
+    val context = LocalContext.current
+    val powerSaveSettings = remember(context) { PowerSaveSettings.create(context) }
+    val powerSaveEnabled by powerSaveSettings.enabled.collectAsStateWithLifecycle()
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route
     val topLevelRoutes = StozharTopLevelDestination.entries.map { it.route }
     val showBottomBar = currentRoute == null || currentRoute in topLevelRoutes
 
-    Scaffold(
-        modifier = modifier.fillMaxSize(),
-        containerColor = MaterialTheme.colorScheme.background,
-        contentColor = MaterialTheme.colorScheme.onBackground,
-        bottomBar = {
-            if (showBottomBar) {
-                StozharBottomBar(
-                    destinations = StozharTopLevelDestination.entries,
-                    currentRoute = currentRoute,
-                    onSelect = { destination ->
-                        navController.navigate(destination.route) {
-                            popUpTo(navController.graph.findStartDestination().id) {
-                                saveState = true
+    CompositionLocalProvider(LocalAnimationsEnabled provides navAnimationsEnabled(powerSaveEnabled)) {
+        Scaffold(
+            modifier = modifier.fillMaxSize(),
+            containerColor = MaterialTheme.colorScheme.background,
+            contentColor = MaterialTheme.colorScheme.onBackground,
+            bottomBar = {
+                if (showBottomBar) {
+                    StozharBottomBar(
+                        destinations = StozharTopLevelDestination.entries,
+                        currentRoute = currentRoute,
+                        onSelect = { destination ->
+                            navController.navigate(destination.route) {
+                                popUpTo(navController.graph.findStartDestination().id) {
+                                    saveState = true
+                                }
+                                launchSingleTop = true
+                                restoreState = true
                             }
-                            launchSingleTop = true
-                            restoreState = true
-                        }
-                    },
-                )
-            }
-        },
-    ) { innerPadding ->
-        StozharNavHost(
-            navController = navController,
-            modifier =
-                Modifier
-                    .fillMaxSize()
-                    .padding(innerPadding),
-        )
+                        },
+                    )
+                }
+            },
+        ) { innerPadding ->
+            StozharNavHost(
+                navController = navController,
+                powerSaveEnabled = powerSaveEnabled,
+                modifier =
+                    Modifier
+                        .fillMaxSize()
+                        .padding(innerPadding),
+            )
+        }
     }
 }
 
 @Composable
 private fun StozharNavHost(
     navController: NavHostController,
+    powerSaveEnabled: Boolean,
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
     val guidesRepository = remember(context) { GuidesRepositoryProvider.get(context) }
     val onOnboardingClick = { navController.navigate(ONBOARDING_ROUTE) }
+    // Read through a State so transition lambdas created on an earlier
+    // composition still see a battery saver toggle made afterwards.
+    val animationsEnabled by rememberUpdatedState(navAnimationsEnabled(powerSaveEnabled))
 
     NavHost(
         navController = navController,
         startDestination = StozharTopLevelDestination.HOME.route,
         modifier = modifier,
+        enterTransition = { navEnterTransition(animationsEnabled) },
+        exitTransition = { navExitTransition(animationsEnabled) },
+        popEnterTransition = { navEnterTransition(animationsEnabled) },
+        popExitTransition = { navExitTransition(animationsEnabled) },
     ) {
         composable(StozharTopLevelDestination.HOME.route) {
             HomeScreen(
@@ -108,7 +132,7 @@ private fun StozharNavHost(
         }
         addGuidesDestinations(navController = navController, guidesRepository = guidesRepository)
         addLibraryDestination()
-        addPlaceholderDestinations()
+        addPlaceholderDestinations(powerSaveEnabled = powerSaveEnabled)
         composable(StozharTopLevelDestination.TOOLS.route) {
             ToolsScreen(
                 modifier = Modifier.testTag("screen_tools"),
@@ -206,12 +230,16 @@ private fun NavGraphBuilder.addOnboardingDestination(navController: NavHostContr
     }
 }
 
-private fun NavGraphBuilder.addPlaceholderDestinations() {
+private fun NavGraphBuilder.addPlaceholderDestinations(powerSaveEnabled: Boolean) {
     composable(StozharTopLevelDestination.ASSISTANT.route) {
-        SectionPlaceholderScreen(
-            titleRes = R.string.tab_assistant,
-            bodyRes = R.string.assistant_placeholder,
-            modifier = Modifier.testTag("screen_assistant"),
-        )
+        if (powerSaveEnabled) {
+            LocalAiDisabledScreen(modifier = Modifier.testTag("screen_assistant"))
+        } else {
+            SectionPlaceholderScreen(
+                titleRes = R.string.tab_assistant,
+                bodyRes = R.string.assistant_placeholder,
+                modifier = Modifier.testTag("screen_assistant"),
+            )
+        }
     }
 }

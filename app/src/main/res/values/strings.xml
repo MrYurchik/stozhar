@@ -20,6 +20,10 @@
     <string name="section_in_development">Розділ у розробці</string>
     <string name="assistant_placeholder">Тут з’являться локальний AI-помічник, який працює без інтернету.</string>
 
+    <!-- Assistant tab while battery saver disables local AI (APP-504) -->
+    <string name="assistant_power_save_title">Локальний ШІ вимкнено</string>
+    <string name="assistant_power_save_body">Ощадний режим вимкнув локального помічника. Вимкніть його в розділі «Інструменти» → «Економія», щоб знову користуватися ШІ.</string>
+
     <!-- About screen -->
     <string name="about_title">Про додаток</string>
     <string name="action_back">Назад</string>

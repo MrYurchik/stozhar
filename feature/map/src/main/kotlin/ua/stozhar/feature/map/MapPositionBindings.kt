@@ -6,9 +6,11 @@ import android.content.Context
 internal fun createLocationSource(
     context: Context,
     positionController: PositionStateController,
+    powerSaveEnabled: () -> Boolean = { false },
 ): AndroidGpsLocationSource =
     AndroidGpsLocationSource(
         context = context,
+        powerSaveEnabled = powerSaveEnabled,
         callbacks =
             object : GpsLocationCallbacks {
                 override fun onPermissionDenied() = positionController.onPermissionDenied()
