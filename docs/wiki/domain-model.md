@@ -53,8 +53,10 @@ Package: `ua.stozhar.core.model`.
   external data without exceptions.
 - **`MgrsCoordinate` / `MgrsConverter`** — pure Kotlin WGS84 <-> MGRS
   converter, UTM zone calculator (with Norway/Svalbard exceptions), and
-  WGS84 decimal/DMS formatter and parser. Supports latitude bands `C..X`
-  (`[-80, 84)`), precision `0..5`, and zero external dependencies.
+  WGS84 decimal/DMS formatter and parser (accepts decimal degrees or DMS
+  input, e.g. `50.45010, 30.52340` or `50°27′00.4″N 30°31′24.2″E`).
+  Supports latitude bands `C..X` (`[-80, 84)`), precision `0..5`, and zero
+  external dependencies.
 - **`Poi`** — a point of interest.
   Fields: `id`, `name`, `category`, `location`, optional `sourceId`,
   `address`, `phone`, `openingHours`.

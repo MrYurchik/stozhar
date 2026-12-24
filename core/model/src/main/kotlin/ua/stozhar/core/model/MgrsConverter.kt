@@ -4,6 +4,7 @@ package ua.stozhar.core.model
 
 import java.util.Locale
 import kotlin.math.abs
+import kotlin.math.ceil
 import kotlin.math.cos
 import kotlin.math.floor
 import kotlin.math.pow
@@ -215,8 +216,17 @@ object MgrsConverter {
 
         val bandIndex = MgrsCoordinate.LATITUDE_BANDS.indexOf(band)
         val bandMinLat = MIN_UTM_LATITUDE + bandIndex * BAND_HEIGHT_DEG
+        val bandMaxLat = if (band == 'X') MAX_UTM_LATITUDE else bandMinLat + BAND_HEIGHT_DEG
         val isNorthern = band >= 'N'
-        val northing = UtmProjection.resolveNorthingForBand(zone, bandMinLat, isNorthern, northingRemainder)
+        val northing =
+            UtmProjection.resolveNorthingForBand(
+                zone = zone,
+                bandMinLat = bandMinLat,
+                bandMaxLat = bandMaxLat,
+                isNorthern = isNorthern,
+                easting = easting,
+                northingRemainder = northingRemainder,
+            )
 
         return UtmProjection.utmToLatLon(zone, isNorthern, easting, northing)
     }
@@ -240,8 +250,9 @@ object MgrsConverter {
         "${CoordFormat.formatDmsAxis(point.latitude, 'N', 'S')} ${CoordFormat.formatDmsAxis(point.longitude, 'E', 'W')}"
 
     /**
-     * Parses a WGS84 decimal coordinate string such as `50.4501, 30.5234`,
-     * `50.4501 30.5234`, or `50.4501° N, 30.5234° E`.
+     * Parses a WGS84 coordinate string in decimal degrees (`50.4501, 30.5234`,
+     * `50.4501 30.5234`, `50.4501° N, 30.5234° E`) or degrees/minutes/seconds
+     * (`50°27′00.4″N 30°31′24.2″E`).
      *
      * Returns `null` when the input cannot be parsed or is outside WGS84 bounds.
      */
@@ -258,13 +269,23 @@ object MgrsConverter {
             }
         if (parts.size != 2) return null
 
-        val lat = CoordFormat.parseAxis(parts[0], HEMISPHERE_NUMBER_REGEX, 'N', 'S') ?: return null
-        val lon = CoordFormat.parseAxis(parts[1], HEMISPHERE_NUMBER_REGEX, 'E', 'W') ?: return null
+        val lat =
+            CoordFormat.parseAxis(parts[0], HEMISPHERE_NUMBER_REGEX, 'N', 'S')
+                ?: CoordFormat.parseDmsAxis(parts[0], 'N', 'S')
+                ?: return null
+        val lon =
+            CoordFormat.parseAxis(parts[1], HEMISPHERE_NUMBER_REGEX, 'E', 'W')
+                ?: CoordFormat.parseDmsAxis(parts[1], 'E', 'W')
+                ?: return null
         return GeoPoint.ofOrNull(lat, lon)
     }
 }
 
 private object CoordFormat {
+    private val DMS_AXIS_REGEX = Regex(
+        "^([NSWE]?)\\s*(\\d{1,3})\\s*[°º]\\s*(\\d{1,2})\\s*['′’]\\s*(\\d{1,2}(?:\\.\\d+)?)\\s*[\"″”]\\s*([NSWE]?)$",
+    )
+
     fun parseAxis(
         raw: String,
         regex: Regex,
@@ -286,6 +307,29 @@ private object CoordFormat {
                 negative.toString() -> -abs(value)
                 else -> null
             }
+        }
+    }
+
+    fun parseDmsAxis(
+        raw: String,
+        positive: Char,
+        negative: Char,
+    ): Double? {
+        val match = DMS_AXIS_REGEX.matchEntire(raw.uppercase(Locale.US).trim()) ?: return null
+        val prefix = match.groupValues[1]
+        val suffix = match.groupValues[5]
+        if (prefix.isNotEmpty() && suffix.isNotEmpty()) return null
+        val hemi = prefix.ifEmpty { suffix }
+        val degrees = match.groupValues[2].toDoubleOrNull() ?: return null
+        val minutes = match.groupValues[3].toDoubleOrNull() ?: return null
+        val seconds = match.groupValues[4].toDoubleOrNull() ?: return null
+        if (minutes >= 60.0 || seconds >= 60.0) return null
+        val magnitude = degrees + minutes / 60.0 + seconds / 3600.0
+        return when (hemi) {
+            "" -> magnitude
+            positive.toString() -> magnitude
+            negative.toString() -> -magnitude
+            else -> null
         }
     }
 
@@ -392,22 +436,48 @@ private object UtmProjection {
         return lon
     }
 
+    /**
+     * Resolves which 2,000,000 m row cycle the encoded [northingRemainder] belongs to
+     * by decoding every candidate cycle at the actual [easting] and choosing the one
+     * whose latitude falls inside `[bandMinLat, bandMaxLat]`.
+     *
+     * Northing at a fixed latitude varies across a zone (it decreases away from the
+     * central meridian in the southern hemisphere), so comparing the remainder against
+     * a single central-meridian northing is not reliable near band boundaries.
+     */
     fun resolveNorthingForBand(
         zone: Int,
         bandMinLat: Double,
+        bandMaxLat: Double,
         isNorthern: Boolean,
+        easting: Double,
         northingRemainder: Double,
     ): Double {
-        val minNorthing = latLonToUtm(bandMinLat, centralMeridian(zone), zone).northing
-        var northing = northingRemainder
-        while (northing < minNorthing) {
-            northing += ROW_CYCLE_M
+        val minNorthing = -ROW_CYCLE_M
+        val maxNorthing = FALSE_NORTHING_SOUTH + ROW_CYCLE_M
+        val firstK = ceil((minNorthing - northingRemainder) / ROW_CYCLE_M).toInt()
+        val lastK = floor((maxNorthing - northingRemainder) / ROW_CYCLE_M).toInt()
+        val bandCenterLat = (bandMinLat + bandMaxLat) / 2.0
+        var bestNorthing = northingRemainder
+        var bestScore = Double.MAX_VALUE
+        for (k in firstK..lastK) {
+            val candidateNorthing = northingRemainder + k * ROW_CYCLE_M
+            val decoded = utmToLatLon(zone, isNorthern, easting, candidateNorthing) ?: continue
+            val lat = decoded.latitude
+            val outsideDeg =
+                when {
+                    lat < bandMinLat -> bandMinLat - lat
+                    lat > bandMaxLat -> lat - bandMaxLat
+                    else -> 0.0
+                }
+            // Prefer a candidate inside the band; break any tie by band-center distance.
+            val score = outsideDeg + abs(lat - bandCenterLat) * 1e-6
+            if (score < bestScore) {
+                bestScore = score
+                bestNorthing = candidateNorthing
+            }
         }
-        val candidate = utmToLatLon(zone, isNorthern, FALSE_EASTING, northing)
-        if (candidate != null && candidate.latitude < bandMinLat - 1.0) {
-            northing += ROW_CYCLE_M
-        }
-        return northing
+        return bestNorthing
     }
 
     fun centralMeridian(zone: Int): Double = (zone - 1) * ZONE_WIDTH_DEG - HALF_GLOBE_DEG + CENTRAL_MERIDIAN_OFFSET

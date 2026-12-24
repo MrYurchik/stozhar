@@ -37,6 +37,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.selected
@@ -45,6 +46,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import ua.stozhar.core.ui.theme.StozharDimens
 import ua.stozhar.feature.tools.R
@@ -114,6 +116,7 @@ fun CoordinatesContent(
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(12.dp),
+            verticalAlignment = Alignment.CenterVertically,
         ) {
             OutlinedButton(
                 onClick = actions.onClear,
@@ -311,6 +314,7 @@ private fun PrecisionRow(
     Row(
         modifier = modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
         CoordinatesUiState.SUPPORTED_PRECISIONS.forEach { precision ->
             val labelRes =
@@ -369,7 +373,8 @@ private fun SelectableChip(
                 text = stringResource(labelRes),
                 style = MaterialTheme.typography.labelLarge,
                 fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal,
-                maxLines = 1,
+                textAlign = TextAlign.Center,
+                maxLines = 2,
             )
         }
     }
@@ -380,6 +385,7 @@ private fun CoordinateOutputCard(
     model: OutputCardModel,
     onCopy: () -> Unit,
 ) {
+    val copyDescription = stringResource(R.string.coordinates_copy_card, stringResource(model.titleRes))
     Surface(
         modifier = Modifier.fillMaxWidth(),
         shape = RoundedCornerShape(StozharDimens.CardCorner),
@@ -409,7 +415,8 @@ private fun CoordinateOutputCard(
                     Modifier
                         .fillMaxWidth()
                         .heightIn(min = StozharDimens.MinTouchTarget)
-                        .testTag(model.copyTag),
+                        .testTag(model.copyTag)
+                        .semantics { contentDescription = copyDescription },
                 colors =
                     ButtonDefaults.buttonColors(
                         containerColor = MaterialTheme.colorScheme.primary,
