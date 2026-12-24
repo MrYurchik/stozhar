@@ -42,4 +42,25 @@
     <string name="compass_unavailable_body">На цьому пристрої немає датчика магнітного поля (магнітометра) або потрібних датчиків орієнтації, тому цифровий компас не може визначити напрямок на північ.</string>
     <string name="compass_unavailable_tips_title">Як орієнтуватися без компаса</string>
     <string name="compass_unavailable_tips_body">Використовуйте орієнтири на карті, напрямок сонця (вдень воно на півдні близько полудня) або Полярну зірку вночі. Також можуть допомогти помітні споруди, дороги та рельєф місцевості.</string>
+
+    <!-- Tools tab switcher (APP-502) -->
+    <string name="tools_tab_compass">Компас</string>
+    <string name="tools_tab_flashlight">Ліхтарик</string>
+
+    <!-- Flashlight & SOS Morse tool (APP-502) -->
+    <string name="flashlight_title">Ліхтарик і SOS</string>
+    <string name="flashlight_status_off">Вимкнено</string>
+    <string name="flashlight_status_steady">Постійне світло</string>
+    <string name="flashlight_status_sos">Сигнал SOS</string>
+    <string name="flashlight_sos_pattern">• • •   — — —   • • •</string>
+    <string name="flashlight_start_steady">Увімкнути ліхтарик</string>
+    <string name="flashlight_stop_steady">Вимкнути ліхтарик</string>
+    <string name="flashlight_start_sos">Запустити SOS (Морзе)</string>
+    <string name="flashlight_stop_sos">Зупинити SOS</string>
+    <string name="flashlight_turn_off">Вимкнути світло</string>
+    <string name="flashlight_unavailable_title">Спалах недоступний</string>
+    <string name="flashlight_unavailable_body">На цьому пристрої немає спалаху камери (ліхтарика), тому режим постійного світла та сигнал SOS недоступні.</string>
+    <string name="flashlight_error_body">Не вдалося керувати спалахом. Перевірте, чи не використовує камеру інший застосунок.</string>
+    <string name="flashlight_sos_legend_title">Таймінг сигналу SOS</string>
+    <string name="flashlight_sos_legend_body">Стандарт Морзе (ITU): 3 короткі спалахи (S), 3 довгі (O), 3 короткі (S), потім пауза перед повтором. Світло автоматично вимикається під час зупинки або виходу з екрана.</string>
 </resources>
