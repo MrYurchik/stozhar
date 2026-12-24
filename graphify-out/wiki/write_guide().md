@@ -2,7 +2,7 @@
 
 > God node · 52 connections · `content/guides/tools/tests/test_verify_guides.py`
 
-**Community:** [write_guide](write_guide.md)
+**Community:** [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md)
 
 ## Connections by Relation
 

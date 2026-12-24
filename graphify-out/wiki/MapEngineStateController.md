@@ -1,53 +1,31 @@
 # MapEngineStateController
 
-> 36 nodes · cohesion 0.12
+> 10 nodes · cohesion 0.20
 
 ## Key Concepts
 
-- **MapEngineStateController** (18 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **MapTheme** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
-- **MapEngineBackend** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.applyOpenResult()** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **readyState()** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **MapEngineStateController.kt** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **MapOpenResult** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **Handle** (6 connections)
-- **.attachActiveMapIfPresent()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.emitReadyIfReady()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.openMap()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.closeHandle()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.attachHandle()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.loadMap()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.onViewPositionChanged()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **File** (4 connections)
-- **.hasAttachedView()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.destroyLayer()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.setCenter()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.setZoom()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.setTheme()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **.release()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **Opened** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **Missing** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- **Failed** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- *... and 11 more nodes in this community*
+- **Development Workflow** (10 connections) — `docs/wiki/workflow.md`
+- **Roles** (1 connections) — `docs/wiki/workflow.md`
+- **Task lifecycle** (1 connections) — `docs/wiki/workflow.md`
+- **Branch and commit rules** (1 connections) — `docs/wiki/workflow.md`
+- **Pull request flow** (1 connections) — `docs/wiki/workflow.md`
+- **Parallel work constraints** (1 connections) — `docs/wiki/workflow.md`
+- **Definition of Done** (1 connections) — `docs/wiki/workflow.md`
+- **Forbidden** (1 connections) — `docs/wiki/workflow.md`
+- **Dependencies and releases** (1 connections) — `docs/wiki/workflow.md`
+- **See also** (1 connections) — `docs/wiki/workflow.md`
 
 ## Relationships
 
-- [MapEngineState](MapEngineState.md) (5 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (4 shared connections)
-- [.writeFile](writeFile.md) (3 shared connections)
-- [MapScreenContent](MapScreenContent.md) (3 shared connections)
-- [PositionState](PositionState.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- `docs/wiki/workflow.md`
 
 ## Audit Trail
 
-- EXTRACTED: 172 (100%)
+- EXTRACTED: 19 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

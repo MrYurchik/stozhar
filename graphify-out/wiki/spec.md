@@ -1,52 +1,45 @@
 # .spec
 
-> 43 nodes · cohesion 0.11
+> 14 nodes · cohesion 0.21
 
 ## Key Concepts
 
-- **.writeFile()** (13 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifierTest** (12 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifier.kt** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.verify()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.verifyChecksum()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.openAndProbe()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **VerificationOutcome** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **File** (6 connections)
-- **.of()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **FileOpenCheck** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **DefaultFileVerifier** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **sha256Hex()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **ByteArray** (5 connections)
-- **.canOpen()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **IntegrityFailure** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **Unreadable** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **Valid** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **Invalid** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **FileVerifier** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.verify()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.toHex()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.readFully()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.hasZipHeader()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **ByteArray** (4 connections)
-- **.zipBytes()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- *... and 18 more nodes in this community*
+- **DeviceProfile** (11 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- **DeviceCapabilityProfiler** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.toProfile()** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.resolveAbi()** (5 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.sanitizeCpuFeatures()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.profile()** (3 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **Abi** (3 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- **String** (2 connections)
+- **DeviceProfile.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- **.readDeviceProfile()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **.readDeviceProfile()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
+- **DeviceCapabilityProfiler.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **List** (1 connections)
+- **Set** (1 connections)
 
 ## Relationships
 
-- [DownloadSpec](DownloadSpec.md) (2 shared connections)
-- [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
-- [PauseControl](PauseControl.md) (1 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
+- [FileFreeSpaceChecker](FileFreeSpaceChecker.md) (3 shared connections)
+- [signingValue](signingValue.md) (3 shared connections)
+- [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
+- [FtsQuery](FtsQuery.md) (1 shared connections)
+- [.toEntity](toEntity.md) (1 shared connections)
+- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
+- [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 197 (98%)
-- INFERRED: 4 (2%)
+- EXTRACTED: 45 (92%)
+- INFERRED: 4 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

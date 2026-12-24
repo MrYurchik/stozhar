@@ -2,7 +2,7 @@
 
 > God node · 34 connections · `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 
-**Community:** [SourceRegistry](SourceRegistry.md)
+**Community:** [ReportFormatterTest](ReportFormatterTest.md)
 
 ## Connections by Relation
 
@@ -18,9 +18,9 @@
 
 ### references
 - [PacksViewModel](PacksViewModel.md) `EXTRACTED`
-- [DataSource](DataSource.md) `EXTRACTED`
+- DataSource `EXTRACTED`
 - [OnboardingViewModel](OnboardingViewModel.md) `EXTRACTED`
-- [SourceRegistry](SourceRegistry.md) `EXTRACTED`
+- SourceRegistry `EXTRACTED`
 - .sampleRegistry() `EXTRACTED`
 - [PackType](PackType.md) `EXTRACTED`
 - .toEntry() `EXTRACTED`

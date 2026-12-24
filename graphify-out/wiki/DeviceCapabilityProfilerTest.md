@@ -1,37 +1,38 @@
 # DeviceCapabilityProfilerTest
 
-> 14 nodes · cohesion 0.30
+> 11 nodes · cohesion 0.35
 
 ## Key Concepts
 
-- **DeviceCapabilityProfilerTest** (11 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.profile()** (11 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.readings()** (9 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.abiOf()** (6 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.`profiles 3 4 6 8 and 12 gb ram devices`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.`normalizes inconsistent platform readings`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.`drops total storage smaller than free storage`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.`keeps absent optional values`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.`rejects devices with non positive total ram`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.`rejects invalid android sdk level`()** (3 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **.`resolves primary abi from supported list`()** (2 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **DeviceCapabilityProfilerTest.kt** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
-- **Long** (1 connections)
-- **String** (1 connections)
+- **SourceRegistryException** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.parse()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **.requireUnique()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **SourceRegistryParser** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **.decode()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **String** (4 connections)
+- **.parseEnum()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **SourceRegistryParser.kt** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **RegistryDto** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **E** (1 connections)
+- **List** (1 connections)
 
 ## Relationships
 
-- [AndroidDeviceProbe](AndroidDeviceProbe.md) (3 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (3 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (4 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (2 shared connections)
+- [create](create.md) (1 shared connections)
+- [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
+- [Shared Domain Contracts](Shared_Domain_Contracts.md) (1 shared connections)
 
 ## Source Files
 
-- `core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 56 (93%)
-- INFERRED: 4 (7%)
+- EXTRACTED: 36 (77%)
+- INFERRED: 11 (23%)
 - AMBIGUOUS: 0 (0%)
 
 ---

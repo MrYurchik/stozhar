@@ -1,57 +1,42 @@
 # String
 
-> 28 nodes · cohesion 0.13
+> 18 nodes · cohesion 0.28
 
 ## Key Concepts
 
-- **executeSearch()** (10 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **ZimModels.kt** (10 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **ZimSuggestion** (9 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **.search()** (8 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **executeSuggest()** (8 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **ZimSearchUnavailableException** (8 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **Int** (7 connections)
-- **.suggest()** (7 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **ZimEntryNotFoundException** (7 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **computeHasMore()** (6 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **ZimSearchResult** (6 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **ZimException** (6 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **ZimOpenException** (6 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **.suggest()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **drainSearchHits()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **createSuggestionSearcher()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **List** (4 connections)
-- **SuggestionSearcher** (3 connections)
-- **ZimSearchHit** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **ZimClosedException** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **LibraryRepositorySuggestionTest** (3 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryRepositorySuggestionTest.kt`
-- **.`suggestion snippets strip libzim bold highlight markup`()** (3 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryRepositorySuggestionTest.kt`
-- **.`suggestion without snippet or title falls back safely`()** (3 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryRepositorySuggestionTest.kt`
-- **Query** (2 connections)
-- **.`computeHasMore requires a full page below estimated matches`()** (2 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- *... and 3 more nodes in this community*
+- **drawCompassFace()** (11 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDial.kt** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDial()** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawCardinalLabels()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **Offset** (7 connections)
+- **Float** (6 connections)
+- **drawUprightCardinalLabel()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawNorthMarker()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **rememberCardinalDialLabels()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawDegreeTicks()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CardinalDialLabel** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDialColors** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **List** (3 connections)
+- **Color** (3 connections)
+- **TextMeasurer** (2 connections)
+- **Modifier** (1 connections)
+- **TextLayoutResult** (1 connections)
+- **Int** (1 connections)
 
 ## Relationships
 
-- [ZimItem](ZimItem.md) (14 shared connections)
-- [executeSearch](executeSearch.md) (10 shared connections)
-- [FakeArchiveHandle](FakeArchiveHandle.md) (8 shared connections)
-- [ZimArchive](ZimArchive.md) (5 shared connections)
-- [ZimLibraryDataSource](ZimLibraryDataSource.md) (3 shared connections)
-- [FakeLibraryDataSource](FakeLibraryDataSource.md) (3 shared connections)
-- [LlmEngine](LlmEngine.md) (1 shared connections)
+- [Community 256](Community_256.md) (1 shared connections)
+- [ZIM Engine (`:core:zim`)](ZIM_Engine_%28%60-core-zim%60%29.md) (1 shared connections)
+- [QueueDispatcher](QueueDispatcher.md) (1 shared connections)
 
 ## Source Files
 
-- `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryRepositorySuggestionTest.kt`
+- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 113 (80%)
-- INFERRED: 29 (20%)
+- EXTRACTED: 87 (97%)
+- INFERRED: 3 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

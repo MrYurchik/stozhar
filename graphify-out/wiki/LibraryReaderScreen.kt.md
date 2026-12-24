@@ -1,56 +1,23 @@
 # LibraryReaderScreen.kt
 
-> 51 nodes · cohesion 0.08
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **LibraryReaderScreen.kt** (13 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryReaderScreen.kt`
-- **OfflineArticleWebView()** (13 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryReaderScreen.kt`
-- **ReaderContentArea()** (12 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryReaderScreen.kt`
-- **LibraryReaderScreen()** (9 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryReaderScreen.kt`
-- **OfflineReaderResponse** (9 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **.newHandler()** (9 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandlerTest.kt`
-- **OfflineReaderRequestHandler** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **OfflineReaderRequestHandlerTest** (8 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandlerTest.kt`
-- **.loadArchiveResource()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **OfflineArticleDocumentHolder** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryReaderScreen.kt`
-- **createOfflineWebView()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryReaderScreen.kt`
-- **OfflineReaderRequestHandler.kt** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **.handle()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **Modifier** (5 connections)
-- **Int** (5 connections)
-- **String** (5 connections)
-- **ReaderTopBar()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryReaderScreen.kt`
-- **ReaderErrorContent()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryReaderScreen.kt`
-- **Document** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **.rejectNonArchiveUrl()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **emptyResponse()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryReaderScreen.kt`
-- **HttpError** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **ExternalLinkConfirmationDialog()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/ExternalLinkDialog.kt`
-- **ExternalLinkErrorBanner()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/ExternalLinkDialog.kt`
-- **LibraryReaderViewState** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryReaderScreen.kt`
-- *... and 26 more nodes in this community*
+- **build.gradle.kts** (0 connections) — `core/model/build.gradle.kts`
 
 ## Relationships
 
-- [DataSource](DataSource.md) (4 shared connections)
-- [LibraryResource](LibraryResource.md) (3 shared connections)
-- [LibraryViewModel](LibraryViewModel.md) (2 shared connections)
-- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (2 shared connections)
-- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
-- [FakeLibraryDataSource](FakeLibraryDataSource.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/ExternalLinkDialog.kt`
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryReaderScreen.kt`
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- `feature/library/src/test/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandlerTest.kt`
+- `core/model/build.gradle.kts`
 
 ## Audit Trail
 
-- EXTRACTED: 209 (96%)
-- INFERRED: 8 (4%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

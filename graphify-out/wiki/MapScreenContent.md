@@ -1,55 +1,57 @@
 # MapScreenContent
 
-> 19 nodes · cohesion 0.26
+> 33 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **MapScreenContent()** (25 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **PositionState** (20 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **MapScreenActions** (20 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **StozharTheme()** (17 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
-- **MapScreenTest** (17 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- **MapCameraPosition** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
-- **.trackingStateShowsAccuracyIndicator()** (7 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- **.permissionDeniedStateRendersCleanlyAndAllowsManualPin()** (6 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- **.manualPinModeAndClearActionsInvokeCallbacks()** (6 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- **.readyStateShowsOverlayControlsAndAttribution()** (5 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- **.missingMapStateShowsUkrainianMessageAndRetryAction()** (4 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- **.loadingStateShowsProgressAndLabel()** (4 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- **.errorStateShowsMessageAndRetryAction()** (4 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- **MapMissingState()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **MapErrorState()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **String** (2 connections)
-- **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
-- **MapScreenTest.kt** (1 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- **Boolean** (1 connections)
+- **BenchmarkActivity** (21 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.onCreate()** (11 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **BenchmarkActivity.kt** (10 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **copyModelAtomically()** (9 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.copySelectedModel()** (8 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.startBenchmark()** (8 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.getString()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.exportReports()** (7 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.discoverLocalModels()** (6 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.updateButtons()** (6 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **File** (5 connections)
+- **.showFailure()** (5 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **modelsDirectory()** (5 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **resolveDisplayName()** (5 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.onActivityResult()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.renderProgress()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **bind()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **Context** (4 connections)
+- **listGgufModels()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **appVersionLabel()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **Uri** (3 connections)
+- **BenchmarkViews** (3 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **moveTempToTarget()** (3 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **sanitizeModelFileName()** (3 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **String** (3 connections)
+- *... and 8 more nodes in this community*
 
 ## Relationships
 
-- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (9 shared connections)
-- [PositionState](PositionState.md) (7 shared connections)
-- [LocationModels.kt](LocationModels.kt.md) (4 shared connections)
-- [MapEngineStateController](MapEngineStateController.md) (3 shared connections)
-- [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (2 shared connections)
-- [MapEngineState](MapEngineState.md) (2 shared connections)
-- [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
-- [Community 241](Community_241.md) (1 shared connections)
-- [.writeFile](writeFile.md) (1 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (1 shared connections)
+- [Emergency Guide Policy](Emergency_Guide_Policy.md) (3 shared connections)
+- [Алгоритм дій під час обстрілів](%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%B4%D1%96%D0%B9_%D0%BF%D1%96%D0%B4_%D1%87%D0%B0%D1%81_%D0%BE%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D1%96%D0%B2.md) (2 shared connections)
+- [BookmarkManagerAndFontScaleTest](BookmarkManagerAndFontScaleTest.md) (2 shared connections)
+- [ofOrNull](ofOrNull.md) (2 shared connections)
+- [Development Workflow](Development_Workflow.md) (2 shared connections)
+- [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
+- [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (1 shared connections)
+- [FtsQueryTest](FtsQueryTest.md) (1 shared connections)
+- [PoiFts5Schema](PoiFts5Schema.md) (1 shared connections)
 
 ## Source Files
 
-- `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
-- `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 74 (47%)
-- INFERRED: 83 (53%)
+- EXTRACTED: 150 (91%)
+- INFERRED: 14 (9%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,30 +1,50 @@
 # GenerateGuideAssetsTask
 
-> 8 nodes · cohesion 0.25
+> 22 nodes · cohesion 0.17
 
 ## Key Concepts
 
-- **GenerateGuideAssetsTask** (7 connections) — `feature/guides/build.gradle.kts`
-- **build.gradle.kts** (1 connections) — `feature/guides/build.gradle.kts`
-- **DefaultTask** (1 connections)
-- **DirectoryProperty** (1 connections)
-- **RegularFileProperty** (1 connections)
-- **Property** (1 connections)
+- **GuideDetailScreen.kt** (12 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **GuideDetailContent()** (11 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **GuideDetailScreen()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **GuideDetailState** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **GuidesHeader()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
+- **StatusBadge()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
+- **GuideBadgesRow()** (5 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **GuideDetailMessageScaffold()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **GuideBlockItem()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **GuidesComponents.kt** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
+- **Ready** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **Modifier** (3 connections)
+- **SourceMetadataCard()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **StepCardView()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **String** (3 connections)
+- **extractSourceHost()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
+- **Loading** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **NotFound** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **Error** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- **Modifier** (2 connections)
 - **String** (1 connections)
-- **.generate()** (1 connections) — `feature/guides/build.gradle.kts`
+- **Color** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [DeviceProfileTest](DeviceProfileTest.md) (5 shared connections)
+- [ofOrNull](ofOrNull.md) (2 shared connections)
+- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
+- [CpuInfoParser](CpuInfoParser.md) (2 shared connections)
+- [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
+- [GuidesNavigationTest](GuidesNavigationTest.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/guides/build.gradle.kts`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 14 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 80 (86%)
+- INFERRED: 13 (14%)
 - AMBIGUOUS: 0 (0%)
 
 ---

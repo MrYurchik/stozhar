@@ -1,32 +1,38 @@
 # UpdateCheckFormatterAndPolicyTest
 
-> 7 nodes · cohesion 0.57
+> 17 nodes · cohesion 0.12
 
 ## Key Concepts
 
-- **PackUpdateInfo.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **sanitizeHttpIfRangeValidator()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **Boolean** (4 connections)
-- **.toDownloadSpec()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **String** (4 connections)
-- **isStrongQuotedEtag()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **isRfc1123HttpDate()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- **AGENTS.md — Stozhar Agent Manual** (11 connections) — `AGENTS.md`
+- **4. Development process** (4 connections) — `AGENTS.md`
+- **8. Graphify + LLM Wiki workflow** (3 connections) — `AGENTS.md`
+- **1. Immutable decisions** (2 connections) — `AGENTS.md`
+- **Module boundaries** (1 connections) — `AGENTS.md`
+- **2. Language policy** (1 connections) — `AGENTS.md`
+- **3. Roles** (1 connections) — `AGENTS.md`
+- **Parallel work** (1 connections) — `AGENTS.md`
+- **Licensing and dependencies** (1 connections) — `AGENTS.md`
+- **Forbidden** (1 connections) — `AGENTS.md`
+- **5. Definition of Done** (1 connections) — `AGENTS.md`
+- **6. Guide content rules** (1 connections) — `AGENTS.md`
+- **7. Owner checkpoints** (1 connections) — `AGENTS.md`
+- **Query before coding** (1 connections) — `AGENTS.md`
+- **Updating the graph and wiki** (1 connections) — `AGENTS.md`
+- **9. Picking up a task** (1 connections) — `AGENTS.md`
+- **10. Repository layout** (1 connections) — `AGENTS.md`
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
-- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (2 shared connections)
-- [UpdateCheckFormatter](UpdateCheckFormatter.md) (1 shared connections)
-- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
-- [DownloadSpec](DownloadSpec.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- `AGENTS.md`
 
 ## Audit Trail
 
-- EXTRACTED: 32 (100%)
+- EXTRACTED: 33 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

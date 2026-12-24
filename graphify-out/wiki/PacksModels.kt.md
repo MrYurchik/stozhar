@@ -1,42 +1,32 @@
 # PacksModels.kt
 
-> 16 nodes · cohesion 0.24
+> 11 nodes · cohesion 0.18
 
 ## Key Concepts
 
-- **PacksModels.kt** (21 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **PacksMessage** (13 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **PackActionResult** (13 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdateUnavailable** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdatesUpToDate** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdatesFound** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdatesOffline** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdatesPartialError** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdatesFailed** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **DownloadOffline** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **DownloadStartFailed** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **DeleteFailed** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **PackDeleted** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **Started** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **Offline** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **Failed** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
+- **Database (`:core:database`)** (8 connections) — `docs/wiki/database.md`
+- **database.md** (4 connections) — `docs/wiki/database.md`
+- **Schema** (3 connections) — `docs/wiki/database.md`
+- **Stack** (2 connections) — `docs/wiki/database.md`
+- **Why the bundled driver is mandatory** (1 connections) — `docs/wiki/database.md`
+- **Downloads table** (1 connections) — `docs/wiki/database.md`
+- **FTS5 table and triggers** (1 connections) — `docs/wiki/database.md`
+- **Search** (1 connections) — `docs/wiki/database.md`
+- **Migrations** (1 connections) — `docs/wiki/database.md`
+- **Tests** (1 connections) — `docs/wiki/database.md`
+- **Consumers** (1 connections) — `docs/wiki/database.md`
 
 ## Relationships
 
-- [PacksGateway](PacksGateway.md) (4 shared connections)
-- [PacksScreenContent](PacksScreenContent.md) (4 shared connections)
-- [AndroidPacksGateway](AndroidPacksGateway.md) (3 shared connections)
-- [FakePacksGateway](FakePacksGateway.md) (3 shared connections)
-- [PackItemUiModel](PackItemUiModel.md) (1 shared connections)
-- [PacksViewModel](PacksViewModel.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
 
 ## Source Files
 
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
+- `docs/wiki/database.md`
 
 ## Audit Trail
 
-- EXTRACTED: 74 (100%)
+- EXTRACTED: 24 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,49 +1,45 @@
 # PositionState
 
-> 20 nodes · cohesion 0.19
+> 19 nodes · cohesion 0.11
 
 ## Key Concepts
 
-- **MapReadyViewport()** (12 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **MapPositionControls.kt** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **resolvePositionStatusText()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **MapScreenActions.kt** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **MapTopStatusBar()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **MapPositionStatusBanner()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **MapPositionControls()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **formatTrackingStatus()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **PositionActionPill()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **Modifier** (4 connections)
-- **MapZoomControls()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **MapInfoPill()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **OsmAttributionBadge()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **Modifier** (3 connections)
-- **ManualPinModeBar()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **String** (3 connections)
-- **ZoomControlButton()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **Boolean** (2 connections)
-- **String** (2 connections)
-- **Int** (1 connections)
+- **Emergency Guides Content** (7 connections) — `content/guides/README.md`
+- **guides-policy.md** (7 connections) — `docs/wiki/guides-policy.md`
+- **Emergency Guide Content and Dual Verification (APP-404)** (6 connections) — `docs/guides-content.md`
+- **README.md** (4 connections) — `content/guides/README.md`
+- **4. Dual verification record** (4 connections) — `docs/guides-content.md`
+- **guides-content.md** (3 connections) — `docs/guides-content.md`
+- **Layout** (1 connections) — `content/guides/README.md`
+- **Guide format** (1 connections) — `content/guides/README.md`
+- **Stored originals and verbatim comparison** (1 connections) — `content/guides/README.md`
+- **Build and CI behavior** (1 connections) — `content/guides/README.md`
+- **Running the verifier** (1 connections) — `content/guides/README.md`
+- **Adding a guide (APP-404 workflow)** (1 connections) — `content/guides/README.md`
+- **1. Sources and metadata** (1 connections) — `docs/guides-content.md`
+- **2. How the text was captured** (1 connections) — `docs/guides-content.md`
+- **3. What each guide contains** (1 connections) — `docs/guides-content.md`
+- **Pass 1 — author check (2026-12-23)** (1 connections) — `docs/guides-content.md`
+- **Pass 2 — independent second-agent check (2026-12-23)** (1 connections) — `docs/guides-content.md`
+- **Findings recorded by the second pass (non-blocking)** (1 connections) — `docs/guides-content.md`
+- **5. Re-verifying** (1 connections) — `docs/guides-content.md`
 
 ## Relationships
 
-- [MapScreenContent](MapScreenContent.md) (7 shared connections)
-- [LocationModels.kt](LocationModels.kt.md) (3 shared connections)
-- [MapEngineState](MapEngineState.md) (1 shared connections)
-- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (1 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (1 shared connections)
-- [MapEngineStateController](MapEngineStateController.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (4 shared connections)
+- [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (1 shared connections)
+- [LibraryViewModel](LibraryViewModel.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- `content/guides/README.md`
+- `docs/guides-content.md`
+- `docs/wiki/guides-policy.md`
 
 ## Audit Trail
 
-- EXTRACTED: 75 (85%)
-- INFERRED: 13 (15%)
+- EXTRACTED: 44 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

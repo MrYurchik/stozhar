@@ -1,27 +1,55 @@
 # create
 
-> 5 nodes · cohesion 0.50
+> 27 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **DownloadSettings** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
-- **create()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
-- **DownloadSettings.kt** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
-- **Boolean** (1 connections)
-- **Context** (1 connections)
+- **LlmEngine** (24 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.generate()** (12 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **LlmModels.kt** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **Generation** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.load()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.cancelGeneration()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.stopReasonFor()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **LlmException** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **LlmNativeException** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **.releaseLoadedHandle()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **GenerationEvent** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **Boolean** (3 connections)
+- **String** (3 connections)
+- **.unload()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.beginGeneration()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.isCancelled()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **RuntimeException** (3 connections)
+- **LlmEngine.kt** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **Long** (2 connections)
+- **.cancel()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.endGeneration()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **Token** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **Completed** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **StopReason** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **Flow** (1 connections)
+- *... and 2 more nodes in this community*
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (7 shared connections)
+- [CompassScreen.kt](CompassScreen.kt.md) (5 shared connections)
+- [FtsQueryTest](FtsQueryTest.md) (3 shared connections)
+- [Emergency Guide Policy](Emergency_Guide_Policy.md) (2 shared connections)
+- [ZimArchive](ZimArchive.md) (1 shared connections)
+- [DeviceCapabilityProfilerTest](DeviceCapabilityProfilerTest.md) (1 shared connections)
+- [OnboardingModels.kt](OnboardingModels.kt.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 102 (86%)
+- INFERRED: 16 (14%)
 - AMBIGUOUS: 0 (0%)
 
 ---

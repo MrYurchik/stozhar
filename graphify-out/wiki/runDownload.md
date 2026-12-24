@@ -1,40 +1,23 @@
 # .runDownload
 
-> 12 nodes · cohesion 0.32
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **.runDownload()** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.finish()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **DownloadWorker** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **WorkerListener** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.trySetForeground()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.onProgress()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.onState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **DownloadWorker.kt** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.doWork()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **Result** (3 connections)
-- **Long** (3 connections)
-- **ForegroundInfo** (1 connections)
+- **build.gradle.kts** (0 connections) — `feature/map/build.gradle.kts`
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (4 shared connections)
-- [PauseControl](PauseControl.md) (3 shared connections)
-- [CoordinatesUiState](CoordinatesUiState.md) (2 shared connections)
-- [.run](run.md) (2 shared connections)
-- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
-- [PackState](PackState.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- `feature/map/build.gradle.kts`
 
 ## Audit Trail
 
-- EXTRACTED: 54 (96%)
-- INFERRED: 2 (4%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

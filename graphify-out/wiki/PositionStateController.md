@@ -1,29 +1,55 @@
 # PositionStateController
 
-> 8 nodes · cohesion 0.25
+> 67 nodes · cohesion 0.05
 
 ## Key Concepts
 
-- **On-Device LLM Candidates and Benchmark (`APP-602` / `CP-1`)** (7 connections) — `docs/MODELS.md`
-- **1. Candidate matrix (verified 2026-12-23 in `docs/SOURCES.md`)** (2 connections) — `docs/MODELS.md`
-- **Licensing notes** (1 connections) — `docs/MODELS.md`
-- **2. Benchmark suite (50 Ukrainian prompts)** (1 connections) — `docs/MODELS.md`
-- **3. Metrics collected per prompt and model** (1 connections) — `docs/MODELS.md`
-- **4. Running CP-1 on a physical phone** (1 connections) — `docs/MODELS.md`
-- **5. CP-1 device results (pending)** (1 connections) — `docs/MODELS.md`
-- **6. Final selection and RAM thresholds (pending CP-1)** (1 connections) — `docs/MODELS.md`
+- **PoiFts5SearchTest** (19 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- **PoiDao** (16 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
+- **PoiEntity** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
+- **.search()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- **.samplePois()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- **StozharDatabase** (10 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **.requireQuery()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- **.pharmacy()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- **builder()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **create()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **List** (5 connections)
+- **String** (5 connections)
+- **.observeSearch()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
+- **GuideFts5Schema** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
+- **PoiFts5Schema** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
+- **.keepsFts5IndexInSyncOnUpdateAndDelete()** (4 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- **.search()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
+- **.create()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
+- **.onCreate()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
+- **.create()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
+- **.onCreate()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
+- **.findsUkrainianPoiByNameWithCaseInsensitivePrefix()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- **.findsUkrainianPoiByAddress()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- **.requiresAllTermsAndSearchesAcrossNameAndAddress()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- **.doesNotMixUkrainianAndLatinTokens()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- *... and 42 more nodes in this community*
 
 ## Relationships
 
-- [Data Sources](Data_Sources.md) (1 shared connections)
+- [owner-build.sh](owner-build.sh.md) (2 shared connections)
+- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (1 shared connections)
+- [.nearest](nearest.md) (1 shared connections)
+- [PackLabels](PackLabels.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/MODELS.md`
+- `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 15 (100%)
+- EXTRACTED: 257 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

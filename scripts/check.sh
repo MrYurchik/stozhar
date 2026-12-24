@@ -59,6 +59,9 @@ PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover \
     -s "${REPO_ROOT}/content/guides/tools/tests" \
     -t "${REPO_ROOT}/content/guides/tools"
 
+echo "==> deploy-local.sh activity-filter self-test"
+"${REPO_ROOT}/scripts/deploy-local.sh" --self-test
+
 echo "==> ktlint, detekt, Android Lint, unit tests and debug APK"
 echo "    JAVA_HOME=${JAVA_HOME}"
 echo "    ANDROID_HOME=${ANDROID_HOME}"

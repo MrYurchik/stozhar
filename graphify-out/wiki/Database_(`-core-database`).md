@@ -1,33 +1,47 @@
 # Database (`:core:database`)
 
-> 11 nodes · cohesion 0.18
+> 16 nodes · cohesion 0.27
 
 ## Key Concepts
 
-- **Database (`:core:database`)** (8 connections) — `docs/wiki/database.md`
-- **database.md** (4 connections) — `docs/wiki/database.md`
-- **Schema** (3 connections) — `docs/wiki/database.md`
-- **Stack** (2 connections) — `docs/wiki/database.md`
-- **Why the bundled driver is mandatory** (1 connections) — `docs/wiki/database.md`
-- **Downloads table** (1 connections) — `docs/wiki/database.md`
-- **FTS5 table and triggers** (1 connections) — `docs/wiki/database.md`
-- **Search** (1 connections) — `docs/wiki/database.md`
-- **Migrations** (1 connections) — `docs/wiki/database.md`
-- **Tests** (1 connections) — `docs/wiki/database.md`
-- **Consumers** (1 connections) — `docs/wiki/database.md`
+- **.run()** (16 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **.persistOutcome()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **DownloadRunner.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **DownloadRunOutcome** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **DownloadRunListener** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **.onState()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **Paused** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **StateUpdate** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **.persistState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **.persistProgress()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **Installed** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **Failed** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **.onProgress()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **Boolean** (3 connections)
+- **Long** (2 connections)
+- **String** (1 connections)
 
 ## Relationships
 
-- [index.md](index.md.md) (3 shared connections)
+- [BenchmarkMetrics](BenchmarkMetrics.md) (5 shared connections)
+- [DeviceProfile](DeviceProfile.md) (4 shared connections)
+- [GuideContentBlock](GuideContentBlock.md) (2 shared connections)
+- [PoiRepositoryTest](PoiRepositoryTest.md) (2 shared connections)
+- [NearestPoiSearchTest](NearestPoiSearchTest.md) (1 shared connections)
+- [GuidesNavigationTest](GuidesNavigationTest.md) (1 shared connections)
+- [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
+- [PoiTagMapperTest](PoiTagMapperTest.md) (1 shared connections)
+- [AtomicReplaceTest](AtomicReplaceTest.md) (1 shared connections)
+- [QueueDispatcher](QueueDispatcher.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/wiki/database.md`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 24 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 78 (93%)
+- INFERRED: 6 (7%)
 - AMBIGUOUS: 0 (0%)
 
 ---

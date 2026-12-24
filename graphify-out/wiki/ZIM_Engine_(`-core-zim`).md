@@ -1,28 +1,40 @@
 # ZIM Engine (`:core:zim`)
 
-> 6 nodes · cohesion 0.33
+> 15 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **ZIM Engine (`:core:zim`)** (6 connections) — `docs/wiki/zim-engine.md`
-- **Dependency and licensing** (1 connections) — `docs/wiki/zim-engine.md`
-- **Public API** (1 connections) — `docs/wiki/zim-engine.md`
-- **Native lifecycle and JNI quirks** (1 connections) — `docs/wiki/zim-engine.md`
-- **Testing** (1 connections) — `docs/wiki/zim-engine.md`
-- **Future integration notes** (1 connections) — `docs/wiki/zim-engine.md`
+- **CompassScreen.kt** (10 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
+- **CompassActiveSection()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
+- **Modifier** (7 connections)
+- **CompassContent()** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
+- **AccuracyCard()** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
+- **CompassScreen()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
+- **CalibrationPromptCard()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
+- **CompassLoadingSection()** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
+- **CompassUnavailableSection()** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
+- **fullLabelRes()** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
+- **labelRes()** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
+- **Int** (2 connections)
+- **color()** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
+- **Float** (1 connections)
+- **Boolean** (1 connections)
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- [Community 255](Community_255.md) (3 shared connections)
+- [Community 264](Community_264.md) (2 shared connections)
+- [signingValue](signingValue.md) (1 shared connections)
+- [String](String.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/wiki/zim-engine.md`
+- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 64 (96%)
+- INFERRED: 3 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

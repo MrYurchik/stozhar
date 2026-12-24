@@ -1,36 +1,37 @@
 # executeSearch
 
-> 12 nodes · cohesion 0.26
+> 15 nodes · cohesion 0.13
 
 ## Key Concepts
 
-- **ZimBackend.kt** (15 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **.open()** (7 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **createSearcher()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **readArchiveInfo()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **LibkiwixRuntime** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **Archive** (4 connections)
-- **ZimRuntime** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **.open()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **ensureNativeLoaded()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **Searcher** (3 connections)
-- **metadataOrNull()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **Context** (2 connections)
+- **blackout-safety.md** (6 connections) — `content/guides/guides/blackout-safety.md`
+- **Правила безпеки під час використання альтернативних джерел живлення** (4 connections) — `content/guides/guides/blackout-safety.md`
+- **Портативні газові прилади** (3 connections) — `content/guides/guides/blackout-safety.md`
+- **Джерела відкритого вогню** (3 connections) — `content/guides/guides/blackout-safety.md`
+- **Газова настільна (туристична) плита** (2 connections) — `content/guides/guides/blackout-safety.md`
+- **Як безпечно готувати їжу під час відключень світла** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Заходи безпеки** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Як зрозуміти, що з туристичним пальником щось не так?** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Заходи безпеки** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Безпечне користування** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Заходи безпеки** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Поради зі зберігання їжі** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Бензинові та дизельні генератори** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Зарядні станції** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Акумулятори** (1 connections) — `content/guides/guides/blackout-safety.md`
 
 ## Relationships
 
-- [ZimItem](ZimItem.md) (12 shared connections)
-- [String](String.md) (10 shared connections)
-- [ZimArchive](ZimArchive.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- `content/guides/guides/blackout-safety.md`
 
 ## Audit Trail
 
-- EXTRACTED: 55 (96%)
-- INFERRED: 2 (4%)
+- EXTRACTED: 28 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

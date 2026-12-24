@@ -86,6 +86,18 @@ sealed interface PoiLayerStatus {
     ) : PoiLayerStatus
 }
 
+/**
+ * Result of a viewport POI query.
+ *
+ * [truncated] is true when more POIs match the viewport than the query limit
+ * allowed to load, so [pois] represents only the nearest-to-center subset and
+ * any count derived from it is a lower bound.
+ */
+data class PoiViewportResult(
+    val pois: List<Poi>,
+    val truncated: Boolean,
+)
+
 /** A cluster of one or more POIs drawn at a single map position. */
 data class PoiCluster(
     val pois: List<Poi>,
@@ -107,6 +119,13 @@ data class PoiLayerState(
     val clusters: List<PoiCluster> = emptyList(),
     val selectedPoi: Poi? = null,
     val nearest: List<PoiDistance> = emptyList(),
+    val isViewportTruncated: Boolean = false,
+    /**
+     * Monotonic counter bumped on every non-null selection, including
+     * re-selecting the already-selected POI, so observers can react to the
+     * selection action even when [selectedPoi] does not change.
+     */
+    val selectionEvent: Long = 0L,
 ) {
     /** Number of POIs represented by the clusters of the current viewport. */
     val visiblePoiCount: Int get() = clusters.sumOf { cluster -> cluster.count }

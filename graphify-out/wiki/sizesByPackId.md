@@ -1,32 +1,31 @@
 # .sizesByPackId
 
-> 11 nodes · cohesion 0.33
+> 10 nodes · cohesion 0.40
 
 ## Key Concepts
 
-- **.sizesByPackId()** (7 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
-- **PackStorageCalculator** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
-- **.directorySizeBytes()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
-- **Long** (4 connections)
-- **.totalUsedBytes()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
-- **File** (3 connections)
-- **.freeSpaceBytes()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
-- **String** (2 connections)
-- **Map** (2 connections)
-- **PackStorageCalculator.kt** (1 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
-- **Collection** (1 connections)
+- **.enqueue()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **String** (6 connections)
+- **DownloadWork** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.request()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.uniqueWorkName()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.cancel()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **Boolean** (2 connections)
+- **Context** (2 connections)
+- **OneTimeWorkRequest** (1 connections)
+- **ExistingWorkPolicy** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [GuideContentBlock](GuideContentBlock.md) (2 shared connections)
 
 ## Source Files
 
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 36 (100%)
+- EXTRACTED: 38 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

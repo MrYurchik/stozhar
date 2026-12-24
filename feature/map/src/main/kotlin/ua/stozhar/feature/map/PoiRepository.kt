@@ -92,8 +92,21 @@ class PoiRepository(
         categories: Set<PoiCategory>,
         center: GeoPoint,
         limit: Int = PoiDefaults.VIEWPORT_LIMIT,
-    ): List<Poi> {
-        if (categories.isEmpty() || limit <= 0) return emptyList()
+    ): List<Poi> = queryViewport(bounds, categories, center, limit).pois
+
+    /**
+     * Like [queryVisible], but also reports whether the viewport holds more
+     * POIs than [limit]. One extra row is requested so truncation is detected
+     * without counting the whole viewport.
+     */
+    suspend fun queryViewport(
+        bounds: GeoBounds,
+        categories: Set<PoiCategory>,
+        center: GeoPoint,
+        limit: Int = PoiDefaults.VIEWPORT_LIMIT,
+    ): PoiViewportResult {
+        if (categories.isEmpty() || limit <= 0) return PoiViewportResult(emptyList(), truncated = false)
+        val fetchLimit = if (limit == Int.MAX_VALUE) Int.MAX_VALUE else limit + 1
         val entities =
             withContext(ioDispatcher) {
                 poiDao.findInBounds(
@@ -104,10 +117,12 @@ class PoiRepository(
                     centerLatitude = center.latitude,
                     centerLongitude = center.longitude,
                     categories = categoryNames(categories),
-                    limit = limit,
+                    limit = fetchLimit,
                 )
             }
-        return entities.map { entity -> entity.toModel() }
+        val truncated = entities.size > limit
+        val visible = if (truncated) entities.subList(0, limit) else entities
+        return PoiViewportResult(visible.map { entity -> entity.toModel() }, truncated)
     }
 
     /**

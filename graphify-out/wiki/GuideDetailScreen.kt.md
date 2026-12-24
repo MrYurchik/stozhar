@@ -1,50 +1,32 @@
 # GuideDetailScreen.kt
 
-> 22 nodes · cohesion 0.17
+> 10 nodes · cohesion 0.20
 
 ## Key Concepts
 
-- **GuideDetailScreen.kt** (12 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **GuideDetailContent()** (11 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **GuideDetailScreen()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **GuideDetailState** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **GuidesHeader()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
-- **StatusBadge()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
-- **GuideBadgesRow()** (5 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **GuideDetailMessageScaffold()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **GuideBlockItem()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **GuidesComponents.kt** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
-- **Ready** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **Modifier** (3 connections)
-- **SourceMetadataCard()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **StepCardView()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **String** (3 connections)
-- **extractSourceHost()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
-- **Loading** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **NotFound** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **Error** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **Modifier** (2 connections)
-- **String** (1 connections)
-- **Color** (1 connections)
+- **Local AI Engine (`:core:llm`)** (9 connections) — `docs/wiki/local-ai.md`
+- **Native build** (2 connections) — `docs/wiki/local-ai.md`
+- **Pinned llama.cpp** (1 connections) — `docs/wiki/local-ai.md`
+- **16 KB memory pages** (1 connections) — `docs/wiki/local-ai.md`
+- **Kotlin API** (1 connections) — `docs/wiki/local-ai.md`
+- **JNI bridge** (1 connections) — `docs/wiki/local-ai.md`
+- **Generation flow** (1 connections) — `docs/wiki/local-ai.md`
+- **Tests** (1 connections) — `docs/wiki/local-ai.md`
+- **On-device benchmark (`APP-602` / `CP-1`)** (1 connections) — `docs/wiki/local-ai.md`
+- **See also** (1 connections) — `docs/wiki/local-ai.md`
 
 ## Relationships
 
-- [GuidesScreen.kt](GuidesScreen.kt.md) (5 shared connections)
-- [EmergencyNumbersBar](EmergencyNumbersBar.md) (2 shared connections)
-- [GuideEntity](GuideEntity.md) (2 shared connections)
-- [GuideContentBlock](GuideContentBlock.md) (2 shared connections)
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
-- [GuideAssetRepository](GuideAssetRepository.md) (1 shared connections)
+- [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
+- `docs/wiki/local-ai.md`
 
 ## Audit Trail
 
-- EXTRACTED: 80 (86%)
-- INFERRED: 13 (14%)
+- EXTRACTED: 19 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

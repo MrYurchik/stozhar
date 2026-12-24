@@ -1,62 +1,26 @@
 # DownloadCoordinator
 
-> 30 nodes · cohesion 0.11
+> 4 nodes · cohesion 0.50
 
 ## Key Concepts
 
-- **DataSource** (25 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
-- **.sampleRegistry()** (13 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
-- **OnboardingBundleCalculatorTest** (10 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
-- **.httpEntry()** (7 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
-- **PacksStateMapperTest** (7 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
-- **.hfEntry()** (6 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
-- **DataSourceTest** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
-- **.kiwixEntry()** (5 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
-- **.mapEntry()** (5 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
-- **.`uses live update size when available and excludes installed packs`()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
-- **.`merges installed pack with available update and disk size`()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
-- **.`overpass entry is flagged query-only and disables download and update`()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
-- **DataSource.kt** (3 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
-- **.`all installed bundle requires zero extra storage`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
-- **.`all unknown size downloadable bundle requires headroom storage`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
-- **String** (3 connections)
-- **.`downloading and paused actions match lifecycle state`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
-- **SourceType** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
-- **.`accepts remote sources with URL and metadata`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
-- **.`allows bundled source without URL`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
-- **.`rejects blank id and missing remote URL`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
-- **.`computes sizes from source entries and tracks unknown kiwix sizes`()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
-- **.`blocks bundles exceeding free storage at exact boundary`()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
-- **Long** (2 connections)
-- **DataSourceTest.kt** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
-- *... and 5 more nodes in this community*
+- **DatabaseMigrations** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt`
+- **DatabaseMigrations.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt`
+- **Migration** (1 connections)
+- **Array** (1 connections)
 
 ## Relationships
 
-- [SourceRegistry](SourceRegistry.md) (8 shared connections)
-- [PackType](PackType.md) (7 shared connections)
-- [DownloadRecord](DownloadRecord.md) (5 shared connections)
-- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
-- [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (1 shared connections)
-- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
-- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
-- [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
-- [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
-- [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
-- `core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt`
-- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt`
-- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 88 (68%)
-- INFERRED: 42 (32%)
+- EXTRACTED: 6 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---
