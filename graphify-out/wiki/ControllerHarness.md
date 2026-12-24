@@ -19,7 +19,7 @@
 ## Relationships
 
 - [DeviceProfile](DeviceProfile.md) (2 shared connections)
-- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
+- [OnboardingScreenContent](OnboardingScreenContent.md) (2 shared connections)
 - [drawCompassFace](drawCompassFace.md) (1 shared connections)
 - [SourceRegistry](SourceRegistry.md) (1 shared connections)
 

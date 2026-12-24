@@ -17,7 +17,7 @@
 ## Relationships
 
 - [ControllerHarness](ControllerHarness.md) (2 shared connections)
-- [DownloadDao](DownloadDao.md) (2 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (2 shared connections)
 
 ## Source Files
 

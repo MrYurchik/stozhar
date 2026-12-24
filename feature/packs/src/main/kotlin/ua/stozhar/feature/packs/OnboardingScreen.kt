@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
@@ -25,7 +26,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -103,11 +103,22 @@ fun OnboardingScreenContent(
     actions: OnboardingScreenActions,
     modifier: Modifier = Modifier,
 ) {
+    val listState = rememberLazyListState()
+    LaunchedEffect(state.message, listState) {
+        val message = state.message ?: return@LaunchedEffect
+        if (message.placement != OnboardingMessagePlacement.Footer) return@LaunchedEffect
+        val footerIndex = onboardingFooterItemIndex(state) ?: return@LaunchedEffect
+        // The user tapped the footer CTA while scrolled down; bring the
+        // footer feedback banner (rendered inside the actions item) into view.
+        listState.animateScrollToItem(footerIndex)
+    }
+
     LazyColumn(
         modifier =
             modifier
                 .fillMaxSize()
                 .testTag("onboarding_list"),
+        state = listState,
         contentPadding =
             PaddingValues(
                 horizontal = StozharDimens.ScreenPadding,
@@ -126,7 +137,7 @@ fun OnboardingScreenContent(
         if (state.isOffline) {
             item(key = "offline_banner") { OnboardingOfflineBanner() }
         }
-        state.message?.let { message ->
+        state.message?.takeIf { it.placement == OnboardingMessagePlacement.TopBanner }?.let { message ->
             item(key = "message_banner") {
                 OnboardingMessageBanner(
                     message = message,
@@ -139,6 +150,21 @@ fun OnboardingScreenContent(
         }
         onboardingBody(state = state, actions = actions)
     }
+}
+
+/**
+ * Index of the footer ("actions") item in the onboarding [LazyColumn] for
+ * [state], or null when the footer is not rendered (loading, error or empty
+ * state). Must mirror the item order emitted in [OnboardingScreenContent].
+ */
+internal fun onboardingFooterItemIndex(state: OnboardingUiState): Int? {
+    if (state.isLoading || state.loadFailed || state.isEmpty) return null
+    var index = 2 // header + subtitle
+    if (state.isOffline) index += 1 // offline_banner
+    if (state.message?.placement == OnboardingMessagePlacement.TopBanner) index += 1 // message_banner
+    index += 1 // device_storage
+    index += state.bundles.size
+    return index
 }
 
 private fun LazyListScope.onboardingBody(
@@ -167,11 +193,21 @@ private fun LazyListScope.onboardingBody(
                 )
             }
             item(key = "actions") {
-                OnboardingFooterActions(
-                    state = state,
-                    onStart = actions.onStartSelectedBundle,
-                    onSkip = actions.onSkip,
-                )
+                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    state.message
+                        ?.takeIf { it.placement == OnboardingMessagePlacement.Footer }
+                        ?.let { message ->
+                            OnboardingMessageBanner(
+                                message = message,
+                                onDismiss = actions.onDismissMessage,
+                            )
+                        }
+                    OnboardingFooterActions(
+                        state = state,
+                        onStart = actions.onStartSelectedBundle,
+                        onSkip = actions.onSkip,
+                    )
+                }
             }
         }
     }
@@ -229,69 +265,6 @@ private fun OnboardingOfflineBanner() {
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurface,
             )
-        }
-    }
-}
-
-@Composable
-private fun OnboardingMessageBanner(
-    message: OnboardingMessage,
-    onDismiss: () -> Unit,
-) {
-    val text =
-        when (message) {
-            OnboardingMessage.NoStorageAvailable -> {
-                stringResource(R.string.onboarding_msg_no_storage)
-            }
-
-            OnboardingMessage.Offline -> {
-                stringResource(R.string.onboarding_msg_offline)
-            }
-
-            is OnboardingMessage.StartPartialFailure -> {
-                val (s, f, o) = Triple(message.startedCount, message.failedCount, message.offlineCount)
-                if (o > 0 && f > 0) {
-                    stringResource(R.string.onboarding_msg_partial_failure_and_offline, s, f, o)
-                } else if (o > 0) {
-                    stringResource(R.string.onboarding_msg_partial_offline, s, o)
-                } else {
-                    stringResource(R.string.onboarding_msg_partial_failure, s, f)
-                }
-            }
-
-            OnboardingMessage.StartFailed -> {
-                stringResource(R.string.onboarding_msg_start_failed)
-            }
-        }
-    Surface(
-        modifier =
-            Modifier
-                .fillMaxWidth()
-                .semantics { liveRegion = LiveRegionMode.Polite }
-                .testTag("onboarding_message_banner"),
-        shape = RoundedCornerShape(StozharDimens.CardCorner),
-        color = MaterialTheme.colorScheme.surface,
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
-    ) {
-        Row(
-            modifier =
-                Modifier
-                    .fillMaxWidth()
-                    .padding(start = 16.dp, top = 8.dp, bottom = 8.dp, end = 8.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(
-                text = text,
-                modifier = Modifier.weight(1f),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurface,
-            )
-            TextButton(
-                onClick = onDismiss,
-                modifier = Modifier.heightIn(min = StozharDimens.MinTouchTarget),
-            ) {
-                Text(text = stringResource(R.string.packs_action_dismiss))
-            }
         }
     }
 }

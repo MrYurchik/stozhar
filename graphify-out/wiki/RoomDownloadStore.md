@@ -33,10 +33,10 @@
 
 ## Relationships
 
-- [DownloadStore](DownloadStore.md) (7 shared connections)
+- [DownloadRecord](DownloadRecord.md) (7 shared connections)
 - [PackState](PackState.md) (2 shared connections)
 - [MapEngineStateController](MapEngineStateController.md) (2 shared connections)
-- [DownloadSpec](DownloadSpec.md) (2 shared connections)
+- [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)

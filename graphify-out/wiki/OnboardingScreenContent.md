@@ -1,4 +1,4 @@
-# OnboardingBundleUiModel
+# OnboardingScreenContent
 
 > 10 nodes · cohesion 0.27
 
