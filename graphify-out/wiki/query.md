@@ -4,24 +4,24 @@
 
 ## Key Concepts
 
-- **.query()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt`
-- **PoiSearch** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt`
-- **PoiSearch.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt`
-- **Int** (1 connections)
+- **.query()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
+- **GuideSearch** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
+- **GuideSearch.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
 - **String** (1 connections)
+- **Int** (1 connections)
 - **SupportSQLiteQuery** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [GuideDomain](GuideDomain.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (100%)
+- EXTRACTED: 11 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

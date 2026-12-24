@@ -7,9 +7,9 @@
 - **ReportFormatterTest** (6 connections) — `app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt`
 - **ReportFormatterTest.kt** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt`
 - **.formatContainsVersionDeviceAndLogs()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt`
-- **.formatHandlesEmptyLogs()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt`
 - **.formatHeaderHasOnlyAllowListedFields()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt`
 - **.formatRedactsCoordinatesInLogs()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt`
+- **.formatHandlesEmptyLogs()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt`
 - **.formatUsesUnknownWhenDeviceModelIsBlank()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt`
 
 ## Relationships

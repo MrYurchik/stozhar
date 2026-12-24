@@ -6,19 +6,19 @@
 
 - **blackout-safety.md** (6 connections) — `content/guides/guides/blackout-safety.md`
 - **Правила безпеки під час використання альтернативних джерел живлення** (4 connections) — `content/guides/guides/blackout-safety.md`
-- **Джерела відкритого вогню** (3 connections) — `content/guides/guides/blackout-safety.md`
 - **Портативні газові прилади** (3 connections) — `content/guides/guides/blackout-safety.md`
+- **Джерела відкритого вогню** (3 connections) — `content/guides/guides/blackout-safety.md`
 - **Газова настільна (туристична) плита** (2 connections) — `content/guides/guides/blackout-safety.md`
-- **Акумулятори** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Як безпечно готувати їжу під час відключень світла** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Заходи безпеки** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Як зрозуміти, що з туристичним пальником щось не так?** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Заходи безпеки** (1 connections) — `content/guides/guides/blackout-safety.md`
 - **Безпечне користування** (1 connections) — `content/guides/guides/blackout-safety.md`
-- **Бензинові та дизельні генератори** (1 connections) — `content/guides/guides/blackout-safety.md`
-- **Зарядні станції** (1 connections) — `content/guides/guides/blackout-safety.md`
-- **Заходи безпеки** (1 connections) — `content/guides/guides/blackout-safety.md`
-- **Заходи безпеки** (1 connections) — `content/guides/guides/blackout-safety.md`
 - **Заходи безпеки** (1 connections) — `content/guides/guides/blackout-safety.md`
 - **Поради зі зберігання їжі** (1 connections) — `content/guides/guides/blackout-safety.md`
-- **Як безпечно готувати їжу під час відключень світла** (1 connections) — `content/guides/guides/blackout-safety.md`
-- **Як зрозуміти, що з туристичним пальником щось не так?** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Бензинові та дизельні генератори** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Зарядні станції** (1 connections) — `content/guides/guides/blackout-safety.md`
+- **Акумулятори** (1 connections) — `content/guides/guides/blackout-safety.md`
 
 ## Relationships
 

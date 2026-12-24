@@ -13,15 +13,24 @@ APP-402 implements the offline Wikipedia / ZIM library screen inside
 - **Full-text search and title suggestions**: queries across all local ZIM
   archives (or filters by one archive via filter chips when more than one is
   present). Uses a 250 ms debounce for typing and immediate execution on IME
-  Search. Strips HTML tags/entities from snippets for clean Compose rendering.
+  Search. Strips HTML tags/entities from both search result and suggestion
+  snippets (`mapSuggestionToHit` reuses `LibraryUrlResolver.stripSnippetHtml`
+  for libzim `<b>` highlight markup). Search and suggestion work runs on the
+  data source IO dispatcher so the main thread never blocks on the ZIM archive
+  lock.
 - **Offline article reader**: full-screen `WebView` locked down for airplane
   mode (`javaScriptEnabled = false`, `blockNetworkLoads = true`,
   `allowFileAccess = false`, `allowContentAccess = false`,
   `mixedContentMode = MIXED_CONTENT_NEVER_ALLOW`,
-  `cacheMode = LOAD_NO_CACHE`). Articles and embedded resources are served
-  exclusively through the synthetic `https://stozhar.zim/` origin via
-  `shouldInterceptRequest`; all other requests receive HTTP 403. Injects a
-  pure-black OLED CSS theme.
+  `cacheMode = LOAD_NO_CACHE`). Articles are loaded with
+  `loadUrl(LibraryUrlResolver.buildArticleUrl(path))` from the synthetic
+  `https://stozhar.zim/` origin; `OfflineReaderRequestHandler` answers
+  `shouldInterceptRequest` by serving the themed HTML document for the current
+  article path, embedded ZIM resources for any other archive path, and inline
+  local schemes (`data:`, `about:`, `blob:`) are passed back to WebView
+  (`null` response) so `data:` images render without any network access.
+  Missing archive entries return HTTP 404 and every external request returns
+  HTTP 403. Injects a pure-black OLED CSS theme.
 - **External link confirmation**: `shouldOverrideUrlLoading` intercepts every
   tap and routes it through `LibraryUrlResolver.classifyLink`. Internal
   relative/synthetic links open inside the same ZIM archive with reader back
@@ -52,7 +61,14 @@ Bookmarks and reader font scale are stored in app-private
 ## Tests
 
 - `LibraryUrlResolverTest` (JVM): URL encoding/decoding, external vs internal
-  link classification, ignored schemes, OLED CSS injection and snippet cleanup.
+  link classification, ignored schemes, inline local scheme detection, OLED CSS
+  injection and snippet cleanup.
+- `OfflineReaderRequestHandlerTest` (JVM): `data:`/`about:`/`blob:` URLs pass
+  through instead of returning HTTP 403, the current article URL returns the
+  themed HTML document, embedded archive resources are returned, missing entries
+  return 404 and external hosts return 403.
+- `LibraryRepositorySuggestionTest` (JVM): suggestion snippet HTML stripping
+  and blank title/snippet fallbacks.
 - `BookmarkManagerAndFontScaleTest` (JVM): bookmark toggle/remove and font
   scale clamping/stepping.
 - `LibraryViewModelTest` (JVM): external-link confirm/dismiss/error flow,

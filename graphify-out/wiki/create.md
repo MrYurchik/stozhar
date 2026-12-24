@@ -4,8 +4,8 @@
 
 ## Key Concepts
 
-- **create()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
 - **DownloadSettings** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
+- **create()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
 - **DownloadSettings.kt** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt`
 - **Boolean** (1 connections)
 - **Context** (1 connections)

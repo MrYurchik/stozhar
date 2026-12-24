@@ -1,32 +1,53 @@
 # OnboardingViewModel
 
-> 9 nodes · cohesion 0.31
+> 20 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **StozharBottomBar()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- **BottomBarItem()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- **StozharTopLevelDestination** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt`
-- **StozharBottomBar.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- **Modifier** (2 connections)
-- **StozharDestination.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt`
-- **Boolean** (1 connections)
-- **List** (1 connections)
-- **String** (1 connections)
+- **OnboardingViewModel** (22 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **OnboardingStartResult** (8 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **.applySnapshot()** (7 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **.enqueueBundle()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **.applyStartResult()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **.load()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **factory()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **OnboardingViewModel.kt** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **List** (2 connections)
+- **.retryLoad()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **.refreshEnvironment()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **.startSelectedBundle()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **CoroutineScope** (1 connections)
+- **StateFlow** (1 connections)
+- **Job** (1 connections)
+- **.skipOnboarding()** (1 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **.dismissMessage()** (1 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- **Long** (1 connections)
+- **Context** (1 connections)
+- **ViewModelProvider** (1 connections)
 
 ## Relationships
 
-- [SourceRegistryException](SourceRegistryException.md) (1 shared connections)
+- [FakeOnboardingGateway](FakeOnboardingGateway.md) (4 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
+- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
+- [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (1 shared connections)
+- [OnboardingModels.kt](OnboardingModels.kt.md) (1 shared connections)
+- [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
+- [DeviceProfile](DeviceProfile.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [PacksViewModel](PacksViewModel.md) (1 shared connections)
+- [OnboardingScreen.kt](OnboardingScreen.kt.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 23 (96%)
-- INFERRED: 1 (4%)
+- EXTRACTED: 69 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

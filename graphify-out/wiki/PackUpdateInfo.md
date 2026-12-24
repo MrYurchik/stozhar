@@ -1,42 +1,60 @@
 # PackUpdateInfo
 
-> 15 nodes · cohesion 0.25
+> 36 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **HuggingFaceAdapter** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.check()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HuggingFaceEntry** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **.fetchJson()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.resolveUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.treeUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HuggingFaceAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.parseIsoInstant()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.revisionUrl()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HttpUrl** (4 connections)
-- **String** (4 connections)
-- **Instant** (1 connections)
-- **LfsDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **RevisionDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **TreeItemDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **PackUpdateInfo** (63 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- **SharedPreferencesUpdateCheckStore** (15 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **String** (14 connections)
+- **UpdateCheckStore.kt** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **UpdateCheckStore** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **writePackUpdateInfo()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **readPackUpdateInfo()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **List** (6 connections)
+- **.saveAll()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **readOptionalLong()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **putOptionalLong()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.loadAll()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **updateKeyPrefix()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **removePackUpdateInfo()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **putOptionalString()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **Flow** (4 connections)
+- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.delete()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.writeInfo()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.removeInfo()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.find()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.listAll()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- *... and 11 more nodes in this community*
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (4 shared connections)
-- [PoiFts5SearchTest](PoiFts5SearchTest.md) (3 shared connections)
-- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (10 shared connections)
+- [InMemorySharedPreferences](InMemorySharedPreferences.md) (10 shared connections)
+- [PackUpdateChecker](PackUpdateChecker.md) (6 shared connections)
+- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (3 shared connections)
+- [AndroidPacksGateway](AndroidPacksGateway.md) (3 shared connections)
+- [DataSource](DataSource.md) (3 shared connections)
+- [.completeUpdate](completeUpdate.md) (3 shared connections)
+- [PackState](PackState.md) (2 shared connections)
+- [UpdateCheckFormatter](UpdateCheckFormatter.md) (2 shared connections)
+- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (2 shared connections)
+- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 69 (96%)
-- INFERRED: 3 (4%)
+- EXTRACTED: 216 (92%)
+- INFERRED: 20 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---
