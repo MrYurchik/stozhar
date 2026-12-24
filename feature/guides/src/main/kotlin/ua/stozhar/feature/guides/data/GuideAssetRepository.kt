@@ -42,7 +42,7 @@ class GuideAssetRepository(
                 val entries = GuideIndexParser.parseIndex(indexJson)
                 val entities =
                     entries.map { entry ->
-                        val assetPath = "$ASSETS_DIR/${entry.file}"
+                        val assetPath = resolveAssetPath(entry.file)
                         val rawMarkdown =
                             assetManager.open(assetPath).bufferedReader(Charsets.UTF_8).use { reader ->
                                 reader.readText()
@@ -81,5 +81,14 @@ class GuideAssetRepository(
     companion object {
         const val ASSETS_DIR = "guides"
         const val INDEX_ASSET_PATH = "$ASSETS_DIR/index.json"
+
+        internal fun resolveAssetPath(entryFile: String): String {
+            val normalized = entryFile.trimStart('/')
+            return if (normalized.startsWith("$ASSETS_DIR/")) {
+                normalized
+            } else {
+                "$ASSETS_DIR/$normalized"
+            }
+        }
     }
 }
