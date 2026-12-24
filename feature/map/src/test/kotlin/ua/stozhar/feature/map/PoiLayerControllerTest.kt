@@ -107,6 +107,33 @@ class PoiLayerControllerTest {
         )
     }
 
+    @Test
+    fun tracksTruncatedViewportFlagUntilClustersAreClearedOrReplaced() {
+        val controller = PoiLayerController()
+
+        controller.updateClusters(listOf(pharmacy, hospital), zoomLevel = 6, truncated = true)
+        assertTrue(controller.state.value.isViewportTruncated)
+
+        controller.updateClusters(listOf(pharmacy, hospital), zoomLevel = 6, truncated = false)
+        assertFalse(controller.state.value.isViewportTruncated)
+
+        controller.updateClusters(listOf(pharmacy), zoomLevel = 6, truncated = true)
+        controller.clearClusters()
+        assertFalse(controller.state.value.isViewportTruncated)
+        assertTrue(
+            controller.state.value.clusters
+                .isEmpty(),
+        )
+
+        controller.updateClusters(listOf(pharmacy), zoomLevel = 6, truncated = true)
+        controller.setLayerVisible(false)
+        assertFalse(controller.state.value.isViewportTruncated)
+        assertTrue(
+            controller.state.value.clusters
+                .isEmpty(),
+        )
+    }
+
     private fun poi(
         id: String,
         category: PoiCategory,

@@ -36,6 +36,7 @@
     <string name="map_gps_quality_unknown">невідома</string>
     <string name="map_poi_pill">POI</string>
     <string name="map_poi_pill_count">POI · %1$d</string>
+    <string name="map_poi_pill_count_capped">POI · %1$d+</string>
     <string name="map_poi_open_filters">Відкрити фільтри POI</string>
     <string name="map_poi_close_filters">Згорнути фільтри POI</string>
     <string name="map_poi_layer_toggle">Шар POI</string>
@@ -53,6 +54,7 @@
     <string name="map_poi_status_pack_missing">Пакет POI ще не завантажено</string>
     <string name="map_poi_status_layer_hidden">Шар POI вимкнено</string>
     <string name="map_poi_status_ready">POI у видимій області: %1$d</string>
+    <string name="map_poi_status_ready_capped">POI у видимій області: %1$d+</string>
     <string name="map_poi_status_empty">Немає POI у видимій області для вибраних категорій</string>
     <string name="map_poi_status_error">Не вдалося прочитати пакет POI: %1$s</string>
     <string name="map_poi_retry">Повторити</string>

@@ -25,6 +25,7 @@ class PoiLayerController {
             current.copy(
                 isLayerVisible = visible,
                 clusters = if (visible) current.clusters else emptyList(),
+                isViewportTruncated = if (visible) current.isViewportTruncated else false,
             )
         }
     }
@@ -50,17 +51,27 @@ class PoiLayerController {
         }
     }
 
-    /** Recomputes clusters for [pois] at [zoomLevel]. */
+    /**
+     * Recomputes clusters for [pois] at [zoomLevel].
+     *
+     * [truncated] records that the viewport query was capped, so the visible
+     * count is a lower bound and the UI must label it as capped.
+     */
     fun updateClusters(
         pois: List<Poi>,
         zoomLevel: Int,
+        truncated: Boolean = false,
     ) {
         val clusters = PoiClusterer.cluster(pois, zoomLevel)
-        _state.update { current -> current.copy(clusters = clusters) }
+        _state.update { current ->
+            current.copy(clusters = clusters, isViewportTruncated = truncated)
+        }
     }
 
     fun clearClusters() {
-        _state.update { current -> current.copy(clusters = emptyList()) }
+        _state.update { current ->
+            current.copy(clusters = emptyList(), isViewportTruncated = false)
+        }
     }
 
     fun selectPoi(poi: Poi?) {

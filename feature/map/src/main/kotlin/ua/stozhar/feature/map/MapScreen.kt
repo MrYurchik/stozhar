@@ -6,6 +6,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -24,7 +25,9 @@ import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -36,6 +39,7 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.Lifecycle
@@ -44,6 +48,9 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import org.mapsforge.map.android.view.MapView
 import ua.stozhar.core.ui.theme.StozharDimens
+
+/** Share of the map viewport the expanded POI panel may occupy before it scrolls. */
+private const val PANEL_MAX_HEIGHT_FRACTION = 0.7f
 
 /**
  * Top-level Map tab screen hosting the offline Mapsforge engine behind
@@ -325,7 +332,15 @@ private fun MapReadyViewport(
     poiState: PoiLayerState,
     actions: MapScreenActions,
 ) {
-    Box(modifier = Modifier.fillMaxSize()) {
+    var poiPanelExpanded by rememberSaveable { mutableStateOf(false) }
+    // Selecting a POI (nearest row or map marker) collapses the panel so the
+    // detail card is never drawn over a half-visible filter panel.
+    LaunchedEffect(poiState.selectedPoi?.id) {
+        if (poiState.selectedPoi != null) {
+            poiPanelExpanded = false
+        }
+    }
+    BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
         MapViewHost(
             attachMapView = actions.attachMapView,
             detachMapView = actions.detachMapView,
@@ -335,30 +350,40 @@ private fun MapReadyViewport(
             positionState = positionState,
             poiState = poiState,
             actions = actions,
+            poiPanelExpanded = poiPanelExpanded,
+            onPoiPanelExpandedChange = { expanded -> poiPanelExpanded = expanded },
+            panelMaxHeight = maxHeight * PANEL_MAX_HEIGHT_FRACTION,
             modifier = Modifier.align(Alignment.TopCenter).fillMaxWidth(),
         )
-        MapZoomControls(
-            onZoomIn = actions.onZoomIn,
-            onZoomOut = actions.onZoomOut,
-            modifier = Modifier.align(Alignment.CenterEnd),
-        )
-        MapPositionControls(
-            isManualPinMode = positionState.isManualPinMode,
-            onRequestGps = actions.onRequestGps,
-            onToggleManualPinMode = actions.onToggleManualPinMode,
-            modifier = Modifier.align(Alignment.BottomEnd),
-        )
+        // Zoom and position controls occupy the right-hand side of the map and
+        // would overlap the expanded panel and its nearest rows, so they are
+        // hidden while the panel is open and return when it collapses.
+        if (!poiPanelExpanded) {
+            MapZoomControls(
+                onZoomIn = actions.onZoomIn,
+                onZoomOut = actions.onZoomOut,
+                modifier = Modifier.align(Alignment.CenterEnd),
+            )
+            MapPositionControls(
+                isManualPinMode = positionState.isManualPinMode,
+                onRequestGps = actions.onRequestGps,
+                onToggleManualPinMode = actions.onToggleManualPinMode,
+                modifier = Modifier.align(Alignment.BottomEnd),
+            )
+        }
         OsmAttributionBadge(
             modifier =
                 Modifier
                     .align(Alignment.BottomStart)
                     .padding(12.dp),
         )
-        PoiDetailOverlay(
-            poiState = poiState,
-            positionState = positionState,
-            actions = actions,
-        )
+        if (!poiPanelExpanded) {
+            PoiDetailOverlay(
+                poiState = poiState,
+                positionState = positionState,
+                actions = actions,
+            )
+        }
     }
 }
 
@@ -369,6 +394,9 @@ private fun MapTopOverlays(
     positionState: PositionState,
     poiState: PoiLayerState,
     actions: MapScreenActions,
+    poiPanelExpanded: Boolean,
+    onPoiPanelExpandedChange: (Boolean) -> Unit,
+    panelMaxHeight: Dp,
     modifier: Modifier = Modifier,
 ) {
     Column(
@@ -393,10 +421,13 @@ private fun MapTopOverlays(
         }
         PoiControls(
             poiState = poiState,
+            expanded = poiPanelExpanded,
+            onExpandedChange = onPoiPanelExpandedChange,
             onTogglePoiLayer = actions.onTogglePoiLayer,
             onToggleCategory = actions.onTogglePoiCategory,
             onSelectPoi = actions.onSelectPoi,
             onRetryImport = actions.onRetryPoiImport,
+            panelMaxHeight = panelMaxHeight,
         )
     }
 }

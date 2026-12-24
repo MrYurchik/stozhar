@@ -1,14 +1,23 @@
 package ua.stozhar.feature.map
 
 import android.app.Application
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.click
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTouchInput
 import androidx.test.core.app.ApplicationProvider
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
 import org.junit.Rule
 import org.junit.Test
 import org.mapsforge.map.android.graphics.AndroidGraphicFactory
@@ -458,6 +467,193 @@ class MapScreenTest {
         composeRule.onAllNodesWithTag("poi_nearest_item")[0].performClick()
 
         assertEquals(listOf(pharmacy), selected)
+    }
+
+    @Test
+    fun poiPanelExpandedHidesMapControlsAndNearestRowsAreFullyTappable() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        AndroidGraphicFactory.createInstance(app)
+        val nearestPois =
+            (1..5).map { index ->
+                poi(
+                    id = "poi/nearest-$index",
+                    name = "Департамент поліції охорони Національної поліції України №$index",
+                    category = PoiCategory.POLICE,
+                    latitude = 50.4501 + index * 0.001,
+                    longitude = 30.5234,
+                )
+            }
+        var poiState by
+            mutableStateOf(
+                PoiLayerState(
+                    status = PoiLayerStatus.Ready(importedCount = 7),
+                    clusters =
+                        listOf(
+                            PoiCluster(
+                                pois = nearestPois,
+                                center = nearestPois.first().location,
+                                dominantCategory = PoiCategory.POLICE,
+                            ),
+                        ),
+                    nearest =
+                        nearestPois.mapIndexed { index, poi ->
+                            PoiDistance(poi, distanceMeters = 25.0 + index * 30)
+                        },
+                ),
+            )
+        var zoomIns = 0
+        var zoomOuts = 0
+        var gpsRequests = 0
+        var pinToggles = 0
+
+        composeRule.setContent {
+            StozharTheme {
+                MapScreenContent(
+                    state = readyState(zoomLevel = 15),
+                    poiState = poiState,
+                    actions =
+                        MapScreenActions(
+                            onZoomIn = { zoomIns += 1 },
+                            onZoomOut = { zoomOuts += 1 },
+                            onRequestGps = { gpsRequests += 1 },
+                            onToggleManualPinMode = { pinToggles += 1 },
+                            onSelectPoi = { poi -> poiState = poiState.copy(selectedPoi = poi) },
+                            onClosePoiDetails = { poiState = poiState.copy(selectedPoi = null) },
+                        ),
+                )
+            }
+        }
+
+        composeRule.onNodeWithTag("map_zoom_in").assertIsDisplayed()
+        composeRule.onNodeWithTag("map_zoom_out").assertIsDisplayed()
+        composeRule.onNodeWithTag("map_gps_button").assertIsDisplayed()
+        composeRule.onNodeWithTag("map_manual_pin_button").assertIsDisplayed()
+
+        nearestPois.forEachIndexed { index, expected ->
+            composeRule.onNodeWithTag("poi_panel_toggle").performClick()
+            composeRule.onNodeWithTag("poi_filter_panel").assertIsDisplayed()
+            composeRule.onAllNodesWithTag("poi_nearest_item").assertCountEquals(5)
+            // Map controls must not overlap the expanded panel or its rows.
+            composeRule.onNodeWithTag("map_zoom_in").assertDoesNotExist()
+            composeRule.onNodeWithTag("map_zoom_out").assertDoesNotExist()
+            composeRule.onNodeWithTag("map_gps_button").assertDoesNotExist()
+            composeRule.onNodeWithTag("map_manual_pin_button").assertDoesNotExist()
+
+            // The right edge used to be covered by the "−" and position buttons.
+            composeRule
+                .onAllNodesWithTag("poi_nearest_item")[index]
+                .performScrollTo()
+                .performTouchInput { click(Offset(right - 4f, centerY)) }
+            composeRule.waitForIdle()
+
+            assertEquals(expected, poiState.selectedPoi)
+            composeRule.onNodeWithTag("poi_detail_card").assertIsDisplayed()
+            composeRule.onNodeWithTag("poi_filter_panel").assertDoesNotExist()
+            composeRule.onNodeWithTag("poi_nearest_item").assertDoesNotExist()
+            composeRule.onNodeWithTag("map_zoom_in").assertIsDisplayed()
+
+            composeRule.onNodeWithTag("poi_close").performClick()
+            composeRule.waitForIdle()
+        }
+
+        composeRule.onNodeWithTag("map_zoom_in").performClick()
+        composeRule.onNodeWithTag("map_zoom_out").performClick()
+        composeRule.onNodeWithTag("map_gps_button").performClick()
+        composeRule.onNodeWithTag("map_manual_pin_button").performClick()
+
+        assertEquals(1, zoomIns)
+        assertEquals(1, zoomOuts)
+        assertEquals(1, gpsRequests)
+        assertEquals(1, pinToggles)
+    }
+
+    @Test
+    fun poiPanelExpandedHidesDetailCardUntilCategoryIsToggledOff() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        AndroidGraphicFactory.createInstance(app)
+        val pharmacy = poi("poi/pharmacy", "Аптека «Дніпро»", PoiCategory.PHARMACY, 50.4510, 30.5234)
+        var poiState by
+            mutableStateOf(
+                PoiLayerState(
+                    status = PoiLayerStatus.Ready(importedCount = 7),
+                    selectedPoi = pharmacy,
+                    nearest = listOf(PoiDistance(pharmacy, distanceMeters = 100.0)),
+                ),
+            )
+
+        composeRule.setContent {
+            StozharTheme {
+                MapScreenContent(
+                    state = readyState(),
+                    poiState = poiState,
+                    actions =
+                        MapScreenActions(
+                            onTogglePoiCategory = { category ->
+                                val enabled =
+                                    if (category in poiState.enabledCategories) {
+                                        poiState.enabledCategories - category
+                                    } else {
+                                        poiState.enabledCategories + category
+                                    }
+                                val selected =
+                                    poiState.selectedPoi?.takeUnless { poi ->
+                                        !poiState.isLayerVisible || poi.category !in enabled
+                                    }
+                                poiState = poiState.copy(enabledCategories = enabled, selectedPoi = selected)
+                            },
+                            onClosePoiDetails = { poiState = poiState.copy(selectedPoi = null) },
+                        ),
+                )
+            }
+        }
+
+        composeRule.onNodeWithTag("poi_detail_card").assertIsDisplayed()
+
+        composeRule.onNodeWithTag("poi_panel_toggle").performClick()
+        composeRule.onNodeWithTag("poi_filter_panel").assertIsDisplayed()
+        composeRule.onNodeWithTag("poi_detail_card").assertDoesNotExist()
+        composeRule.onNodeWithTag("map_zoom_out").assertDoesNotExist()
+
+        composeRule.onNodeWithTag("poi_filter_PHARMACY").performClick()
+        composeRule.waitForIdle()
+        assertNull(poiState.selectedPoi)
+
+        composeRule.onNodeWithTag("poi_panel_toggle").performClick()
+        composeRule.onNodeWithTag("poi_detail_card").assertDoesNotExist()
+        composeRule.onNodeWithTag("map_zoom_in").assertIsDisplayed()
+    }
+
+    @Test
+    fun poiPillAndStatusUseCappedCountWhenViewportQueryWasTruncated() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        AndroidGraphicFactory.createInstance(app)
+        val sample = poi("poi/capped", "Аптека", PoiCategory.PHARMACY, 50.4501, 30.5234)
+        val capped =
+            PoiCluster(
+                pois = List(PoiDefaults.VIEWPORT_LIMIT) { index -> sample.copy(id = "poi/capped-$index") },
+                center = sample.location,
+                dominantCategory = PoiCategory.PHARMACY,
+            )
+
+        composeRule.setContent {
+            StozharTheme {
+                MapScreenContent(
+                    state = readyState(),
+                    poiState =
+                        PoiLayerState(
+                            status = PoiLayerStatus.Ready(importedCount = 33_722),
+                            clusters = listOf(capped),
+                            isViewportTruncated = true,
+                        ),
+                    actions = MapScreenActions(),
+                )
+            }
+        }
+
+        composeRule.onNodeWithText("POI · 3000+").assertIsDisplayed()
+
+        composeRule.onNodeWithTag("poi_panel_toggle").performClick()
+        composeRule.onNodeWithText("POI у видимій області: 3000+").assertIsDisplayed()
     }
 
     private fun readyState(zoomLevel: Int = 10): MapEngineState.Ready =
