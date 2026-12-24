@@ -83,6 +83,11 @@ Package: `ua.stozhar.core.model`.
   `MEDICINE`, `SURVIVAL`, `SAFETY`, `GENERAL`.
   Each value has a stable metadata/index `key` (`medicine`, `survival`,
   `safety`, `general`) accepted by `GuideDomain.fromKey`.
+- **`PowerSavePolicy`** — shared battery saver mode (APP-504) values:
+  normal GPS cadence `2_000 ms` / `5 m`, battery-saver cadence `10_000 ms` /
+  `20 m`, the local-AI block message and helpers `gpsIntervalMillis`,
+  `gpsMinDistanceMeters`, `gpsIntervalSeconds`. Consumers are the map GPS
+  source, the Tools battery screen, `:core:llm` and the app shell.
 
 ## Tests and boundaries
 

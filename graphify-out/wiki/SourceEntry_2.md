@@ -20,7 +20,7 @@
 - [PacksViewModel](PacksViewModel.md) `EXTRACTED`
 - DataSource `EXTRACTED`
 - [OnboardingViewModel](OnboardingViewModel.md) `EXTRACTED`
-- SourceRegistry `EXTRACTED`
+- [SourceRegistry](SourceRegistry.md) `EXTRACTED`
 - .sampleRegistry() `EXTRACTED`
 - [PackType](PackType.md) `EXTRACTED`
 - .toEntry() `EXTRACTED`
@@ -35,7 +35,7 @@
 - .loadEntries() `EXTRACTED`
 - .check() `EXTRACTED`
 - Long `EXTRACTED`
-- [String](String.md) `EXTRACTED`
+- String `EXTRACTED`
 - .byPackType() `EXTRACTED`
 
 ---

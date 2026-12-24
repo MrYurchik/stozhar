@@ -4,17 +4,17 @@
 
 ## Key Concepts
 
-- **index.md** (25 connections) — `docs/wiki/index.md`
-- **architecture.md** (20 connections) — `docs/wiki/architecture.md`
+- **index.md** (26 connections) — `docs/wiki/index.md`
+- **architecture.md** (21 connections) — `docs/wiki/architecture.md`
+- **ui-shell.md** (11 connections) — `docs/wiki/ui-shell.md`
 - **workflow.md** (11 connections) — `docs/wiki/workflow.md`
-- **ui-shell.md** (10 connections) — `docs/wiki/ui-shell.md`
+- **domain-model.md** (9 connections) — `docs/wiki/domain-model.md`
 - **AGENTS.md** (8 connections) — `AGENTS.md`
-- **domain-model.md** (8 connections) — `docs/wiki/domain-model.md`
+- **tools-compass.md** (8 connections) — `docs/wiki/tools-compass.md`
+- **tools-flashlight.md** (8 connections) — `docs/wiki/tools-flashlight.md`
 - **downloads-module.md** (7 connections) — `docs/wiki/downloads-module.md`
+- **map-module.md** (7 connections) — `docs/wiki/map-module.md`
 - **sources-module.md** (7 connections) — `docs/wiki/sources-module.md`
-- **tools-compass.md** (7 connections) — `docs/wiki/tools-compass.md`
-- **tools-flashlight.md** (7 connections) — `docs/wiki/tools-flashlight.md`
-- **map-module.md** (6 connections) — `docs/wiki/map-module.md`
 - **owner-build.md** (6 connections) — `docs/wiki/owner-build.md`
 - **packs-screen.md** (5 connections) — `docs/wiki/packs-screen.md`
 - **STATUS.md** (4 connections) — `docs/STATUS.md`
@@ -65,7 +65,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 154 (100%)
+- EXTRACTED: 161 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

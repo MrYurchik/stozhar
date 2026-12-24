@@ -4,14 +4,14 @@
 
 ## Key Concepts
 
+- **ScreenHeading()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
 - **SectionPlaceholderScreen()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt`
-- **ScreenHeading()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
-- **StozharScreenColumn()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
+- **StozharScreenColumn()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
+- **PlaceholderScreen.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt`
+- **Modifier** (2 connections)
 - **StozharScreenColumn.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
 - **Modifier** (2 connections)
-- **PlaceholderScreen.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt`
 - **Int** (1 connections)
-- **Modifier** (1 connections)
 - **String** (1 connections)
 
 ## Relationships
@@ -27,8 +27,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 16 (64%)
-- INFERRED: 9 (36%)
+- EXTRACTED: 18 (62%)
+- INFERRED: 11 (38%)
 - AMBIGUOUS: 0 (0%)
 
 ---

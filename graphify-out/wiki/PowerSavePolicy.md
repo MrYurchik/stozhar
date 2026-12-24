@@ -1,4 +1,4 @@
-# GeoBounds
+# PowerSavePolicy
 
 > 12 nodes · cohesion 0.26
 

@@ -19,10 +19,10 @@
 - **.errorStateShowsMessageAndRetryAction()** (4 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
 - **MapMissingState()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
 - **MapErrorState()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **Boolean** (2 connections)
 - **String** (2 connections)
 - **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 - **MapScreenTest.kt** (1 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- **Boolean** (1 connections)
 
 ## Relationships
 
@@ -31,7 +31,7 @@
 - [.onCreate](onCreate.md) (2 shared connections)
 - [StozharNavigationTest](StozharNavigationTest.md) (2 shared connections)
 - [owner-build.sh](owner-build.sh.md) (1 shared connections)
-- [ZimSuggestion](ZimSuggestion.md) (1 shared connections)
+- [navAnimationsEnabled](navAnimationsEnabled.md) (1 shared connections)
 
 ## Source Files
 
@@ -44,7 +44,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 78 (45%)
+- EXTRACTED: 79 (45%)
 - INFERRED: 95 (55%)
 - AMBIGUOUS: 0 (0%)
 

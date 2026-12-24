@@ -14,7 +14,7 @@
 ## Relationships
 
 - [ZIM Engine (`:core:zim`)](ZIM_Engine_%28%60-core-zim%60%29.md) (2 shared connections)
-- [Community 255](Community_255.md) (1 shared connections)
+- [Emergency Guides Content](Emergency_Guides_Content.md) (1 shared connections)
 
 ## Source Files
 

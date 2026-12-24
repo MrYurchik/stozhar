@@ -1,4 +1,4 @@
-# PoiFts5Schema
+# Double
 
 > 22 nodes · cohesion 0.24
 

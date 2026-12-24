@@ -30,7 +30,7 @@
 - [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (7 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (4 shared connections)
 - [StozharNavigationTest](StozharNavigationTest.md) (1 shared connections)
-- [ZimSuggestion](ZimSuggestion.md) (1 shared connections)
+- [navAnimationsEnabled](navAnimationsEnabled.md) (1 shared connections)
 - [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)
 
 ## Source Files

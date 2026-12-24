@@ -1,4 +1,4 @@
-# Community 256
+# Tools: Battery Saver Mode (`:core:model`, `:core:ui`, `:feature:tools`, `:feature:map`, `:core:llm`, `:app`)
 
 > 11 nodes · cohesion 0.40
 
@@ -18,8 +18,8 @@
 
 ## Relationships
 
-- [Community 255](Community_255.md) (1 shared connections)
-- [String](String.md) (1 shared connections)
+- [Emergency Guides Content](Emergency_Guides_Content.md) (1 shared connections)
+- [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (1 shared connections)
 
 ## Source Files
 

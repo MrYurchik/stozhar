@@ -1,4 +1,4 @@
-# SourceRegistryException
+# SourceRegistry
 
 > 9 nodes · cohesion 0.22
 

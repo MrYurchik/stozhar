@@ -9,7 +9,7 @@ tab in `:app`.
 
 | File | Responsibility |
 |---|---|
-| `ToolsScreen.kt` | Tabbed host inside `:feature:tools` switching between Compass (default) and Flashlight & SOS |
+| `ToolsScreen.kt` | Tabbed host inside `:feature:tools` switching between Compass (default), Flashlight & SOS, Coordinates and Battery saver |
 | `flashlight/MorseSignal.kt` | `MorsePulse` and `MorseSignal` pure Kotlin ITU Morse timing generator (`SOS_LETTERS`, `sosSequence()`, `buildSequence()`, `cycleDurationMs()`) |
 | `flashlight/TorchController.kt` | `TorchController` interface and `AndroidTorchController` backed by `CameraManager.setTorchMode` |
 | `flashlight/FlashlightState.kt` | `FlashlightMode` (`OFF`, `STEADY`, `SOS`), `FlashlightUiState` (`Unavailable`, `Ready`), and `runSosLoop()` |

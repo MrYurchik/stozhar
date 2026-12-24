@@ -1,4 +1,4 @@
-# .importIfNeeded
+# PoiRepository
 
 > 13 nodes · cohesion 0.21
 
@@ -20,7 +20,7 @@
 
 ## Relationships
 
-- [ZimSuggestion](ZimSuggestion.md) (1 shared connections)
+- [navAnimationsEnabled](navAnimationsEnabled.md) (1 shared connections)
 
 ## Source Files
 

@@ -4,15 +4,15 @@
 
 ## Key Concepts
 
-- **StozharNavHost()** (14 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharNavHost()** (18 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **addGuidesDestinations()** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **StozharApp.kt** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharApp()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **popIfCurrent()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **addOnboardingDestination()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **addPlaceholderDestinations()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **NavHostController** (4 connections)
 - **addLibraryDestination()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **addPlaceholderDestinations()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **Modifier** (2 connections)
 - **String** (1 connections)
 
@@ -37,8 +37,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 45 (75%)
-- INFERRED: 15 (25%)
+- EXTRACTED: 47 (70%)
+- INFERRED: 20 (30%)
 - AMBIGUOUS: 0 (0%)
 
 ---

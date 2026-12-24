@@ -4,16 +4,16 @@
 
 ## Key Concepts
 
-- **LocationModels.kt** (14 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **LocationModels.kt** (15 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **LocationFix** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **PositionStateControllerTest** (9 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
 - **GpsStatus** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **.dispatchLocation()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
+- **PositionDefaults** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **classifyAccuracy()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **normalizeAccuracyMeters()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **formatCoordinates()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **Float** (4 connections)
-- **PositionDefaults** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **.manualPinOverridesGpsAndDisablesFollowDuringJamming()** (4 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
 - **.onLocationFix()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **AccuracyLevel** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
@@ -46,8 +46,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 88 (77%)
-- INFERRED: 26 (23%)
+- EXTRACTED: 90 (78%)
+- INFERRED: 26 (22%)
 - AMBIGUOUS: 0 (0%)
 
 ---

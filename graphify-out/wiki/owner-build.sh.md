@@ -37,7 +37,7 @@
 - [GuidesScreen.kt](GuidesScreen.kt.md) (3 shared connections)
 - [PositionStateController](PositionStateController.md) (2 shared connections)
 - [StozharNavigationTest](StozharNavigationTest.md) (2 shared connections)
-- [ZimSuggestion](ZimSuggestion.md) (2 shared connections)
+- [navAnimationsEnabled](navAnimationsEnabled.md) (2 shared connections)
 - [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (1 shared connections)
 - [.onCreate](onCreate.md) (1 shared connections)
 - [ExternalLinkConfirmationDialog](ExternalLinkConfirmationDialog.md) (1 shared connections)
