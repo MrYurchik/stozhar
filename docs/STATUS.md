@@ -77,7 +77,7 @@ Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-40
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
 | APP-501 | Compass | APP-101 | REVIEW | Branch `feat/APP-501-compass`; `:feature:tools` offline compass with azimuth, accuracy, calibration prompt and missing-magnetometer explanation, PR open |
-| APP-502 | Flashlight and SOS | APP-101 | TODO | Constant light and Morse SOS |
+| APP-502 | Flashlight and SOS | APP-101 | REVIEW | Branch `feat/APP-502-flashlight-sos`; `:feature:tools` steady torch, ITU SOS Morse signal, `ToolsScreen` tab host, unit tests for timing and off-on-stop, PR open |
 | APP-503 | Coordinates | APP-101, APP-102 | TODO | WGS84, MGRS, copy |
 | APP-504 | Battery saving | APP-101, APP-302 | TODO | Rarer GPS, no animations, AI off |
 | APP-505 | Radio directory | APP-101, APP-103, APP-201 | TODO | Ukrainian radio frequencies by region |

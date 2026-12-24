@@ -15,8 +15,8 @@
     "semantic_hash": "287a9766da3c4b2fd5d3f22c6f57f9e6"
   },
   "docs/STATUS.md": {
-    "mtime": 1798102797.8719883,
-    "ast_hash": "7aeba8e3195c1fa592d958993aa9fdd8",
+    "mtime": 1798103964.3206697,
+    "ast_hash": "625e94c8ec48068ac46cfbd9912c35c1",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/index.md": {
-    "mtime": 1798102797.8729882,
-    "ast_hash": "eb900cba6ca4fac2498b1ace6de91d27",
+    "mtime": 1798103964.3216698,
+    "ast_hash": "f32e4f07eddd217cd3b6532449f598a4",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
@@ -720,8 +720,8 @@
     "semantic_hash": "fe3a3f5b2c4a3024b2c842470ed9d343"
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt": {
-    "mtime": 1798102841.4441016,
-    "ast_hash": "af04326d05d8feb61c7f6b980f0722cb",
+    "mtime": 1798103964.3206697,
+    "ast_hash": "c6af24b594ab094b12e0b0be01964197",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt": {
@@ -1364,6 +1364,41 @@
     "ast_hash": "98cb68423e8978a8fdf9224ac7625ee8",
     "semantic_hash": ""
   },
+  "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt": {
+    "mtime": 1798103964.3236697,
+    "ast_hash": "52914c341e31587f0516346426c049ed",
+    "semantic_hash": ""
+  },
+  "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightScreen.kt": {
+    "mtime": 1798103964.3236697,
+    "ast_hash": "80681655d01fc3d259d3f1b096ad2128",
+    "semantic_hash": ""
+  },
+  "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightState.kt": {
+    "mtime": 1798103964.325138,
+    "ast_hash": "1fe677298e61a4abc0f0d59e4f2ce5d9",
+    "semantic_hash": ""
+  },
+  "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/MorseSignal.kt": {
+    "mtime": 1798103964.3256698,
+    "ast_hash": "17999e5484cf9dcc138a11cf9c8dffed",
+    "semantic_hash": ""
+  },
+  "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/TorchController.kt": {
+    "mtime": 1798103964.3256698,
+    "ast_hash": "c4efc9ae4f9400bb4b54ff215c679a40",
+    "semantic_hash": ""
+  },
+  "feature/tools/src/test/kotlin/ua/stozhar/feature/tools/flashlight/MorseSignalTest.kt": {
+    "mtime": 1798103964.3296697,
+    "ast_hash": "06dbab2c8beede5d6ee6aad8a2dd696d",
+    "semantic_hash": ""
+  },
+  "docs/wiki/tools-flashlight.md": {
+    "mtime": 1798103964.3226697,
+    "ast_hash": "8b8e27fc4c3edd295ed3198e5d67b0c2",
+    "semantic_hash": ""
+  },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt": {
     "mtime": 1798102795.4369714,
     "ast_hash": "fb17713de8e2495c3ee3fea4a053c0b1",
@@ -1375,8 +1410,8 @@
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt": {
-    "mtime": 1798102841.2798543,
-    "ast_hash": "2eee655343e8cd2e87a06c3545c57924",
+    "mtime": 1798103532.75437,
+    "ast_hash": "017a37c2ad09f9d5c4742e9c0deaba4b",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt": {
@@ -1385,8 +1420,8 @@
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingScreen.kt": {
-    "mtime": 1798102841.5173044,
-    "ast_hash": "9df0ac26c7b7b9cab002b623711675b8",
+    "mtime": 1798103754.7498102,
+    "ast_hash": "f0fe66fb7b3941918d4cd4fc8f7d3aaa",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt": {
@@ -1400,8 +1435,8 @@
     "semantic_hash": ""
   },
   "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt": {
-    "mtime": 1798102875.6159127,
-    "ast_hash": "2568a2890b0738cda015eeff9606045a",
+    "mtime": 1798103650.291789,
+    "ast_hash": "7ca290d4ca92e36d2410a1af567c9e0d",
     "semantic_hash": ""
   }
 }
