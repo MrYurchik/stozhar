@@ -42,7 +42,7 @@
 - [.sampleRegistry](sampleRegistry.md) (1 shared connections)
 - [SourceCheckException](SourceCheckException.md) (1 shared connections)
 - [PacksGateway](PacksGateway.md) (1 shared connections)
-- [SourceRegistry](SourceRegistry.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 - [GuidesViewModel](GuidesViewModel.md) (1 shared connections)
 
 ## Source Files

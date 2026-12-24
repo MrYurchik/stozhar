@@ -1,4 +1,4 @@
-# PoiRepository
+# PoiCategory
 
 > 5 nodes · cohesion 0.50
 

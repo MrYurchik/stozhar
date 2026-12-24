@@ -29,7 +29,7 @@
 - [LibraryViewModel](LibraryViewModel.md) (3 shared connections)
 - [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 - [LibraryBookmark](LibraryBookmark.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [PacksStateMapperTest](PacksStateMapperTest.md) (1 shared connections)
 
 ## Source Files
 

@@ -39,7 +39,7 @@
 - [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
 - [DataSource](DataSource.md) (1 shared connections)
-- [SourceRegistry](SourceRegistry.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
 - [create](create.md) (1 shared connections)

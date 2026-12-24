@@ -25,7 +25,7 @@
 ## Relationships
 
 - [.sampleRegistry](sampleRegistry.md) (7 shared connections)
-- [SourceRegistry](SourceRegistry.md) (5 shared connections)
+- [SourceEntry](SourceEntry.md) (5 shared connections)
 - [SourceCheckException](SourceCheckException.md) (2 shared connections)
 - [GuidesViewModel](GuidesViewModel.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)

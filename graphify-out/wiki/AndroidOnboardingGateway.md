@@ -20,9 +20,9 @@
 
 ## Relationships
 
-- [PoiRepository](PoiRepository.md) (2 shared connections)
+- [PoiCategory](PoiCategory.md) (2 shared connections)
 - [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
-- [SourceRegistry](SourceRegistry.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 - [DownloadStore](DownloadStore.md) (1 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 - [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)

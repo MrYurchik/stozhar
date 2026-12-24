@@ -23,7 +23,7 @@
 ## Relationships
 
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
-- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
+- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
 - [.completeUpdate](completeUpdate.md) (1 shared connections)
 
 ## Source Files

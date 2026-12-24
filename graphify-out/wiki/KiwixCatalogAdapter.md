@@ -30,7 +30,7 @@
 ## Relationships
 
 - [SourceCheckException](SourceCheckException.md) (7 shared connections)
-- [SourceRegistry](SourceRegistry.md) (2 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
 - [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (2 shared connections)
 - [create](create.md) (1 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)

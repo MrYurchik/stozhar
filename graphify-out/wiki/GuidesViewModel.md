@@ -18,7 +18,7 @@
 
 ## Relationships
 
-- [SourceRegistry](SourceRegistry.md) (4 shared connections)
+- [SourceEntry](SourceEntry.md) (4 shared connections)
 - [DataSource](DataSource.md) (2 shared connections)
 - [LlmEngine](LlmEngine.md) (1 shared connections)
 - [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)

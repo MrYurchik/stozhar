@@ -1,4 +1,4 @@
-# LocationModels.kt
+# PositionState
 
 > 32 nodes · cohesion 0.10
 
@@ -35,7 +35,7 @@
 
 - [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (8 shared connections)
 - [MapScreenContent](MapScreenContent.md) (4 shared connections)
-- [MapPositionControls.kt](MapPositionControls.kt.md) (3 shared connections)
+- [.loadEntries](loadEntries.md) (3 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)
 
 ## Source Files

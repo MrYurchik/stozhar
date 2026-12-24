@@ -8,8 +8,8 @@
 - **CompassDial.kt** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 - **CompassDial()** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 - **drawCardinalLabels()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **Offset** (7 connections)
 - **Float** (6 connections)
-- **Offset** (6 connections)
 - **drawUprightCardinalLabel()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 - **drawNorthMarker()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 - **rememberCardinalDialLabels()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
@@ -35,8 +35,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 87 (98%)
-- INFERRED: 2 (2%)
+- EXTRACTED: 87 (97%)
+- INFERRED: 3 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [SourceRegistry](SourceRegistry.md) (8 shared connections)
+- [SourceEntry](SourceEntry.md) (8 shared connections)
 - [DataSource](DataSource.md) (7 shared connections)
 - [DownloadStore](DownloadStore.md) (5 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)

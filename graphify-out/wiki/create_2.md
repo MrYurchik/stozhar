@@ -18,7 +18,7 @@
 
 ## Relationships
 
-- [SourceRegistry](SourceRegistry.md) (3 shared connections)
+- [SourceEntry](SourceEntry.md) (3 shared connections)
 - [SourceCheckException](SourceCheckException.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)

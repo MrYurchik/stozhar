@@ -34,10 +34,10 @@
 ## Relationships
 
 - [MapScreenContent](MapScreenContent.md) (9 shared connections)
-- [LocationModels.kt](LocationModels.kt.md) (8 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (5 shared connections)
+- [PositionState](PositionState.md) (8 shared connections)
+- [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (5 shared connections)
 - [MapPackLocator](MapPackLocator.md) (2 shared connections)
-- [MapPositionControls.kt](MapPositionControls.kt.md) (1 shared connections)
+- [.loadEntries](loadEntries.md) (1 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)
 - [GeoPoint](GeoPoint.md) (1 shared connections)
 

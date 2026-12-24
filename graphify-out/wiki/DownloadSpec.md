@@ -41,7 +41,7 @@
 - [FileVerifier.kt](FileVerifier.kt.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
 - [create](create.md) (1 shared connections)
-- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
+- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 
 ## Source Files

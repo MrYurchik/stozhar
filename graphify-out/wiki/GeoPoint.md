@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **GeoPoint** (42 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
+- **GeoPoint** (43 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
 - **Poi** (25 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
 - **ofOrNull()** (5 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
 - **GeoPointTest** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/GeoPointTest.kt`
@@ -35,11 +35,11 @@
 
 - [MapEngineStateController](MapEngineStateController.md) (3 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
-- [LocationModels.kt](LocationModels.kt.md) (2 shared connections)
+- [PositionState](PositionState.md) (2 shared connections)
 - [MapEngineState](MapEngineState.md) (2 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (2 shared connections)
+- [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (2 shared connections)
 - [MapScreenContent](MapScreenContent.md) (1 shared connections)
-- [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (1 shared connections)
+- [String](String.md) (1 shared connections)
 - [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (1 shared connections)
 - [MapPackLocator](MapPackLocator.md) (1 shared connections)
 - [ControllerHarness](ControllerHarness.md) (1 shared connections)
@@ -57,7 +57,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 98 (71%)
+- EXTRACTED: 99 (71%)
 - INFERRED: 40 (29%)
 - AMBIGUOUS: 0 (0%)
 
