@@ -21,6 +21,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import ua.stozhar.app.R
+import ua.stozhar.app.links.openExternalLink
 import ua.stozhar.app.ui.AboutScreen
 import ua.stozhar.app.ui.HomeScreen
 import ua.stozhar.app.ui.SectionPlaceholderScreen
@@ -28,7 +29,10 @@ import ua.stozhar.feature.guides.data.GuideAssetRepository
 import ua.stozhar.feature.guides.ui.GuideDetailScreen
 import ua.stozhar.feature.guides.ui.GuidesScreen
 import ua.stozhar.feature.guides.ui.GuidesViewModel
+import ua.stozhar.feature.library.ui.LibraryScreen
+import ua.stozhar.feature.library.ui.LibraryViewModel
 import ua.stozhar.feature.map.MapScreen
+import ua.stozhar.feature.packs.OnboardingScreen
 import ua.stozhar.feature.packs.PacksScreen
 import ua.stozhar.feature.tools.ToolsScreen
 
@@ -68,9 +72,6 @@ fun StozharApp(modifier: Modifier = Modifier) {
     ) { innerPadding ->
         StozharNavHost(
             navController = navController,
-            onGuidesClick = { navController.navigate(GUIDES_ROUTE) },
-            onPacksClick = { navController.navigate(PACKS_ROUTE) },
-            onAboutClick = { navController.navigate(ABOUT_ROUTE) },
             modifier =
                 Modifier
                     .fillMaxSize()
@@ -82,13 +83,11 @@ fun StozharApp(modifier: Modifier = Modifier) {
 @Composable
 private fun StozharNavHost(
     navController: NavHostController,
-    onGuidesClick: () -> Unit,
-    onPacksClick: () -> Unit,
-    onAboutClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
     val guidesRepository = remember(context) { GuidesRepositoryProvider.get(context) }
+    val onOnboardingClick = { navController.navigate(ONBOARDING_ROUTE) }
 
     NavHost(
         navController = navController,
@@ -97,9 +96,10 @@ private fun StozharNavHost(
     ) {
         composable(StozharTopLevelDestination.HOME.route) {
             HomeScreen(
-                onGuidesClick = onGuidesClick,
-                onPacksClick = onPacksClick,
-                onAboutClick = onAboutClick,
+                onGuidesClick = { navController.navigate(GUIDES_ROUTE) },
+                onPacksClick = { navController.navigate(PACKS_ROUTE) },
+                onOnboardingClick = onOnboardingClick,
+                onAboutClick = { navController.navigate(ABOUT_ROUTE) },
                 modifier = Modifier.testTag("screen_home"),
             )
         }
@@ -107,6 +107,7 @@ private fun StozharNavHost(
             MapScreen(modifier = Modifier.testTag("screen_map"))
         }
         addGuidesDestinations(navController = navController, guidesRepository = guidesRepository)
+        addLibraryDestination()
         addPlaceholderDestinations()
         composable(StozharTopLevelDestination.TOOLS.route) {
             ToolsScreen(
@@ -116,9 +117,11 @@ private fun StozharNavHost(
         composable(PACKS_ROUTE) {
             PacksScreen(
                 onBack = { popIfCurrent(navController, PACKS_ROUTE) },
+                onOpenOnboarding = onOnboardingClick,
                 modifier = Modifier.testTag("screen_packs"),
             )
         }
+        addOnboardingDestination(navController = navController)
         composable(ABOUT_ROUTE) {
             AboutScreen(
                 onBack = { popIfCurrent(navController, ABOUT_ROUTE) },
@@ -164,14 +167,46 @@ private fun NavGraphBuilder.addGuidesDestinations(
     }
 }
 
-private fun NavGraphBuilder.addPlaceholderDestinations() {
+private fun NavGraphBuilder.addLibraryDestination() {
     composable(StozharTopLevelDestination.LIBRARY.route) {
-        SectionPlaceholderScreen(
-            titleRes = R.string.tab_library,
-            bodyRes = R.string.library_placeholder,
+        val context = LocalContext.current
+        val dataSource = remember(context) { LibraryDataSourceProvider.getDataSource(context) }
+        val preferencesStore = remember(context) { LibraryDataSourceProvider.getPreferencesStore(context) }
+        val libraryViewModel: LibraryViewModel =
+            viewModel(
+                factory =
+                    remember(dataSource, preferencesStore) {
+                        LibraryViewModel.Factory(dataSource, preferencesStore)
+                    },
+            )
+        LibraryScreen(
+            viewModel = libraryViewModel,
+            onOpenExternalLink = { url -> openExternalLink(context, url) },
             modifier = Modifier.testTag("screen_library"),
         )
     }
+}
+
+private fun NavGraphBuilder.addOnboardingDestination(navController: NavHostController) {
+    composable(ONBOARDING_ROUTE) {
+        OnboardingScreen(
+            onBack = { popIfCurrent(navController, ONBOARDING_ROUTE) },
+            onComplete = { openPacks ->
+                if (openPacks) {
+                    navController.navigate(PACKS_ROUTE) {
+                        popUpTo(ONBOARDING_ROUTE) { inclusive = true }
+                        launchSingleTop = true
+                    }
+                } else {
+                    popIfCurrent(navController, ONBOARDING_ROUTE)
+                }
+            },
+            modifier = Modifier.testTag("screen_onboarding"),
+        )
+    }
+}
+
+private fun NavGraphBuilder.addPlaceholderDestinations() {
     composable(StozharTopLevelDestination.ASSISTANT.route) {
         SectionPlaceholderScreen(
             titleRes = R.string.tab_assistant,

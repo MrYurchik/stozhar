@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **.run()** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **.run()** (15 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **.persistOutcome()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunner.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunOutcome** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
@@ -24,8 +24,8 @@
 ## Relationships
 
 - [DownloadRunnerTest](DownloadRunnerTest.md) (5 shared connections)
-- [DownloadRecord](DownloadRecord.md) (4 shared connections)
-- [.runDownload](runDownload.md) (2 shared connections)
+- [DownloadStore](DownloadStore.md) (4 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
@@ -36,8 +36,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 78 (95%)
-- INFERRED: 4 (5%)
+- EXTRACTED: 78 (94%)
+- INFERRED: 5 (6%)
 - AMBIGUOUS: 0 (0%)
 
 ---

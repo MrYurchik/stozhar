@@ -4,12 +4,12 @@
 
 ## Key Concepts
 
-- **index.md** (22 connections) — `docs/wiki/index.md`
-- **architecture.md** (18 connections) — `docs/wiki/architecture.md`
+- **index.md** (24 connections) — `docs/wiki/index.md`
+- **architecture.md** (19 connections) — `docs/wiki/architecture.md`
 - **data-sources.md** (11 connections) — `docs/wiki/data-sources.md`
-- **workflow.md** (10 connections) — `docs/wiki/workflow.md`
+- **workflow.md** (11 connections) — `docs/wiki/workflow.md`
+- **ui-shell.md** (10 connections) — `docs/wiki/ui-shell.md`
 - **AGENTS.md** (8 connections) — `AGENTS.md`
-- **ui-shell.md** (8 connections) — `docs/wiki/ui-shell.md`
 - **domain-model.md** (7 connections) — `docs/wiki/domain-model.md`
 - **downloads-module.md** (7 connections) — `docs/wiki/downloads-module.md`
 - **sources-module.md** (7 connections) — `docs/wiki/sources-module.md`
@@ -59,7 +59,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 133 (100%)
+- EXTRACTED: 139 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -47,7 +47,7 @@ Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-40
 | APP-203 | Downloader | APP-103, APP-202 | DONE | Resumable WorkManager downloader, `.part`, atomic replace, schema v3; PR #21 merged (`e9404f9`) |
 | APP-204 | Update check | APP-203 | REVIEW | Branch `feat/APP-204-update-checker`; periodic and manual update checks via `:core:sources`, date/size formatting, `update_status_available` label/notification, no auto-download, PR #23 open |
 | APP-205 | Packs screen | APP-101, APP-203, APP-204 | REVIEW | Branch `feat/APP-205-packs-screen`; `:feature:packs` UI with download, pause, resume, update, delete, used storage, Wi-Fi-only toggle and loading/empty/error/offline states, PR open |
-| APP-206 | First-run wizard | APP-104, APP-205 | TODO | Minimal, Recommended, Full sets |
+| APP-206 | First-run wizard | APP-104, APP-205 | REVIEW | Branch `feat/APP-206-onboarding-wizard`; preset bundles (Minimal, Recommended, Full) with source-derived sizes and storage-limit blocking in `:feature:packs`, PR open |
 
 ### E3. Map
 
@@ -67,7 +67,7 @@ Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-40
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
 | APP-401 | ZIM engine | APP-203 | REVIEW | Branch `feat/APP-401-zim-engine`; `:core:zim` integrating `org.kiwix:libkiwix:2.7.0`, article reading, full-text search and suggestions, PR open |
-| APP-402 | Library screen | APP-101, APP-401 | TODO | List, search, read, bookmarks |
+| APP-402 | Library screen | APP-101, APP-401 | REVIEW | Branch `feat/APP-402-library-screen`; `:feature:library` ZIM list, search, OLED offline reader, bookmarks, font size control, explicit external-link confirmation; PR open |
 | APP-403 | Guides format | APP-004, APP-102 | REVIEW | Branch `feat/APP-403-guides-format`; `content/guides/` format, verbatim verifier and alpha/release asset gate, PR open |
 | APP-404 | Guide content | APP-403 | REVIEW | Branch `feat/APP-404-guides-content`; 7 verbatim MoH/DSNS guides, dual verification recorded in `docs/guides-content.md`, PR open |
 | APP-405 | Guides screen | APP-101, APP-103, APP-403 | REVIEW | Branch `feat/APP-405-guides-screen`; Room schema v4 `guides` + `guides_fts`, `:feature:guides` UI wired into `:app` (topics, FTS5 search, step-by-step cards, emergency numbers, source/date display, <= 2 taps to critical guide), PR open |
