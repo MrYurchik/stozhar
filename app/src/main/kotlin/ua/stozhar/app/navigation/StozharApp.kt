@@ -121,22 +121,7 @@ private fun StozharNavHost(
                 modifier = Modifier.testTag("screen_packs"),
             )
         }
-        composable(ONBOARDING_ROUTE) {
-            OnboardingScreen(
-                onBack = { popIfCurrent(navController, ONBOARDING_ROUTE) },
-                onComplete = { openPacks ->
-                    if (openPacks) {
-                        navController.navigate(PACKS_ROUTE) {
-                            popUpTo(ONBOARDING_ROUTE) { inclusive = true }
-                            launchSingleTop = true
-                        }
-                    } else {
-                        popIfCurrent(navController, ONBOARDING_ROUTE)
-                    }
-                },
-                modifier = Modifier.testTag("screen_onboarding"),
-            )
-        }
+        addOnboardingDestination(navController = navController)
         composable(ABOUT_ROUTE) {
             AboutScreen(
                 onBack = { popIfCurrent(navController, ABOUT_ROUTE) },
@@ -198,6 +183,25 @@ private fun NavGraphBuilder.addLibraryDestination() {
             viewModel = libraryViewModel,
             onOpenExternalLink = { url -> openExternalLink(context, url) },
             modifier = Modifier.testTag("screen_library"),
+        )
+    }
+}
+
+private fun NavGraphBuilder.addOnboardingDestination(navController: NavHostController) {
+    composable(ONBOARDING_ROUTE) {
+        OnboardingScreen(
+            onBack = { popIfCurrent(navController, ONBOARDING_ROUTE) },
+            onComplete = { openPacks ->
+                if (openPacks) {
+                    navController.navigate(PACKS_ROUTE) {
+                        popUpTo(ONBOARDING_ROUTE) { inclusive = true }
+                        launchSingleTop = true
+                    }
+                } else {
+                    popIfCurrent(navController, ONBOARDING_ROUTE)
+                }
+            },
+            modifier = Modifier.testTag("screen_onboarding"),
         )
     }
 }
