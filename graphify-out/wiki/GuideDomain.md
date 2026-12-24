@@ -1,44 +1,45 @@
 # GuideDomain
 
-> 20 nodes · cohesion 0.17
+> 14 nodes · cohesion 0.22
 
 ## Key Concepts
 
-- **HttpFileSourceAdapterTest** (18 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.entry()** (18 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`sends if-modified-since for the last-modified signal`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`sends if-none-match and returns the installed version on 304`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`fails over to a mirror when the primary url fails`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`falls back to a range GET when HEAD is not allowed`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`falls back to last-modified when etag is absent`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`ignores malformed last-modified dates`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`normalizes weak etags when the update signal is etag`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`rejects 304 when no installed version is supplied`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`reports missing validators as a source check failure`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`returns etag version published date and size from HEAD`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.setUp()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`throws when every url fails`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.`uses last-modified token when the update signal requires it`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **MockWebServer** (2 connections)
-- **HttpFileSourceAdapterTest.kt** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **.tearDown()** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
-- **List** (1 connections)
-- **String** (1 connections)
+- **GuideDomain** (9 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
+- **StozharTypeConverters** (7 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **String** (6 connections)
+- **.fromPoiCategory()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **.toPoiCategory()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **.fromPackState()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **.toPackState()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **.fromGuideDomain()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **.toGuideDomain()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **PoiCategory** (3 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
+- **.onSelectDomain()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **Poi.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
+- **StozharTypeConverters.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **GuideDomain.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (2 shared connections)
-- [PackType](PackType.md) (2 shared connections)
-- [PackVersion](PackVersion.md) (2 shared connections)
+- [GuidesScreen.kt](GuidesScreen.kt.md) (3 shared connections)
+- [PackState](PackState.md) (2 shared connections)
+- [GuideEntity](GuideEntity.md) (1 shared connections)
+- [String](String.md) (1 shared connections)
+- [GuideAssetRepository](GuideAssetRepository.md) (1 shared connections)
+- [Poi](Poi.md) (1 shared connections)
+- [PacksViewModel](PacksViewModel.md) (1 shared connections)
 
 ## Source Files
 
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 67 (96%)
-- INFERRED: 3 (4%)
+- EXTRACTED: 49 (98%)
+- INFERRED: 1 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

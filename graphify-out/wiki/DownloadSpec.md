@@ -1,50 +1,54 @@
 # DownloadSpec
 
-> 44 nodes · cohesion 0.08
+> 61 nodes · cohesion 0.05
 
 ## Key Concepts
 
 - **DownloadSpec** (23 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
 - **DownloadStorage** (13 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **DownloadCoordinator** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
 - **.spec()** (11 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
 - **DownloadSpecTest** (9 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **.resumesAfterProcessDeathWithRealRoomStoreAndInstallsVerifiedFile()** (8 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
 - **.partFile()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
 - **.packDir()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **String** (5 connections)
 - **.backupFile()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
 - **.spec()** (5 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadStorageTest.kt`
+- **.resume()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
 - **DownloadSpec.kt** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
-- **fromVersion()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
 - **String** (4 connections)
-- **.deletePart()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
-- **.partSize()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
-- **.targetFile()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **fromVersion()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
 - **File** (4 connections)
-- **isHttpUrl()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
-- **isSafeFileName()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
-- **Boolean** (3 connections)
-- **DownloadStorage.kt** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
-- **backupFileName()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
-- **String** (3 connections)
-- **partFileName()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
-- **DownloadStorageTest** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadStorageTest.kt`
-- **.`accepts absent checksum and unknown size`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
-- **.`builds spec from a source version`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
-- *... and 19 more nodes in this community*
+- **.targetFile()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.partSize()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.deletePart()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.enqueue()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.pause()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.retry()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.cancel()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- *... and 36 more nodes in this community*
 
 ## Relationships
 
-- [DownloadEngineTest](DownloadEngineTest.md) (3 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (3 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
-- [TransferSession](TransferSession.md) (2 shared connections)
-- [DownloadStore](DownloadStore.md) (2 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (4 shared connections)
+- [DownloadEngineTest](DownloadEngineTest.md) (4 shared connections)
+- [DownloadRecord](DownloadRecord.md) (4 shared connections)
+- [TransferSession](TransferSession.md) (3 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
 - [.writeFile](writeFile.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
-- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
+- [create](create.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 
 ## Source Files
 
+- `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
 - `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
 - `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
 - `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
@@ -52,8 +56,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 157 (98%)
-- INFERRED: 4 (2%)
+- EXTRACTED: 210 (95%)
+- INFERRED: 10 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

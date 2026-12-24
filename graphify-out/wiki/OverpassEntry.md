@@ -1,38 +1,43 @@
 # OverpassEntry
 
-> 13 nodes · cohesion 0.29
+> 14 nodes · cohesion 0.30
 
 ## Key Concepts
 
+- **OverpassEntry** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **OverpassAdapter** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **.queryEndpoint()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **.executeQuery()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **.parseResponse()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.queryEndpoint()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **.parseTimestamp()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **EndpointFailure** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **OverpassAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **String** (4 connections)
-- **OverpassResponseDto** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **IOException** (2 connections)
+- **OverpassResponseDto** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **Instant** (1 connections)
 - **Osm3sDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 
 ## Relationships
 
 - [SourceVersion](SourceVersion.md) (8 shared connections)
-- [PoiFts5SearchTest](PoiFts5SearchTest.md) (5 shared connections)
-- [OverpassAdapterTest](OverpassAdapterTest.md) (2 shared connections)
+- [SourceEntry](SourceEntry.md) (5 shared connections)
+- [OverpassAdapterTest](OverpassAdapterTest.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
+- [create](create.md) (1 shared connections)
+- [PackType](PackType.md) (1 shared connections)
+- [DataSource](DataSource.md) (1 shared connections)
 
 ## Source Files
 
 - `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 60 (95%)
-- INFERRED: 3 (5%)
+- EXTRACTED: 70 (93%)
+- INFERRED: 5 (7%)
 - AMBIGUOUS: 0 (0%)
 
 ---

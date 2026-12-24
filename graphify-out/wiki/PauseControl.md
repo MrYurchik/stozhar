@@ -1,6 +1,6 @@
 # PauseControl
 
-> 41 nodes · cohesion 0.09
+> 22 nodes · cohesion 0.19
 
 ## Key Concepts
 
@@ -8,52 +8,49 @@
 - **createDefault()** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **DownloadRuntime** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **String** (8 connections)
-- **DownloadPolicy.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
-- **NetworkStatus** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
 - **DownloadRuntime.kt** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
-- **AndroidNetworkMonitor** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt`
 - **versionName()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
-- **.blockReason()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
 - **.beginRun()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **.invalidateRun()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **.isCurrentRun()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **from()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **Context** (4 connections)
 - **packageVersionName()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
-- **FileFreeSpaceChecker** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
-- **NetworkMonitor** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
-- **.pauseControl()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **.registerControl()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **.unregisterControl()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
 - **Long** (3 connections)
-- **.usableBytes()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
-- **FreeSpaceChecker** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
-- **.usableBytes()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
-- *... and 16 more nodes in this community*
+- **.pauseControl()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
+- **Call** (2 connections)
+- **.attach()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- **configure()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
+- **.requestPause()** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- **.reset()** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- **Boolean** (1 connections)
 
 ## Relationships
 
-- [TransferSession](TransferSession.md) (5 shared connections)
-- [DownloadEngineTest](DownloadEngineTest.md) (3 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (3 shared connections)
+- [TransferSession](TransferSession.md) (3 shared connections)
+- [DownloadPolicy.kt](DownloadPolicy.kt.md) (3 shared connections)
 - [.runDownload](runDownload.md) (3 shared connections)
+- [DownloadEngineTest](DownloadEngineTest.md) (2 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (2 shared connections)
 - [.run](run.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 - [DownloadSpec](DownloadSpec.md) (1 shared connections)
 - [.writeFile](writeFile.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [FileFreeSpaceChecker](FileFreeSpaceChecker.md) (1 shared connections)
+- [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt`
 - `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
 - `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 148 (91%)
-- INFERRED: 15 (9%)
+- EXTRACTED: 93 (88%)
+- INFERRED: 13 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

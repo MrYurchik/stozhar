@@ -11,12 +11,12 @@
 - **.chunkedPromptAndContextLimit()** (5 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **.readProcValueKb()** (5 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **String** (4 connections)
-- **.cancelStopsActiveGeneration()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **.copyModelThroughShell()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **.generatesTextFromPrompt()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **.ukrainianPromptStreamsValidUtf8()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **.cancelStopsActiveGeneration()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **.readPssKb()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **.readRssKb()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
-- **.ukrainianPromptStreamsValidUtf8()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **Long** (3 connections)
 - **.generationParamsRejectInvalidValues()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 - **LlmEngineInstrumentedTest.kt** (1 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
@@ -24,10 +24,13 @@
 
 ## Relationships
 
-- [LlmEngine](LlmEngine.md) (6 shared connections)
+- [LlmEngine](LlmEngine.md) (7 shared connections)
 - [LlmEngineTest](LlmEngineTest.md) (5 shared connections)
-- [PacksViewModel](PacksViewModel.md) (2 shared connections)
+- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (2 shared connections)
+- [BenchmarkModels.kt](BenchmarkModels.kt.md) (2 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (2 shared connections)
+- [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
+- [.sampleReport](sampleReport.md) (1 shared connections)
 
 ## Source Files
 

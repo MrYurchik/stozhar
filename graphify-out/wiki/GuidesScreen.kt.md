@@ -1,39 +1,49 @@
 # GuidesScreen.kt
 
-> 17 nodes · cohesion 0.25
+> 19 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **.writeFile()** (13 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifierTest** (12 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **sha256Hex()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.zipBytes()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **ByteArray** (4 connections)
-- **.`accepts file matching the expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`accepts uppercase expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`open check rejects non zip garbage only when it is unreadable`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`opens a zip archive when no checksum is published`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`rejects a missing or empty file`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`rejects a truncated zip archive detected by the open check`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`reports a checksum mismatch with both digests`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifierTest.kt** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`opens a plain file when no checksum is published`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`reports a size mismatch before hashing`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **GuidesScreen.kt** (10 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **GuidesScreenContent()** (10 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **Modifier** (8 connections)
+- **guideListItems()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **TopicFilterRow()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **GuideListCard()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **domainLabelRes()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
+- **GuidesScreen()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **GuideSearchField()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **TopicChip()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **EmptyState()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **GuidesUiState** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **LoadingState()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **ErrorState()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **GuidesScreenActions** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreenActions.kt`
 - **String** (2 connections)
-- **File** (1 connections)
+- **Boolean** (2 connections)
+- **Int** (1 connections)
+- **GuidesScreenActions.kt** (1 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreenActions.kt`
 
 ## Relationships
 
-- [.writeFile](writeFile.md) (1 shared connections)
+- [GuideDetailScreen.kt](GuideDetailScreen.kt.md) (5 shared connections)
+- [GuideDomain](GuideDomain.md) (3 shared connections)
+- [PacksViewModel](PacksViewModel.md) (3 shared connections)
+- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- [EmergencyNumbersBar](EmergencyNumbersBar.md) (1 shared connections)
+- [GuideEntity](GuideEntity.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreenActions.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 68 (99%)
-- INFERRED: 1 (1%)
+- EXTRACTED: 81 (88%)
+- INFERRED: 11 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

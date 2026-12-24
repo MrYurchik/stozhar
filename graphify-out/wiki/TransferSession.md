@@ -1,6 +1,6 @@
 # TransferSession
 
-> 82 nodes · cohesion 0.08
+> 92 nodes · cohesion 0.06
 
 ## Key Concepts
 
@@ -14,8 +14,8 @@
 - **.execute()** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **DownloadResult.kt** (13 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt`
 - **.attemptOnce()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
-- **.copyBody()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.executeRequest()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.copyBody()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.runSingleAttempt()** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.streamBody()** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.runAttempts()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
@@ -24,34 +24,35 @@
 - **.retryOrFail()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.handleResponse()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.pumpBody()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
-- **AttemptOutcome** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.install()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **AttemptOutcome** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.partSize()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
-- **.pausedOutcome()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.reportedDownloaded()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
-- *... and 57 more nodes in this community*
+- **.pausedOutcome()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- *... and 67 more nodes in this community*
 
 ## Relationships
 
-- [PauseControl](PauseControl.md) (5 shared connections)
-- [DownloadEngineTest](DownloadEngineTest.md) (3 shared connections)
-- [DownloadSpec](DownloadSpec.md) (2 shared connections)
-- [PackState](PackState.md) (2 shared connections)
+- [DownloadEngineTest](DownloadEngineTest.md) (4 shared connections)
+- [DownloadSpec](DownloadSpec.md) (3 shared connections)
+- [PauseControl](PauseControl.md) (3 shared connections)
+- [DownloadPolicy.kt](DownloadPolicy.kt.md) (2 shared connections)
 - [.run](run.md) (2 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [PackState](PackState.md) (2 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
-- [InMemorySharedPreferences](InMemorySharedPreferences.md) (1 shared connections)
 
 ## Source Files
 
+- `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
 - `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
 - `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 531 (99%)
-- INFERRED: 4 (1%)
+- EXTRACTED: 552 (99%)
+- INFERRED: 5 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

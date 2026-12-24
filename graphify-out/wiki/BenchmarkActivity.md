@@ -1,29 +1,57 @@
 # BenchmarkActivity
 
-> 7 nodes · cohesion 0.29
+> 33 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **Graphify and the Knowledge Graph** (7 connections) — `docs/wiki/graphify.md`
-- **After changing code or docs** (1 connections) — `docs/wiki/graphify.md`
-- **Artifacts** (1 connections) — `docs/wiki/graphify.md`
-- **Before coding** (1 connections) — `docs/wiki/graphify.md`
-- **How the wiki export works** (1 connections) — `docs/wiki/graphify.md`
-- **See also** (1 connections) — `docs/wiki/graphify.md`
-- **Troubleshooting** (1 connections) — `docs/wiki/graphify.md`
+- **BenchmarkActivity** (21 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.onCreate()** (11 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **BenchmarkActivity.kt** (10 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **copyModelAtomically()** (9 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.copySelectedModel()** (8 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.startBenchmark()** (8 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.getString()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.exportReports()** (7 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.discoverLocalModels()** (6 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.updateButtons()** (6 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **File** (5 connections)
+- **.showFailure()** (5 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **modelsDirectory()** (5 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **resolveDisplayName()** (5 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.onActivityResult()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **.renderProgress()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **bind()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **Context** (4 connections)
+- **listGgufModels()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **appVersionLabel()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **Uri** (3 connections)
+- **BenchmarkViews** (3 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **moveTempToTarget()** (3 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **sanitizeModelFileName()** (3 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- **String** (3 connections)
+- *... and 8 more nodes in this community*
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- [BenchmarkModels.kt](BenchmarkModels.kt.md) (3 shared connections)
+- [AndroidBenchmarkMetricsSampler](AndroidBenchmarkMetricsSampler.md) (2 shared connections)
+- [BenchmarkReportExporter](BenchmarkReportExporter.md) (2 shared connections)
+- [EmergencyNumbersBar](EmergencyNumbersBar.md) (2 shared connections)
+- [GeoPoint](GeoPoint.md) (2 shared connections)
+- [InMemorySharedPreferences](InMemorySharedPreferences.md) (2 shared connections)
+- [GenerationParams](GenerationParams.md) (1 shared connections)
+- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (1 shared connections)
+- [BenchmarkReportFormatter](BenchmarkReportFormatter.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/wiki/graphify.md`
+- `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 13 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 150 (91%)
+- INFERRED: 14 (9%)
 - AMBIGUOUS: 0 (0%)
 
 ---

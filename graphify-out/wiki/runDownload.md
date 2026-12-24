@@ -1,6 +1,6 @@
 # .runDownload
 
-> 12 nodes · cohesion 0.28
+> 12 nodes · cohesion 0.32
 
 ## Key Concepts
 
@@ -13,16 +13,17 @@
 - **.onState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 - **DownloadWorker.kt** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 - **.doWork()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **Result** (3 connections)
 - **Long** (3 connections)
-- **CoroutineWorker** (2 connections)
 - **ForegroundInfo** (1 connections)
 
 ## Relationships
 
-- [DownloadStore](DownloadStore.md) (4 shared connections)
+- [DownloadRecord](DownloadRecord.md) (4 shared connections)
 - [PauseControl](PauseControl.md) (3 shared connections)
-- [.enqueue](enqueue.md) (2 shared connections)
+- [.storageStats](storageStats.md) (2 shared connections)
 - [.run](run.md) (2 shared connections)
+- [resolveUpdateCheckResult](resolveUpdateCheckResult.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 
@@ -32,7 +33,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 53 (96%)
+- EXTRACTED: 54 (96%)
 - INFERRED: 2 (4%)
 - AMBIGUOUS: 0 (0%)
 

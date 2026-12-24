@@ -1,36 +1,30 @@
 # CoordinatesUiState
 
-> 12 nodes · cohesion 0.38
+> 8 nodes · cohesion 0.25
 
 ## Key Concepts
 
-- **HomeScreen.kt** (11 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **ExportState** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **HomeScreen()** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **exportReport()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Modifier** (5 connections)
-- **ExportReportButton()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **ExportStatusMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Failed** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Saved** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Idle** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **InProgress** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Context** (1 connections)
+- **On-Device LLM Candidates and Benchmark (`APP-602` / `CP-1`)** (7 connections) — `docs/MODELS.md`
+- **1. Candidate matrix (verified 2026-12-23 in `docs/SOURCES.md`)** (2 connections) — `docs/MODELS.md`
+- **Licensing notes** (1 connections) — `docs/MODELS.md`
+- **2. Benchmark suite (50 Ukrainian prompts)** (1 connections) — `docs/MODELS.md`
+- **3. Metrics collected per prompt and model** (1 connections) — `docs/MODELS.md`
+- **4. Running CP-1 on a physical phone** (1 connections) — `docs/MODELS.md`
+- **5. CP-1 device results (pending)** (1 connections) — `docs/MODELS.md`
+- **6. Final selection and RAM thresholds (pending CP-1)** (1 connections) — `docs/MODELS.md`
 
 ## Relationships
 
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (2 shared connections)
-- [ReportExporter](ReportExporter.md) (1 shared connections)
-- [.runsPromptsRecordsMetricsAndUnloadsModel](runsPromptsRecordsMetricsAndUnloadsModel.md) (1 shared connections)
+- [Data Sources](Data_Sources.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- `docs/MODELS.md`
 
 ## Audit Trail
 
-- EXTRACTED: 55 (93%)
-- INFERRED: 4 (7%)
+- EXTRACTED: 15 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

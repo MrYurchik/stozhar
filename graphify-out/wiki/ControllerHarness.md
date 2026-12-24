@@ -1,36 +1,46 @@
 # ControllerHarness
 
-> 11 nodes · cohesion 0.45
+> 23 nodes · cohesion 0.21
 
 ## Key Concepts
 
-- **AboutScreen()** (10 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **AboutScreen.kt** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **Modifier** (6 connections)
-- **LicenseCard()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **SourceCard()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **AboutSection()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **AboutHeader()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **LinkErrorMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **rememberAppVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **String** (3 connections)
-- **AppVersion** (1 connections)
+- **ControllerHarness** (12 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.drainAll()** (12 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **MapEngineControllerTest** (11 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **FakeHandle** (9 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.supersededLoadClosesStaleHandleAndKeepsLatestResult()** (5 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.releaseCancelsPendingLoadAndResetsToIdle()** (5 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.zoomPanThemeAndReleaseBehaveDeterministically()** (5 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **QueueDispatcher** (5 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.drain()** (5 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **MapEngineControllerTest.kt** (4 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.loadMapWithAttachedViewEmitsReadyOnlyAfterAttachSucceeds()** (4 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.loadMapAttachFailureNeverEmitsReady()** (4 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.attachActiveMapIfPresentAttachesRetainedHandleWithoutLoadingOrReopening()** (4 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.attachActiveMapIfPresentSetsErrorAndCleansUpOnFailure()** (4 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.releaseAndSupersededLoadCloseRetainedUnattachedHandle()** (4 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.loadMapTransitionsIdleToLoadingToMissing()** (3 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.loadMapTransitionsToErrorOnCorruptHeader()** (3 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.dispatch()** (3 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **.hasPending()** (3 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
+- **CoroutineDispatcher** (2 connections)
+- **CoroutineContext** (1 connections)
+- **Runnable** (1 connections)
+- **Boolean** (1 connections)
 
 ## Relationships
 
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (2 shared connections)
-- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
-- [drawCompassFace](drawCompassFace.md) (1 shared connections)
-- [.runsPromptsRecordsMetricsAndUnloadsModel](runsPromptsRecordsMetricsAndUnloadsModel.md) (1 shared connections)
+- [LlmEngineTest](LlmEngineTest.md) (1 shared connections)
+- [Poi](Poi.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 50 (89%)
-- INFERRED: 6 (11%)
+- EXTRACTED: 109 (99%)
+- INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

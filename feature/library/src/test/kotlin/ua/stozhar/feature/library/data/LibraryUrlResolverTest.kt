@@ -1,6 +1,7 @@
 package ua.stozhar.feature.library.data
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -111,5 +112,32 @@ class LibraryUrlResolverTest {
     fun `stripSnippetHtml removes tags and decodes common entities`() {
         val raw = "  <b>First</b> &amp; &lt;second&gt; &quot;quoted&quot;&nbsp;&#39;end&#39;  "
         assertEquals("First & <second> \"quoted\" 'end'", LibraryUrlResolver.stripSnippetHtml(raw))
+    }
+
+    @Test
+    fun `isInlineLocalUrl matches local schemes and rejects network urls`() {
+        assertTrue(LibraryUrlResolver.isInlineLocalUrl("data:text/html;charset=utf-8;base64,PHN2Zz4="))
+        assertTrue(LibraryUrlResolver.isInlineLocalUrl("data:image/png;base64,iVBORw0KGgo="))
+        assertTrue(LibraryUrlResolver.isInlineLocalUrl("DATA:image/gif;base64,R0lGODlh"))
+        assertTrue(LibraryUrlResolver.isInlineLocalUrl("about:blank"))
+        assertTrue(LibraryUrlResolver.isInlineLocalUrl("blob:https://stozhar.zim/1"))
+        assertFalse(LibraryUrlResolver.isInlineLocalUrl("https://stozhar.zim/A/Main.html"))
+        assertFalse(LibraryUrlResolver.isInlineLocalUrl("https://example.org/data:foo"))
+        assertFalse(LibraryUrlResolver.isInlineLocalUrl(""))
+    }
+
+    @Test
+    fun `isSyntheticOriginUrl only accepts the offline archive origin`() {
+        assertTrue(LibraryUrlResolver.isSyntheticOriginUrl("https://stozhar.zim/A/Main.html"))
+        assertTrue(LibraryUrlResolver.isSyntheticOriginUrl("https://STOZHAR.ZIM/"))
+        assertFalse(LibraryUrlResolver.isSyntheticOriginUrl("http://stozhar.zim/A/Main.html"))
+        assertFalse(LibraryUrlResolver.isSyntheticOriginUrl("https://stozhar.zim.evil.example/A/Main.html"))
+        assertFalse(LibraryUrlResolver.isSyntheticOriginUrl("data:text/html,hi"))
+    }
+
+    @Test
+    fun `normalizeZimPath collapses dot segments and slashes`() {
+        assertEquals("A/Київ.html", LibraryUrlResolver.normalizeZimPath("/A/./Kyiv/../Київ.html"))
+        assertEquals("A/B.html", LibraryUrlResolver.normalizeZimPath("A\\B.html"))
     }
 }

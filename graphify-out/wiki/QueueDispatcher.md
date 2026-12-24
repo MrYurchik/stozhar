@@ -1,18 +1,16 @@
 # QueueDispatcher
 
-> 5 nodes · cohesion 0.29
+> 3 nodes · cohesion 0.67
 
 ## Key Concepts
 
-- **QueueDispatcher** (5 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
-- **LlmEngineTest.kt** (3 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 - **.dispatch()** (3 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
-- **.runAll()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
-- **CoroutineDispatcher** (2 connections)
+- **CoroutineContext** (1 connections)
+- **Runnable** (1 connections)
 
 ## Relationships
 
-- [LlmEngineTest](LlmEngineTest.md) (4 shared connections)
+- [LlmEngineTest](LlmEngineTest.md) (1 shared connections)
 
 ## Source Files
 
@@ -20,7 +18,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 15 (100%)
+- EXTRACTED: 5 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
