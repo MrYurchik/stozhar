@@ -1,4 +1,4 @@
-# LibraryArchive
+# LibraryScreen.kt
 
 > 17 nodes · cohesion 0.26
 
@@ -24,10 +24,10 @@
 
 ## Relationships
 
-- [MapsforgePoiPackReader](MapsforgePoiPackReader.md) (11 shared connections)
+- [SourceEntry](SourceEntry.md) (11 shared connections)
 - [ZimLibraryDataSource](ZimLibraryDataSource.md) (5 shared connections)
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (2 shared connections)
-- [Int](Int.md) (1 shared connections)
+- [LibraryResource](LibraryResource.md) (1 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (1 shared connections)
 - [LibraryBookmark](LibraryBookmark.md) (1 shared connections)
 - [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (1 shared connections)

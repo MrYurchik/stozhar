@@ -1,11 +1,11 @@
-# .nearest
+# OnboardingModels.kt
 
 > 6 nodes · cohesion 0.60
 
 ## Key Concepts
 
-- **OnboardingModels.kt** (9 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **OnboardingMessage** (6 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **OnboardingModels.kt** (10 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **OnboardingMessage** (7 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
 - **NoStorageAvailable** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
 - **Offline** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
 - **StartPartialFailure** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
@@ -13,7 +13,7 @@
 
 ## Relationships
 
-- [OnboardingScreen.kt](OnboardingScreen.kt.md) (3 shared connections)
+- [OnboardingScreenContent](OnboardingScreenContent.md) (2 shared connections)
 - [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
 
@@ -23,7 +23,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 23 (100%)
+- EXTRACTED: 25 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

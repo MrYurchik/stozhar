@@ -1,4 +1,4 @@
-# UpdateCheckSummary
+# Stozhar LLM Wiki — Index
 
 > 13 nodes · cohesion 0.19
 
@@ -21,8 +21,8 @@
 ## Relationships
 
 - [FakePacksGateway](FakePacksGateway.md) (3 shared connections)
-- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (3 shared connections)
-- [PoiRepository](PoiRepository.md) (2 shared connections)
+- [resolveUpdateCheckResult](resolveUpdateCheckResult.md) (3 shared connections)
+- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (2 shared connections)
 - [.runDownload](runDownload.md) (1 shared connections)
 - [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)

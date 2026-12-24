@@ -155,8 +155,8 @@
     "semantic_hash": ""
   },
   "feature/packs/build.gradle.kts": {
-    "mtime": 1798138457.4235692,
-    "ast_hash": "89f14332b9a7f8304201835795299c2a",
+    "mtime": 1798140294.2367465,
+    "ast_hash": "5a5a41b989d374a359307cdfe66db8aa",
     "semantic_hash": ""
   },
   "feature/tools/build.gradle.kts": {
@@ -1260,8 +1260,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/packs-screen.md": {
-    "mtime": 1798138457.4023468,
-    "ast_hash": "3b4d9f2e262ab96c46573d011d1bca8c",
+    "mtime": 1798140294.2367465,
+    "ast_hash": "c7dd4419e499c9796a6b7fe10a3f21d5",
     "semantic_hash": ""
   },
   "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt": {
@@ -1490,13 +1490,13 @@
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt": {
-    "mtime": 1798138457.4244673,
-    "ast_hash": "4355b4daec18e2de5242da41f6791e49",
+    "mtime": 1798140294.2378514,
+    "ast_hash": "63e775654747abe911cdb82e57e6357c",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingScreen.kt": {
-    "mtime": 1798138457.4244673,
-    "ast_hash": "f0fe66fb7b3941918d4cd4fc8f7d3aaa",
+    "mtime": 1798140294.2378514,
+    "ast_hash": "ac686265ef01c7c9e61eb03a9c5e1b15",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt": {
@@ -1562,6 +1562,21 @@
   "feature/library/src/test/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandlerTest.kt": {
     "mtime": 1798138457.418269,
     "ast_hash": "60d09f96f9672a0771a0170c66998231",
+    "semantic_hash": ""
+  },
+  "feature/packs/src/androidTest/kotlin/ua/stozhar/feature/packs/OnboardingFeedbackVisibilityTest.kt": {
+    "mtime": 1798140294.2378514,
+    "ast_hash": "c75e10280eaa745bb39d264551e10f26",
+    "semantic_hash": ""
+  },
+  "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingFeedback.kt": {
+    "mtime": 1798140294.2378514,
+    "ast_hash": "d389e4d6c62acd974bf5ca196bfe2455",
+    "semantic_hash": ""
+  },
+  "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingMessagePlacementTest.kt": {
+    "mtime": 1798140294.2378514,
+    "ast_hash": "06b1f319e732d72f887cfce1e473e708",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt": {

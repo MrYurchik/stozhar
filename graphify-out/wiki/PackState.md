@@ -38,12 +38,12 @@
 - [StozharTypeConverters](StozharTypeConverters.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
-- [DownloadDao](DownloadDao.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 - [.run](run.md) (1 shared connections)
 - [.runDownload](runDownload.md) (1 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
-- [DataPackTest](DataPackTest.md) (1 shared connections)
+- [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files
 

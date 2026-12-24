@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [PoiDao](PoiDao.md) (7 shared connections)
+- [PoiOverlayLayer](PoiOverlayLayer.md) (7 shared connections)
 - [.sampleReport](sampleReport.md) (5 shared connections)
 - [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (5 shared connections)
 - [BenchmarkReportFormatter](BenchmarkReportFormatter.md) (3 shared connections)

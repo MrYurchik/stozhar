@@ -38,8 +38,8 @@
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
 - [InMemorySharedPreferences](InMemorySharedPreferences.md) (2 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (2 shared connections)
-- [Int](Int.md) (1 shared connections)
-- [LibraryArchive](LibraryArchive.md) (1 shared connections)
+- [LibraryResource](LibraryResource.md) (1 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 
 ## Source Files
 

@@ -37,11 +37,11 @@
 - [DownloadEngineTest](DownloadEngineTest.md) (4 shared connections)
 - [DownloadStore](DownloadStore.md) (4 shared connections)
 - [TransferSession](TransferSession.md) (3 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [FileVerifier.kt](FileVerifier.kt.md) (2 shared connections)
-- [DataPackTest](DataPackTest.md) (2 shared connections)
+- [PackVersion](PackVersion.md) (2 shared connections)
 - [create](create.md) (1 shared connections)
-- [PoiRepository](PoiRepository.md) (1 shared connections)
+- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 
 ## Source Files

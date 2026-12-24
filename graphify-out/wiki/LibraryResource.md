@@ -1,4 +1,4 @@
-# Int
+# LibraryResource
 
 > 16 nodes · cohesion 0.17
 
@@ -27,9 +27,9 @@
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (4 shared connections)
 - [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (3 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (3 shared connections)
-- [LibraryArchive](LibraryArchive.md) (1 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 - [LibraryBookmark](LibraryBookmark.md) (1 shared connections)
-- [MapsforgePoiPackReader](MapsforgePoiPackReader.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 

@@ -30,7 +30,7 @@
 
 - [PacksModels.kt](PacksModels.kt.md) (4 shared connections)
 - [PackItemUiModel](PackItemUiModel.md) (3 shared connections)
-- [OnboardingScreen.kt](OnboardingScreen.kt.md) (1 shared connections)
+- [OnboardingScreenContent](OnboardingScreenContent.md) (1 shared connections)
 - [PacksGateway](PacksGateway.md) (1 shared connections)
 - [PacksViewModel](PacksViewModel.md) (1 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)

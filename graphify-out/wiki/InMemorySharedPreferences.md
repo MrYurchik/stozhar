@@ -36,7 +36,7 @@
 - [PackUpdateInfo](PackUpdateInfo.md) (9 shared connections)
 - [BenchmarkActivity](BenchmarkActivity.md) (2 shared connections)
 - [LibraryBookmark](LibraryBookmark.md) (2 shared connections)
-- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
+- [PoiRepository](PoiRepository.md) (1 shared connections)
 
 ## Source Files
 

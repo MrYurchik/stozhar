@@ -24,11 +24,11 @@
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (7 shared connections)
-- [SourceEntry](SourceEntry.md) (5 shared connections)
-- [PackVersion](PackVersion.md) (2 shared connections)
-- [SourceRegistryException](SourceRegistryException.md) (2 shared connections)
-- [DataPackTest](DataPackTest.md) (1 shared connections)
+- [.sampleRegistry](sampleRegistry.md) (7 shared connections)
+- [SourceRegistry](SourceRegistry.md) (5 shared connections)
+- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [GuidesViewModel](GuidesViewModel.md) (2 shared connections)
+- [PackVersion](PackVersion.md) (1 shared connections)
 - [PackLabels](PackLabels.md) (1 shared connections)
 - [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (1 shared connections)

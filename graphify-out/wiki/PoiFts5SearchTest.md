@@ -35,8 +35,8 @@
 
 - [GeoPoint](GeoPoint.md) (2 shared connections)
 - [GuideEntity](GuideEntity.md) (1 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
-- [DownloadDao](DownloadDao.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 
 ## Source Files
 

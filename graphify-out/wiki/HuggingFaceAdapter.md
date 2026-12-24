@@ -23,13 +23,13 @@
 
 ## Relationships
 
-- [PackVersion](PackVersion.md) (4 shared connections)
+- [SourceCheckException](SourceCheckException.md) (4 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [SourceRegistry](SourceRegistry.md) (2 shared connections)
 - [create](create.md) (1 shared connections)
-- [DataPackTest](DataPackTest.md) (1 shared connections)
+- [PackVersion](PackVersion.md) (1 shared connections)
 - [DataSource](DataSource.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [.sampleRegistry](sampleRegistry.md) (1 shared connections)
 
 ## Source Files
 

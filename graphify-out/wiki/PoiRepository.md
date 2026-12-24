@@ -1,33 +1,28 @@
 # PoiRepository
 
-> 7 nodes · cohesion 0.57
+> 5 nodes · cohesion 0.50
 
 ## Key Concepts
 
-- **PackUpdateInfo.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **sanitizeHttpIfRangeValidator()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **Boolean** (4 connections)
-- **.toDownloadSpec()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **String** (4 connections)
-- **isStrongQuotedEtag()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **isRfc1123HttpDate()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- **OnboardingPrefs** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.isCompleted()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.markCompleted()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **AndroidOnboardingGateway.kt** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **Context** (2 connections)
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
-- [UpdateCheckSummary](UpdateCheckSummary.md) (2 shared connections)
-- [UpdateCheckFormatter](UpdateCheckFormatter.md) (1 shared connections)
-- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
-- [DownloadSpec](DownloadSpec.md) (1 shared connections)
+- [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (2 shared connections)
+- [InMemorySharedPreferences](InMemorySharedPreferences.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 32 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 12 (92%)
+- INFERRED: 1 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

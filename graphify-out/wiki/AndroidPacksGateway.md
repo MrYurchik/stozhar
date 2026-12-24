@@ -37,8 +37,8 @@
 - [PacksModels.kt](PacksModels.kt.md) (3 shared connections)
 - [PacksGateway](PacksGateway.md) (2 shared connections)
 - [FakePacksGateway](FakePacksGateway.md) (2 shared connections)
-- [UpdateCheckSummary](UpdateCheckSummary.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
+- [SourceRegistry](SourceRegistry.md) (1 shared connections)
 - [DownloadStore](DownloadStore.md) (1 shared connections)
 
 ## Source Files

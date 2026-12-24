@@ -1,4 +1,4 @@
-# DownloadDao
+# GuideFts5Schema
 
 > 18 nodes · cohesion 0.20
 
@@ -27,7 +27,7 @@
 
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [DownloadStore](DownloadStore.md) (1 shared connections)
 
 ## Source Files

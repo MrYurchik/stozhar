@@ -23,7 +23,7 @@
 ## Relationships
 
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
-- [PoiRepository](PoiRepository.md) (1 shared connections)
+- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
 - [.completeUpdate](completeUpdate.md) (1 shared connections)
 
 ## Source Files

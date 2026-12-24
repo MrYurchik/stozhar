@@ -24,7 +24,7 @@
 - [GuidesScreen.kt](GuidesScreen.kt.md) (3 shared connections)
 - [PackState](PackState.md) (2 shared connections)
 - [GuideEntity](GuideEntity.md) (1 shared connections)
-- [.query](query.md) (1 shared connections)
+- [Shelter Data Sources](Shelter_Data_Sources.md) (1 shared connections)
 - [GuideAssetRepository](GuideAssetRepository.md) (1 shared connections)
 - [GeoPoint](GeoPoint.md) (1 shared connections)
 - [PacksViewModel](PacksViewModel.md) (1 shared connections)

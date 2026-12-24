@@ -41,7 +41,7 @@
 
 ### references
 - PackActionResult `EXTRACTED`
-- [UpdateCheckSummary](UpdateCheckSummary.md) `EXTRACTED`
+- UpdateCheckSummary `EXTRACTED`
 - .newViewModel() `EXTRACTED`
 - Boolean `EXTRACTED`
 
