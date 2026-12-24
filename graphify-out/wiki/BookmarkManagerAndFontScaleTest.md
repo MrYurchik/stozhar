@@ -1,26 +1,36 @@
 # BookmarkManagerAndFontScaleTest
 
-> 5 nodes · cohesion 0.40
+> 14 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **BookmarkManagerAndFontScaleTest** (4 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
-- **BookmarkManagerAndFontScaleTest.kt** (1 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
-- **.`toggle adds new bookmark at top and removes existing`()** (1 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
-- **.`remove leaves other bookmarks untouched`()** (1 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
-- **.`font scale clamps to bounds and steps by 25 percent`()** (1 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
+- **BenchmarkReportExporter** (9 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **.writeFile()** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **String** (5 connections)
+- **.writeToAppExternalFiles()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **.writeToDownloads()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **.writePendingDownload()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **.export()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **.nextAvailableFile()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **SavedFile** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **BenchmarkReportExporter.kt** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **ExportedBenchmarkReport** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **File** (1 connections)
+- **android** (1 connections)
+- **Uri** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [MapScreenContent](MapScreenContent.md) (2 shared connections)
+- [PoiFts5Schema](PoiFts5Schema.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 8 (100%)
+- EXTRACTED: 55 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

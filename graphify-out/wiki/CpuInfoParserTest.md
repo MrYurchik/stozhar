@@ -1,29 +1,50 @@
 # CpuInfoParserTest
 
-> 7 nodes · cohesion 0.29
+> 21 nodes · cohesion 0.18
 
 ## Key Concepts
 
-- **CpuInfoParserTest** (6 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **CpuInfoParserTest.kt** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`parses arm64 features line`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`parses x86 flags line`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`merges features from every core`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`normalizes feature names and ignores blank tokens`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`returns empty set when features are absent`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
+- **PacksScreenContent()** (11 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt`
+- **packsListBody()** (9 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt`
+- **PacksScreen.kt** (8 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt`
+- **PacksUiState** (6 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
+- **PacksScreen()** (6 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt`
+- **PacksComponents.kt** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksComponents.kt`
+- **PacksScreenActions** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
+- **StorageSummaryCard()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt`
+- **resolveMessageText()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksComponents.kt`
+- **MessageBanner()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt`
+- **EmptyStateCard()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksComponents.kt`
+- **DeletePackDialog()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksComponents.kt`
+- **WifiOnlyRow()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt`
+- **LoadingStateCard()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksComponents.kt`
+- **ErrorStateCard()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksComponents.kt`
+- **Modifier** (2 connections)
+- **PacksHeader()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt`
+- **OfflineBanner()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt`
+- **String** (1 connections)
+- **Unit** (1 connections)
+- **Boolean** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [GuideSearchTest](GuideSearchTest.md) (4 shared connections)
+- [Tools: Compass (`:feature:tools`)](Tools-_Compass_%28%60-feature-tools%60%29.md) (3 shared connections)
+- [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
+- [StozharThemeTest](StozharThemeTest.md) (1 shared connections)
+- [OfflineReaderResponse](OfflineReaderResponse.md) (1 shared connections)
+- [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 
 ## Source Files
 
-- `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksComponents.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 12 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 71 (84%)
+- INFERRED: 14 (16%)
 - AMBIGUOUS: 0 (0%)
 
 ---

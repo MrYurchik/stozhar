@@ -1,32 +1,29 @@
 # SensorComputationState
 
-> 11 nodes · cohesion 0.44
+> 8 nodes · cohesion 0.25
 
 ## Key Concepts
 
-- **SensorComputationState** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **.handleEvent()** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **Float** (6 connections)
-- **.computeAzimuthFromRotationMatrix()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **Int** (5 connections)
-- **.computeAzimuthFromAccelAndMag()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **.remapForDisplay()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **.magnitude()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **.updateSmoothedAzimuth()** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **FloatArray** (2 connections)
-- **SensorEvent** (1 connections)
+- **AtomicReplaceTest** (7 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/AtomicReplaceTest.kt`
+- **AtomicReplaceTest.kt** (1 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/AtomicReplaceTest.kt`
+- **File** (1 connections)
+- **.`replaces an existing version with the verified part file`()** (1 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/AtomicReplaceTest.kt`
+- **.`installs the first version when no target exists`()** (1 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/AtomicReplaceTest.kt`
+- **.`keeps the old version intact when the part file is missing`()** (1 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/AtomicReplaceTest.kt`
+- **.`rejects a part file from another directory without touching the target`()** (1 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/AtomicReplaceTest.kt`
+- **.`staged fallback keeps the old version when the move fails`()** (1 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/AtomicReplaceTest.kt`
 
 ## Relationships
 
-- [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (3 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/AtomicReplaceTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 51 (100%)
+- EXTRACTED: 14 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

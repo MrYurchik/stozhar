@@ -1,30 +1,51 @@
 # Offline Map Module (`:feature:map`)
 
-> 8 nodes · cohesion 0.25
+> 19 nodes · cohesion 0.26
 
 ## Key Concepts
 
-- **Offline Map Module (`:feature:map`)** (9 connections) — `docs/wiki/map-module.md`
-- **What ships in the module** (1 connections) — `docs/wiki/map-module.md`
-- **Architecture** (1 connections) — `docs/wiki/map-module.md`
-- **UI and controls** (1 connections) — `docs/wiki/map-module.md`
-- **Map file location** (1 connections) — `docs/wiki/map-module.md`
-- **Geolocation and manual position (APP-302)** (1 connections) — `docs/wiki/map-module.md`
-- **Verification** (1 connections) — `docs/wiki/map-module.md`
-- **See also** (1 connections) — `docs/wiki/map-module.md`
+- **MapScreenContent()** (29 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **MapScreenActions** (24 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- **StozharTheme()** (21 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- **MapScreenTest** (21 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **PositionState** (20 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **MapCameraPosition** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
+- **.trackingStateShowsAccuracyIndicator()** (7 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **.permissionDeniedStateRendersCleanlyAndAllowsManualPin()** (6 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **.manualPinModeAndClearActionsInvokeCallbacks()** (6 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **.readyStateShowsOverlayControlsAndAttribution()** (5 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **.missingMapStateShowsUkrainianMessageAndRetryAction()** (4 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **.loadingStateShowsProgressAndLabel()** (4 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **.errorStateShowsMessageAndRetryAction()** (4 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **MapMissingState()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **MapErrorState()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **String** (2 connections)
+- **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- **MapScreenTest.kt** (1 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **Boolean** (1 connections)
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- [build.gradle.kts](build.gradle.kts.md) (22 shared connections)
+- [GuidesScreen.kt](GuidesScreen.kt.md) (3 shared connections)
+- [.onCreate](onCreate.md) (2 shared connections)
+- [StozharNavigationTest](StozharNavigationTest.md) (2 shared connections)
+- [owner-build.sh](owner-build.sh.md) (1 shared connections)
+- [.query](query.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/wiki/map-module.md`
+- `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 16 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 78 (45%)
+- INFERRED: 95 (55%)
 - AMBIGUOUS: 0 (0%)
 
 ---

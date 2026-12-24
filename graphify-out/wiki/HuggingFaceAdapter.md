@@ -1,45 +1,35 @@
 # HuggingFaceAdapter
 
-> 16 nodes · cohesion 0.25
+> 13 nodes · cohesion 0.15
 
 ## Key Concepts
 
-- **HuggingFaceAdapter** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.check()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HuggingFaceEntry** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **.fetchJson()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.treeUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.resolveUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HuggingFaceAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HttpUrl** (4 connections)
-- **String** (4 connections)
-- **.revisionUrl()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.parseIsoInstant()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **T** (1 connections)
-- **Instant** (1 connections)
-- **RevisionDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **TreeItemDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **LfsDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **Sources Module (`:core:sources`)** (8 connections) — `docs/wiki/sources-module.md`
+- **Adapter contract** (6 connections) — `docs/wiki/sources-module.md`
+- **What ships in the module** (1 connections) — `docs/wiki/sources-module.md`
+- **`sources.json` schema** (1 connections) — `docs/wiki/sources-module.md`
+- **HTTP file** (1 connections) — `docs/wiki/sources-module.md`
+- **Kiwix catalogue** (1 connections) — `docs/wiki/sources-module.md`
+- **Hugging Face** (1 connections) — `docs/wiki/sources-module.md`
+- **Overpass** (1 connections) — `docs/wiki/sources-module.md`
+- **Bundled** (1 connections) — `docs/wiki/sources-module.md`
+- **Usage** (1 connections) — `docs/wiki/sources-module.md`
+- **Dependencies** (1 connections) — `docs/wiki/sources-module.md`
+- **Tests** (1 connections) — `docs/wiki/sources-module.md`
+- **See also** (1 connections) — `docs/wiki/sources-module.md`
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (4 shared connections)
-- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
-- [create](create.md) (1 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
-- [PackType](PackType.md) (1 shared connections)
-- [.sampleRegistry](sampleRegistry.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `docs/wiki/sources-module.md`
 
 ## Audit Trail
 
-- EXTRACTED: 70 (96%)
-- INFERRED: 3 (4%)
+- EXTRACTED: 25 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

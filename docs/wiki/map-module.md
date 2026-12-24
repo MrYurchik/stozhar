@@ -61,6 +61,13 @@ engine-agnostic `MapEngine` interface (APP-301).
   top-right toggle switching to `MapsforgeThemes.DEFAULT` (light) and back.
 - **OSM attribution**: Always-visible `© OpenStreetMap contributors · ODbL`
   badge in the map viewport (and in the missing-map state).
+- **Overlay layering**: the expanded POI filter panel sits at the top of the
+  viewport and can grow over the right-hand control column. While it is open,
+  `+`/`−`, *Ручна точка* and *Моє місце (GPS)* are hidden so nearest rows stay
+  fully tappable across their whole width; they return when the panel
+  collapses. The panel height is capped at 70% of the map viewport and its
+  content scrolls when it exceeds that, and an open detail card is suppressed
+  while the panel is expanded so the two never draw over each other.
 - **States**: `Loading`, `MissingMap` (explains that `ukraine.map` has not been
   downloaded yet, with a retry button), `Error` (polite live region + retry
   button), and `Ready`.
@@ -115,10 +122,15 @@ This matches `DownloadRuntime` (`filesDir/packs`) and the
   retry), error, `Ready` overlay states (zoom controls, theme toggle and OSM
   attribution), permission-denied banner and controls, GPS accuracy indicator,
   manual pin mode/clear callbacks, the POI filter panel, detail card, status
-  states and nearest POI list; `PoiRepositoryTest` imports a Mapsforge v5
-  `.poi` fixture through the bundled SQLite driver into Room and verifies
-  nearest-POI ranking on Kyiv test coordinates, category filters, viewport
-  bounds, idempotent re-import and the missing-pack state.
+  states, nearest POI list, the hidden-controls-while-expanded layout contract
+  (right-edge nearest-row taps open the detail card and collapse the panel),
+  re-tapping the already-selected nearest row while the panel is open
+  (collapses the panel and restores the detail card), detail-card suppression
+  while the panel is open, and capped viewport-count labels;
+  `PoiRepositoryTest` imports a Mapsforge v5 `.poi` fixture through the
+  bundled SQLite driver into Room and verifies nearest-POI ranking on Kyiv test
+  coordinates, category filters, viewport bounds, truncation reporting,
+  idempotent re-import and the missing-pack state.
 - Offline rendering in airplane mode is verified by QA once a valid
   `ukraine.map` file is placed at `<filesDir>/packs/map-ukraine/ukraine.map`.
 
@@ -145,6 +157,12 @@ This matches `DownloadRuntime` (`filesDir/packs`) and the
   The `POI` pill on the map expands a panel with the layer toggle, six filter
   chips, import status and the nearest-POI list. Each control has a 56 dp touch
   target and Ukrainian labels from `strings.xml`.
+- **Panel and detail card interaction**: `PoiControls` expansion state is
+  hoisted into `MapReadyViewport`. Selecting a POI from the nearest list or
+  from a map marker collapses the panel before the detail card appears, so the
+  card is never drawn over a half-visible list; expanding the panel hides the
+  detail card until the panel collapses again (the selection survives, and
+  switching off the selected POI's category clears it).
 - **Clustering**: `PoiClusterer` groups POIs in a Web-Mercator grid whose size
   is held at 56 screen pixels at every zoom level, so zooming in splits
   clusters until individual markers appear. Clusters show the member count and
@@ -164,6 +182,18 @@ This matches `DownloadRuntime` (`filesDir/packs`) and the
   viewport / filtered-out categories, error with retry, and layer hidden.
   Viewport queries are debounced by 150 ms and read only the POIs inside the
   visible map bounds.
+- **Viewport cap and truthful count**: `PoiRepository.queryViewport` loads at
+  most `PoiDefaults.VIEWPORT_LIMIT` (3,000) POIs per viewport, ordered by
+  distance from the viewport centre. To detect truncation it requests one extra
+  row and returns `PoiViewportResult(pois, truncated)`; `queryVisible` remains
+  the list-only wrapper. When `truncated` is true,
+  `PoiLayerState.isViewportTruncated` is set and the pill and status line render capped
+  labels (`POI · 3000+`, `POI у видимій області: 3000+`) instead of claiming an
+  exact visible-area total. Because the cap keeps the nearest-to-centre rows,
+  country-level zoom can leave far edges of the viewport without markers; the
+  capped label documents that the count is a lower bound, not the full
+  viewport total. `PoiRepositoryTest` covers the truncation boundary and
+  `PoiLayerControllerTest` covers flag lifecycle.
 
 ## See also
 

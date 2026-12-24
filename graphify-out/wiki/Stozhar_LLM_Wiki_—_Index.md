@@ -1,46 +1,42 @@
 # Stozhar LLM Wiki — Index
 
-> 13 nodes · cohesion 0.19
+> 12 nodes · cohesion 0.24
 
 ## Key Concepts
 
-- **UpdateCheckSummary** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **resolveUpdateCheckResult()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **.`resolveUpdateCheckResult retries transient failures up to max attempts`()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt`
-- **UpdateCheckWorker.kt** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **UpdateCheckWorker** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **.doWork()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **.`resolveUpdateCheckResult succeeds without retry when offline or healthy`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt`
-- **CoroutineWorker** (2 connections)
-- **.checkForUpdates()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
-- **.checkForUpdates()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **Result** (1 connections)
-- **Int** (1 connections)
-- **ListenableWorker** (1 connections)
+- **OnboardingGateway** (11 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **List** (4 connections)
+- **.observeDownloads()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **.observeUpdates()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **.startBundleDownload()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **Boolean** (3 connections)
+- **.loadEntries()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **Flow** (2 connections)
+- **.isOffline()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **.isCompleted()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **String** (1 connections)
+- **.markCompleted()** (1 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
 
 ## Relationships
 
-- [FakePacksGateway](FakePacksGateway.md) (3 shared connections)
-- [UpdateCheckSummary](UpdateCheckSummary.md) (3 shared connections)
-- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (2 shared connections)
-- [.runDownload](runDownload.md) (1 shared connections)
-- [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
-- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
-- [AndroidPacksGateway](AndroidPacksGateway.md) (1 shared connections)
-- [PacksGateway](PacksGateway.md) (1 shared connections)
+- [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
+- [FtsQuery](FtsQuery.md) (1 shared connections)
+- [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
+- [.spec](spec.md) (1 shared connections)
+- [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
+- [DeviceProfile](DeviceProfile.md) (1 shared connections)
+- [SourceVersion](SourceVersion.md) (1 shared connections)
+- [.toEntity](toEntity.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt`
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 34 (79%)
-- INFERRED: 9 (21%)
+- EXTRACTED: 41 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

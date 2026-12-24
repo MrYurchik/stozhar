@@ -1,44 +1,51 @@
 # GuideFts5Schema
 
-> 18 nodes · cohesion 0.20
+> 17 nodes · cohesion 0.35
 
 ## Key Concepts
 
-- **DownloadDao** (11 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **DownloadEntity** (8 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt`
-- **String** (6 connections)
-- **.observe()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.observeAll()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.updateState()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.updateAttempts()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.find()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.getAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **Long** (3 connections)
-- **.updateProgress()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.upsert()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **Flow** (2 connections)
-- **List** (2 connections)
-- **.delete()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **DownloadDao.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **Int** (1 connections)
-- **DownloadEntity.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt`
+- **PackType** (11 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
+- **SourceEntryFactory** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.toEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.httpFileEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.kiwixEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.overpassEntry()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **UpdateSignal** (8 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
+- **.huggingFaceEntry()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.bundledEntry()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.requireText()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **SourceDto** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **.requireHttpUrl()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.optionalText()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **String** (3 connections)
+- **.typeFieldsAbsent()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **SourceEntryFactory.kt** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **Boolean** (1 connections)
 
 ## Relationships
 
-- [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
-- [PackState](PackState.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
-- [DownloadStore](DownloadStore.md) (1 shared connections)
+- [create](create.md) (7 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (5 shared connections)
+- [Task statuses](Task_statuses.md) (2 shared connections)
+- [DeviceCapabilityProfilerTest](DeviceCapabilityProfilerTest.md) (2 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
+- [GuideAssetRepositoryTest](GuideAssetRepositoryTest.md) (1 shared connections)
+- [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
+- [SensitiveDataFilterTest](SensitiveDataFilterTest.md) (1 shared connections)
+- [Community 160](Community_160.md) (1 shared connections)
+- [String](String.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 63 (98%)
-- INFERRED: 1 (2%)
+- EXTRACTED: 110 (95%)
+- INFERRED: 6 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

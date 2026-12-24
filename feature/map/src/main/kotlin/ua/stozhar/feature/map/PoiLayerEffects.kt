@@ -58,8 +58,13 @@ internal fun PoiLayerEffects(
             delay(PoiDefaults.VIEWPORT_DEBOUNCE_MS)
             bounds = engine.poiOverlay.visibleBounds()
         }
-        val visiblePois = if (bounds != null) poiRepository.queryVisible(bounds, categories, center) else emptyList()
-        poiController.updateClusters(visiblePois, ready.position.zoomLevel)
+        val viewport =
+            if (bounds != null) {
+                poiRepository.queryViewport(bounds, categories, center)
+            } else {
+                PoiViewportResult(emptyList(), truncated = false)
+            }
+        poiController.updateClusters(viewport.pois, ready.position.zoomLevel, viewport.truncated)
         val position = positionState.effectivePosition
         val nearest =
             if (position != null) {

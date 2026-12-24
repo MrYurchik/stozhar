@@ -1,52 +1,47 @@
 # MapsforgeMapEngine
 
-> 43 nodes · cohesion 0.11
+> 25 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **.writeFile()** (13 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifierTest** (12 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifier.kt** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.verify()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.verifyChecksum()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.openAndProbe()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **VerificationOutcome** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **File** (6 connections)
-- **.of()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **FileOpenCheck** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **DefaultFileVerifier** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **sha256Hex()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **ByteArray** (5 connections)
-- **.canOpen()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **IntegrityFailure** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **Unreadable** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **Valid** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **Invalid** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **FileVerifier** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.verify()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.toHex()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.readFully()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **.hasZipHeader()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- **ByteArray** (4 connections)
-- **.zipBytes()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- *... and 18 more nodes in this community*
+- **setup.sh** (24 connections) — `scripts/setup.sh`
+- **main()** (15 connections) — `scripts/setup.sh`
+- **info()** (12 connections) — `scripts/setup.sh`
+- **die()** (12 connections) — `scripts/setup.sh`
+- **download_verified()** (6 connections) — `scripts/setup.sh`
+- **install_cmdline_tools()** (6 connections) — `scripts/setup.sh`
+- **install_jdk()** (5 connections) — `scripts/setup.sh`
+- **install_android_sdk_packages()** (5 connections) — `scripts/setup.sh`
+- **verify_android_sdk_pins()** (5 connections) — `scripts/setup.sh`
+- **create_avd()** (5 connections) — `scripts/setup.sh`
+- **verify_emulator_boot()** (5 connections) — `scripts/setup.sh`
+- **warn()** (4 connections) — `scripts/setup.sh`
+- **assert_contains()** (4 connections) — `scripts/setup.sh`
+- **preflight()** (4 connections) — `scripts/setup.sh`
+- **parse_args()** (4 connections) — `scripts/setup.sh`
+- **android_sdk_install()** (3 connections) — `scripts/setup.sh`
+- **write_env_file()** (3 connections) — `scripts/setup.sh`
+- **write_local_properties()** (3 connections) — `scripts/setup.sh`
+- **setup.sh script** (2 connections) — `scripts/setup.sh`
+- **usage()** (2 connections) — `scripts/setup.sh`
+- **set_ini_value()** (2 connections) — `scripts/setup.sh`
+- **print_summary()** (2 connections) — `scripts/setup.sh`
+- **cleanup()** (1 connections) — `scripts/setup.sh`
+- **sha256_of()** (1 connections) — `scripts/setup.sh`
+- **pick_emulator_port()** (1 connections) — `scripts/setup.sh`
 
 ## Relationships
 
-- [DownloadSpec](DownloadSpec.md) (2 shared connections)
-- [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
-- [PauseControl](PauseControl.md) (1 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- `scripts/setup.sh`
 
 ## Audit Trail
 
-- EXTRACTED: 197 (98%)
-- INFERRED: 4 (2%)
+- EXTRACTED: 136 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

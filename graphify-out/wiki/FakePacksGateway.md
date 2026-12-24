@@ -1,58 +1,46 @@
 # FakePacksGateway
 
-> 31 nodes · cohesion 0.15
+> 22 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **FakePacksGateway** (29 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **PacksViewModelTest** (11 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.newViewModel()** (11 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.mapEntry()** (10 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **String** (8 connections)
-- **.`checkForUpdates maps found and offline summaries`()** (7 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.`download and update failures propagate error code`()** (6 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.`loads entries storage and reacts to download updates`()** (5 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.`offline download surfaces offline message`()** (5 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.`wifi only toggle persists through gateway`()** (5 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **Boolean** (5 connections)
-- **.downloadPack()** (5 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.`registry failure sets loadFailed and retry recovers`()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.`delete confirmation deletes pack and refreshes storage`()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.loadEntries()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.observeDownloads()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.observeUpdates()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.updatePack()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.`empty registry sets empty state`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **List** (3 connections)
-- **.setWifiOnly()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.checkForUpdates()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **.deletePack()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **PacksViewModelTest.kt** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
-- **Flow** (2 connections)
-- *... and 6 more nodes in this community*
+- **ReportExporter** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.export()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.appVersion()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.writeReport()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.openReportStream()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **String** (4 connections)
+- **.writeToDownloads()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **ReportExporter.kt** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.packageInfo()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.writeToAppExternalFiles()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.format()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- **ReportSnapshot** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
+- **AppVersion** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **ExportedReport** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **ReportFormatter** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- **AppVersion** (1 connections)
+- **PackageInfo** (1 connections)
+- **Uri** (1 connections)
+- **OutputStream** (1 connections)
+- **ReportFormatter.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- **String** (1 connections)
+- **ReportSnapshot.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
 
 ## Relationships
 
-- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (3 shared connections)
-- [PacksModels.kt](PacksModels.kt.md) (3 shared connections)
-- [DownloadStore](DownloadStore.md) (2 shared connections)
-- [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
-- [AndroidPacksGateway](AndroidPacksGateway.md) (2 shared connections)
-- [PacksViewModel](PacksViewModel.md) (1 shared connections)
-- [.sampleRegistry](sampleRegistry.md) (1 shared connections)
-- [SourceVersion](SourceVersion.md) (1 shared connections)
-- [PacksGateway](PacksGateway.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
-- [GuidesViewModel](GuidesViewModel.md) (1 shared connections)
+- [Tools: Flashlight & SOS Morse (`:feature:tools`)](Tools-_Flashlight_%26_SOS_Morse_%28%60-feature-tools%60%29.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 160 (99%)
-- INFERRED: 2 (1%)
+- EXTRACTED: 62 (95%)
+- INFERRED: 3 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

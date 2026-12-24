@@ -1,27 +1,22 @@
 # UI Shell: OLED Theme, Navigation and About Screen
 
-> 6 nodes · cohesion 0.33
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **UI Shell: OLED Theme, Navigation and About Screen** (6 connections) — `docs/wiki/ui-shell.md`
-- **OLED theme (`:core:ui`)** (1 connections) — `docs/wiki/ui-shell.md`
-- **Navigation (`:app`)** (1 connections) — `docs/wiki/ui-shell.md`
-- **About screen (`:app`)** (1 connections) — `docs/wiki/ui-shell.md`
-- **Tests** (1 connections) — `docs/wiki/ui-shell.md`
-- **See also** (1 connections) — `docs/wiki/ui-shell.md`
+- **build.gradle.kts** (0 connections) — `core/zim/build.gradle.kts`
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docs/wiki/ui-shell.md`
+- `core/zim/build.gradle.kts`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
+- EXTRACTED: 0 (0%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

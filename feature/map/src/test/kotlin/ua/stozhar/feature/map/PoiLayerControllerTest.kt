@@ -107,6 +107,57 @@ class PoiLayerControllerTest {
         )
     }
 
+    @Test
+    fun reSelectingTheSamePoiBumpsSelectionEvent() {
+        val controller = PoiLayerController()
+        val initialEvent = controller.state.value.selectionEvent
+
+        controller.selectPoi(pharmacy)
+        val firstEvent = controller.state.value.selectionEvent
+        assertTrue(firstEvent > initialEvent)
+
+        // Re-selecting the same POI keeps the selection but still emits a new
+        // event, so the map UI can collapse the filter panel on the re-tap.
+        controller.selectPoi(pharmacy)
+        assertEquals(pharmacy, controller.state.value.selectedPoi)
+        assertTrue(controller.state.value.selectionEvent > firstEvent)
+
+        val eventAfterSelect = controller.state.value.selectionEvent
+        controller.selectPoi(null)
+        assertNull(controller.state.value.selectedPoi)
+        assertEquals(eventAfterSelect, controller.state.value.selectionEvent)
+
+        controller.selectPoi(null)
+        assertEquals(eventAfterSelect, controller.state.value.selectionEvent)
+    }
+
+    @Test
+    fun tracksTruncatedViewportFlagUntilClustersAreClearedOrReplaced() {
+        val controller = PoiLayerController()
+
+        controller.updateClusters(listOf(pharmacy, hospital), zoomLevel = 6, truncated = true)
+        assertTrue(controller.state.value.isViewportTruncated)
+
+        controller.updateClusters(listOf(pharmacy, hospital), zoomLevel = 6, truncated = false)
+        assertFalse(controller.state.value.isViewportTruncated)
+
+        controller.updateClusters(listOf(pharmacy), zoomLevel = 6, truncated = true)
+        controller.clearClusters()
+        assertFalse(controller.state.value.isViewportTruncated)
+        assertTrue(
+            controller.state.value.clusters
+                .isEmpty(),
+        )
+
+        controller.updateClusters(listOf(pharmacy), zoomLevel = 6, truncated = true)
+        controller.setLayerVisible(false)
+        assertFalse(controller.state.value.isViewportTruncated)
+        assertTrue(
+            controller.state.value.clusters
+                .isEmpty(),
+        )
+    }
+
     private fun poi(
         id: String,
         category: PoiCategory,

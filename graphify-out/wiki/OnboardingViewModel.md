@@ -1,53 +1,61 @@
 # OnboardingViewModel
 
-> 20 nodes · cohesion 0.14
+> 27 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **OnboardingViewModel** (22 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **OnboardingStartResult** (8 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **.applySnapshot()** (7 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **.enqueueBundle()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **.applyStartResult()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **.load()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **factory()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **OnboardingViewModel.kt** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **List** (2 connections)
-- **.retryLoad()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **.refreshEnvironment()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **.startSelectedBundle()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **CoroutineScope** (1 connections)
-- **StateFlow** (1 connections)
-- **Job** (1 connections)
-- **.skipOnboarding()** (1 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **.dismissMessage()** (1 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **Long** (1 connections)
-- **Context** (1 connections)
-- **ViewModelProvider** (1 connections)
+- **PackVersion** (34 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+- **DataPackTest** (11 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **.pack()** (10 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **DataPack** (6 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
+- **.installedPack()** (6 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **.failedPack()** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **.`rejects invalid invariants`()** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **PackVersionTest** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
+- **.`not installed pack has no installed version and no update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **.`installed pack with same version is up to date`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **.`installed pack with different available version exposes update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **.`download over an installed version keeps old version and reports update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **DataPack.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
+- **.differsFrom()** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+- **String** (2 connections)
+- **.`failed update keeps installed version and requires error message`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **.`stores a valid local path`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- **.`accepts a full version descriptor`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
+- **.`accepts optional fields and uppercase checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
+- **.`rejects blank value negative size and malformed checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
+- **.`differsFrom compares version identity`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
+- **Boolean** (1 connections)
+- **PackVersion.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+- **Boolean** (1 connections)
+- **DataPackTest.kt** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- *... and 2 more nodes in this community*
 
 ## Relationships
 
-- [FakeOnboardingGateway](FakeOnboardingGateway.md) (4 shared connections)
-- [DownloadStore](DownloadStore.md) (2 shared connections)
-- [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
-- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
-- [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (1 shared connections)
-- [OnboardingModels.kt](OnboardingModels.kt.md) (1 shared connections)
-- [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
-- [PacksViewModel](PacksViewModel.md) (1 shared connections)
-- [OnboardingScreenContent](OnboardingScreenContent.md) (1 shared connections)
+- [Task statuses](Task_statuses.md) (7 shared connections)
+- [PoiTagMapperTest](PoiTagMapperTest.md) (3 shared connections)
+- [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (2 shared connections)
+- [String](String.md) (2 shared connections)
+- [SensitiveDataFilterTest](SensitiveDataFilterTest.md) (2 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
+- [Community 160](Community_160.md) (1 shared connections)
+- [ControllerHarness](ControllerHarness.md) (1 shared connections)
+- [Community 262](Community_262.md) (1 shared connections)
+- [NearestPoiSearchTest](NearestPoiSearchTest.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+- `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
+- `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 69 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 107 (91%)
+- INFERRED: 11 (9%)
 - AMBIGUOUS: 0 (0%)
 
 ---

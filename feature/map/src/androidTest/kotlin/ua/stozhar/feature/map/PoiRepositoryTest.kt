@@ -9,6 +9,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
@@ -202,6 +203,53 @@ class PoiRepositoryTest {
                     maxLongitude = nearBox.maxLongitude + 1.0,
                 )
             assertTrue(repository.queryVisible(extendedBounds, emptySet(), center).isEmpty())
+        }
+
+    @Test
+    fun viewportQueryReportsTruncationOnlyWhenMorePoisExistThanLimit() =
+        runBlocking {
+            repository.importIfNeeded()
+
+            val box = NearestPoiSearch.boundingBox(center, radiusMeters = 5_000.0)
+            val capped =
+                repository.queryViewport(
+                    bounds = box,
+                    categories = PoiDefaults.FILTER_CATEGORY_SET,
+                    center = center,
+                    limit = 2,
+                )
+            assertTrue(capped.truncated)
+            assertEquals(listOf("1002", "1003"), capped.pois.map { poi -> poi.id.substringAfterLast('/') })
+
+            val exactLimit =
+                repository.queryViewport(
+                    bounds = box,
+                    categories = PoiDefaults.FILTER_CATEGORY_SET,
+                    center = center,
+                    limit = 7,
+                )
+            assertFalse(exactLimit.truncated)
+            assertEquals(7, exactLimit.pois.size)
+
+            val belowLimit =
+                repository.queryViewport(
+                    bounds = box,
+                    categories = PoiDefaults.FILTER_CATEGORY_SET,
+                    center = center,
+                    limit = 10,
+                )
+            assertFalse(belowLimit.truncated)
+            assertEquals(7, belowLimit.pois.size)
+
+            val emptyCategories =
+                repository.queryViewport(
+                    bounds = box,
+                    categories = emptySet(),
+                    center = center,
+                    limit = 10,
+                )
+            assertFalse(emptyCategories.truncated)
+            assertTrue(emptyCategories.pois.isEmpty())
         }
 
     @Test

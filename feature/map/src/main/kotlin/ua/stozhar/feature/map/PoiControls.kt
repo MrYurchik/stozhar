@@ -12,17 +12,15 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -33,6 +31,7 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import ua.stozhar.core.model.Poi
 import ua.stozhar.core.model.PoiCategory
@@ -46,23 +45,32 @@ private const val CATEGORY_DOT_SIZE_DP = 10
 /**
  * Compact POI pill that expands into the layer toggle, category filters,
  * import status and the nearest POIs list.
+ *
+ * Expansion state is hoisted so the map viewport can hide controls that would
+ * otherwise overlap the panel and keep the detail card out of its way.
  */
 @Suppress("LongParameterList")
 @Composable
 internal fun PoiControls(
     poiState: PoiLayerState,
+    expanded: Boolean,
+    onExpandedChange: (Boolean) -> Unit,
     onTogglePoiLayer: () -> Unit,
     onToggleCategory: (PoiCategory) -> Unit,
     onSelectPoi: (Poi) -> Unit,
     onRetryImport: () -> Unit,
+    panelMaxHeight: Dp,
     modifier: Modifier = Modifier,
 ) {
-    var expanded by rememberSaveable { mutableStateOf(false) }
     Column(
         modifier = modifier.fillMaxWidth().padding(horizontal = 12.dp),
         verticalArrangement = Arrangement.spacedBy(6.dp),
     ) {
-        PoiPanelPill(poiState = poiState, expanded = expanded, onToggle = { expanded = !expanded })
+        PoiPanelPill(
+            poiState = poiState,
+            expanded = expanded,
+            onToggle = { onExpandedChange(!expanded) },
+        )
         if (expanded) {
             PoiFilterPanel(
                 poiState = poiState,
@@ -70,6 +78,7 @@ internal fun PoiControls(
                 onToggleCategory = onToggleCategory,
                 onSelectPoi = onSelectPoi,
                 onRetryImport = onRetryImport,
+                panelMaxHeight = panelMaxHeight,
             )
         }
     }
@@ -82,10 +91,18 @@ private fun PoiPanelPill(
     onToggle: () -> Unit,
 ) {
     val label =
-        if (poiState.status is PoiLayerStatus.Ready && poiState.isLayerVisible) {
-            stringResource(R.string.map_poi_pill_count, poiState.visiblePoiCount)
-        } else {
-            stringResource(R.string.map_poi_pill)
+        when {
+            poiState.status is PoiLayerStatus.Ready && poiState.isLayerVisible && poiState.isViewportTruncated -> {
+                stringResource(R.string.map_poi_pill_count_capped, poiState.visiblePoiCount)
+            }
+
+            poiState.status is PoiLayerStatus.Ready && poiState.isLayerVisible -> {
+                stringResource(R.string.map_poi_pill_count, poiState.visiblePoiCount)
+            }
+
+            else -> {
+                stringResource(R.string.map_poi_pill)
+            }
         }
     val description =
         if (expanded) {
@@ -128,6 +145,7 @@ private fun PoiPanelPill(
     }
 }
 
+@Suppress("LongParameterList")
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun PoiFilterPanel(
@@ -136,15 +154,23 @@ private fun PoiFilterPanel(
     onToggleCategory: (PoiCategory) -> Unit,
     onSelectPoi: (Poi) -> Unit,
     onRetryImport: () -> Unit,
+    panelMaxHeight: Dp,
 ) {
     Surface(
         shape = RoundedCornerShape(RADIUS_DP),
         color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.96f),
         contentColor = MaterialTheme.colorScheme.onSurface,
-        modifier = Modifier.fillMaxWidth().testTag("poi_filter_panel"),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .heightIn(max = panelMaxHeight)
+                .testTag("poi_filter_panel"),
     ) {
         Column(
-            modifier = Modifier.padding(12.dp),
+            modifier =
+                Modifier
+                    .verticalScroll(rememberScrollState())
+                    .padding(12.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             FlowRow(
@@ -305,6 +331,7 @@ private fun resolveReadyStatusText(poiState: PoiLayerState): String =
     when {
         !poiState.isLayerVisible -> stringResource(R.string.map_poi_status_layer_hidden)
         poiState.visiblePoiCount == 0 -> stringResource(R.string.map_poi_status_empty)
+        poiState.isViewportTruncated -> stringResource(R.string.map_poi_status_ready_capped, poiState.visiblePoiCount)
         else -> stringResource(R.string.map_poi_status_ready, poiState.visiblePoiCount)
     }
 

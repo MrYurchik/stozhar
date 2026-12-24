@@ -1,53 +1,32 @@
 # LibraryViewModel
 
-> 32 nodes · cohesion 0.11
+> 11 nodes · cohesion 0.18
 
 ## Key Concepts
 
-- **LibraryViewModel** (35 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.openArticle()** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **String** (7 connections)
-- **.executeSearch()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **LibraryViewModel.kt** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.openArchiveMain()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.applyFontScale()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **LibraryReaderState** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **Boolean** (4 connections)
-- **.onSearchQueryChange()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.navigateReaderBack()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.applyLoadedArticle()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.applyReaderError()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **ReaderErrorKind** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.selectArchiveFilter()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.onLinkClicked()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.submitSearch()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.clearSearch()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.closeReader()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.increaseFontSize()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.decreaseFontSize()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.resetFontSize()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **.confirmExternalLink()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **StateFlow** (1 connections)
-- **Job** (1 connections)
-- *... and 7 more nodes in this community*
+- **Emergency Guide Policy** (8 connections) — `docs/wiki/guides-policy.md`
+- **Guide metadata and statuses** (4 connections) — `docs/wiki/guides-policy.md`
+- **Allowed sources** (1 connections) — `docs/wiki/guides-policy.md`
+- **Verbatim requirement** (1 connections) — `docs/wiki/guides-policy.md`
+- **Format and stored originals (APP-403)** (1 connections) — `docs/wiki/guides-policy.md`
+- **Build behavior** (1 connections) — `docs/wiki/guides-policy.md`
+- **Verified guide content (APP-404)** (1 connections) — `docs/wiki/guides-policy.md`
+- **In-app Guides screen (APP-405)** (1 connections) — `docs/wiki/guides-policy.md`
+- **Topics in scope** (1 connections) — `docs/wiki/guides-policy.md`
+- **AI behavior** (1 connections) — `docs/wiki/guides-policy.md`
+- **See also** (1 connections) — `docs/wiki/guides-policy.md`
 
 ## Relationships
 
-- [DataSource](DataSource.md) (4 shared connections)
-- [FakeLibraryDataSource](FakeLibraryDataSource.md) (4 shared connections)
-- [PacksViewModel](PacksViewModel.md) (3 shared connections)
-- [LibraryResource](LibraryResource.md) (3 shared connections)
-- [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (2 shared connections)
-- [LibraryBookmark](LibraryBookmark.md) (2 shared connections)
-- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
+- [PositionState](PositionState.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- `docs/wiki/guides-policy.md`
 
 ## Audit Trail
 
-- EXTRACTED: 127 (100%)
+- EXTRACTED: 21 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
