@@ -31,7 +31,7 @@
 ## Relationships
 
 - [SourceVersion](SourceVersion.md) (7 shared connections)
-- [domainLabelRes](domainLabelRes.md) (3 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files

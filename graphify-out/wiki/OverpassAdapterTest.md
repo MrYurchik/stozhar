@@ -24,7 +24,7 @@
 
 - [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
-- [domainLabelRes](domainLabelRes.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 
 ## Source Files
 

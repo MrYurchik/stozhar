@@ -1,31 +1,50 @@
 # GuideFts5Schema
 
-> 9 nodes · cohesion 0.22
+> 16 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **Emergency Guide Content and Dual Verification (APP-404)** (6 connections) — `docs/guides-content.md`
-- **4. Dual verification record** (4 connections) — `docs/guides-content.md`
-- **1. Sources and metadata** (1 connections) — `docs/guides-content.md`
-- **2. How the text was captured** (1 connections) — `docs/guides-content.md`
-- **3. What each guide contains** (1 connections) — `docs/guides-content.md`
-- **5. Re-verifying** (1 connections) — `docs/guides-content.md`
-- **Findings recorded by the second pass (non-blocking)** (1 connections) — `docs/guides-content.md`
-- **Pass 1 — author check (2026-12-23)** (1 connections) — `docs/guides-content.md`
-- **Pass 2 — independent second-agent check (2026-12-23)** (1 connections) — `docs/guides-content.md`
+- **SourceEntry** (22 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **OverpassEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **KiwixEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **BundledEntry** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **SourceEntry.kt** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **BundledSourceAdapter** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **.`keeps entry invariants when constructed directly`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **Long** (4 connections)
+- **String** (4 connections)
+- **SourceAdapters** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **SourceAdapters.kt** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **BundledSourceAdapter.kt** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **String** (1 connections)
 
 ## Relationships
 
-- [Emergency Guides Content](Emergency_Guides_Content.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (13 shared connections)
+- [SourceVersion](SourceVersion.md) (7 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (5 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
+- [SourceCheckException](SourceCheckException.md) (3 shared connections)
+- [PackVersion](PackVersion.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
+- [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
+- [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/guides-content.md`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 17 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 86 (88%)
+- INFERRED: 12 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

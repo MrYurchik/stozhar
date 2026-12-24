@@ -1,27 +1,40 @@
 # StozharFontScaleTest
 
-> 5 nodes · cohesion 0.90
+> 12 nodes · cohesion 0.19
 
 ## Key Concepts
 
-- **resolveFailureMessage()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
-- **DownloadNotifications.kt** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
-- **FailureMessage** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
-- **Http** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
-- **Resource** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **StozharNavHost()** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **StozharApp.kt** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **.setDoubleFontScaleContent()** (3 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
+- **MainActivity** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **StozharTheme()** (3 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- **Modifier** (2 connections)
+- **NavHostController** (2 connections)
+- **MainActivity.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **ComponentActivity** (1 connections)
+- **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 
 ## Relationships
 
-- [PackState](PackState.md) (3 shared connections)
+- [String](String.md) (1 shared connections)
+- [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
+- [AboutScreen](AboutScreen.md) (1 shared connections)
+- [HomeScreen.kt](HomeScreen.kt.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
+- `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 21 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 27 (71%)
+- INFERRED: 11 (29%)
 - AMBIGUOUS: 0 (0%)
 
 ---

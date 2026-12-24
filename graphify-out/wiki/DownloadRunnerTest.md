@@ -25,15 +25,15 @@
 
 ## Relationships
 
-- [GuideAssetRepository](GuideAssetRepository.md) (8 shared connections)
-- [DownloadRecord](DownloadRecord.md) (5 shared connections)
+- [InMemoryDownloadStore](InMemoryDownloadStore.md) (8 shared connections)
+- [.persistOutcome](persistOutcome.md) (5 shared connections)
 - [DownloadSpec](DownloadSpec.md) (3 shared connections)
 - [PauseControl](PauseControl.md) (3 shared connections)
 - [DownloadStore](DownloadStore.md) (2 shared connections)
-- [DownloadDao](DownloadDao.md) (1 shared connections)
-- [GuidesViewModel](GuidesViewModel.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [.runDownload](runDownload.md) (1 shared connections)
 - [TransferSession](TransferSession.md) (1 shared connections)
-- [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
+- [.writeFile](writeFile.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 
 ## Source Files

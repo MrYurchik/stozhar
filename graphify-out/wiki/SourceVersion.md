@@ -34,12 +34,12 @@
 ## Relationships
 
 - [OverpassAdapter](OverpassAdapter.md) (8 shared connections)
-- [domainLabelRes](domainLabelRes.md) (7 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (7 shared connections)
 - [PackVersion](PackVersion.md) (7 shared connections)
 - [SourceCheckException](SourceCheckException.md) (7 shared connections)
-- [HuggingFaceAdapter](HuggingFaceAdapter.md) (4 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (4 shared connections)
 - [SourceEntry](SourceEntry.md) (2 shared connections)
-- [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
+- [AndroidBenchmarkMetricsSampler](AndroidBenchmarkMetricsSampler.md) (2 shared connections)
 
 ## Source Files
 

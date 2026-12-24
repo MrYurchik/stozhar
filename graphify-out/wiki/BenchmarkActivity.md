@@ -1,4 +1,4 @@
-# Graphify and the Knowledge Graph
+# BenchmarkActivity
 
 > 7 nodes · cohesion 0.29
 

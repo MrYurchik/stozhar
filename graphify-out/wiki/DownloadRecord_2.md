@@ -1,12 +1,13 @@
 # DownloadRecord
 
-> God node · 33 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
+> God node · 34 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
 
 **Community:** [DownloadStore](DownloadStore.md)
 
 ## Connections by Relation
 
 ### calls
+- .installPack() `INFERRED`
 - .`record progress fraction tolerates unknown and zero totals`() `INFERRED`
 - .`record survives a round trip through the room entity`() `INFERRED`
 
@@ -17,8 +18,8 @@
 - .toSpec() `EXTRACTED`
 
 ### references
-- .persistOutcome() `EXTRACTED`
 - .run() `EXTRACTED`
+- .persistOutcome() `EXTRACTED`
 - .runDownload() `EXTRACTED`
 - .find() `EXTRACTED`
 - .upsert() `EXTRACTED`

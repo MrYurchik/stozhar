@@ -18,7 +18,7 @@
 ## Relationships
 
 - [index.md](index.md.md) (4 shared connections)
-- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
+- [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (1 shared connections)
 - [decisions.md](decisions.md.md) (1 shared connections)
 - [Emergency Guide Policy](Emergency_Guide_Policy.md) (1 shared connections)
 

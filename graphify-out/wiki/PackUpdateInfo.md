@@ -1,4 +1,4 @@
-# HuggingFaceAdapter
+# PackUpdateInfo
 
 > 15 nodes · cohesion 0.25
 
@@ -23,7 +23,7 @@
 ## Relationships
 
 - [SourceVersion](SourceVersion.md) (4 shared connections)
-- [domainLabelRes](domainLabelRes.md) (3 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (3 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)

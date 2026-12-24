@@ -33,8 +33,8 @@
 
 ## Relationships
 
-- [GeoPoint](GeoPoint.md) (2 shared connections)
-- [DownloadDao](DownloadDao.md) (2 shared connections)
+- [GuideEntity](GuideEntity.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 
 ## Source Files
 

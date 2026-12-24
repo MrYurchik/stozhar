@@ -1,6 +1,6 @@
 # ReportExporter
 
-> 22 nodes · cohesion 0.14
+> 21 nodes · cohesion 0.14
 
 ## Key Concepts
 
@@ -25,7 +25,6 @@
 - **ReportSnapshot.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
 - **OutputStream** (1 connections)
 - **PackageInfo** (1 connections)
-- **Uri** (1 connections)
 
 ## Relationships
 
@@ -39,7 +38,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 62 (95%)
+- EXTRACTED: 61 (95%)
 - INFERRED: 3 (5%)
 - AMBIGUOUS: 0 (0%)
 

@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **DownloadRecord** (33 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
+- **DownloadRecord** (34 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
 - **DownloadStore** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
 - **String** (6 connections)
 - **fromSpec()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
@@ -28,12 +28,12 @@
 
 ## Relationships
 
-- [DownloadDao](DownloadDao.md) (7 shared connections)
+- [DownloadRecord](DownloadRecord.md) (7 shared connections)
 - [PackState](PackState.md) (6 shared connections)
-- [DownloadRecord](DownloadRecord.md) (4 shared connections)
-- [GuidesViewModel](GuidesViewModel.md) (4 shared connections)
-- [GuideAssetRepository](GuideAssetRepository.md) (3 shared connections)
-- [RoomDownloadStoreMappingTest](RoomDownloadStoreMappingTest.md) (2 shared connections)
+- [.persistOutcome](persistOutcome.md) (4 shared connections)
+- [.runDownload](runDownload.md) (4 shared connections)
+- [InMemoryDownloadStore](InMemoryDownloadStore.md) (3 shared connections)
+- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (2 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (2 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
@@ -45,8 +45,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 93 (98%)
-- INFERRED: 2 (2%)
+- EXTRACTED: 93 (97%)
+- INFERRED: 3 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

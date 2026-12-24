@@ -1,24 +1,39 @@
 # GuidesScreen.kt
 
-> 2 nodes · cohesion 1.00
+> 17 nodes · cohesion 0.25
 
 ## Key Concepts
 
-- **GuideDomain** (9 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
-- **GuideDomain.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
+- **.writeFile()** (13 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **FileVerifierTest** (12 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **sha256Hex()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.zipBytes()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **ByteArray** (4 connections)
+- **.`accepts file matching the expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`accepts uppercase expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`open check rejects non zip garbage only when it is unreadable`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`opens a zip archive when no checksum is published`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`rejects a missing or empty file`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`rejects a truncated zip archive detected by the open check`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`reports a checksum mismatch with both digests`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **FileVerifierTest.kt** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`opens a plain file when no checksum is published`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`reports a size mismatch before hashing`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **String** (2 connections)
+- **File** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [.writeFile](writeFile.md) (1 shared connections)
 
 ## Source Files
 
-- `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 68 (99%)
+- INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

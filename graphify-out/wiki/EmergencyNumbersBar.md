@@ -1,10 +1,10 @@
-# openExternalLink
+# EmergencyNumbersBar
 
 > 5 nodes · cohesion 0.40
 
 ## Key Concepts
 
-- **openExternalLink()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
+- **openExternalLink()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
 - **ExternalLink.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
 - **Boolean** (1 connections)
 - **Context** (1 connections)
@@ -20,8 +20,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 8 (89%)
-- INFERRED: 1 (11%)
+- EXTRACTED: 8 (80%)
+- INFERRED: 2 (20%)
 - AMBIGUOUS: 0 (0%)
 
 ---

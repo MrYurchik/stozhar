@@ -60,13 +60,31 @@ class DownloadNotifications(
         state: PackState,
         errorCode: String? = null,
     ) {
-        if (!canPostNotifications()) return
+        if (!canPostNotifications(appContext)) return
         try {
             val notification = resultNotification(record, state, errorCode)
             manager.notify(resultNotificationId(record.packId), notification)
         } catch (ignored: SecurityException) {
             // The permission may be revoked between the check and notify();
             // the download result is still persisted in the downloads table.
+        }
+    }
+
+    /**
+     * Posts a single notification announcing available pack updates.
+     *
+     * No download is started automatically; tapping opens the app so the user
+     * can inspect the date and size before updating.
+     */
+    fun notifyUpdatesAvailable(updates: List<PackUpdateInfo>) {
+        if (updates.isEmpty() || !canPostNotifications(appContext)) return
+        try {
+            val notification =
+                buildUpdatesAvailableNotification(appContext, updates, resultContentIntent())
+            manager.notify(UPDATE_NOTIFICATION_ID, notification)
+        } catch (ignored: SecurityException) {
+            // The permission may be revoked between the check and notify();
+            // update snapshots remain stored in UpdateCheckStore.
         }
     }
 
@@ -194,14 +212,6 @@ class DownloadNotifications(
         }
     }
 
-    private fun canPostNotifications(): Boolean =
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-            ContextCompat.checkSelfPermission(appContext, android.Manifest.permission.POST_NOTIFICATIONS) ==
-                PackageManager.PERMISSION_GRANTED
-        } else {
-            true
-        }
-
     /** Returns the notification id of the ongoing progress notification for [packId]. */
     fun progressNotificationId(packId: String): Int = PROGRESS_ID_BASE + (packId.hashCode() and ID_MASK)
 
@@ -213,6 +223,7 @@ class DownloadNotifications(
         const val CHANNEL_ID: String = "stozhar_downloads"
         private const val PROGRESS_ID_BASE = 0x5700
         private const val RESULT_ID_BASE = 0x6700
+        private const val UPDATE_NOTIFICATION_ID = 0x7700
         private const val ID_MASK = 0x0FFF
         private const val PERCENT_MAX = 100
         private const val PROGRESS_MAX = 100
@@ -269,3 +280,43 @@ class DownloadNotifications(
         ) : FailureMessage
     }
 }
+
+private fun buildUpdatesAvailableNotification(
+    context: Context,
+    updates: List<PackUpdateInfo>,
+    contentIntent: PendingIntent?,
+): Notification {
+    val title = context.getString(R.string.update_notification_title)
+    val text =
+        if (updates.size == 1) {
+            val single = updates.first()
+            val label = single.resolvedFileName ?: single.packId
+            val meta = UpdateCheckFormatter.formatMeta(context, single)
+            if (meta != null) {
+                context.getString(R.string.update_notification_single, label, meta)
+            } else {
+                label
+            }
+        } else {
+            context.getString(R.string.update_notification_multiple, updates.size)
+        }
+    return NotificationCompat
+        .Builder(context, DownloadNotifications.CHANNEL_ID)
+        .setSmallIcon(android.R.drawable.stat_sys_download_done)
+        .setContentTitle(title)
+        .setContentText(text)
+        .setAutoCancel(true)
+        .setOnlyAlertOnce(true)
+        .setPriority(NotificationCompat.PRIORITY_DEFAULT)
+        .setVisibility(NotificationCompat.VISIBILITY_PRIVATE)
+        .setContentIntent(contentIntent)
+        .build()
+}
+
+private fun canPostNotifications(context: Context): Boolean =
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+        ContextCompat.checkSelfPermission(context, android.Manifest.permission.POST_NOTIFICATIONS) ==
+            PackageManager.PERMISSION_GRANTED
+    } else {
+        true
+    }
