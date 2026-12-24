@@ -1,4 +1,4 @@
-# PackUpdateInfo
+# SharedPreferencesUpdateCheckStore
 
 > 15 nodes · cohesion 0.25
 
@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (4 shared connections)
+- [HttpFileEntry](HttpFileEntry.md) (4 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (3 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)

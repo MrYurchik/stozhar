@@ -28,10 +28,10 @@
 
 ## Relationships
 
-- [RoomDownloadStore](RoomDownloadStore.md) (7 shared connections)
+- [DownloadRecord](DownloadRecord.md) (7 shared connections)
 - [PackState](PackState.md) (6 shared connections)
 - [.run](run.md) (4 shared connections)
-- [DownloadRecord](DownloadRecord.md) (4 shared connections)
+- [.runDownload](runDownload.md) (4 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (3 shared connections)
 - [FakePacksGateway](FakePacksGateway.md) (2 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (2 shared connections)
