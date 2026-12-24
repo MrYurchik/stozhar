@@ -35,9 +35,9 @@
 
 - [MapEngineState](MapEngineState.md) (5 shared connections)
 - [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (4 shared connections)
-- [Poi](Poi.md) (3 shared connections)
+- [GeoPoint](GeoPoint.md) (3 shared connections)
 - [MapScreenContent](MapScreenContent.md) (3 shared connections)
-- [MapPositionControls.kt](MapPositionControls.kt.md) (1 shared connections)
+- [PositionState](PositionState.md) (1 shared connections)
 
 ## Source Files
 

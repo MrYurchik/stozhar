@@ -35,7 +35,7 @@
 
 - [SourceEntry](SourceEntry.md) (8 shared connections)
 - [PackType](PackType.md) (7 shared connections)
-- [DownloadRecord](DownloadRecord.md) (5 shared connections)
+- [DownloadStore](DownloadStore.md) (5 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
 - [SourceVersion](SourceVersion.md) (2 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (1 shared connections)

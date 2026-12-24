@@ -14,7 +14,7 @@
 
 ## Relationships
 
-- [GeoPoint](GeoPoint.md) (1 shared connections)
+- [.runsPromptsRecordsMetricsAndUnloadsModel](runsPromptsRecordsMetricsAndUnloadsModel.md) (1 shared connections)
 
 ## Source Files
 

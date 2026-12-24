@@ -34,13 +34,13 @@
 ## Relationships
 
 - [ZimLibraryDataSource](ZimLibraryDataSource.md) (9 shared connections)
-- [LibraryResource](LibraryResource.md) (4 shared connections)
+- [Int](Int.md) (4 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (4 shared connections)
 - [LibraryBookmark](LibraryBookmark.md) (4 shared connections)
-- [ZimSuggestion](ZimSuggestion.md) (3 shared connections)
-- [GuidesViewModel](GuidesViewModel.md) (2 shared connections)
+- [CoordinatesUiState](CoordinatesUiState.md) (3 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (2 shared connections)
 - [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (1 shared connections)
-- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
+- [MapPositionControls.kt](MapPositionControls.kt.md) (1 shared connections)
 
 ## Source Files
 

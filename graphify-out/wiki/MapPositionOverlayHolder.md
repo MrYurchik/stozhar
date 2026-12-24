@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [Poi](Poi.md) (2 shared connections)
+- [GeoPoint](GeoPoint.md) (2 shared connections)
 - [MapScreenContent](MapScreenContent.md) (2 shared connections)
 - [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (1 shared connections)
 - [drawCompassFace](drawCompassFace.md) (1 shared connections)

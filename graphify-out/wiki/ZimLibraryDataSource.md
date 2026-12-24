@@ -34,10 +34,10 @@
 ## Relationships
 
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (9 shared connections)
-- [LibraryResource](LibraryResource.md) (5 shared connections)
-- [GuidesViewModel](GuidesViewModel.md) (5 shared connections)
+- [Int](Int.md) (5 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (5 shared connections)
 - [ZimArchive](ZimArchive.md) (4 shared connections)
-- [ZimSuggestion](ZimSuggestion.md) (3 shared connections)
+- [CoordinatesUiState](CoordinatesUiState.md) (3 shared connections)
 - [LibraryBookmark](LibraryBookmark.md) (2 shared connections)
 - [ZimItem](ZimItem.md) (1 shared connections)
 - [drawCompassFace](drawCompassFace.md) (1 shared connections)

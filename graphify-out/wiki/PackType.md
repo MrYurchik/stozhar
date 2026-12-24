@@ -27,7 +27,7 @@
 - [DataSource](DataSource.md) (7 shared connections)
 - [SourceEntry](SourceEntry.md) (5 shared connections)
 - [SourceVersion](SourceVersion.md) (2 shared connections)
-- [SourceRegistryException](SourceRegistryException.md) (2 shared connections)
+- [GuidesViewModel](GuidesViewModel.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 - [PackLabels](PackLabels.md) (1 shared connections)
 - [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)

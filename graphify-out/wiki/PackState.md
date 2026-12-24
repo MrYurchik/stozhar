@@ -33,15 +33,15 @@
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (6 shared connections)
+- [DownloadStore](DownloadStore.md) (6 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
 - [GuideDomain](GuideDomain.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
-- [PauseControl](PauseControl.md) (1 shared connections)
-- [PositionStateController](PositionStateController.md) (1 shared connections)
+- [createDefault](createDefault.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 - [.run](run.md) (1 shared connections)
 - [.runDownload](runDownload.md) (1 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 

@@ -1,44 +1,30 @@
 # PositionStateController
 
-> 18 nodes · cohesion 0.20
+> 8 nodes · cohesion 0.25
 
 ## Key Concepts
 
-- **DownloadDao** (11 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **DownloadEntity** (8 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt`
-- **String** (6 connections)
-- **.observe()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.observeAll()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.updateState()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.updateAttempts()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.find()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.getAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **Long** (3 connections)
-- **.updateProgress()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **.upsert()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **Flow** (2 connections)
-- **List** (2 connections)
-- **.delete()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **DownloadDao.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- **Int** (1 connections)
-- **DownloadEntity.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt`
+- **On-Device LLM Candidates and Benchmark (`APP-602` / `CP-1`)** (7 connections) — `docs/MODELS.md`
+- **1. Candidate matrix (verified 2026-12-23 in `docs/SOURCES.md`)** (2 connections) — `docs/MODELS.md`
+- **Licensing notes** (1 connections) — `docs/MODELS.md`
+- **2. Benchmark suite (50 Ukrainian prompts)** (1 connections) — `docs/MODELS.md`
+- **3. Metrics collected per prompt and model** (1 connections) — `docs/MODELS.md`
+- **4. Running CP-1 on a physical phone** (1 connections) — `docs/MODELS.md`
+- **5. CP-1 device results (pending)** (1 connections) — `docs/MODELS.md`
+- **6. Final selection and RAM thresholds (pending CP-1)** (1 connections) — `docs/MODELS.md`
 
 ## Relationships
 
-- [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
-- [PackState](PackState.md) (1 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [Data Sources](Data_Sources.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt`
+- `docs/MODELS.md`
 
 ## Audit Trail
 
-- EXTRACTED: 63 (98%)
-- INFERRED: 1 (2%)
+- EXTRACTED: 15 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

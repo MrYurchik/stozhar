@@ -35,11 +35,11 @@
 
 - [DownloadSpec](DownloadSpec.md) (4 shared connections)
 - [TransferSession](TransferSession.md) (4 shared connections)
-- [PauseControl](PauseControl.md) (2 shared connections)
+- [createDefault](createDefault.md) (2 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
-- [DownloadPolicy.kt](DownloadPolicy.kt.md) (1 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
 - [.writeFile](writeFile.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [DownloadStore](DownloadStore.md) (1 shared connections)
 
 ## Source Files
 

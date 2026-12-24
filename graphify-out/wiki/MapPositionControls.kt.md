@@ -1,49 +1,45 @@
 # MapPositionControls.kt
 
-> 20 nodes · cohesion 0.19
+> 17 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **MapReadyViewport()** (12 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **MapPositionControls.kt** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **resolvePositionStatusText()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **MapScreenActions.kt** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **MapTopStatusBar()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **MapPositionStatusBanner()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **MapPositionControls()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **formatTrackingStatus()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **PositionActionPill()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **Modifier** (4 connections)
-- **MapZoomControls()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **MapInfoPill()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **OsmAttributionBadge()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **Modifier** (3 connections)
-- **ManualPinModeBar()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- **String** (3 connections)
-- **ZoomControlButton()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **Boolean** (2 connections)
+- **LibraryScreen.kt** (11 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryBrowserContent()** (11 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryScreen()** (10 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **Modifier** (8 connections)
+- **LibraryArchivesList()** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryUiState** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **addSearchContent()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **addSearchHitGroup()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryBookmarksList()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibrarySearchResultsList()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryTabBar()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibrarySearchField()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryBrowserActions** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryHeader()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
 - **String** (2 connections)
-- **Int** (1 connections)
+- **Int** (2 connections)
+- **List** (1 connections)
 
 ## Relationships
 
-- [MapScreenContent](MapScreenContent.md) (7 shared connections)
-- [LocationModels.kt](LocationModels.kt.md) (3 shared connections)
-- [MapEngineState](MapEngineState.md) (1 shared connections)
-- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (1 shared connections)
-- [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (1 shared connections)
-- [MapEngineStateController](MapEngineStateController.md) (1 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (11 shared connections)
+- [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (4 shared connections)
+- [LibraryViewModel](LibraryViewModel.md) (4 shared connections)
+- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- [Int](Int.md) (1 shared connections)
+- [FakeLibraryDataSource](FakeLibraryDataSource.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 73 (83%)
-- INFERRED: 15 (17%)
+- EXTRACTED: 86 (84%)
+- INFERRED: 16 (16%)
 - AMBIGUOUS: 0 (0%)
 
 ---

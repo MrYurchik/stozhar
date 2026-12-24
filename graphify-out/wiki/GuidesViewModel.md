@@ -1,46 +1,38 @@
 # GuidesViewModel
 
-> 17 nodes · cohesion 0.26
+> 11 nodes · cohesion 0.35
 
 ## Key Concepts
 
-- **LibraryArchive** (11 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryModels.kt`
-- **LibraryComponents.kt** (10 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **LibraryCard()** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **LibraryEmptyCard()** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **Modifier** (7 connections)
-- **ArchiveCard()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **String** (6 connections)
-- **LibraryErrorCard()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **SearchHitCard()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **BookmarkCard()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **ArchiveFilterChips()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **LibraryLoadingRow()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **ArchiveMetadataRow()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **formatArchiveSize()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **Unit** (1 connections)
+- **SourceRegistryException** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.parse()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **.requireUnique()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **SourceRegistryParser** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **.decode()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **String** (4 connections)
+- **.parseEnum()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **SourceRegistryParser.kt** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **RegistryDto** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **E** (1 connections)
 - **List** (1 connections)
-- **Long** (1 connections)
 
 ## Relationships
 
-- [LibraryScreen.kt](LibraryScreen.kt.md) (11 shared connections)
-- [ZimLibraryDataSource](ZimLibraryDataSource.md) (5 shared connections)
-- [FakeLibraryDataSource](FakeLibraryDataSource.md) (2 shared connections)
-- [LibraryResource](LibraryResource.md) (1 shared connections)
-- [LibraryViewModel](LibraryViewModel.md) (1 shared connections)
-- [LibraryBookmark](LibraryBookmark.md) (1 shared connections)
-- [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (4 shared connections)
+- [PackType](PackType.md) (2 shared connections)
+- [LlmEngine](LlmEngine.md) (1 shared connections)
+- [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
+- [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryModels.kt`
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 82 (87%)
-- INFERRED: 12 (13%)
+- EXTRACTED: 36 (77%)
+- INFERRED: 11 (23%)
 - AMBIGUOUS: 0 (0%)
 
 ---

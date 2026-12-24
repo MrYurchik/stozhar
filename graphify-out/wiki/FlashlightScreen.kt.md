@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [ToolsScreen](ToolsScreen.md) (1 shared connections)
+- [AppLog](AppLog.md) (1 shared connections)
 
 ## Source Files
 

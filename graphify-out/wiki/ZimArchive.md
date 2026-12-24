@@ -34,7 +34,7 @@
 ## Relationships
 
 - [ZimItem](ZimItem.md) (6 shared connections)
-- [ZimSuggestion](ZimSuggestion.md) (5 shared connections)
+- [CoordinatesUiState](CoordinatesUiState.md) (5 shared connections)
 - [ZimLibraryDataSource](ZimLibraryDataSource.md) (4 shared connections)
 - [FakeArchiveHandle](FakeArchiveHandle.md) (2 shared connections)
 - [executeSearch](executeSearch.md) (1 shared connections)

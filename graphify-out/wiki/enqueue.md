@@ -1,4 +1,4 @@
-# .storageStats
+# .enqueue
 
 > 10 nodes · cohesion 0.40
 

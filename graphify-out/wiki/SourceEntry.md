@@ -36,7 +36,7 @@
 - [OverpassEntry](OverpassEntry.md) (5 shared connections)
 - [PackType](PackType.md) (5 shared connections)
 - [PackUpdateChecker](PackUpdateChecker.md) (4 shared connections)
-- [SourceRegistryException](SourceRegistryException.md) (4 shared connections)
+- [GuidesViewModel](GuidesViewModel.md) (4 shared connections)
 - [create](create.md) (3 shared connections)
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (2 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)

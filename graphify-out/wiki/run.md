@@ -24,12 +24,12 @@
 ## Relationships
 
 - [DownloadRunnerTest](DownloadRunnerTest.md) (5 shared connections)
-- [DownloadRecord](DownloadRecord.md) (4 shared connections)
+- [DownloadStore](DownloadStore.md) (4 shared connections)
 - [.runDownload](runDownload.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 - [GuideAssetRepository](GuideAssetRepository.md) (1 shared connections)
-- [PauseControl](PauseControl.md) (1 shared connections)
+- [createDefault](createDefault.md) (1 shared connections)
 - [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
 - [ZimItem](ZimItem.md) (1 shared connections)
 - [ZimLibraryDataSource](ZimLibraryDataSource.md) (1 shared connections)

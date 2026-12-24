@@ -33,11 +33,11 @@
 
 ## Relationships
 
-- [LibraryScreen.kt](LibraryScreen.kt.md) (4 shared connections)
-- [LibraryResource](LibraryResource.md) (3 shared connections)
+- [MapPositionControls.kt](MapPositionControls.kt.md) (4 shared connections)
+- [Int](Int.md) (3 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (2 shared connections)
 - [SourceCheckException](SourceCheckException.md) (2 shared connections)
-- [GuidesViewModel](GuidesViewModel.md) (1 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (1 shared connections)
 
 ## Source Files

@@ -21,9 +21,9 @@
 ## Relationships
 
 - [BenchmarkModels.kt](BenchmarkModels.kt.md) (5 shared connections)
-- [GeoPoint](GeoPoint.md) (2 shared connections)
+- [.runsPromptsRecordsMetricsAndUnloadsModel](runsPromptsRecordsMetricsAndUnloadsModel.md) (2 shared connections)
 - [AndroidBenchmarkMetricsSampler](AndroidBenchmarkMetricsSampler.md) (1 shared connections)
-- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (1 shared connections)
+- [LlmConfig](LlmConfig.md) (1 shared connections)
 - [GenerationParams](GenerationParams.md) (1 shared connections)
 - [BenchmarkReportFormatter](BenchmarkReportFormatter.md) (1 shared connections)
 

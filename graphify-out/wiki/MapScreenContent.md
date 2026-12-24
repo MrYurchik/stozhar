@@ -27,14 +27,14 @@
 ## Relationships
 
 - [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (9 shared connections)
-- [MapPositionControls.kt](MapPositionControls.kt.md) (7 shared connections)
+- [PositionState](PositionState.md) (7 shared connections)
 - [LocationModels.kt](LocationModels.kt.md) (4 shared connections)
 - [MapEngineStateController](MapEngineStateController.md) (3 shared connections)
 - [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (2 shared connections)
 - [MapEngineState](MapEngineState.md) (2 shared connections)
 - [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
 - [.onCreate](onCreate.md) (1 shared connections)
-- [Poi](Poi.md) (1 shared connections)
+- [GeoPoint](GeoPoint.md) (1 shared connections)
 - [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (1 shared connections)
 
 ## Source Files
