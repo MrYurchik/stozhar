@@ -31,6 +31,137 @@ DEFAULT_MAESTRO_SHA256='8ec4d45b57d8fe1cabac5063fba93fe8badd1b0768a01918be2c192b
 APP_ID='ua.stozhar.app.dev'
 MAIN_ACTIVITY="${APP_ID}/ua.stozhar.app.MainActivity"
 
+# ---------------------------------------------------------------------------
+# Activity-record parsing (pure; also exercised by --self-test)
+# ---------------------------------------------------------------------------
+# `dumpsys activity activities` is not only the live task tree: it embeds
+# history blocks too. Once the app has been foreground during a rotation,
+# DisplayRotation > RotationHistory keeps entries such as
+#
+#     12-24 22:25:32.841 ROTATION_0 to ROTATION_90
+#       source=ActivityRecord{60811844 u0 ua.stozhar.app.dev/ua.stozhar.app.MainActivity t11} SCREEN_ORIENTATION_UNSPECIFIED
+#
+# Those historical `source=ActivityRecord{...}` lines survive `am force-stop`
+# (the process is dead and the task is gone), so a raw grep over the whole dump
+# makes the app look alive forever and the launch step fails with "did not exit
+# within 10s after am force-stop" (APP-005: every deploy after a QA rotation
+# failed until the emulator was rebooted). filter_live_activity_records
+# therefore skips RotationHistory / RotationLockHistory blocks and bare
+# `source=` history entries; live ActivityRecord/task lines still match.
+filter_live_activity_records() {
+    # Reads a `dumpsys activity activities` dump on stdin and prints only lines
+    # that reference the app's main activity as a live record.
+    awk -v target="${MAIN_ACTIVITY}" '
+        function indent_of(s) {
+            match(s, /[^[:space:]]/)
+            return RSTART == 0 ? -1 : RSTART - 1
+        }
+        BEGIN { skip_indent = -1 }
+        {
+            line_indent = indent_of($0)
+            if (skip_indent >= 0) {
+                # Inside a history block: skip its body and leave the block as
+                # soon as the indentation returns to the header level or less.
+                if (line_indent < 0 || line_indent > skip_indent) next
+                skip_indent = -1
+            }
+        }
+        /^[[:space:]]*(RotationHistory|RotationLockHistory):?[[:space:]]*$/ {
+            skip_indent = line_indent
+            next
+        }
+        {
+            trimmed = $0
+            sub(/^[[:space:]]+/, "", trimmed)
+            if (trimmed ~ /^source=/) next
+            if (index($0, target) > 0) print $0
+        }
+    '
+}
+
+self_test_case() {
+    local name="$1" input="$2" expected="$3" actual
+    actual="$(printf '%s\n' "${input}" | filter_live_activity_records)"
+    if [[ "${actual}" == "${expected}" ]]; then
+        printf 'self-test: PASS  %s\n' "${name}"
+        return 0
+    fi
+    printf 'self-test: FAIL  %s\n  expected: %q\n  actual:   %q\n' \
+        "${name}" "${expected}" "${actual}" >&2
+    return 1
+}
+
+run_self_test() {
+    local failures=0
+    local rotation_history_only live_task_tree mixed_dump bare_source
+
+    # Regression fixture from the APP-503 QA capture: the app is force-stopped
+    # and the only app references left are RotationHistory `source=` entries.
+    rotation_history_only="$(cat <<'EOF'
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{a944d1a #1 type=home U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+      mLastPausedActivity: ActivityRecord{96729128 u0 com.android.launcher3/.uioverrides.QuickstepLauncher t8}
+  DisplayRotation
+    RotationHistory
+      12-24 22:25:32.841 ROTATION_0 to ROTATION_90
+        source=ActivityRecord{60811844 u0 ua.stozhar.app.dev/ua.stozhar.app.MainActivity t11} SCREEN_ORIENTATION_UNSPECIFIED
+        mode=USER_ROTATION_LOCKED user=ROTATION_90 sensor=ROTATION_0
+        RotationLockHistory
+          12-24 22:26:56.130: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+
+  InputConsumers:
+    name=recents_animation_input_consumer pid=1680
+EOF
+)"
+
+    # Live task tree: these lines must still be reported so that a process or
+    # activity which really survives force-stop fails the launch check.
+    live_task_tree="$(cat <<'EOF'
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{1234abc #11 type=standard A=ua.stozhar.app.dev U=0 visible=true sz=1}
+    * Hist  #0: ActivityRecord{60811844 u0 ua.stozhar.app.dev/ua.stozhar.app.MainActivity t11}
+      intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=ua.stozhar.app.dev/ua.stozhar.app.MainActivity}
+  ResumedActivity: ActivityRecord{60811844 u0 ua.stozhar.app.dev/ua.stozhar.app.MainActivity t11}
+EOF
+)"
+
+    mixed_dump="${live_task_tree}
+  DisplayRotation
+    RotationHistory
+      12-24 22:25:32.841 ROTATION_0 to ROTATION_90
+        source=ActivityRecord{60811844 u0 ua.stozhar.app.dev/ua.stozhar.app.MainActivity t11} SCREEN_ORIENTATION_UNSPECIFIED
+        mode=USER_ROTATION_LOCKED user=ROTATION_90 sensor=ROTATION_0
+        RotationLockHistory
+          12-24 22:26:56.130: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0
+  LruProcesses:
+    pid=4242 state=TOP"
+
+    bare_source="  SomeSection
+    source=ActivityRecord{60811844 u0 ua.stozhar.app.dev/ua.stozhar.app.MainActivity t11}"
+
+    local live_expected="    * Hist  #0: ActivityRecord{60811844 u0 ua.stozhar.app.dev/ua.stozhar.app.MainActivity t11}
+      intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=ua.stozhar.app.dev/ua.stozhar.app.MainActivity}
+  ResumedActivity: ActivityRecord{60811844 u0 ua.stozhar.app.dev/ua.stozhar.app.MainActivity t11}"
+
+    self_test_case 'rotation history only -> no live records' \
+        "${rotation_history_only}" '' || failures=$((failures + 1))
+    self_test_case 'live task tree -> records reported' \
+        "${live_task_tree}" "${live_expected}" || failures=$((failures + 1))
+    self_test_case 'live record + rotation history -> only live lines' \
+        "${mixed_dump}" "${live_expected}" || failures=$((failures + 1))
+    self_test_case 'bare source= history entry -> ignored' \
+        "${bare_source}" '' || failures=$((failures + 1))
+
+    if ((failures > 0)); then
+        printf 'self-test: %d case(s) failed\n' "${failures}" >&2
+        return 1
+    fi
+    printf 'self-test: all activity-filter cases passed\n'
+    return 0
+}
+
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd -- "${SCRIPT_DIR}/.." && pwd)"
 
@@ -55,6 +186,7 @@ A report is written to build/reports/smoke/ on success and on failure.
 
 Options:
   -h, --help   show this help
+  --self-test  run the offline activity-filter regression test and exit
 
 Environment variables:
   STOZHAR_TOOLS_DIR         toolchain root (default: $HOME/.stozhar-dev)
@@ -72,6 +204,10 @@ while [[ $# -gt 0 ]]; do
         -h|--help)
             usage
             exit 0
+            ;;
+        --self-test)
+            run_self_test
+            exit $?
             ;;
         --)
             shift
@@ -369,8 +505,13 @@ app_pids() {
 }
 
 app_activity_records() {
+    # Only live activity records count: historical RotationHistory entries
+    # carry the same component name after a rotation (see
+    # filter_live_activity_records above), so a raw substring grep would keep
+    # wait_for_process_exit() waiting until its timeout although the process
+    # and task are already gone.
     adb -s "${SERIAL}" shell dumpsys activity activities 2>/dev/null | tr -d '\r' \
-        | grep -E "${ACTIVITY_PATTERN}" || true
+        | filter_live_activity_records || true
 }
 
 wait_for_process_exit() {
