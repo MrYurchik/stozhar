@@ -1,4 +1,4 @@
-# .dispatch
+# QueueDispatcher
 
 > 5 nodes · cohesion 0.29
 

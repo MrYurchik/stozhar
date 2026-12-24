@@ -1,4 +1,4 @@
-# .writeFile
+# FileVerifier.kt
 
 > 26 nodes · cohesion 0.19
 
@@ -33,8 +33,8 @@
 
 ## Relationships
 
-- [DownloadSpec](DownloadSpec.md) (2 shared connections)
-- [PauseControl](PauseControl.md) (1 shared connections)
+- [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
+- [createDefault](createDefault.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)

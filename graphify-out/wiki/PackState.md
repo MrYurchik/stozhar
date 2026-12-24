@@ -29,12 +29,12 @@
 
 ## Relationships
 
-- [DownloadStore](DownloadStore.md) (6 shared connections)
+- [DownloadRecord](DownloadRecord.md) (6 shared connections)
 - [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (3 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [GuideEntity](GuideEntity.md) (2 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
-- [PauseControl](PauseControl.md) (1 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [createDefault](createDefault.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 - [.run](run.md) (1 shared connections)
 - [.runDownload](runDownload.md) (1 shared connections)

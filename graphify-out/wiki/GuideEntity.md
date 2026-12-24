@@ -48,8 +48,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 107 (72%)
-- INFERRED: 42 (28%)
+- EXTRACTED: 118 (79%)
+- INFERRED: 31 (21%)
 - AMBIGUOUS: 0 (0%)
 
 ---

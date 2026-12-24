@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (2 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
 - [PackType](PackType.md) (1 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
 

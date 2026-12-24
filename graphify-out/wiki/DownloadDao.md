@@ -19,9 +19,9 @@
 
 ## Relationships
 
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (2 shared connections)
+- [DeviceProfile](DeviceProfile.md) (2 shared connections)
 - [HomeScreen.kt](HomeScreen.kt.md) (1 shared connections)
-- [SourceRegistryException](SourceRegistryException.md) (1 shared connections)
+- [SourceRegistry](SourceRegistry.md) (1 shared connections)
 
 ## Source Files
 

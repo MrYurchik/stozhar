@@ -25,7 +25,7 @@
 
 ## Relationships
 
-- [SharedPreferencesUpdateCheckStore](SharedPreferencesUpdateCheckStore.md) (3 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
 - [PackType](PackType.md) (1 shared connections)
 
 ## Source Files
