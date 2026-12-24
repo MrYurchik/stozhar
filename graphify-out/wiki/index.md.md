@@ -4,18 +4,18 @@
 
 ## Key Concepts
 
-- **index.md** (24 connections) — `docs/wiki/index.md`
-- **architecture.md** (19 connections) — `docs/wiki/architecture.md`
+- **index.md** (25 connections) — `docs/wiki/index.md`
+- **architecture.md** (20 connections) — `docs/wiki/architecture.md`
 - **workflow.md** (11 connections) — `docs/wiki/workflow.md`
 - **ui-shell.md** (10 connections) — `docs/wiki/ui-shell.md`
 - **AGENTS.md** (8 connections) — `AGENTS.md`
-- **domain-model.md** (7 connections) — `docs/wiki/domain-model.md`
+- **domain-model.md** (8 connections) — `docs/wiki/domain-model.md`
 - **downloads-module.md** (7 connections) — `docs/wiki/downloads-module.md`
 - **sources-module.md** (7 connections) — `docs/wiki/sources-module.md`
+- **tools-compass.md** (7 connections) — `docs/wiki/tools-compass.md`
+- **tools-flashlight.md** (7 connections) — `docs/wiki/tools-flashlight.md`
 - **map-module.md** (6 connections) — `docs/wiki/map-module.md`
 - **owner-build.md** (6 connections) — `docs/wiki/owner-build.md`
-- **tools-compass.md** (6 connections) — `docs/wiki/tools-compass.md`
-- **tools-flashlight.md** (6 connections) — `docs/wiki/tools-flashlight.md`
 - **packs-screen.md** (5 connections) — `docs/wiki/packs-screen.md`
 - **STATUS.md** (4 connections) — `docs/STATUS.md`
 - **device-profile.md** (4 connections) — `docs/wiki/device-profile.md`
@@ -65,7 +65,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 149 (100%)
+- EXTRACTED: 154 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

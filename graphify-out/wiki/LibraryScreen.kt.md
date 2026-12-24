@@ -24,7 +24,7 @@
 
 ## Relationships
 
-- [SourceEntry](SourceEntry.md) (11 shared connections)
+- [DataSource](DataSource.md) (11 shared connections)
 - [ZimLibraryDataSource](ZimLibraryDataSource.md) (5 shared connections)
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (2 shared connections)
 - [LibraryResource](LibraryResource.md) (1 shared connections)

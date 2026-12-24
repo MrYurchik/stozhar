@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [OverpassAdapter](OverpassAdapter.md) (3 shared connections)
+- [OverpassEntry](OverpassEntry.md) (3 shared connections)
 - [.sampleRegistry](sampleRegistry.md) (1 shared connections)
 
 ## Source Files

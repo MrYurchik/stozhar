@@ -42,7 +42,7 @@
 - [.completeUpdate](completeUpdate.md) (3 shared connections)
 - [PackState](PackState.md) (2 shared connections)
 - [UpdateCheckFormatter](UpdateCheckFormatter.md) (2 shared connections)
-- [resolveUpdateCheckResult](resolveUpdateCheckResult.md) (2 shared connections)
+- [UpdateCheckSummary](UpdateCheckSummary.md) (2 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
 

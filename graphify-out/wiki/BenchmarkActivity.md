@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [BenchmarkModels.kt](BenchmarkModels.kt.md) (3 shared connections)
+- [BenchmarkRunner](BenchmarkRunner.md) (3 shared connections)
 - [AndroidBenchmarkMetricsSampler](AndroidBenchmarkMetricsSampler.md) (2 shared connections)
 - [BenchmarkReportExporter](BenchmarkReportExporter.md) (2 shared connections)
 - [EmergencyNumbersBar](EmergencyNumbersBar.md) (2 shared connections)

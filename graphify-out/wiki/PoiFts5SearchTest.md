@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [GeoPoint](GeoPoint.md) (2 shared connections)
+- [Poi](Poi.md) (2 shared connections)
 - [GuideEntity](GuideEntity.md) (1 shared connections)
 - [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)

@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [SourceEntry](SourceEntry.md) (4 shared connections)
+- [DataSource](DataSource.md) (4 shared connections)
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (4 shared connections)
 - [PacksViewModel](PacksViewModel.md) (3 shared connections)
 - [LibraryResource](LibraryResource.md) (3 shared connections)

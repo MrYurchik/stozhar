@@ -37,8 +37,8 @@
 - [TransferSession](TransferSession.md) (4 shared connections)
 - [PauseControl](PauseControl.md) (2 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
-- [DownloadPolicy.kt](DownloadPolicy.kt.md) (1 shared connections)
-- [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
+- [.enqueue](enqueue.md) (1 shared connections)
+- [MapsforgeMapEngine](MapsforgeMapEngine.md) (1 shared connections)
 - [DownloadStore](DownloadStore.md) (1 shared connections)
 
 ## Source Files

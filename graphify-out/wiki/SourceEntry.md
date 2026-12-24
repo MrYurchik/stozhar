@@ -1,45 +1,61 @@
 # SourceEntry
 
-> 17 nodes · cohesion 0.29
+> 24 nodes · cohesion 0.15
 
 ## Key Concepts
 
-- **LibraryScreen.kt** (11 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibraryBrowserContent()** (11 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibraryScreen()** (10 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **Modifier** (8 connections)
-- **LibraryArchivesList()** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibraryUiState** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **addSearchContent()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **addSearchHitGroup()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibraryBookmarksList()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibrarySearchResultsList()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibraryTabBar()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibrarySearchField()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibraryBrowserActions** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibraryHeader()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **String** (2 connections)
-- **Int** (2 connections)
-- **List** (1 connections)
+- **SourceEntry** (34 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **SourceRegistry** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **KiwixEntry** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **BundledEntry** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **load()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **SourceEntry.kt** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **BundledSourceAdapter** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **String** (5 connections)
+- **.`keeps entry invariants when constructed directly`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **String** (4 connections)
+- **Long** (4 connections)
+- **SourceRegistry.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.byType()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.byPackType()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **parse()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.byId()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.byPackId()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.`bundled entry stays installed and disables download and delete`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
+- **List** (2 connections)
+- **BundledSourceAdapter.kt** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **Map** (1 connections)
+- **InputStream** (1 connections)
+- **AssetManager** (1 connections)
 
 ## Relationships
 
-- [LibraryScreen.kt](LibraryScreen.kt.md) (11 shared connections)
-- [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (4 shared connections)
-- [LibraryViewModel](LibraryViewModel.md) (4 shared connections)
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
-- [LibraryResource](LibraryResource.md) (1 shared connections)
-- [FakeLibraryDataSource](FakeLibraryDataSource.md) (1 shared connections)
+- [.sampleRegistry](sampleRegistry.md) (8 shared connections)
+- [SourceVersion](SourceVersion.md) (5 shared connections)
+- [OverpassEntry](OverpassEntry.md) (5 shared connections)
+- [PackType](PackType.md) (5 shared connections)
+- [PackUpdateChecker](PackUpdateChecker.md) (4 shared connections)
+- [GuidesViewModel](GuidesViewModel.md) (4 shared connections)
+- [create](create.md) (3 shared connections)
+- [HuggingFaceAdapter](HuggingFaceAdapter.md) (2 shared connections)
+- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
+- [PacksGateway](PacksGateway.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (2 shared connections)
 
 ## Source Files
 
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 86 (84%)
-- INFERRED: 16 (16%)
+- EXTRACTED: 128 (93%)
+- INFERRED: 10 (7%)
 - AMBIGUOUS: 0 (0%)
 
 ---

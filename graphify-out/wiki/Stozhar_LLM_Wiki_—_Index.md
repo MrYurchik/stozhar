@@ -21,7 +21,7 @@
 ## Relationships
 
 - [FakePacksGateway](FakePacksGateway.md) (3 shared connections)
-- [resolveUpdateCheckResult](resolveUpdateCheckResult.md) (3 shared connections)
+- [UpdateCheckSummary](UpdateCheckSummary.md) (3 shared connections)
 - [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (2 shared connections)
 - [.runDownload](runDownload.md) (1 shared connections)
 - [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
