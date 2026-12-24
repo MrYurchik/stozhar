@@ -1,4 +1,4 @@
-# Community 19
+# BenchmarkActivity
 
 > 7 nodes · cohesion 0.29
 
@@ -14,7 +14,7 @@
 
 ## Relationships
 
-- [Community 12](Community_12.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 

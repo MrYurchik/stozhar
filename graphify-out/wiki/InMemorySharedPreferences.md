@@ -1,4 +1,4 @@
-# Community 103
+# InMemorySharedPreferences
 
 > 8 nodes · cohesion 0.29
 
@@ -15,7 +15,7 @@
 
 ## Relationships
 
-- [Community 100](Community_100.md) (1 shared connections)
+- [TransferSession](TransferSession.md) (1 shared connections)
 
 ## Source Files
 

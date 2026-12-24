@@ -1,4 +1,4 @@
-# Community 68
+# KiwixCatalogAdapter
 
 > 23 nodes · cohesion 0.20
 
@@ -30,7 +30,7 @@
 
 ## Relationships
 
-- [Community 117](Community_117.md) (7 shared connections)
+- [SourceCheckException](SourceCheckException.md) (7 shared connections)
 - [Community 32](Community_32.md) (3 shared connections)
 - [Community 77](Community_77.md) (1 shared connections)
 

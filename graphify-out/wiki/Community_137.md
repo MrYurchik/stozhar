@@ -33,13 +33,13 @@
 
 ## Relationships
 
-- [Community 139](Community_139.md) (3 shared connections)
-- [Community 138](Community_138.md) (3 shared connections)
-- [Community 100](Community_100.md) (3 shared connections)
-- [Community 131](Community_131.md) (1 shared connections)
+- [PauseControl](PauseControl.md) (3 shared connections)
+- [DownloadSpec](DownloadSpec.md) (3 shared connections)
+- [TransferSession](TransferSession.md) (3 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [Community 143](Community_143.md) (1 shared connections)
 - [Community 140](Community_140.md) (1 shared connections)
-- [Community 141](Community_141.md) (1 shared connections)
+- [PackState](PackState.md) (1 shared connections)
 - [Community 142](Community_142.md) (1 shared connections)
 
 ## Source Files

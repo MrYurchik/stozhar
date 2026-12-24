@@ -3,7 +3,6 @@
     <string name="library_refresh">Оновити список архівів</string>
     <string name="library_search_placeholder">Пошук у статтях…</string>
     <string name="library_search_clear">Очистити пошук</string>
-    <string name="library_search_action">Знайти</string>
     <string name="library_tab_archives">Архіви</string>
     <string name="library_tab_bookmarks">Закладки</string>
     <string name="library_tab_bookmarks_count">Закладки (%1$d)</string>

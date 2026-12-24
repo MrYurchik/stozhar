@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [Community 116](Community_116.md) (2 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
 - [Community 71](Community_71.md) (1 shared connections)
 - [Community 32](Community_32.md) (1 shared connections)
 

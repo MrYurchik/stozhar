@@ -1,4 +1,4 @@
-# Community 99
+# PoiFts5SearchTest
 
 > 54 nodes · cohesion 0.07
 
@@ -33,8 +33,8 @@
 
 ## Relationships
 
-- [Community 69](Community_69.md) (2 shared connections)
-- [Community 131](Community_131.md) (2 shared connections)
+- [GuideEntity](GuideEntity.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 
 ## Source Files
 

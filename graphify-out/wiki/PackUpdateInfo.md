@@ -1,4 +1,4 @@
-# Community 41
+# PackUpdateInfo
 
 > 15 nodes · cohesion 0.25
 
@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [Community 117](Community_117.md) (4 shared connections)
+- [SourceCheckException](SourceCheckException.md) (4 shared connections)
 - [Community 32](Community_32.md) (3 shared connections)
 - [Community 91](Community_91.md) (3 shared connections)
 - [Community 77](Community_77.md) (1 shared connections)

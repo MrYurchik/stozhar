@@ -33,10 +33,10 @@
 
 ## Relationships
 
-- [Community 138](Community_138.md) (2 shared connections)
-- [Community 139](Community_139.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (2 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
 - [Community 143](Community_143.md) (1 shared connections)
-- [Community 144](Community_144.md) (1 shared connections)
+- [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)
 - [Community 137](Community_137.md) (1 shared connections)
 
 ## Source Files

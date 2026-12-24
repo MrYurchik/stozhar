@@ -1,10 +1,10 @@
-# Community 146
+# .run
 
 > 16 nodes · cohesion 0.27
 
 ## Key Concepts
 
-- **.run()** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **.run()** (15 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **.persistOutcome()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunner.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunOutcome** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
@@ -26,9 +26,9 @@
 - [Community 143](Community_143.md) (5 shared connections)
 - [Community 142](Community_142.md) (4 shared connections)
 - [Community 148](Community_148.md) (2 shared connections)
-- [Community 100](Community_100.md) (2 shared connections)
-- [Community 141](Community_141.md) (1 shared connections)
-- [Community 139](Community_139.md) (1 shared connections)
+- [TransferSession](TransferSession.md) (2 shared connections)
+- [PackState](PackState.md) (1 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
 
 ## Source Files
 
@@ -36,8 +36,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 78 (95%)
-- INFERRED: 4 (5%)
+- EXTRACTED: 78 (94%)
+- INFERRED: 5 (6%)
 - AMBIGUOUS: 0 (0%)
 
 ---

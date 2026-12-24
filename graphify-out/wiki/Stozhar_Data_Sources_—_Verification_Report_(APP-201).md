@@ -1,4 +1,4 @@
-# Community 15
+# Stozhar Data Sources — Verification Report (APP-201)
 
 > 14 nodes · cohesion 0.14
 
@@ -21,7 +21,7 @@
 
 ## Relationships
 
-- [Community 12](Community_12.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 

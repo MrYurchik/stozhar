@@ -1,18 +1,18 @@
-# Community 12
+# index.md
 
 > 17 nodes · cohesion 0.34
 
 ## Key Concepts
 
-- **index.md** (20 connections) — `docs/wiki/index.md`
+- **index.md** (21 connections) — `docs/wiki/index.md`
 - **architecture.md** (17 connections) — `docs/wiki/architecture.md`
 - **data-sources.md** (10 connections) — `docs/wiki/data-sources.md`
 - **workflow.md** (10 connections) — `docs/wiki/workflow.md`
 - **AGENTS.md** (8 connections) — `AGENTS.md`
 - **domain-model.md** (7 connections) — `docs/wiki/domain-model.md`
+- **ui-shell.md** (7 connections) — `docs/wiki/ui-shell.md`
 - **owner-build.md** (6 connections) — `docs/wiki/owner-build.md`
 - **sources-module.md** (6 connections) — `docs/wiki/sources-module.md`
-- **ui-shell.md** (6 connections) — `docs/wiki/ui-shell.md`
 - **downloads-module.md** (5 connections) — `docs/wiki/downloads-module.md`
 - **local-ai.md** (5 connections) — `docs/wiki/local-ai.md`
 - **shelters.md** (5 connections) — `docs/wiki/shelters.md`
@@ -30,8 +30,8 @@
 - [Community 74](Community_74.md) (1 shared connections)
 - [Community 1](Community_1.md) (1 shared connections)
 - [Community 18](Community_18.md) (1 shared connections)
-- [Community 15](Community_15.md) (1 shared connections)
-- [Community 83](Community_83.md) (1 shared connections)
+- [Stozhar Data Sources — Verification Report (APP-201)](Stozhar_Data_Sources_%E2%80%94_Verification_Report_%28APP-201%29.md) (1 shared connections)
+- [Data Sources](Data_Sources.md) (1 shared connections)
 - [Community 102](Community_102.md) (1 shared connections)
 - [Community 79](Community_79.md) (1 shared connections)
 - [Community 75](Community_75.md) (1 shared connections)
@@ -59,7 +59,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 124 (100%)
+- EXTRACTED: 126 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

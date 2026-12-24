@@ -1,42 +1,43 @@
 # LlmEngine
 
-> God node · 24 connections · `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+> 17 nodes · cohesion 0.24
 
-**Community:** [Community 145](Community_145.md)
+## Key Concepts
 
-## Connections by Relation
+- **LlmEngine** (24 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.generate()** (12 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **Generation** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.cancelGeneration()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.load()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.releaseLoadedHandle()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.isCancelled()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **Boolean** (3 connections)
+- **String** (3 connections)
+- **.beginGeneration()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.unload()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **LlmEngine.kt** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **Long** (2 connections)
+- **.cancel()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **.endGeneration()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+- **Flow** (1 connections)
+- **.trimHeap()** (1 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 
-### calls
-- .cancelBeforeNativeGenerateStartsIsNotLost() `EXTRACTED`
-- .runsPromptsRecordsMetricsAndUnloadsModel() `INFERRED`
-- .capturesPromptErrorAndStillUnloadsModel() `INFERRED`
-- .twentyLoadUnloadCyclesDoNotLeak() `INFERRED`
-- .chunkedPromptAndContextLimit() `INFERRED`
-- .generatesTextFromPrompt() `INFERRED`
-- .ukrainianPromptStreamsValidUtf8() `INFERRED`
-- .cancelStopsActiveGeneration() `INFERRED`
+## Relationships
 
-### contains
-- LlmEngine.kt `EXTRACTED`
+- [Community 126](Community_126.md) (6 shared connections)
+- [ZimLibraryDataSource](ZimLibraryDataSource.md) (5 shared connections)
+- [LlmEngineTest](LlmEngineTest.md) (3 shared connections)
+- [Community 37](Community_37.md) (1 shared connections)
 
-### method
-- .generate() `EXTRACTED`
-- .cancelGeneration() `EXTRACTED`
-- .load() `EXTRACTED`
-- .stopReasonFor() `EXTRACTED`
-- .releaseLoadedHandle() `EXTRACTED`
-- .beginGeneration() `EXTRACTED`
-- .unload() `EXTRACTED`
-- .cancel() `EXTRACTED`
-- .endGeneration() `EXTRACTED`
-- .trimHeap() `EXTRACTED`
+## Source Files
 
-### references
-- .engineWithFake() `EXTRACTED`
-- Generation `EXTRACTED`
-- Boolean `EXTRACTED`
-- String `EXTRACTED`
-- Long `EXTRACTED`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+
+## Audit Trail
+
+- EXTRACTED: 71 (88%)
+- INFERRED: 10 (12%)
+- AMBIGUOUS: 0 (0%)
 
 ---
 

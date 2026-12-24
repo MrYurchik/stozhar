@@ -1,4 +1,4 @@
-# Community 155
+# LlmConfig
 
 > 5 nodes · cohesion 0.90
 
@@ -12,7 +12,7 @@
 
 ## Relationships
 
-- [Community 141](Community_141.md) (3 shared connections)
+- [PackState](PackState.md) (3 shared connections)
 
 ## Source Files
 

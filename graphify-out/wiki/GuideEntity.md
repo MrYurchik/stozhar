@@ -1,4 +1,4 @@
-# Community 69
+# GuideEntity
 
 > 36 nodes · cohesion 0.09
 
@@ -33,8 +33,8 @@
 
 ## Relationships
 
-- [Community 99](Community_99.md) (2 shared connections)
-- [Community 141](Community_141.md) (2 shared connections)
+- [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
+- [PackState](PackState.md) (2 shared connections)
 
 ## Source Files
 

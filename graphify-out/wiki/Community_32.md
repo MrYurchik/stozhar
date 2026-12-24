@@ -24,12 +24,12 @@
 ## Relationships
 
 - [Community 71](Community_71.md) (13 shared connections)
-- [Community 117](Community_117.md) (7 shared connections)
-- [Community 116](Community_116.md) (5 shared connections)
-- [Community 41](Community_41.md) (3 shared connections)
-- [Community 68](Community_68.md) (3 shared connections)
+- [SourceCheckException](SourceCheckException.md) (7 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (5 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (3 shared connections)
 - [Community 77](Community_77.md) (2 shared connections)
-- [Community 131](Community_131.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [Community 94](Community_94.md) (1 shared connections)
 - [Community 97](Community_97.md) (1 shared connections)
 - [Community 95](Community_95.md) (1 shared connections)

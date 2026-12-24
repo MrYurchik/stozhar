@@ -26,13 +26,13 @@
 ## Relationships
 
 - [Community 149](Community_149.md) (8 shared connections)
-- [Community 146](Community_146.md) (5 shared connections)
-- [Community 138](Community_138.md) (3 shared connections)
-- [Community 139](Community_139.md) (3 shared connections)
+- [.run](run.md) (5 shared connections)
+- [DownloadSpec](DownloadSpec.md) (3 shared connections)
+- [PauseControl](PauseControl.md) (3 shared connections)
 - [Community 142](Community_142.md) (2 shared connections)
-- [Community 131](Community_131.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [Community 148](Community_148.md) (1 shared connections)
-- [Community 100](Community_100.md) (1 shared connections)
+- [TransferSession](TransferSession.md) (1 shared connections)
 - [Community 140](Community_140.md) (1 shared connections)
 - [Community 137](Community_137.md) (1 shared connections)
 

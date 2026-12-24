@@ -1,4 +1,4 @@
-# Community 123
+# SectionPlaceholderScreen
 
 > 9 nodes · cohesion 0.28
 
@@ -17,7 +17,7 @@
 ## Relationships
 
 - [Community 120](Community_120.md) (2 shared connections)
-- [Community 119](Community_119.md) (2 shared connections)
+- [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
 
 ## Source Files
 

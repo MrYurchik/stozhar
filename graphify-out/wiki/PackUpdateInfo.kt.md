@@ -1,4 +1,4 @@
-# Community 147
+# PackUpdateInfo.kt
 
 > 15 nodes · cohesion 0.22
 
@@ -23,7 +23,7 @@
 ## Relationships
 
 - [Community 142](Community_142.md) (2 shared connections)
-- [Community 138](Community_138.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (1 shared connections)
 
 ## Source Files
 
