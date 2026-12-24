@@ -1,4 +1,4 @@
-# LlmConfig
+# FakeBenchmarkBridge
 
 > 5 nodes · cohesion 0.90
 

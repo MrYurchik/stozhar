@@ -35,9 +35,9 @@
 
 - [DownloadRecord](DownloadRecord.md) (7 shared connections)
 - [PackState](PackState.md) (2 shared connections)
-- [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
+- [MapEngineStateController](MapEngineStateController.md) (2 shared connections)
 - [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
-- [GuideFts5Schema](GuideFts5Schema.md) (2 shared connections)
+- [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)

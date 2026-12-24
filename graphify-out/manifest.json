@@ -15,8 +15,8 @@
     "semantic_hash": "287a9766da3c4b2fd5d3f22c6f57f9e6"
   },
   "docs/STATUS.md": {
-    "mtime": 1798100441.862476,
-    "ast_hash": "02877e6061a58755209c943fbedc51a0",
+    "mtime": 1798102156.3715231,
+    "ast_hash": "46adc22c20f55d3cb9b4aea53a585ca4",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -30,8 +30,8 @@
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798099014.601597,
-    "ast_hash": "ba7113964a58c5d5535fee67ef0a5ff1",
+    "mtime": 1798102156.3725233,
+    "ast_hash": "7743a4d5f823c84a21b7eecdfff8ea5e",
     "semantic_hash": ""
   },
   "docs/wiki/data-sources.md": {
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/index.md": {
-    "mtime": 1798100441.8634763,
-    "ast_hash": "95d2ca45c13b0e36ce2650a635bfbcfc",
+    "mtime": 1798102156.3735232,
+    "ast_hash": "b1ba01fcb607060bff976cf0210f65dc",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
@@ -70,8 +70,8 @@
     "semantic_hash": "3ec6107a0067b7cd1e3a49955b4b9da3"
   },
   "app/build.gradle.kts": {
-    "mtime": 1798100460.2347877,
-    "ast_hash": "5d29ea1a6ea7b516e501b4d93963010e",
+    "mtime": 1798102180.0086882,
+    "ast_hash": "5a8f0b39633638dac33410cfcebf2822",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt": {
@@ -150,9 +150,9 @@
     "semantic_hash": ""
   },
   "feature/map/build.gradle.kts": {
-    "mtime": 1798086698.95084,
-    "ast_hash": "fe2385e29268ff0f34cf1b9dbf490fcb",
-    "semantic_hash": "fe2385e29268ff0f34cf1b9dbf490fcb"
+    "mtime": 1798102156.3745232,
+    "ast_hash": "68f7dab0d4fbf30e0bca22e127b73e69",
+    "semantic_hash": ""
   },
   "feature/packs/build.gradle.kts": {
     "mtime": 1798100441.8694763,
@@ -720,8 +720,8 @@
     "semantic_hash": "fe3a3f5b2c4a3024b2c842470ed9d343"
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt": {
-    "mtime": 1798100460.2359312,
-    "ast_hash": "e14b5013612b10c531077e009f6165d0",
+    "mtime": 1798102187.4901793,
+    "ast_hash": "6d36121f92ce786411d737015f87c707",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt": {
@@ -1304,14 +1304,69 @@
     "ast_hash": "14447585740615b33cd9569d77d3ea3e",
     "semantic_hash": ""
   },
-  "app/src/main/kotlin/ua/stozhar/app/navigation/LibraryDataSourceProvider.kt": {
-    "mtime": 1798087516.4695966,
-    "ast_hash": "6fdd0e783609663a4177d86e8fad253b",
-    "semantic_hash": ""
-  },
   "feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt": {
     "mtime": 1798100441.8684762,
     "ast_hash": "bce24070f67e48ac4d316497772a48ea",
+    "semantic_hash": ""
+  },
+  "feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt": {
+    "mtime": 1798102156.3763921,
+    "ast_hash": "2f2fb45cd04ef6ad431e684470381a90",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt": {
+    "mtime": 1798102156.3780658,
+    "ast_hash": "7cddb0169dab56037bc514ede96ca6ab",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt": {
+    "mtime": 1798102156.378994,
+    "ast_hash": "703d90efcead2113f9a7aaea854bfda5",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt": {
+    "mtime": 1798102156.378994,
+    "ast_hash": "098abf2d498ac94e61d164a8a9246ad3",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt": {
+    "mtime": 1798102156.3795233,
+    "ast_hash": "a75fbc7d860c5e44662eab67b48bba95",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt": {
+    "mtime": 1798102156.3795233,
+    "ast_hash": "1dc6e755219a64a6d0fbe36cc728958f",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt": {
+    "mtime": 1798102156.3795233,
+    "ast_hash": "b16dfde040c2c70b18155edfcc3691c2",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt": {
+    "mtime": 1798102156.3795233,
+    "ast_hash": "3b0a6f7aca702aad86384cb61088df47",
+    "semantic_hash": ""
+  },
+  "feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt": {
+    "mtime": 1798102156.3835232,
+    "ast_hash": "ccf9b79af8583ed1fe7beb5112c36c44",
+    "semantic_hash": ""
+  },
+  "feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt": {
+    "mtime": 1798102156.3845234,
+    "ast_hash": "f4578682297efa6b8616ac47dbdee966",
+    "semantic_hash": ""
+  },
+  "docs/wiki/map-module.md": {
+    "mtime": 1798102156.3735232,
+    "ast_hash": "98cb68423e8978a8fdf9224ac7625ee8",
+    "semantic_hash": ""
+  },
+  "app/src/main/kotlin/ua/stozhar/app/navigation/LibraryDataSourceProvider.kt": {
+    "mtime": 1798087516.4695966,
+    "ast_hash": "6fdd0e783609663a4177d86e8fad253b",
     "semantic_hash": ""
   },
   "feature/library/src/main/kotlin/ua/stozhar/feature/library/data/BookmarkManager.kt": {

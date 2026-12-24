@@ -25,7 +25,7 @@
 
 ## Relationships
 
-- [InMemoryDownloadStore](InMemoryDownloadStore.md) (8 shared connections)
+- [LibraryViewModel](LibraryViewModel.md) (8 shared connections)
 - [.run](run.md) (5 shared connections)
 - [DownloadCoordinator](DownloadCoordinator.md) (3 shared connections)
 - [PauseControl](PauseControl.md) (3 shared connections)

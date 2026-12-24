@@ -22,8 +22,8 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (4 shared connections)
-- [GuideFts5Schema](GuideFts5Schema.md) (3 shared connections)
+- [SourceVersion](SourceVersion.md) (4 shared connections)
+- [PoiFts5SearchTest](PoiFts5SearchTest.md) (3 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 - [DataSource](DataSource.md) (1 shared connections)

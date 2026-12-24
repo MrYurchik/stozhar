@@ -31,6 +31,7 @@ import ua.stozhar.feature.guides.ui.GuidesScreen
 import ua.stozhar.feature.guides.ui.GuidesViewModel
 import ua.stozhar.feature.library.ui.LibraryScreen
 import ua.stozhar.feature.library.ui.LibraryViewModel
+import ua.stozhar.feature.map.MapScreen
 import ua.stozhar.feature.packs.PacksScreen
 import ua.stozhar.feature.tools.compass.CompassScreen
 
@@ -104,6 +105,9 @@ private fun StozharNavHost(
                 onAboutClick = onAboutClick,
                 modifier = Modifier.testTag("screen_home"),
             )
+        }
+        composable(StozharTopLevelDestination.MAP.route) {
+            MapScreen(modifier = Modifier.testTag("screen_map"))
         }
         addGuidesDestinations(navController = navController, guidesRepository = guidesRepository)
         addLibraryDestination()
@@ -185,14 +189,6 @@ private fun NavGraphBuilder.addLibraryDestination() {
 }
 
 private fun NavGraphBuilder.addPlaceholderDestinations() {
-    composable(StozharTopLevelDestination.MAP.route) {
-        SectionPlaceholderScreen(
-            titleRes = R.string.tab_map,
-            bodyRes = R.string.map_placeholder,
-            modifier = Modifier.testTag("screen_map"),
-        )
-    }
-
     composable(StozharTopLevelDestination.ASSISTANT.route) {
         SectionPlaceholderScreen(
             titleRes = R.string.tab_assistant,

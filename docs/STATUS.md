@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-405 in review).
+Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-405 merged, APP-301 in review).
 
 ### E0. Infrastructure
 
@@ -53,7 +53,7 @@ Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-40
 
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
-| APP-301 | Map rendering | APP-101, APP-203 | TODO | Mapsforge via `MapEngine` |
+| APP-301 | Map rendering | APP-101, APP-203 | REVIEW | Branch `feat/APP-301-map-rendering`; `:feature:map` Mapsforge `0.25.0` behind `MapEngine`, OLED dark theme, zoom/pan, OSM attribution, wired into Map tab |
 | APP-302 | Geolocation | APP-301 | TODO | GPS without Google Play Services, manual position |
 | APP-303 | POI | APP-103, APP-301 | TODO | Hospitals, pharmacies, water, fuel, police, DSNS |
 | APP-304 | Shelter research | APP-201 | REVIEW | Report `docs/SHELTERS.md`; live source verification done, CP-3 options ready, PR open |

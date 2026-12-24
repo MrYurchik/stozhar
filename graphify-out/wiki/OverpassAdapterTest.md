@@ -24,7 +24,7 @@
 
 - [OverpassEntry](OverpassEntry.md) (2 shared connections)
 - [DataSource](DataSource.md) (1 shared connections)
-- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
+- [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
 
 ## Source Files
 
