@@ -35,7 +35,7 @@
 
 - [build.gradle.kts](build.gradle.kts.md) (3 shared connections)
 - [GuideSearchTest](GuideSearchTest.md) (3 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (2 shared connections)
+- [DeviceProfile](DeviceProfile.md) (2 shared connections)
 - [SourceVersion](SourceVersion.md) (2 shared connections)
 - [StozharDatabase](StozharDatabase.md) (2 shared connections)
 - [OfflineReaderResponse](OfflineReaderResponse.md) (1 shared connections)

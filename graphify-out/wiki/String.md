@@ -1,4 +1,4 @@
-# ZimSuggestion
+# String
 
 > 14 nodes · cohesion 0.30
 

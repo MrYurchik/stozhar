@@ -30,7 +30,7 @@
 ## Relationships
 
 - [PackUpdateChecker](PackUpdateChecker.md) (9 shared connections)
-- [MapReadyViewport](MapReadyViewport.md) (4 shared connections)
+- [PositionState](PositionState.md) (4 shared connections)
 - [PacksModels.kt](PacksModels.kt.md) (3 shared connections)
 - [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (2 shared connections)
 - [CompassMath](CompassMath.md) (2 shared connections)

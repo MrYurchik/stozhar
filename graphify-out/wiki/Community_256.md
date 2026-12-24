@@ -19,7 +19,7 @@
 ## Relationships
 
 - [Community 255](Community_255.md) (1 shared connections)
-- [AppLog](AppLog.md) (1 shared connections)
+- [SourceRegistryException](SourceRegistryException.md) (1 shared connections)
 
 ## Source Files
 

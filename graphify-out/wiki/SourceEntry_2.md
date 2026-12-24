@@ -35,7 +35,7 @@
 - .loadEntries() `EXTRACTED`
 - .check() `EXTRACTED`
 - Long `EXTRACTED`
-- String `EXTRACTED`
+- [String](String.md) `EXTRACTED`
 - .byPackType() `EXTRACTED`
 
 ---

@@ -35,7 +35,7 @@
 
 - [ReportFormatterTest](ReportFormatterTest.md) (8 shared connections)
 - [GuideFts5Schema](GuideFts5Schema.md) (7 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (5 shared connections)
+- [DeviceProfile](DeviceProfile.md) (5 shared connections)
 - [SourceVersion](SourceVersion.md) (3 shared connections)
 - [Task statuses](Task_statuses.md) (2 shared connections)
 - [SensitiveDataFilterTest](SensitiveDataFilterTest.md) (1 shared connections)

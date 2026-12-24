@@ -21,7 +21,7 @@
 
 ## Relationships
 
-- [DeviceProfile](DeviceProfile.md) (3 shared connections)
+- [DeviceProfileTest](DeviceProfileTest.md) (3 shared connections)
 - [NearestPoiSearchTest](NearestPoiSearchTest.md) (2 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (1 shared connections)
 - [StozharTypography.kt](StozharTypography.kt.md) (1 shared connections)

@@ -34,7 +34,7 @@
 ## Relationships
 
 - [.toEntity](toEntity.md) (4 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (2 shared connections)
+- [DeviceProfile](DeviceProfile.md) (2 shared connections)
 - [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
 - [.spec](spec.md) (1 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)

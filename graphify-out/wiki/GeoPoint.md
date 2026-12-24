@@ -1,4 +1,4 @@
-# .nearest
+# GeoPoint
 
 > 26 nodes · cohesion 0.14
 
@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (7 shared connections)
+- [DeviceProfile](DeviceProfile.md) (7 shared connections)
 - [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (2 shared connections)
 - [SourceVersion](SourceVersion.md) (2 shared connections)
 - [PositionStateController](PositionStateController.md) (1 shared connections)

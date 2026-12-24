@@ -18,7 +18,7 @@
 
 ## Relationships
 
-- [MapReadyViewport](MapReadyViewport.md) (1 shared connections)
+- [PositionState](PositionState.md) (1 shared connections)
 
 ## Source Files
 

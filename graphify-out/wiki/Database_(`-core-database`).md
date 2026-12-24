@@ -24,7 +24,7 @@
 ## Relationships
 
 - [BenchmarkMetrics](BenchmarkMetrics.md) (5 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (4 shared connections)
+- [DeviceProfile](DeviceProfile.md) (4 shared connections)
 - [GuideContentBlock](GuideContentBlock.md) (2 shared connections)
 - [PoiRepositoryTest](PoiRepositoryTest.md) (2 shared connections)
 - [NearestPoiSearchTest](NearestPoiSearchTest.md) (1 shared connections)

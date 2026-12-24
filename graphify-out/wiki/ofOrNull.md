@@ -29,7 +29,7 @@
 - [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [water-disinfection.md](water-disinfection.md.md) (1 shared connections)
-- [DeviceProfile](DeviceProfile.md) (1 shared connections)
+- [DeviceProfileTest](DeviceProfileTest.md) (1 shared connections)
 
 ## Source Files
 

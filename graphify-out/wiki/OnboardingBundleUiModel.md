@@ -32,7 +32,7 @@
 - [PositionStateController](PositionStateController.md) (1 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)
 - [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
-- [DeviceProfile](DeviceProfile.md) (1 shared connections)
+- [DeviceProfileTest](DeviceProfileTest.md) (1 shared connections)
 
 ## Source Files
 

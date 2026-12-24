@@ -21,9 +21,9 @@
 - [ReportFormatterTest](ReportFormatterTest.md) (3 shared connections)
 - [Task statuses](Task_statuses.md) (2 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
-- [.newHandler](newHandler.md) (1 shared connections)
+- [Community 160](Community_160.md) (1 shared connections)
 - [ControllerHarness](ControllerHarness.md) (1 shared connections)
-- [ZimSuggestion](ZimSuggestion.md) (1 shared connections)
+- [String](String.md) (1 shared connections)
 - [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (1 shared connections)
 - [create](create.md) (1 shared connections)
 

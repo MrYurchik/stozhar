@@ -41,7 +41,7 @@
 - [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
 - [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (1 shared connections)
 - [FtsQueryTest](FtsQueryTest.md) (1 shared connections)
-- [domainLabelRes](domainLabelRes.md) (1 shared connections)
+- [PoiFts5Schema](PoiFts5Schema.md) (1 shared connections)
 
 ## Source Files
 

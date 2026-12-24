@@ -1,4 +1,4 @@
-# .storageStats
+# Community 213
 
 > 13 nodes · cohesion 0.21
 
@@ -20,7 +20,7 @@
 
 ## Relationships
 
-- [GeoPointTest](GeoPointTest.md) (1 shared connections)
+- [.query](query.md) (1 shared connections)
 
 ## Source Files
 

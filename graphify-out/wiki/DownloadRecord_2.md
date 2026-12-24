@@ -2,7 +2,7 @@
 
 > God node · 51 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
 
-**Community:** [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md)
+**Community:** [DeviceProfile](DeviceProfile.md)
 
 ## Connections by Relation
 

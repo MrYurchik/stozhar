@@ -4,10 +4,10 @@
 
 ## Key Concepts
 
-- **MapScreenContent()** (28 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **MapScreenActions** (23 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **StozharTheme()** (20 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
-- **MapScreenTest** (20 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **MapScreenContent()** (29 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **MapScreenActions** (24 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- **StozharTheme()** (21 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- **MapScreenTest** (21 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
 - **PositionState** (20 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **MapCameraPosition** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
 - **.trackingStateShowsAccuracyIndicator()** (7 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
@@ -28,10 +28,10 @@
 
 - [build.gradle.kts](build.gradle.kts.md) (22 shared connections)
 - [GuidesScreen.kt](GuidesScreen.kt.md) (3 shared connections)
-- [openExternalLink](openExternalLink.md) (2 shared connections)
+- [.onCreate](onCreate.md) (2 shared connections)
 - [StozharNavigationTest](StozharNavigationTest.md) (2 shared connections)
 - [owner-build.sh](owner-build.sh.md) (1 shared connections)
-- [GeoPointTest](GeoPointTest.md) (1 shared connections)
+- [.query](query.md) (1 shared connections)
 
 ## Source Files
 
@@ -44,8 +44,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 77 (46%)
-- INFERRED: 92 (54%)
+- EXTRACTED: 78 (45%)
+- INFERRED: 95 (55%)
 - AMBIGUOUS: 0 (0%)
 
 ---

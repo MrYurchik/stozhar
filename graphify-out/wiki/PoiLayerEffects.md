@@ -1,4 +1,4 @@
-# PoiCluster
+# PoiLayerEffects
 
 > 10 nodes · cohesion 0.20
 

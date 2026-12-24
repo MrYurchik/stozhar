@@ -29,7 +29,7 @@
 
 ## Relationships
 
-- [DeviceProfile](DeviceProfile.md) (5 shared connections)
+- [DeviceProfileTest](DeviceProfileTest.md) (5 shared connections)
 - [ofOrNull](ofOrNull.md) (2 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
 - [CpuInfoParser](CpuInfoParser.md) (2 shared connections)

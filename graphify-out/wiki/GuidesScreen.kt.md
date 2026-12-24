@@ -34,7 +34,7 @@
 ## Relationships
 
 - [StozharNavigationTest](StozharNavigationTest.md) (5 shared connections)
-- [GeoPointTest](GeoPointTest.md) (4 shared connections)
+- [.query](query.md) (4 shared connections)
 - [owner-build.sh](owner-build.sh.md) (3 shared connections)
 - [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (3 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)

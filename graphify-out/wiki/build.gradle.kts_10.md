@@ -35,7 +35,7 @@
 
 - [build.gradle.kts](build.gradle.kts.md) (10 shared connections)
 - [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (9 shared connections)
-- [GeoPointTest](GeoPointTest.md) (5 shared connections)
+- [.query](query.md) (5 shared connections)
 - [ExternalLinkConfirmationDialog](ExternalLinkConfirmationDialog.md) (2 shared connections)
 - [owner-build.sh](owner-build.sh.md) (1 shared connections)
 

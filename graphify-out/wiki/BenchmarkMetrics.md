@@ -34,7 +34,7 @@
 ## Relationships
 
 - [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (5 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (5 shared connections)
+- [DeviceProfile](DeviceProfile.md) (5 shared connections)
 - [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (4 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (2 shared connections)
 - [PackItemUiModel](PackItemUiModel.md) (2 shared connections)

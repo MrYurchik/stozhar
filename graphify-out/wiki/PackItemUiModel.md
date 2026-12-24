@@ -38,7 +38,7 @@
 - [ReportFormatterTest](ReportFormatterTest.md) (2 shared connections)
 - [GuideDomainTest](GuideDomainTest.md) (1 shared connections)
 - [PoiTagMapperTest](PoiTagMapperTest.md) (1 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
+- [DeviceProfile](DeviceProfile.md) (1 shared connections)
 
 ## Source Files
 

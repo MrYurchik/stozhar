@@ -32,8 +32,8 @@
 - [GuideAssetRepositoryTest](GuideAssetRepositoryTest.md) (1 shared connections)
 - [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
 - [SensitiveDataFilterTest](SensitiveDataFilterTest.md) (1 shared connections)
-- [.newHandler](newHandler.md) (1 shared connections)
-- [ZimSuggestion](ZimSuggestion.md) (1 shared connections)
+- [Community 160](Community_160.md) (1 shared connections)
+- [String](String.md) (1 shared connections)
 
 ## Source Files
 

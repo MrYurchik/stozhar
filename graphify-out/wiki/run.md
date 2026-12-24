@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [ZimSuggestion](ZimSuggestion.md) (3 shared connections)
+- [String](String.md) (3 shared connections)
 - [create](create.md) (1 shared connections)
 
 ## Source Files

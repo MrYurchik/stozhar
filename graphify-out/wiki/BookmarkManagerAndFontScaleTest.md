@@ -22,7 +22,7 @@
 ## Relationships
 
 - [MapScreenContent](MapScreenContent.md) (2 shared connections)
-- [domainLabelRes](domainLabelRes.md) (1 shared connections)
+- [PoiFts5Schema](PoiFts5Schema.md) (1 shared connections)
 
 ## Source Files
 
