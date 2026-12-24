@@ -11,7 +11,7 @@
 
 ## Relationships
 
-- [Community 115](Community_115.md) (1 shared connections)
+- [SourceRegistry](SourceRegistry.md) (1 shared connections)
 
 ## Source Files
 

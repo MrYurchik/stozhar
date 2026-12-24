@@ -33,14 +33,14 @@
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (7 shared connections)
-- [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (7 shared connections)
+- [DownloadSpec](DownloadSpec.md) (2 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
-- [OverpassEntry](OverpassEntry.md) (2 shared connections)
-- [GuideDomain](GuideDomain.md) (2 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
+- [StozharTypeConverters](StozharTypeConverters.md) (2 shared connections)
+- [PackType](PackType.md) (1 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
-- [SourceCheckException](SourceCheckException.md) (1 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 
 ## Source Files

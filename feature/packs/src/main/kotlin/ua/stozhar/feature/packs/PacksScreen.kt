@@ -21,6 +21,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
@@ -55,6 +56,7 @@ import ua.stozhar.core.ui.theme.StozharDimens
 fun PacksScreen(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
+    onOpenOnboarding: (() -> Unit)? = null,
 ) {
     val context = LocalContext.current
     val viewModel: PacksViewModel = viewModel(factory = PacksViewModel.factory(context))
@@ -90,6 +92,7 @@ fun PacksScreen(
                 onDismissDelete = viewModel::dismissDeleteDialog,
                 onConfirmDelete = viewModel::confirmDeletePack,
                 onDismissMessage = viewModel::dismissMessage,
+                onOpenOnboarding = onOpenOnboarding,
             ),
         modifier = modifier,
     )
@@ -136,6 +139,20 @@ fun PacksScreenContent(
         if (!state.loadFailed) {
             item(key = "storage_summary") {
                 StorageSummaryCard(state = state, actions = actions)
+            }
+            actions.onOpenOnboarding?.let { openOnboarding ->
+                item(key = "open_onboarding") {
+                    OutlinedButton(
+                        onClick = openOnboarding,
+                        modifier =
+                            Modifier
+                                .fillMaxWidth()
+                                .heightIn(min = StozharDimens.MinTouchTarget)
+                                .testTag("packs_open_onboarding_button"),
+                    ) {
+                        Text(text = stringResource(R.string.packs_open_onboarding))
+                    }
+                }
             }
         }
         packsListBody(state = state, actions = actions)

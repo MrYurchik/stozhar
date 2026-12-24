@@ -1,52 +1,39 @@
 # DownloadRecord
 
-> 21 nodes · cohesion 0.15
+> 12 nodes · cohesion 0.28
 
 ## Key Concepts
 
-- **DownloadRecord** (41 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **DownloadStore** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **String** (6 connections)
-- **fromSpec()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.updateAttempts()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.updateState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.find()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.updateProgress()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
+- **.runDownload()** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.finish()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **DownloadWorker** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **WorkerListener** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.trySetForeground()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.onProgress()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.onState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **DownloadWorker.kt** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.doWork()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 - **Long** (3 connections)
-- **DownloadRecord.kt** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **.toSpec()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **.delete()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.upsert()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **Flow** (2 connections)
-- **Float** (1 connections)
-- **Long** (1 connections)
-- **DownloadStore.kt** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **Int** (1 connections)
-- **List** (1 connections)
+- **CoroutineWorker** (2 connections)
+- **ForegroundInfo** (1 connections)
 
 ## Relationships
 
-- [RoomDownloadStore](RoomDownloadStore.md) (7 shared connections)
-- [PackState](PackState.md) (6 shared connections)
-- [.run](run.md) (4 shared connections)
-- [.runDownload](runDownload.md) (4 shared connections)
-- [LibraryViewModel](LibraryViewModel.md) (3 shared connections)
-- [FakePacksGateway](FakePacksGateway.md) (2 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (2 shared connections)
-- [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
-- [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
+- [DownloadStore](DownloadStore.md) (4 shared connections)
+- [PauseControl](PauseControl.md) (3 shared connections)
+- [.enqueue](enqueue.md) (2 shared connections)
+- [.run](run.md) (2 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
+- [PackState](PackState.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 98 (95%)
-- INFERRED: 5 (5%)
+- EXTRACTED: 53 (96%)
+- INFERRED: 2 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

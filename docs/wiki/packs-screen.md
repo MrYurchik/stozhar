@@ -47,6 +47,27 @@ tab in `:app`.
   list scrolls vertically via `LazyColumn` so labels stay usable at 200% font
   scale.
 
+## First-run onboarding wizard (APP-206)
+
+`:feature:packs` also provides `OnboardingScreen` (`ONBOARDING_ROUTE = "onboarding"`),
+reachable from the Home screen and from the Packs management screen without
+blocking the Home start destination. Automatic first-run launch based on
+`OnboardingPrefs.isCompleted()` is intentionally deferred and is not yet wired
+into `:app`'s `startDestination`.
+
+| Path | Purpose |
+|---|---|
+| `OnboardingBundle.kt` | Preset bundles (`MINIMAL`, `RECOMMENDED`, `FULL`) and `OnboardingBundleCalculator` deriving sizes from `:core:sources` and live `PackUpdateInfo` |
+| `OnboardingModels.kt` | `OnboardingUiState`, `OnboardingMessage`, `OnboardingStartResult`, `OnboardingGateway` |
+| `AndroidOnboardingGateway.kt` | Connects `:core:device` (`DeviceCapabilityProfiler`), `:core:sources`, `:core:download` and `OnboardingPrefs` |
+| `OnboardingViewModel.kt` | Auto-selects the best fitting bundle, blocks oversized bundles and handles offline/error/skip flows |
+| `OnboardingScreen.kt` | Pure-black OLED Compose wizard with storage summary, three preset bundle cards and blocked-state feedback |
+
+Bundles apply `DownloadPolicy.DEFAULT_HEADROOM_BYTES` (32 MiB) when checking
+available space. Kiwix ZIM entries without a fixed size in `sources.json` are
+reported with `unknownSizeCount` rather than hardcoded bytes. AI model presets
+use Apache-2.0 Qwen3 models.
+
 ## Tests
 
 - `PackStorageCalculatorTest`: recursive size, missing dir, free-space lookup.
@@ -57,6 +78,15 @@ tab in `:app`.
 - `PacksViewModelTest`: initial load, empty state, error recovery, offline
   download, action error code propagation, delete confirmation, Wi-Fi-only
   toggle and update checks.
+- `OnboardingBundleCalculatorTest`: preset sizes from sources, live update
+  size overrides, unknown Kiwix size tracking, exact storage boundary blocking
+  and all-installed behavior.
+- `OnboardingViewModelTest`: default bundle selection, blocked selection
+  rejection, no-storage recovery, offline guard, skip flow and retry recovery,
+  plus `refreshed device profile survives subsequent flow emissions`,
+  `partial start failure stays on screen without completing onboarding`,
+  `mid-loop offline start reports skipped offline packs without completing`,
+  and `illegal state during start reports start failed`.
 
 ## See also
 

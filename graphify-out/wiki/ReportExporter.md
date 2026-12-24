@@ -28,7 +28,7 @@
 
 ## Relationships
 
-- [HomeScreen.kt](HomeScreen.kt.md) (1 shared connections)
+- [DownloadDao](DownloadDao.md) (1 shared connections)
 
 ## Source Files
 
