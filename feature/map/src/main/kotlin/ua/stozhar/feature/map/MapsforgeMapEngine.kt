@@ -40,6 +40,7 @@ class MapsforgeMapEngine(
 ) : MapEngine {
     private val appContext: Context = context.applicationContext
     private val layerHolder = MapsforgeLayerHolder()
+    internal val positionOverlay = MapPositionOverlayHolder()
     private val controller =
         MapEngineStateController<MapDataStore>(
             minZoomLevel = minZoomLevel,
@@ -93,11 +94,13 @@ class MapsforgeMapEngine(
             onPositionChanged = controller::onViewPositionChanged,
         )
         controller.attachActiveMapIfPresent()
+        positionOverlay.attach(view)
     }
 
     /** Detaches the current [MapView] without closing the selected map file path. */
     fun detachMapView() {
         controller.cancelPendingLoad()
+        positionOverlay.detach(layerHolder.mapView)
         layerHolder.destroyLayerAndCache()
         layerHolder.mapView?.destroyAll()
         layerHolder.mapView = null
@@ -165,7 +168,8 @@ private class MapsforgeLayerHolder {
                 )
             mapDataStore = store
             tileLayer = layer
-            view.layerManager.layers.add(layer)
+            // Keep base map tiles at index 0 so position overlays always draw on top.
+            view.layerManager.layers.add(0, layer)
             view.layerManager.redrawLayers()
             null
         } catch (error: IOException) {

@@ -1,12 +1,15 @@
 package ua.stozhar.feature.map
 
 import android.view.ViewGroup
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
@@ -42,43 +45,95 @@ import ua.stozhar.core.ui.theme.StozharDimens
 
 /**
  * Top-level Map tab screen hosting the offline Mapsforge engine behind
- * [MapEngine].
+ * [MapEngine], platform-only GPS positioning (no Google Play Services), and
+ * manual position pinning for GPS jamming scenarios.
  */
 @Composable
 fun MapScreen(modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val locator = remember(context) { MapPackLocator.from(context) }
     val engine = remember(context) { MapsforgeMapEngine(context) }
+    val positionController = remember { PositionStateController() }
+    val locationSource = remember(context, positionController) { createLocationSource(context, positionController) }
     val state by engine.state.collectAsStateWithLifecycle()
+    val positionState by positionController.state.collectAsStateWithLifecycle()
+    val permissionLauncher =
+        rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.RequestMultiplePermissions(),
+        ) { results ->
+            if (results.values.any { it }) {
+                positionController.setFollowGps(true)
+                locationSource.start()
+            } else {
+                positionController.onPermissionDenied()
+            }
+        }
 
-    LaunchedEffect(engine, locator) {
-        engine.loadMap(locator.ukraineMapFile())
-    }
-
-    DisposableEffect(engine) {
-        onDispose { engine.release() }
-    }
+    MapScreenEffects(engine, locator, positionController, locationSource, positionState)
 
     val actions =
-        remember(engine, locator) {
-            MapScreenActions(
-                onRetry = { engine.loadMap(locator.ukraineMapFile()) },
-                onZoomIn = engine::zoomIn,
-                onZoomOut = engine::zoomOut,
-                onToggleTheme = { currentTheme ->
-                    val next = if (currentTheme == MapTheme.DARK) MapTheme.LIGHT else MapTheme.DARK
-                    engine.setTheme(next)
-                },
-                attachMapView = engine::attachMapView,
-                detachMapView = engine::detachMapView,
+        remember(engine, locator, positionController, locationSource, permissionLauncher) {
+            buildMapScreenActions(
+                engine = engine,
+                locator = locator,
+                positionController = positionController,
+                locationSource = locationSource,
+                requestPermissions = { permissionLauncher.launch(AndroidGpsLocationSource.REQUIRED_PERMISSIONS) },
             )
         }
 
     MapScreenContent(
         state = state,
         actions = actions,
+        positionState = positionState,
         modifier = modifier,
     )
+}
+
+@Composable
+private fun MapScreenEffects(
+    engine: MapsforgeMapEngine,
+    locator: MapPackLocator,
+    positionController: PositionStateController,
+    locationSource: AndroidGpsLocationSource,
+    positionState: PositionState,
+) {
+    val lifecycleOwner = LocalLifecycleOwner.current
+    LaunchedEffect(engine, locator) {
+        engine.loadMap(locator.ukraineMapFile())
+    }
+    LaunchedEffect(engine, positionController) {
+        engine.positionOverlay.onMapTapListener = positionController::placeManualPosition
+    }
+    LaunchedEffect(engine, positionState) {
+        engine.positionOverlay.update(positionState)
+        val gpsFix = (positionState.gpsStatus as? GpsStatus.Tracking)?.fix
+        if (positionState.followGps && positionState.manualPosition == null && gpsFix != null) {
+            engine.setCenter(gpsFix.point)
+            positionController.setFollowGps(false)
+        }
+    }
+    DisposableEffect(lifecycleOwner, locationSource, positionController) {
+        val observer =
+            LifecycleEventObserver { _, event ->
+                when (event) {
+                    Lifecycle.Event.ON_RESUME -> handleLocationResume(locationSource, positionController)
+                    Lifecycle.Event.ON_PAUSE -> locationSource.stop()
+                    else -> Unit
+                }
+            }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose {
+            lifecycleOwner.lifecycle.removeObserver(observer)
+            locationSource.stop()
+        }
+    }
+    DisposableEffect(engine) {
+        onDispose {
+            engine.positionOverlay.onMapTapListener = null
+            engine.release()
+        }
+    }
 }
 
 /**
@@ -89,6 +144,7 @@ internal fun MapScreenContent(
     state: MapEngineState,
     actions: MapScreenActions,
     modifier: Modifier = Modifier,
+    positionState: PositionState = PositionState(),
 ) {
     Box(
         modifier =
@@ -120,6 +176,7 @@ internal fun MapScreenContent(
             is MapEngineState.Ready -> {
                 MapReadyViewport(
                     state = state,
+                    positionState = positionState,
                     actions = actions,
                 )
             }
@@ -243,6 +300,7 @@ private fun MapErrorState(
 @Composable
 private fun MapReadyViewport(
     state: MapEngineState.Ready,
+    positionState: PositionState,
     actions: MapScreenActions,
 ) {
     Box(modifier = Modifier.fillMaxSize()) {
@@ -250,16 +308,40 @@ private fun MapReadyViewport(
             attachMapView = actions.attachMapView,
             detachMapView = actions.detachMapView,
         )
-        MapTopStatusBar(
-            zoomLevel = state.position.zoomLevel,
-            theme = state.theme,
-            onToggleTheme = { actions.onToggleTheme(state.theme) },
-            modifier = Modifier.align(Alignment.TopCenter),
-        )
+        Column(
+            modifier =
+                Modifier
+                    .align(Alignment.TopCenter)
+                    .fillMaxWidth(),
+            verticalArrangement = Arrangement.spacedBy(4.dp),
+        ) {
+            MapTopStatusBar(
+                zoomLevel = state.position.zoomLevel,
+                theme = state.theme,
+                onToggleTheme = { actions.onToggleTheme(state.theme) },
+            )
+            MapPositionStatusBanner(
+                positionState = positionState,
+                onClearManualPin = actions.onClearManualPin,
+                modifier = Modifier.padding(horizontal = 12.dp),
+            )
+            if (positionState.isManualPinMode) {
+                ManualPinModeBar(
+                    onPinAtCenter = actions.onPinAtCenter,
+                    onCancel = actions.onCancelManualPinMode,
+                )
+            }
+        }
         MapZoomControls(
             onZoomIn = actions.onZoomIn,
             onZoomOut = actions.onZoomOut,
             modifier = Modifier.align(Alignment.CenterEnd),
+        )
+        MapPositionControls(
+            isManualPinMode = positionState.isManualPinMode,
+            onRequestGps = actions.onRequestGps,
+            onToggleManualPinMode = actions.onToggleManualPinMode,
+            modifier = Modifier.align(Alignment.BottomEnd),
         )
         OsmAttributionBadge(
             modifier =

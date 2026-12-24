@@ -15,6 +15,12 @@ engine-agnostic `MapEngine` interface (APP-301).
 | `StozharDarkRenderTheme.kt` | Loads the bundled OLED dark render theme (`assets/mapsforge/stozhar-dark.xml`) |
 | `MapScreen.kt` | Compose screen wired to the Map bottom-navigation tab with loading, empty, error and ready states |
 | `MapScreenActions.kt` | Action callbacks and overlay UI components (`MapTopStatusBar`, `MapZoomControls`, `OsmAttributionBadge`) |
+| `LocationModels.kt` | Pure Kotlin geolocation models (`LocationFix`, `AccuracyLevel`, `GpsStatus`, `PositionState`), accuracy classifier and coordinate formatter |
+| `PositionStateController.kt` | Engine-independent state machine for GPS lifecycle, permission-denied state, accuracy updates, and manual position override |
+| `AndroidGpsLocationSource.kt` | Platform-only `LocationManager` (`GPS_PROVIDER`) wrapper with zero Google Play Services dependency |
+| `MapPositionOverlayHolder.kt` | Mapsforge overlay holder drawing the GPS accuracy circle, GPS dot, manual position pin, and tap-to-pin layer |
+| `MapPositionControls.kt` | Ukrainian Compose overlay UI for GPS status/accuracy banner, manual pin mode bar, and GPS/pin action buttons |
+| `MapPositionBindings.kt` | Wiring helpers connecting `MapScreen` to `AndroidGpsLocationSource`, `PositionStateController`, and `MapsforgeMapEngine` |
 | `assets/mapsforge/stozhar-dark.xml` | Self-contained Mapsforge v5 dark render theme (`#000000` background, amber roads, teal borders) |
 | `res/values/strings.xml` | Ukrainian UI strings, control descriptions and OSM attribution |
 
@@ -62,6 +68,30 @@ engine-agnostic `MapEngine` interface (APP-301).
 This matches `DownloadRuntime` (`filesDir/packs`) and the
 `mapsforge-map-ukraine` entry in `core/sources/src/main/assets/sources.json`.
 
+## Geolocation and manual position (APP-302)
+
+- **Platform GPS without Google Play Services**: `AndroidGpsLocationSource` uses
+  Android's `LocationManager` (`GPS_PROVIDER`) directly and declares
+  `ACCESS_FINE_LOCATION` and `ACCESS_COARSE_LOCATION` in `:feature:map`'s
+  manifest (`android.hardware.location.gps` marked `required="false"`).
+- **Accuracy indicator**: `classifyAccuracy()` maps horizontal accuracy into
+  `HIGH` (≤ 20 m), `MEDIUM` (≤ 100 m), `LOW` (> 100 m), and `UNKNOWN`. Both a
+  Ukrainian status banner (`GPS ±N м · <quality>`) and a translucent Mapsforge
+  `Circle` overlay reflect the latest fix.
+- **Manual position pin (GPS jamming)**: Users can toggle manual pin mode to
+  tap anywhere on the map or press *Закріпити в центрі*. While a manual pin is
+  set, it overrides GPS as `effectivePosition` and disables auto-follow so
+  jammed/spoofed fixes cannot pull the camera away. A distinct amber marker
+  renders on the map, and *Скинути* clears the override.
+- **Permission denied**: Runtime permissions are requested only when the user
+  taps *Моє місце (GPS)*. Denying or revoking permission (or `SecurityException`
+  / disabled GPS provider) transitions cleanly to `GpsStatus.PermissionDenied`
+  (or `ProviderDisabled`) while leaving map browsing and manual pinning fully
+  usable.
+- **Z-ordering**: `MapsforgeMapEngine` inserts the base `TileRendererLayer` at
+  index `0` so position overlays always render above map tiles, including after
+  theme switches.
+
 ## Verification
 
 - Unit tests (`:feature:map:testDebugUnitTest`): `MapEngineContractTest`
@@ -69,11 +99,14 @@ This matches `DownloadRuntime` (`filesDir/packs`) and the
   `MapPackLocator` file validation; `MapEngineControllerTest` covers
   `MapEngineStateController` transitions, generation guards, cancellation
   cleanup, retained handle attachment without emitting `Loading`, and attach
-  error handling.
+  error handling; `PositionStateControllerTest` covers accuracy classification
+  and sanitization, coordinate formatting, permission-denied and provider
+  lifecycle transitions, and manual position override under GPS jamming.
 - Instrumented Compose tests (`:feature:map:connectedDebugAndroidTest`):
   `MapScreenTest` verifies the loading, missing-map (with OSM attribution and
-  retry), error, and `Ready` overlay states (zoom controls, theme toggle and
-  OSM attribution).
+  retry), error, `Ready` overlay states (zoom controls, theme toggle and OSM
+  attribution), permission-denied banner and controls, GPS accuracy indicator,
+  and manual pin mode/clear callbacks.
 - Offline rendering in airplane mode is verified by QA once a valid
   `ukraine.map` file is placed at `<filesDir>/packs/map-ukraine/ukraine.map`.
 

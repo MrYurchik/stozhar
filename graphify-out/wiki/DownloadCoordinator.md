@@ -38,10 +38,10 @@
 - [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [DownloadRecord](DownloadRecord.md) (2 shared connections)
-- [FileVerifier.kt](FileVerifier.kt.md) (2 shared connections)
+- [.writeFile](writeFile.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
-- [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
-- [createDefault](createDefault.md) (1 shared connections)
+- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
 
 ## Source Files
 

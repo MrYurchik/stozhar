@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **GeoPoint** (42 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
+- **GeoPoint** (25 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
 - **StozharTypeConverters** (7 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
 - **Poi** (7 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
 - **String** (6 connections)
@@ -48,8 +48,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 118 (79%)
-- INFERRED: 31 (21%)
+- EXTRACTED: 101 (77%)
+- INFERRED: 31 (23%)
 - AMBIGUOUS: 0 (0%)
 
 ---
