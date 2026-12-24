@@ -1,42 +1,45 @@
 # AndroidDeviceProbe
 
-> 16 nodes · cohesion 0.16
+> 23 nodes · cohesion 0.18
 
 ## Key Concepts
 
-- **AndroidDeviceProbe** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
-- **DeviceReadings** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt`
-- **.read()** (5 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
-- **.readMemory()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
-- **.readStorage()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
-- **.readCpuFeatures()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
-- **DeviceProbe** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt`
-- **.read()** (2 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt`
-- **AndroidDeviceProbe.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
-- **ActivityManager** (1 connections)
-- **Pair** (1 connections)
-- **Long** (1 connections)
-- **Set** (1 connections)
-- **String** (1 connections)
-- **DeviceProbe.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt`
-- **DeviceReadings.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt`
+- **SourceRegistryTest** (22 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.bundledJson()** (10 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.registryJson()** (10 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.httpEntryJson()** (6 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **String** (4 connections)
+- **.`rejects missing and invalid fields per source type`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.kiwixEntryJson()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`rejects duplicate source and pack ids`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`rejects unknown enum values and unknown fields`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`rejects an update signal that does not match the source type`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`bundled registry parses and matches the verified APP-201 sources`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`bundled map and poi entries use the verified v5 paths with mirrors`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`bundled brouter entries cover the fifteen Ukraine tiles with verified sizes`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`bundled kiwix entries select wikipedia names and flavours`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`bundled hugging face entries pin revisions and derive resolve urls`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`bundled overpass and bundled guides entries are valid`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`lookup helpers filter entries by source type and pack type`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`loads from an input stream`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`rejects malformed json and unsupported schema versions`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`derives the hugging face resolve url and rejects a custom url`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`rejects an overpass entry without endpoints`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.`rejects a bundled entry with a url`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **SourceRegistryTest.kt** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
 
 ## Relationships
 
-- [DeviceCapabilityProfilerTest](DeviceCapabilityProfilerTest.md) (3 shared connections)
-- [RollingLogFile](RollingLogFile.md) (1 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
 
 ## Source Files
 
-- `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
-- `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt`
-- `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 39 (91%)
-- INFERRED: 4 (9%)
+- EXTRACTED: 93 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

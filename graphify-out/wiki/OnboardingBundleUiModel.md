@@ -1,50 +1,49 @@
 # OnboardingBundleUiModel
 
-> 22 nodes · cohesion 0.18
+> 20 nodes · cohesion 0.18
 
 ## Key Concepts
 
-- **OnboardingBundleUiModel** (11 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
-- **.buildBundles()** (8 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
-- **BundleCard()** (8 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
-- **OnboardingBundleCard.kt** (6 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
-- **OnboardingBundle.kt** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
-- **OnboardingBundleId** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
-- **.resolveSizeBytes()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
-- **BundleCardHeader()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
-- **OnboardingBundles** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
-- **OnboardingBundleCalculator** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
-- **.recommendedSelection()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
-- **bundleBorderColor()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
-- **bundleTitleRes()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
-- **bundleDescriptionRes()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
-- **List** (3 connections)
-- **Boolean** (3 connections)
-- **BundleSizeDetails()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
-- **OnboardingBundleSpec** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
-- **Long** (2 connections)
-- **Int** (2 connections)
-- **.selectBundle()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
-- **String** (1 connections)
+- **GuideEntity** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
+- **GuideDao** (12 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **List** (7 connections)
+- **.observeByDomain()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.observeSearch()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.observeAll()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.search()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.upsertAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.getAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **Flow** (3 connections)
+- **.findById()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.deleteNotIn()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.guideDao()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **String** (2 connections)
+- **.count()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **SupportSQLiteQuery** (2 connections)
+- **GuideDao.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **Int** (1 connections)
+- **.deleteAll()** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **GuideEntity.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
 
 ## Relationships
 
-- [OnboardingScreenContent](OnboardingScreenContent.md) (2 shared connections)
-- [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
-- [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
-- [DownloadStore](DownloadStore.md) (1 shared connections)
+- [GuidesNavigationTest](GuidesNavigationTest.md) (2 shared connections)
+- [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (2 shared connections)
+- [PositionStateController](PositionStateController.md) (1 shared connections)
+- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
+- [DeviceProfile](DeviceProfile.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 94 (99%)
-- INFERRED: 1 (1%)
+- EXTRACTED: 78 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

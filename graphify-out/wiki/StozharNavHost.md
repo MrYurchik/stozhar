@@ -1,44 +1,45 @@
 # StozharNavHost
 
-> 11 nodes · cohesion 0.40
+> 14 nodes · cohesion 0.22
 
 ## Key Concepts
 
-- **StozharNavHost()** (14 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **addGuidesDestinations()** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **StozharApp.kt** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **popIfCurrent()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **addOnboardingDestination()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **NavHostController** (4 connections)
-- **addLibraryDestination()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **addPlaceholderDestinations()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **Modifier** (2 connections)
-- **String** (1 connections)
+- **PoiCategory** (26 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
+- **GuideDomain** (9 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
+- **StozharTypeConverters** (7 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **String** (6 connections)
+- **.fromPoiCategory()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **.toPoiCategory()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **.fromPackState()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **.toPackState()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **.fromGuideDomain()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **.toGuideDomain()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **.onSelectDomain()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **Poi.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
+- **StozharTypeConverters.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **GuideDomain.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
 
 ## Relationships
 
-- [StozharBottomBar](StozharBottomBar.md) (2 shared connections)
-- [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
-- [.onCreate](onCreate.md) (1 shared connections)
-- [AboutScreen](AboutScreen.md) (1 shared connections)
-- [HomeScreen.kt](HomeScreen.kt.md) (1 shared connections)
-- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (1 shared connections)
-- [PacksScreenContent](PacksScreenContent.md) (1 shared connections)
-- [AppLog](AppLog.md) (1 shared connections)
-- [GuideAssetRepository](GuideAssetRepository.md) (1 shared connections)
-- [GuideDetailScreen.kt](GuideDetailScreen.kt.md) (1 shared connections)
-- [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)
-- [EmergencyNumbersBar](EmergencyNumbersBar.md) (1 shared connections)
+- [DeviceProfile](DeviceProfile.md) (3 shared connections)
+- [NearestPoiSearchTest](NearestPoiSearchTest.md) (2 shared connections)
+- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (1 shared connections)
+- [StozharTypography.kt](StozharTypography.kt.md) (1 shared connections)
+- [GuidesNavigationTest](GuidesNavigationTest.md) (1 shared connections)
+- [owner-build.sh](owner-build.sh.md) (1 shared connections)
+- [OfflineReaderResponse](OfflineReaderResponse.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 45 (75%)
-- INFERRED: 15 (25%)
+- EXTRACTED: 72 (99%)
+- INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -26,9 +26,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import ua.stozhar.core.ui.theme.StozharDimens
 import ua.stozhar.feature.tools.compass.CompassScreen
+import ua.stozhar.feature.tools.coordinates.CoordinatesScreen
 import ua.stozhar.feature.tools.flashlight.FlashlightScreen
 
 /**
@@ -40,10 +42,12 @@ private enum class ToolsTab(
 ) {
     COMPASS(R.string.tools_tab_compass, "tools_tab_compass"),
     FLASHLIGHT(R.string.tools_tab_flashlight, "tools_tab_flashlight"),
+    COORDINATES(R.string.tools_tab_coordinates, "tools_tab_coordinates"),
 }
 
 /**
- * Host screen for the Tools tab, switching between Compass and Flashlight & SOS.
+ * Host screen for the Tools tab, switching between Compass, Flashlight & SOS,
+ * and the Coordinates converter.
  *
  * Switching away from the Flashlight tab removes [FlashlightScreen] from the
  * composition, which disposes its lifecycle observer and turns the torch off.
@@ -65,6 +69,7 @@ fun ToolsScreen(modifier: Modifier = Modifier) {
         when (selectedTab) {
             ToolsTab.COMPASS -> CompassScreen()
             ToolsTab.FLASHLIGHT -> FlashlightScreen()
+            ToolsTab.COORDINATES -> CoordinatesScreen()
         }
     }
 }
@@ -80,7 +85,7 @@ private fun ToolsTabBar(
             modifier
                 .fillMaxWidth()
                 .padding(horizontal = StozharDimens.ScreenPadding, vertical = 8.dp),
-        horizontalArrangement = Arrangement.spacedBy(12.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         ToolsTab.entries.forEach { tab ->
             val isSelected = tab == selectedTab
@@ -133,16 +138,17 @@ private fun BoxContent(
         modifier =
             Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 12.dp, vertical = 12.dp)
+                .padding(horizontal = 6.dp, vertical = 12.dp)
                 .semantics { selected = isSelected },
         horizontalArrangement = Arrangement.Center,
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(
             text = text,
-            style = MaterialTheme.typography.titleMedium,
+            style = MaterialTheme.typography.labelLarge,
             fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal,
             maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
         )
     }
 }

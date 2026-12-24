@@ -1,57 +1,29 @@
 # BenchmarkActivity
 
-> 33 nodes · cohesion 0.14
+> 7 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **BenchmarkActivity** (21 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **.onCreate()** (11 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **BenchmarkActivity.kt** (10 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **copyModelAtomically()** (9 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **.copySelectedModel()** (8 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **.startBenchmark()** (8 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **.getString()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
-- **.exportReports()** (7 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **.discoverLocalModels()** (6 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **.updateButtons()** (6 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **File** (5 connections)
-- **.showFailure()** (5 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **modelsDirectory()** (5 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **resolveDisplayName()** (5 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **.onActivityResult()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **.renderProgress()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **bind()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **Context** (4 connections)
-- **listGgufModels()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **appVersionLabel()** (4 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **Uri** (3 connections)
-- **BenchmarkViews** (3 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **moveTempToTarget()** (3 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **sanitizeModelFileName()** (3 connections) — `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- **String** (3 connections)
-- *... and 8 more nodes in this community*
+- **Architecture** (6 connections) — `docs/wiki/architecture.md`
+- **Module layout** (2 connections) — `docs/wiki/architecture.md`
+- **Dependency rules** (1 connections) — `docs/wiki/architecture.md`
+- **Technology stack** (1 connections) — `docs/wiki/architecture.md`
+- **Offline and data model** (1 connections) — `docs/wiki/architecture.md`
+- **Repository state** (1 connections) — `docs/wiki/architecture.md`
+- **See also** (1 connections) — `docs/wiki/architecture.md`
 
 ## Relationships
 
-- [BenchmarkModels.kt](BenchmarkModels.kt.md) (3 shared connections)
-- [AndroidBenchmarkMetricsSampler](AndroidBenchmarkMetricsSampler.md) (2 shared connections)
-- [BenchmarkReportExporter](BenchmarkReportExporter.md) (2 shared connections)
-- [EmergencyNumbersBar](EmergencyNumbersBar.md) (2 shared connections)
-- [PoiOverlayLayer](PoiOverlayLayer.md) (2 shared connections)
-- [InMemorySharedPreferences](InMemorySharedPreferences.md) (2 shared connections)
-- [GenerationParams](GenerationParams.md) (1 shared connections)
-- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (1 shared connections)
-- [BenchmarkReportFormatter](BenchmarkReportFormatter.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 
 ## Source Files
 
-- `benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- `docs/wiki/architecture.md`
 
 ## Audit Trail
 
-- EXTRACTED: 150 (91%)
-- INFERRED: 14 (9%)
+- EXTRACTED: 13 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

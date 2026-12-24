@@ -2,7 +2,7 @@
 
 > God node · 29 connections · `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
 
-**Community:** [FakePacksGateway](FakePacksGateway.md)
+**Community:** [Shared Domain Contracts](Shared_Domain_Contracts.md)
 
 ## Connections by Relation
 
@@ -20,7 +20,7 @@
 - PacksViewModelTest.kt `EXTRACTED`
 
 ### implements
-- [PacksGateway](PacksGateway.md) `EXTRACTED`
+- PacksGateway `EXTRACTED`
 
 ### method
 - .downloadPack() `EXTRACTED`

@@ -1,30 +1,29 @@
 # .toEntity
 
-> 9 nodes · cohesion 0.36
+> 7 nodes · cohesion 0.38
 
 ## Key Concepts
 
-- **.toEntity()** (5 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **GuideIndexParser** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **.parseIndex()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **GuideIndexParser.kt** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **GuideIndexEntry** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **String** (3 connections)
-- **.stripFrontmatter()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
-- **GuideIndexDocument** (1 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **BenchmarkCandidates** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt`
+- **.findByFileName()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt`
+- **BenchmarkModelCandidate** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkModels.kt`
+- **String** (2 connections)
+- **.resolveUrl()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt`
+- **BenchmarkCandidates.kt** (1 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt`
 - **List** (1 connections)
 
 ## Relationships
 
-- [GuideEntity](GuideEntity.md) (1 shared connections)
+- [Development Workflow](Development_Workflow.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkModels.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 27 (100%)
+- EXTRACTED: 17 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

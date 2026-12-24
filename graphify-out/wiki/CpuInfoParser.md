@@ -1,28 +1,32 @@
 # CpuInfoParser
 
-> 7 nodes · cohesion 0.43
+> 11 nodes · cohesion 0.38
 
 ## Key Concepts
 
-- **CpuInfoParser** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt`
-- **.parse()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt`
-- **.featureTokens()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt`
-- **String** (3 connections)
-- **CpuInfoParser.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt`
-- **Set** (1 connections)
+- **GuideContentBlock** (9 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParser.kt`
+- **.matchBlock()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParser.kt`
+- **GuideMarkdownParser.kt** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParser.kt`
+- **.parse()** (5 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParser.kt`
+- **Heading** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParser.kt`
+- **StepCard** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParser.kt`
+- **BulletItem** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParser.kt`
+- **GuideMarkdownParser** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParser.kt`
+- **Paragraph** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParser.kt`
+- **String** (2 connections)
 - **List** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (2 shared connections)
 
 ## Source Files
 
-- `core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParser.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 18 (100%)
+- EXTRACTED: 44 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

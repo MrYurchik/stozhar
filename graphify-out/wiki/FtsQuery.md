@@ -1,25 +1,40 @@
 # FtsQuery
 
-> 4 nodes · cohesion 0.50
+> 13 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **FtsQuery** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/FtsQuery.kt`
-- **.match()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/FtsQuery.kt`
-- **FtsQuery.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/FtsQuery.kt`
+- **AndroidOnboardingGateway** (10 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.startBundleDownload()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **List** (4 connections)
+- **.observeDownloads()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.observeUpdates()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **Boolean** (3 connections)
+- **.loadEntries()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.isOffline()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **Flow** (2 connections)
+- **.readDeviceProfile()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.isCompleted()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
 - **String** (1 connections)
+- **.markCompleted()** (1 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [settings.gradle.kts](settings.gradle.kts.md) (2 shared connections)
+- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
+- [SourceVersion](SourceVersion.md) (1 shared connections)
+- [.spec](spec.md) (1 shared connections)
+- [.toEntity](toEntity.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/main/kotlin/ua/stozhar/core/database/search/FtsQuery.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 6 (100%)
+- EXTRACTED: 44 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,46 +1,23 @@
 # EmergencyNumbersBar
 
-> 18 nodes · cohesion 0.16
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **openExternalLink()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
-- **EmergencyNumbersBar()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/EmergencyNumbersBar.kt`
-- **dialEmergencyNumber()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/EmergencyNumber.kt`
-- **openGuideSourceLink()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/EmergencyNumber.kt`
-- **Intent** (5 connections)
-- **EmergencyNumberChip()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/EmergencyNumbersBar.kt`
-- **EmergencyNumber.kt** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/EmergencyNumber.kt`
-- **EmergencyNumber** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/EmergencyNumber.kt`
-- **Context** (2 connections)
-- **String** (2 connections)
-- **Boolean** (2 connections)
-- **EmergencyNumbersBar.kt** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/EmergencyNumbersBar.kt`
-- **ExternalLink.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
-- **Context** (1 connections)
-- **String** (1 connections)
-- **Boolean** (1 connections)
-- **Modifier** (1 connections)
-- **List** (1 connections)
+- **build.gradle.kts** (0 connections) — `core/ui/build.gradle.kts`
 
 ## Relationships
 
-- [BenchmarkActivity](BenchmarkActivity.md) (2 shared connections)
-- [GuideDetailScreen.kt](GuideDetailScreen.kt.md) (2 shared connections)
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
-- [AboutScreen](AboutScreen.md) (1 shared connections)
-- [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
-- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/EmergencyNumber.kt`
-- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/EmergencyNumbersBar.kt`
+- `core/ui/build.gradle.kts`
 
 ## Audit Trail
 
-- EXTRACTED: 42 (76%)
-- INFERRED: 13 (24%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

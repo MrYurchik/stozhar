@@ -1,60 +1,72 @@
 # PackUpdateInfo
 
-> 36 nodes · cohesion 0.14
+> 22 nodes · cohesion 0.25
 
 ## Key Concepts
 
-- **PackUpdateInfo** (63 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **SharedPreferencesUpdateCheckStore** (15 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **String** (14 connections)
-- **UpdateCheckStore.kt** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **UpdateCheckStore** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **writePackUpdateInfo()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **readPackUpdateInfo()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **List** (6 connections)
-- **.saveAll()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **readOptionalLong()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **putOptionalLong()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.loadAll()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **updateKeyPrefix()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **removePackUpdateInfo()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **putOptionalString()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **Flow** (4 connections)
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.delete()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.writeInfo()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.removeInfo()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.find()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.listAll()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- *... and 11 more nodes in this community*
+- **index.md** (25 connections) — `docs/wiki/index.md`
+- **architecture.md** (20 connections) — `docs/wiki/architecture.md`
+- **workflow.md** (11 connections) — `docs/wiki/workflow.md`
+- **ui-shell.md** (10 connections) — `docs/wiki/ui-shell.md`
+- **AGENTS.md** (8 connections) — `AGENTS.md`
+- **domain-model.md** (8 connections) — `docs/wiki/domain-model.md`
+- **downloads-module.md** (7 connections) — `docs/wiki/downloads-module.md`
+- **sources-module.md** (7 connections) — `docs/wiki/sources-module.md`
+- **tools-compass.md** (7 connections) — `docs/wiki/tools-compass.md`
+- **tools-flashlight.md** (7 connections) — `docs/wiki/tools-flashlight.md`
+- **map-module.md** (6 connections) — `docs/wiki/map-module.md`
+- **owner-build.md** (6 connections) — `docs/wiki/owner-build.md`
+- **packs-screen.md** (5 connections) — `docs/wiki/packs-screen.md`
+- **STATUS.md** (4 connections) — `docs/STATUS.md`
+- **device-profile.md** (4 connections) — `docs/wiki/device-profile.md`
+- **graphify.md** (4 connections) — `docs/wiki/graphify.md`
+- **Stozhar LLM Wiki — Index** (4 connections) — `docs/wiki/index.md`
+- **library-screen.md** (4 connections) — `docs/wiki/library-screen.md`
+- **zim-engine.md** (4 connections) — `docs/wiki/zim-engine.md`
+- **Articles** (1 connections) — `docs/wiki/index.md`
+- **Graph entry points** (1 connections) — `docs/wiki/index.md`
+- **Source of truth** (1 connections) — `docs/wiki/index.md`
 
 ## Relationships
 
-- [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (10 shared connections)
-- [InMemorySharedPreferences](InMemorySharedPreferences.md) (9 shared connections)
-- [PackUpdateChecker](PackUpdateChecker.md) (6 shared connections)
-- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (3 shared connections)
-- [AndroidPacksGateway](AndroidPacksGateway.md) (3 shared connections)
-- [.sampleRegistry](sampleRegistry.md) (3 shared connections)
-- [.completeUpdate](completeUpdate.md) (3 shared connections)
-- [PackState](PackState.md) (2 shared connections)
-- [UpdateCheckFormatter](UpdateCheckFormatter.md) (2 shared connections)
-- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (2 shared connections)
-- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
-- [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
+- [PackUpdateChecker](PackUpdateChecker.md) (9 shared connections)
+- [MapReadyViewport](MapReadyViewport.md) (4 shared connections)
+- [PacksModels.kt](PacksModels.kt.md) (3 shared connections)
+- [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (2 shared connections)
+- [CompassMath](CompassMath.md) (2 shared connections)
+- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
+- [TransferSession](TransferSession.md) (1 shared connections)
+- [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
+- [MapsforgePoiPackReader](MapsforgePoiPackReader.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [Device Capability Profiler](Device_Capability_Profiler.md) (1 shared connections)
+- [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- `AGENTS.md`
+- `docs/STATUS.md`
+- `docs/wiki/architecture.md`
+- `docs/wiki/device-profile.md`
+- `docs/wiki/domain-model.md`
+- `docs/wiki/downloads-module.md`
+- `docs/wiki/graphify.md`
+- `docs/wiki/index.md`
+- `docs/wiki/library-screen.md`
+- `docs/wiki/map-module.md`
+- `docs/wiki/owner-build.md`
+- `docs/wiki/packs-screen.md`
+- `docs/wiki/sources-module.md`
+- `docs/wiki/tools-compass.md`
+- `docs/wiki/tools-flashlight.md`
+- `docs/wiki/ui-shell.md`
+- `docs/wiki/workflow.md`
+- `docs/wiki/zim-engine.md`
 
 ## Audit Trail
 
-- EXTRACTED: 216 (92%)
-- INFERRED: 20 (8%)
+- EXTRACTED: 154 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

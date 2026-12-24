@@ -1,47 +1,38 @@
 # .run
 
-> 16 nodes · cohesion 0.27
+> 15 nodes · cohesion 0.27
 
 ## Key Concepts
 
-- **.run()** (16 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **.persistOutcome()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **DownloadRunner.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **DownloadRunOutcome** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **DownloadRunListener** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **.onState()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **Paused** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **StateUpdate** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **.persistState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **.persistProgress()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **Installed** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **Failed** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **.onProgress()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
-- **Boolean** (3 connections)
-- **Long** (2 connections)
-- **String** (1 connections)
+- **OverpassAdapterTest** (14 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.entry()** (11 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.enqueueOk()** (7 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.setUp()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`posts the probe query and returns the data timestamp as version`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`retries with backoff and fails over to the next endpoint`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`retries when the same endpoint answers valid data after a bad payload`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`skips retries for a permanent client error and tries the next endpoint`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`rejects a data timestamp that is not an instant`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **MockWebServer** (2 connections)
+- **String** (2 connections)
+- **.`fails when every endpoint fails`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`reports the remark of a failed query`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **OverpassAdapterTest.kt** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.tearDown()** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
 
 ## Relationships
 
-- [DownloadRunnerTest](DownloadRunnerTest.md) (5 shared connections)
-- [DownloadStore](DownloadStore.md) (4 shared connections)
-- [.runDownload](runDownload.md) (2 shared connections)
-- [TransferSession](TransferSession.md) (2 shared connections)
-- [PackState](PackState.md) (1 shared connections)
-- [GuideAssetRepository](GuideAssetRepository.md) (1 shared connections)
-- [PauseControl](PauseControl.md) (1 shared connections)
-- [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
-- [ZimItem](ZimItem.md) (1 shared connections)
-- [ZimLibraryDataSource](ZimLibraryDataSource.md) (1 shared connections)
+- [ZimSuggestion](ZimSuggestion.md) (3 shared connections)
+- [create](create.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 78 (93%)
-- INFERRED: 6 (7%)
+- EXTRACTED: 59 (98%)
+- INFERRED: 1 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

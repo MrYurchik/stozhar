@@ -1,32 +1,42 @@
 # AppLog
 
-> 8 nodes · cohesion 0.39
+> 18 nodes · cohesion 0.28
 
 ## Key Concepts
 
-- **ToolsScreen()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
-- **ToolsTabBar()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
-- **ToolsScreen.kt** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
-- **BoxContent()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
-- **ToolsTab** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
-- **Modifier** (2 connections)
-- **String** (1 connections)
-- **Boolean** (1 connections)
+- **drawCompassFace()** (11 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDial.kt** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDial()** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawCardinalLabels()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **Offset** (7 connections)
+- **Float** (6 connections)
+- **drawUprightCardinalLabel()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawNorthMarker()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **rememberCardinalDialLabels()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawDegreeTicks()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CardinalDialLabel** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDialColors** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **List** (3 connections)
+- **Color** (3 connections)
+- **TextMeasurer** (2 connections)
+- **Modifier** (1 connections)
+- **TextLayoutResult** (1 connections)
+- **Int** (1 connections)
 
 ## Relationships
 
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
-- [CompassScreen.kt](CompassScreen.kt.md) (1 shared connections)
-- [FlashlightScreen.kt](FlashlightScreen.kt.md) (1 shared connections)
+- [Community 256](Community_256.md) (1 shared connections)
+- [ZIM Engine (`:core:zim`)](ZIM_Engine_%28%60-core-zim%60%29.md) (1 shared connections)
+- [QueueDispatcher](QueueDispatcher.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
+- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 22 (88%)
-- INFERRED: 3 (12%)
+- EXTRACTED: 87 (97%)
+- INFERRED: 3 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---
