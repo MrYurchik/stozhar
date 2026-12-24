@@ -33,14 +33,14 @@
 
 ## Relationships
 
-- [.fetchRange](fetchRange.md) (7 shared connections)
+- [SourceCheckException](SourceCheckException.md) (7 shared connections)
 - [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
 - [GuideFts5Schema](GuideFts5Schema.md) (2 shared connections)
-- [SourceVersion](SourceVersion.md) (2 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
 - [GuideDomain](GuideDomain.md) (2 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [PackType](PackType.md) (1 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
-- [SourceCheckException](SourceCheckException.md) (1 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 
 ## Source Files

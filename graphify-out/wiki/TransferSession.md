@@ -38,7 +38,7 @@
 - [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
 - [PackState](PackState.md) (2 shared connections)
 - [.run](run.md) (2 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [InMemorySharedPreferences](InMemorySharedPreferences.md) (1 shared connections)
 

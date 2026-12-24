@@ -47,7 +47,7 @@ Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-40
 | APP-203 | Downloader | APP-103, APP-202 | DONE | Resumable WorkManager downloader, `.part`, atomic replace, schema v3; PR #21 merged (`e9404f9`) |
 | APP-204 | Update check | APP-203 | REVIEW | Branch `feat/APP-204-update-checker`; periodic and manual update checks via `:core:sources`, date/size formatting, `update_status_available` label/notification, no auto-download, PR #23 open |
 | APP-205 | Packs screen | APP-101, APP-203, APP-204 | REVIEW | Branch `feat/APP-205-packs-screen`; `:feature:packs` UI with download, pause, resume, update, delete, used storage, Wi-Fi-only toggle and loading/empty/error/offline states, PR open |
-| APP-206 | First-run wizard | APP-104, APP-205 | TODO | Minimal, Recommended, Full sets |
+| APP-206 | First-run wizard | APP-104, APP-205 | REVIEW | Branch `feat/APP-206-onboarding-wizard`; preset bundles (Minimal, Recommended, Full) with source-derived sizes and storage-limit blocking in `:feature:packs`, PR open |
 
 ### E3. Map
 

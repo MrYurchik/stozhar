@@ -58,6 +58,7 @@ private sealed interface ExportState {
 fun HomeScreen(
     onGuidesClick: () -> Unit,
     onPacksClick: () -> Unit,
+    onOnboardingClick: () -> Unit,
     onAboutClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -86,6 +87,11 @@ fun HomeScreen(
             labelRes = R.string.home_packs_action,
             onClick = onPacksClick,
             modifier = Modifier.testTag("home_packs_button"),
+        )
+        HomeActionButton(
+            labelRes = R.string.home_onboarding_action,
+            onClick = onOnboardingClick,
+            modifier = Modifier.testTag("home_onboarding_button"),
         )
         ExportReportCard(
             state = exportState,

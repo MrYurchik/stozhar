@@ -28,6 +28,7 @@ import ua.stozhar.feature.guides.data.GuideAssetRepository
 import ua.stozhar.feature.guides.ui.GuideDetailScreen
 import ua.stozhar.feature.guides.ui.GuidesScreen
 import ua.stozhar.feature.guides.ui.GuidesViewModel
+import ua.stozhar.feature.packs.OnboardingScreen
 import ua.stozhar.feature.packs.PacksScreen
 import ua.stozhar.feature.tools.compass.CompassScreen
 
@@ -67,9 +68,6 @@ fun StozharApp(modifier: Modifier = Modifier) {
     ) { innerPadding ->
         StozharNavHost(
             navController = navController,
-            onGuidesClick = { navController.navigate(GUIDES_ROUTE) },
-            onPacksClick = { navController.navigate(PACKS_ROUTE) },
-            onAboutClick = { navController.navigate(ABOUT_ROUTE) },
             modifier =
                 Modifier
                     .fillMaxSize()
@@ -81,13 +79,11 @@ fun StozharApp(modifier: Modifier = Modifier) {
 @Composable
 private fun StozharNavHost(
     navController: NavHostController,
-    onGuidesClick: () -> Unit,
-    onPacksClick: () -> Unit,
-    onAboutClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
     val guidesRepository = remember(context) { GuidesRepositoryProvider.get(context) }
+    val onOnboardingClick = { navController.navigate(ONBOARDING_ROUTE) }
 
     NavHost(
         navController = navController,
@@ -96,9 +92,10 @@ private fun StozharNavHost(
     ) {
         composable(StozharTopLevelDestination.HOME.route) {
             HomeScreen(
-                onGuidesClick = onGuidesClick,
-                onPacksClick = onPacksClick,
-                onAboutClick = onAboutClick,
+                onGuidesClick = { navController.navigate(GUIDES_ROUTE) },
+                onPacksClick = { navController.navigate(PACKS_ROUTE) },
+                onOnboardingClick = onOnboardingClick,
+                onAboutClick = { navController.navigate(ABOUT_ROUTE) },
                 modifier = Modifier.testTag("screen_home"),
             )
         }
@@ -112,7 +109,24 @@ private fun StozharNavHost(
         composable(PACKS_ROUTE) {
             PacksScreen(
                 onBack = { popIfCurrent(navController, PACKS_ROUTE) },
+                onOpenOnboarding = onOnboardingClick,
                 modifier = Modifier.testTag("screen_packs"),
+            )
+        }
+        composable(ONBOARDING_ROUTE) {
+            OnboardingScreen(
+                onBack = { popIfCurrent(navController, ONBOARDING_ROUTE) },
+                onComplete = { openPacks ->
+                    if (openPacks) {
+                        navController.navigate(PACKS_ROUTE) {
+                            popUpTo(ONBOARDING_ROUTE) { inclusive = true }
+                            launchSingleTop = true
+                        }
+                    } else {
+                        popIfCurrent(navController, ONBOARDING_ROUTE)
+                    }
+                },
+                modifier = Modifier.testTag("screen_onboarding"),
             )
         }
         composable(ABOUT_ROUTE) {

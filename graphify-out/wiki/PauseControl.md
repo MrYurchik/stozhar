@@ -41,7 +41,7 @@
 - [PackState](PackState.md) (1 shared connections)
 - [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
 - [.writeFile](writeFile.md) (1 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 
 ## Source Files
 

@@ -108,4 +108,36 @@
     <string name="packs_name_model_qwen3_4b_q4_k_m">AI-модель Qwen3 4B (Q4_K_M)</string>
     <string name="packs_name_model_gemma3_1b_q4_k_m">AI-модель Gemma 3 1B (Q4_K_M)</string>
     <string name="packs_name_guides">Перевірені інструкції</string>
+    <string name="packs_open_onboarding">Підібрати набір пакетів</string>
+
+    <!-- Onboarding wizard (APP-206) -->
+    <string name="onboarding_title">Майстер першого запуску</string>
+    <string name="onboarding_subtitle">Оберіть готовий набір офлайн-даних відповідно до вільного місця на пристрої. Інструкції вже вбудовані в застосунок.</string>
+    <string name="onboarding_loading">Перевірка сховища та джерел…</string>
+    <string name="onboarding_error_title">Не вдалося підготувати набори</string>
+    <string name="onboarding_error_body">Не вдалося зчитати реєстр джерел або дані про сховище. Спробуйте ще раз.</string>
+    <string name="onboarding_offline_body">Ви можете переглянути доступні набори або пропустити цей крок. Для завантаження пакетів потрібен інтернет.</string>
+    <string name="onboarding_device_heading">Ваш пристрій</string>
+    <string name="onboarding_device_ram">Оперативна пам’ять: %1$s</string>
+    <string name="onboarding_headroom_hint">У розрахунок включено запас %1$s для безпечного завантаження.</string>
+    <string name="onboarding_bundle_minimal_title">Мінімальний</string>
+    <string name="onboarding_bundle_minimal_desc">Інструкції, карта України та населені пункти.</string>
+    <string name="onboarding_bundle_recommended_title">Рекомендований</string>
+    <string name="onboarding_bundle_recommended_desc">Мінімальний набір, точки інтересу, медична Wikipedia та компактна AI-модель Qwen3 1.7B.</string>
+    <string name="onboarding_bundle_full_title">Повний</string>
+    <string name="onboarding_bundle_full_desc">Усі карти, точки інтересу, маршрути для всієї України (15 сегментів), розширена Wikipedia та AI-модель Qwen3 4B.</string>
+    <string name="onboarding_bundle_pack_count">Пакетів у наборі: %1$d</string>
+    <string name="onboarding_bundle_size_known">Розмір із джерел: %1$s</string>
+    <string name="onboarding_bundle_size_plus_catalog">Від %1$s (+ розмір Wikipedia з каталогу)</string>
+    <string name="onboarding_bundle_remaining">Залишилося завантажити: %1$s</string>
+    <string name="onboarding_bundle_all_installed">Усі пакети цього набору вже встановлено.</string>
+    <string name="onboarding_bundle_insufficient_storage">Недостатньо місця — потрібно ще %1$s.</string>
+    <string name="onboarding_action_download_bundle">Завантажити обраний набір</string>
+    <string name="onboarding_action_starting">Підготовка завантаження…</string>
+    <string name="onboarding_action_continue">Готово</string>
+    <string name="onboarding_action_skip">Пропустити зараз</string>
+    <string name="onboarding_msg_no_storage">Недостатньо вільного місця для жодного набору. Звільніть пам’ять пристрою або пропустіть цей крок.</string>
+    <string name="onboarding_msg_offline">Немає підключення до мережі. Підключіться до інтернету для завантаження або пропустіть цей крок.</string>
+    <string name="onboarding_msg_partial_failure">Запущено завантажень: %1$d, помилок: %2$d. Перевірте стан у розділі пакетів.</string>
+    <string name="onboarding_msg_start_failed">Не вдалося підготувати завантаження обраного набору.</string>
 </resources>
