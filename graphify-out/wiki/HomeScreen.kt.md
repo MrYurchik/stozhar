@@ -1,36 +1,45 @@
 # HomeScreen.kt
 
-> 12 nodes · cohesion 0.38
+> 21 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **HomeScreen.kt** (11 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **ExportState** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **HomeScreen()** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **exportReport()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Modifier** (5 connections)
-- **ExportReportButton()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **ExportStatusMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Failed** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Saved** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Idle** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **InProgress** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Context** (1 connections)
+- **ReportExporter** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.appVersion()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.export()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.openReportStream()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.writeReport()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **String** (4 connections)
+- **.writeToDownloads()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **ReportExporter.kt** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.packageInfo()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.writeToAppExternalFiles()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **.format()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- **ReportSnapshot** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
+- **AppVersion** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **ExportedReport** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- **ReportFormatter** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- **AppVersion** (1 connections)
+- **ReportFormatter.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- **String** (1 connections)
+- **ReportSnapshot.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
+- **OutputStream** (1 connections)
+- **PackageInfo** (1 connections)
 
 ## Relationships
 
-- [SectionPlaceholderScreen](SectionPlaceholderScreen.md) (2 shared connections)
-- [ReportExporter](ReportExporter.md) (1 shared connections)
-- [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
+- [DownloadDao](DownloadDao.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 55 (93%)
-- INFERRED: 4 (7%)
+- EXTRACTED: 61 (95%)
+- INFERRED: 3 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

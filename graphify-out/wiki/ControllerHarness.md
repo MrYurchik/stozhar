@@ -1,4 +1,4 @@
-# AboutScreen
+# ControllerHarness
 
 > 11 nodes · cohesion 0.45
 
@@ -18,10 +18,10 @@
 
 ## Relationships
 
-- [SectionPlaceholderScreen](SectionPlaceholderScreen.md) (2 shared connections)
-- [formatAppVersion](formatAppVersion.md) (2 shared connections)
+- [DeviceProfile](DeviceProfile.md) (2 shared connections)
+- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
 - [drawCompassFace](drawCompassFace.md) (1 shared connections)
-- [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
+- [SourceRegistryException](SourceRegistryException.md) (1 shared connections)
 
 ## Source Files
 

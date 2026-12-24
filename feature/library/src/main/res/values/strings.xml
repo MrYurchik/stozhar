@@ -1,0 +1,68 @@
+<resources>
+    <string name="library_title">Бібліотека</string>
+    <string name="library_refresh">Оновити список архівів</string>
+    <string name="library_search_placeholder">Пошук у статтях…</string>
+    <string name="library_search_clear">Очистити пошук</string>
+    <string name="library_tab_archives">Архіви</string>
+    <string name="library_tab_bookmarks">Закладки</string>
+    <string name="library_tab_bookmarks_count">Закладки (%1$d)</string>
+
+    <!-- Archive list states -->
+    <string name="library_loading_archives">Сканування локальних архівів…</string>
+    <string name="library_empty_archives_title">Локальних ZIM-архівів ще немає</string>
+    <string name="library_empty_archives_body">Завантажте пакет Wikipedia або іншого довідника. Усі завантажені файли .zim з’являться тут і працюватимуть повністю без інтернету.</string>
+    <string name="library_error_archives">Не вдалося прочитати список локальних архівів.</string>
+    <string name="library_retry">Спробувати ще раз</string>
+    <string name="library_archive_articles_count">Статей: %1$d</string>
+    <string name="library_archive_language">Мова: %1$s</string>
+    <string name="library_archive_date">Дата: %1$s</string>
+    <string name="library_archive_fulltext_yes">Повнотекстовий пошук доступний</string>
+    <string name="library_archive_fulltext_no">Без повнотекстового індексу</string>
+
+    <!-- Search states -->
+    <string name="library_search_filter_all">Усі архіви</string>
+    <string name="library_searching">Пошук…</string>
+    <string name="library_search_empty">За запитом «%1$s» нічого не знайдено.</string>
+    <string name="library_search_empty_body">Спробуйте інше ключове слово, коротший запит або виберіть інший архів.</string>
+    <string name="library_search_error">Не вдалося виконати пошук у локальних архівах.</string>
+    <string name="library_search_unavailable">У частині архівів немає пошукового індексу: %1$s</string>
+    <string name="library_suggestions_heading">Підказки</string>
+    <string name="library_results_heading">Результати пошуку</string>
+
+    <!-- Bookmarks -->
+    <string name="library_bookmarks_empty_title">Закладок ще немає</string>
+    <string name="library_bookmarks_empty_body">Відкрийте будь-яку статтю та натисніть значок закладки, щоб швидко повертатися до неї без пошуку.</string>
+    <string name="library_bookmark_add">Додати в закладки</string>
+    <string name="library_bookmark_remove">Видалити із закладок</string>
+    <string name="library_bookmark_delete_desc">Видалити закладку «%1$s»</string>
+
+    <!-- Reader -->
+    <string name="library_reader_back">Назад</string>
+    <string name="library_reader_loading">Відкриття статті…</string>
+    <string name="library_reader_error_title">Помилка читання</string>
+    <string name="library_reader_error_not_found">Статтю не знайдено в цьому архіві.</string>
+    <string name="library_reader_error_open">Не вдалося відкрити ZIM-архів.</string>
+    <string name="library_reader_error_generic">Не вдалося прочитати статтю.</string>
+    <string name="library_reader_error_unsupported">Цей елемент не є HTML-статтею.</string>
+    <string name="library_font_size_label">Розмір тексту</string>
+    <string name="library_font_decrease">Зменшити текст</string>
+    <string name="library_font_increase">Збільшити текст</string>
+    <string name="library_font_decrease_short" translatable="false">A−</string>
+    <string name="library_font_increase_short" translatable="false">A+</string>
+    <string name="library_font_percent">%1$d%%</string>
+    <string name="library_font_reset">Скинути до 100%</string>
+
+    <!-- External link confirmation -->
+    <string name="library_external_link_title">Зовнішнє посилання</string>
+    <string name="library_external_link_message">Це посилання веде за межі офлайн-бібліотеки. Відкрити його у браузері?</string>
+    <string name="library_external_link_open">Відкрити</string>
+    <string name="library_external_link_cancel">Скасувати</string>
+    <string name="library_external_link_error">Не вдалося відкрити посилання. Перевірте, чи є на пристрої браузер.</string>
+    <string name="library_external_link_dismiss_error">Закрити</string>
+
+    <!-- File sizes -->
+    <string name="library_size_bytes">%1$d Б</string>
+    <string name="library_size_kb">%1$.1f КБ</string>
+    <string name="library_size_mb">%1$.1f МБ</string>
+    <string name="library_size_gb">%1$.2f ГБ</string>
+</resources>

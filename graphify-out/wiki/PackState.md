@@ -38,7 +38,7 @@
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 - [.run](run.md) (1 shared connections)
 - [.runDownload](runDownload.md) (1 shared connections)
-- [InMemoryDownloadStore](InMemoryDownloadStore.md) (1 shared connections)
+- [LibraryViewModel](LibraryViewModel.md) (1 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files

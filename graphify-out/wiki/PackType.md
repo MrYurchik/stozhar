@@ -1,6 +1,6 @@
 # PackType
 
-> 49 nodes · cohesion 0.09
+> 48 nodes · cohesion 0.09
 
 ## Key Concepts
 
@@ -29,18 +29,18 @@
 - **.optionalText()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **SourceRegistry.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
 - **parse()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- *... and 24 more nodes in this community*
+- *... and 23 more nodes in this community*
 
 ## Relationships
 
-- [GuideFts5Schema](GuideFts5Schema.md) (13 shared connections)
+- [PoiFts5SearchTest](PoiFts5SearchTest.md) (13 shared connections)
 - [GuideDomain](GuideDomain.md) (2 shared connections)
 - [SourceCheckException](SourceCheckException.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
 - [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 - [PacksViewModel](PacksViewModel.md) (1 shared connections)
 
@@ -55,7 +55,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 214 (83%)
+- EXTRACTED: 213 (83%)
 - INFERRED: 43 (17%)
 - AMBIGUOUS: 0 (0%)
 

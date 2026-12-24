@@ -1,4 +1,4 @@
-# StozharBottomBar
+# OnboardingViewModel
 
 > 9 nodes · cohesion 0.31
 
@@ -16,7 +16,7 @@
 
 ## Relationships
 
-- [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
+- [SourceRegistryException](SourceRegistryException.md) (1 shared connections)
 
 ## Source Files
 

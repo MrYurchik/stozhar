@@ -1,4 +1,4 @@
-# SectionPlaceholderScreen
+# DeviceProfile
 
 > 9 nodes · cohesion 0.28
 
@@ -16,8 +16,8 @@
 
 ## Relationships
 
-- [AboutScreen](AboutScreen.md) (2 shared connections)
-- [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
+- [ControllerHarness](ControllerHarness.md) (2 shared connections)
+- [DownloadDao](DownloadDao.md) (2 shared connections)
 
 ## Source Files
 

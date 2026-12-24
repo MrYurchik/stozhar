@@ -6,8 +6,8 @@
 
 - **SourceCheckException** (16 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **SourceVersion** (15 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **HttpFileEntry** (15 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **.fetchRange()** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
-- **HttpFileEntry** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **.fetch()** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **HttpFileSourceAdapter** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.versionFrom()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
@@ -38,7 +38,7 @@
 - [PackVersion](PackVersion.md) (7 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (7 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (4 shared connections)
-- [DataSource](DataSource.md) (2 shared connections)
+- [PackType](PackType.md) (2 shared connections)
 - [GuideDomain](GuideDomain.md) (2 shared connections)
 
 ## Source Files
@@ -50,7 +50,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 138 (85%)
+- EXTRACTED: 140 (85%)
 - INFERRED: 25 (15%)
 - AMBIGUOUS: 0 (0%)
 

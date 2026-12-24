@@ -30,7 +30,7 @@
 
 ## Relationships
 
-- [DataSource](DataSource.md) (1 shared connections)
+- [PackType](PackType.md) (1 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
 
 ## Source Files
