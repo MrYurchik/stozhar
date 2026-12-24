@@ -54,7 +54,7 @@ Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-40
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
 | APP-301 | Map rendering | APP-101, APP-203 | REVIEW | Branch `feat/APP-301-map-rendering`; `:feature:map` Mapsforge `0.25.0` behind `MapEngine`, OLED dark theme, zoom/pan, OSM attribution, wired into Map tab |
-| APP-302 | Geolocation | APP-301 | TODO | GPS without Google Play Services, manual position |
+| APP-302 | Geolocation | APP-301 | REVIEW | Branch `feat/APP-302-geolocation`; platform `LocationManager` GPS without Play Services, accuracy indicator & circle, manual position pin for GPS jamming, clean permission-denied handling |
 | APP-303 | POI | APP-103, APP-301 | TODO | Hospitals, pharmacies, water, fuel, police, DSNS |
 | APP-304 | Shelter research | APP-201 | REVIEW | Report `docs/SHELTERS.md`; live source verification done, CP-3 options ready, PR open |
 | APP-305 | Shelter layer | APP-303, APP-304, CP-3 | TODO | Approved sources only |
@@ -67,7 +67,7 @@ Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-40
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
 | APP-401 | ZIM engine | APP-203 | REVIEW | Branch `feat/APP-401-zim-engine`; `:core:zim` integrating `org.kiwix:libkiwix:2.7.0`, article reading, full-text search and suggestions, PR open |
-| APP-402 | Library screen | APP-101, APP-401 | REVIEW | Branch `feat/APP-402-library-screen`; `:feature:library` ZIM list, search, OLED offline reader, bookmarks, font size control, explicit external-link confirmation; PR open |
+| APP-402 | Library screen | APP-101, APP-401 | REVIEW | Branch `fix/APP-402-reader-and-suggestion-html`; `:feature:library` ZIM list, search, OLED offline reader, bookmarks, font size control, explicit external-link confirmation; reader served from the synthetic archive origin and search snippets stripped of HTML; PR #36 open |
 | APP-403 | Guides format | APP-004, APP-102 | REVIEW | Branch `feat/APP-403-guides-format`; `content/guides/` format, verbatim verifier and alpha/release asset gate, PR open |
 | APP-404 | Guide content | APP-403 | REVIEW | Branch `feat/APP-404-guides-content`; 7 verbatim MoH/DSNS guides, dual verification recorded in `docs/guides-content.md`, PR open |
 | APP-405 | Guides screen | APP-101, APP-103, APP-403 | REVIEW | Branch `feat/APP-405-guides-screen`; Room schema v4 `guides` + `guides_fts`, `:feature:guides` UI wired into `:app` (topics, FTS5 search, step-by-step cards, emergency numbers, source/date display, <= 2 taps to critical guide), PR open |

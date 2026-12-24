@@ -5,11 +5,11 @@
 ## Key Concepts
 
 - **UI Shell: OLED Theme, Navigation and About Screen** (6 connections) — `docs/wiki/ui-shell.md`
-- **About screen (`:app`)** (1 connections) — `docs/wiki/ui-shell.md`
-- **Navigation (`:app`)** (1 connections) — `docs/wiki/ui-shell.md`
 - **OLED theme (`:core:ui`)** (1 connections) — `docs/wiki/ui-shell.md`
-- **See also** (1 connections) — `docs/wiki/ui-shell.md`
+- **Navigation (`:app`)** (1 connections) — `docs/wiki/ui-shell.md`
+- **About screen (`:app`)** (1 connections) — `docs/wiki/ui-shell.md`
 - **Tests** (1 connections) — `docs/wiki/ui-shell.md`
+- **See also** (1 connections) — `docs/wiki/ui-shell.md`
 
 ## Relationships
 

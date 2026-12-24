@@ -6,10 +6,10 @@
 
 - **StozharNavigationTest** (5 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
 - **StozharNavigationTest.kt** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
-- **.aboutBackButtonReturnsToHome()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
-- **.aboutScreenShowsVersionLicenseAndRepositoryLink()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
 - **.bottomBarShowsFiveAccessibleTabs()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
 - **.tabsSwitchBetweenScreens()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
+- **.aboutScreenShowsVersionLicenseAndRepositoryLink()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
+- **.aboutBackButtonReturnsToHome()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
 
 ## Relationships
 
