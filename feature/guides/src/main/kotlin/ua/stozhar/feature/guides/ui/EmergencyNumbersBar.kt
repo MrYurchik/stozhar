@@ -1,14 +1,14 @@
 package ua.stozhar.feature.guides.ui
 
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -42,6 +42,7 @@ import ua.stozhar.feature.guides.data.dialEmergencyNumber
  * Tapping any chip opens the system dialer (`ACTION_DIAL`) without placing a
  * call automatically.
  */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun EmergencyNumbersBar(
     modifier: Modifier = Modifier,
@@ -67,12 +68,10 @@ fun EmergencyNumbersBar(
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.primary,
             )
-            Row(
-                modifier =
-                    Modifier
-                        .fillMaxWidth()
-                        .horizontalScroll(rememberScrollState()),
+            FlowRow(
+                modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 numbers.forEach { entry ->
                     EmergencyNumberChip(
@@ -114,6 +113,7 @@ private fun EmergencyNumberChip(
                 .testTag("emergency_dial_${entry.number}")
                 .semantics { contentDescription = dialDescription },
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.error),
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Text(

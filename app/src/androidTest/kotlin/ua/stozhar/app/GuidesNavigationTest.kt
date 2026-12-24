@@ -1,5 +1,8 @@
 package ua.stozhar.app
 
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -28,12 +31,7 @@ class GuidesNavigationTest {
         composeRule.onNodeWithTag("emergency_dial_101").assertIsDisplayed()
         composeRule.onNodeWithTag("emergency_dial_103").assertIsDisplayed()
 
-        composeRule.waitUntil(timeoutMillis = 10_000) {
-            composeRule
-                .onAllNodes(hasTestTag("guide_card_first-aid-basic"))
-                .fetchSemanticsNodes()
-                .isNotEmpty()
-        }
+        waitForAnyGuideCard()
 
         // Tap 2: Guides -> Critical guide detail (scroll in case of smaller viewports / large font)
         composeRule.onNodeWithTag("screen_guides").performScrollToNode(hasTestTag("guide_card_first-aid-basic"))
@@ -53,12 +51,7 @@ class GuidesNavigationTest {
     @Test
     fun ftsSearchFiltersGuidesInUkrainian() {
         composeRule.onNodeWithTag("home_guides_button").performClick()
-        composeRule.waitUntil(timeoutMillis = 10_000) {
-            composeRule
-                .onAllNodes(hasTestTag("guide_card_first-aid-basic"))
-                .fetchSemanticsNodes()
-                .isNotEmpty()
-        }
+        waitForAnyGuideCard()
         composeRule.onNodeWithTag("guides_search_input").performTextInput("турнікет")
         composeRule.waitUntil(timeoutMillis = 10_000) {
             composeRule
@@ -73,4 +66,18 @@ class GuidesNavigationTest {
         composeRule.onNodeWithTag("screen_guides").performScrollToNode(hasTestTag("guide_card_first-aid-basic"))
         composeRule.onNodeWithTag("guide_card_first-aid-basic").assertIsDisplayed()
     }
+
+    private fun waitForAnyGuideCard() {
+        composeRule.waitUntil(timeoutMillis = 10_000) {
+            composeRule
+                .onAllNodes(hasAnyGuideCard())
+                .fetchSemanticsNodes()
+                .isNotEmpty()
+        }
+    }
+
+    private fun hasAnyGuideCard(): SemanticsMatcher =
+        SemanticsMatcher("has guide card tag") { node ->
+            node.config.getOrNull(SemanticsProperties.TestTag)?.startsWith("guide_card_") == true
+        }
 }
