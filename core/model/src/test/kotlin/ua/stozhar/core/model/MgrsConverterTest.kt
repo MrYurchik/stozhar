@@ -217,65 +217,79 @@ class MgrsConverterTest {
             assertNotNull("Failed to decode $mgrs", decoded)
             assertEquals("Lat mismatch for $mgrs", expected.latitude, decoded!!.latitude, 0.0005)
             assertEquals("Lon mismatch for $mgrs", expected.longitude, decoded.longitude, 0.0005)
-            assertEquals("Re-encode mismatch for $mgrs", mgrs, MgrsConverter.formatMgrs(decoded, precision = 5, spaced = false))
+            val reencoded = MgrsConverter.formatMgrs(decoded, precision = 5, spaced = false)
+            assertEquals("Re-encode mismatch for $mgrs", mgrs, reencoded)
         }
     }
 
     @Test
     fun roundTripsBandBoundariesAcrossAllBandsAndHemispheres() {
+        val points = boundaryZonePoints(MgrsCoordinate.LATITUDE_BANDS.toList(), BOUNDARY_LON_OFFSETS_3)
+        assertTrue("Expected a large boundary sweep, got ${points.size}", points.size > 500)
+        points.forEach { (zone, point) -> assertBandBoundaryRoundTrip(zone, point) }
+    }
+
+    @Test
+    fun roundTripsNorthernBandBoundariesAsControl() {
+        val northernBands = MgrsCoordinate.LATITUDE_BANDS.filter { it >= 'N' }.toList()
+        val points = boundaryZonePoints(northernBands, BOUNDARY_LON_OFFSETS_2)
+        assertTrue("Expected a northern boundary sweep, got ${points.size}", points.size > 200)
+        points.forEach { (zone, point) -> assertBandBoundaryRoundTrip(zone, point) }
+    }
+
+    private fun assertBandBoundaryRoundTrip(
+        zone: Int,
+        point: GeoPoint,
+    ) {
+        val band = MgrsConverter.toMgrs(point).latitudeBand
+        val bandIndex = MgrsCoordinate.LATITUDE_BANDS.indexOf(band)
+        val bandMin = MgrsConverter.MIN_UTM_LATITUDE + bandIndex * 8.0
+        val bandMax = if (band == 'X') MgrsConverter.MAX_UTM_LATITUDE else bandMin + 8.0
+        val mgrs = MgrsConverter.formatMgrs(point, precision = 5)
+        val back = MgrsConverter.fromMgrs(mgrs)
+        assertEquals("Lat $zone/$point -> $mgrs", point.latitude, back.latitude, 0.00005)
+        assertEquals("Lon $zone/$point -> $mgrs", point.longitude, back.longitude, 0.00005)
+        assertEquals("Band $zone/$point -> $mgrs", band, MgrsConverter.toMgrs(back).latitudeBand)
+        assertTrue(
+            "Decoded lat outside band $band: $mgrs -> ${back.latitude}",
+            back.latitude >= bandMin - 0.05 && back.latitude < bandMax + 0.05,
+        )
+    }
+
+    private fun boundaryZonePoints(
+        bands: List<Char>,
+        lonOffsets: List<Double>,
+    ): List<Pair<Int, GeoPoint>> {
+        val lats =
+            bands.flatMap { band ->
+                val bandMin =
+                    MgrsConverter.MIN_UTM_LATITUDE +
+                        MgrsCoordinate.LATITUDE_BANDS.indexOf(band) * 8.0
+                BOUNDARY_LAT_OFFSETS.map { bandMin + it }
+            }
         val zones = listOf(1, 10, 18, 25, 31, 36, 56)
-        val offsets = listOf(0.001, 0.01, 0.05)
-        MgrsCoordinate.LATITUDE_BANDS.forEachIndexed { bandIndex, band ->
-            val bandMin = MgrsConverter.MIN_UTM_LATITUDE + bandIndex * 8.0
-            val bandMax = if (band == 'X') MgrsConverter.MAX_UTM_LATITUDE else bandMin + 8.0
-            offsets.forEach { off ->
-                val lat = bandMin + off
-                zones.forEach { zone ->
-                    val cm = (zone - 1) * 6.0 - 180.0 + 3.0
-                    val lons = listOf(cm - 2.9, cm, cm + 2.9)
-                    lons.forEach { lon ->
-                        // Skip longitudes outside the zone's latitude-dependent
-                        // special zones (Norway 32V, Svalbard X bands).
-                        if (MgrsConverter.computeUtmZone(lat, lon) != zone) return@forEach
-                        val point = GeoPoint(lat, lon)
-                        val mgrs = MgrsConverter.formatMgrs(point, precision = 5)
-                        val back = MgrsConverter.fromMgrs(mgrs)
-                        assertEquals("Lat $band/$zone/$lat/$lon -> $mgrs", lat, back.latitude, 0.00005)
-                        assertEquals("Lon $band/$zone/$lat/$lon -> $mgrs", lon, back.longitude, 0.00005)
-                        assertEquals("Band $band/$zone/$lat/$lon -> $mgrs", band, MgrsConverter.toMgrs(back).latitudeBand)
-                        assertTrue(
-                            "Decoded lat outside band $band: $mgrs -> ${back.latitude}",
-                            back.latitude >= bandMin - 0.05 && back.latitude < bandMax + 0.05,
-                        )
-                    }
+        val zoneLons =
+            zones.flatMap { zone ->
+                val cm = (zone - 1) * 6.0 - 180.0 + 3.0
+                lonOffsets.map { zone to cm + it }
+            }
+        return lats.flatMap { lat ->
+            zoneLons.mapNotNull { (zone, lon) ->
+                // Skip longitudes outside the zone's latitude-dependent
+                // special zones (Norway 32V, Svalbard X bands).
+                if (MgrsConverter.computeUtmZone(lat, lon) == zone) {
+                    zone to GeoPoint(lat, lon)
+                } else {
+                    null
                 }
             }
         }
     }
 
-    @Test
-    fun roundTripsNorthernBandBoundariesAsControl() {
-        val zones = listOf(1, 10, 18, 25, 31, 36, 56)
-        val offsets = listOf(0.001, 0.01, 0.05)
-        val northernBands = MgrsCoordinate.LATITUDE_BANDS.filter { it >= 'N' }
-        northernBands.forEach { band ->
-            val bandIndex = MgrsCoordinate.LATITUDE_BANDS.indexOf(band)
-            val bandMin = MgrsConverter.MIN_UTM_LATITUDE + bandIndex * 8.0
-            offsets.forEach { off ->
-                val lat = bandMin + off
-                zones.forEach { zone ->
-                    val cm = (zone - 1) * 6.0 - 180.0 + 3.0
-                    listOf(cm - 2.9, cm + 2.9).forEach { lon ->
-                        if (MgrsConverter.computeUtmZone(lat, lon) != zone) return@forEach
-                        val point = GeoPoint(lat, lon)
-                        val mgrs = MgrsConverter.formatMgrs(point, precision = 5)
-                        val back = MgrsConverter.fromMgrs(mgrs)
-                        assertEquals("Lat $band/$zone/$lat/$lon -> $mgrs", lat, back.latitude, 0.00005)
-                        assertEquals("Lon $band/$zone/$lat/$lon -> $mgrs", lon, back.longitude, 0.00005)
-                    }
-                }
-            }
-        }
+    private companion object {
+        val BOUNDARY_LAT_OFFSETS: List<Double> = listOf(0.001, 0.01, 0.05)
+        val BOUNDARY_LON_OFFSETS_3: List<Double> = listOf(-2.9, 0.0, 2.9)
+        val BOUNDARY_LON_OFFSETS_2: List<Double> = listOf(-2.9, 2.9)
     }
 
     @Test

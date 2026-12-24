@@ -214,16 +214,11 @@ object MgrsConverter {
         val easting = colIndex * SQUARE_SIZE_M.toDouble() + eOffset + halfCell
         val northingRemainder = rowIndex * SQUARE_SIZE_M.toDouble() + nOffset + halfCell
 
-        val bandIndex = MgrsCoordinate.LATITUDE_BANDS.indexOf(band)
-        val bandMinLat = MIN_UTM_LATITUDE + bandIndex * BAND_HEIGHT_DEG
-        val bandMaxLat = if (band == 'X') MAX_UTM_LATITUDE else bandMinLat + BAND_HEIGHT_DEG
         val isNorthern = band >= 'N'
         val northing =
             UtmProjection.resolveNorthingForBand(
                 zone = zone,
-                bandMinLat = bandMinLat,
-                bandMaxLat = bandMaxLat,
-                isNorthern = isNorthern,
+                band = band,
                 easting = easting,
                 northingRemainder = northingRemainder,
             )
@@ -282,9 +277,10 @@ object MgrsConverter {
 }
 
 private object CoordFormat {
-    private val DMS_AXIS_REGEX = Regex(
-        "^([NSWE]?)\\s*(\\d{1,3})\\s*[°º]\\s*(\\d{1,2})\\s*['′’]\\s*(\\d{1,2}(?:\\.\\d+)?)\\s*[\"″”]\\s*([NSWE]?)$",
-    )
+    private val DMS_AXIS_REGEX =
+        Regex(
+            "^([NSWE]?)\\s*(\\d{1,3})\\s*[°º]\\s*(\\d{1,2})\\s*['′’]\\s*(\\d{1,2}(?:\\.\\d+)?)\\s*[\"″”]\\s*([NSWE]?)$",
+        )
 
     fun parseAxis(
         raw: String,
@@ -310,6 +306,7 @@ private object CoordFormat {
         }
     }
 
+    @Suppress("ReturnCount")
     fun parseDmsAxis(
         raw: String,
         positive: Char,
@@ -439,7 +436,7 @@ private object UtmProjection {
     /**
      * Resolves which 2,000,000 m row cycle the encoded [northingRemainder] belongs to
      * by decoding every candidate cycle at the actual [easting] and choosing the one
-     * whose latitude falls inside `[bandMinLat, bandMaxLat]`.
+     * whose latitude falls inside the encoded [band] (`C..X`).
      *
      * Northing at a fixed latitude varies across a zone (it decreases away from the
      * central meridian in the southern hemisphere), so comparing the remainder against
@@ -447,12 +444,14 @@ private object UtmProjection {
      */
     fun resolveNorthingForBand(
         zone: Int,
-        bandMinLat: Double,
-        bandMaxLat: Double,
-        isNorthern: Boolean,
+        band: Char,
         easting: Double,
         northingRemainder: Double,
     ): Double {
+        val bandIndex = MgrsCoordinate.LATITUDE_BANDS.indexOf(band)
+        val bandMinLat = MgrsConverter.MIN_UTM_LATITUDE + bandIndex * BAND_HEIGHT_DEG
+        val bandMaxLat = if (band == 'X') MgrsConverter.MAX_UTM_LATITUDE else bandMinLat + BAND_HEIGHT_DEG
+        val isNorthern = band >= 'N'
         val minNorthing = -ROW_CYCLE_M
         val maxNorthing = FALSE_NORTHING_SOUTH + ROW_CYCLE_M
         val firstK = ceil((minNorthing - northingRemainder) / ROW_CYCLE_M).toInt()
