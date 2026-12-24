@@ -23,7 +23,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -54,9 +56,13 @@ fun MapScreen(modifier: Modifier = Modifier) {
     val locator = remember(context) { MapPackLocator.from(context) }
     val engine = remember(context) { MapsforgeMapEngine(context) }
     val positionController = remember { PositionStateController() }
+    val poiController = remember { PoiLayerController() }
+    val poiRepository = remember(context) { PoiRepositoryProvider.get(context) }
     val locationSource = remember(context, positionController) { createLocationSource(context, positionController) }
     val state by engine.state.collectAsStateWithLifecycle()
     val positionState by positionController.state.collectAsStateWithLifecycle()
+    val poiState by poiController.state.collectAsStateWithLifecycle()
+    var poiImportAttempt by remember { mutableIntStateOf(0) }
     val permissionLauncher =
         rememberLauncherForActivityResult(
             contract = ActivityResultContracts.RequestMultiplePermissions(),
@@ -70,14 +76,25 @@ fun MapScreen(modifier: Modifier = Modifier) {
         }
 
     MapScreenEffects(engine, locator, positionController, locationSource, positionState)
+    PoiLayerEffects(
+        engine = engine,
+        poiRepository = poiRepository,
+        poiController = poiController,
+        state = state,
+        positionState = positionState,
+        poiState = poiState,
+        poiImportAttempt = poiImportAttempt,
+    )
 
     val actions =
-        remember(engine, locator, positionController, locationSource, permissionLauncher) {
+        remember(engine, locator, positionController, locationSource, permissionLauncher, poiController) {
             buildMapScreenActions(
                 engine = engine,
                 locator = locator,
                 positionController = positionController,
                 locationSource = locationSource,
+                poiController = poiController,
+                onRetryPoiImport = { poiImportAttempt += 1 },
                 requestPermissions = { permissionLauncher.launch(AndroidGpsLocationSource.REQUIRED_PERMISSIONS) },
             )
         }
@@ -86,6 +103,7 @@ fun MapScreen(modifier: Modifier = Modifier) {
         state = state,
         actions = actions,
         positionState = positionState,
+        poiState = poiState,
         modifier = modifier,
     )
 }
@@ -131,6 +149,7 @@ private fun MapScreenEffects(
     DisposableEffect(engine) {
         onDispose {
             engine.positionOverlay.onMapTapListener = null
+            engine.poiOverlay.onPoiTapListener = null
             engine.release()
         }
     }
@@ -145,6 +164,7 @@ internal fun MapScreenContent(
     actions: MapScreenActions,
     modifier: Modifier = Modifier,
     positionState: PositionState = PositionState(),
+    poiState: PoiLayerState = PoiLayerState(),
 ) {
     Box(
         modifier =
@@ -177,6 +197,7 @@ internal fun MapScreenContent(
                 MapReadyViewport(
                     state = state,
                     positionState = positionState,
+                    poiState = poiState,
                     actions = actions,
                 )
             }
@@ -301,6 +322,7 @@ private fun MapErrorState(
 private fun MapReadyViewport(
     state: MapEngineState.Ready,
     positionState: PositionState,
+    poiState: PoiLayerState,
     actions: MapScreenActions,
 ) {
     Box(modifier = Modifier.fillMaxSize()) {
@@ -308,30 +330,13 @@ private fun MapReadyViewport(
             attachMapView = actions.attachMapView,
             detachMapView = actions.detachMapView,
         )
-        Column(
-            modifier =
-                Modifier
-                    .align(Alignment.TopCenter)
-                    .fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(4.dp),
-        ) {
-            MapTopStatusBar(
-                zoomLevel = state.position.zoomLevel,
-                theme = state.theme,
-                onToggleTheme = { actions.onToggleTheme(state.theme) },
-            )
-            MapPositionStatusBanner(
-                positionState = positionState,
-                onClearManualPin = actions.onClearManualPin,
-                modifier = Modifier.padding(horizontal = 12.dp),
-            )
-            if (positionState.isManualPinMode) {
-                ManualPinModeBar(
-                    onPinAtCenter = actions.onPinAtCenter,
-                    onCancel = actions.onCancelManualPinMode,
-                )
-            }
-        }
+        MapTopOverlays(
+            state = state,
+            positionState = positionState,
+            poiState = poiState,
+            actions = actions,
+            modifier = Modifier.align(Alignment.TopCenter).fillMaxWidth(),
+        )
         MapZoomControls(
             onZoomIn = actions.onZoomIn,
             onZoomOut = actions.onZoomOut,
@@ -348,6 +353,50 @@ private fun MapReadyViewport(
                 Modifier
                     .align(Alignment.BottomStart)
                     .padding(12.dp),
+        )
+        PoiDetailOverlay(
+            poiState = poiState,
+            positionState = positionState,
+            actions = actions,
+        )
+    }
+}
+
+@Suppress("LongParameterList")
+@Composable
+private fun MapTopOverlays(
+    state: MapEngineState.Ready,
+    positionState: PositionState,
+    poiState: PoiLayerState,
+    actions: MapScreenActions,
+    modifier: Modifier = Modifier,
+) {
+    Column(
+        modifier = modifier,
+        verticalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
+        MapTopStatusBar(
+            zoomLevel = state.position.zoomLevel,
+            theme = state.theme,
+            onToggleTheme = { actions.onToggleTheme(state.theme) },
+        )
+        MapPositionStatusBanner(
+            positionState = positionState,
+            onClearManualPin = actions.onClearManualPin,
+            modifier = Modifier.padding(horizontal = 12.dp),
+        )
+        if (positionState.isManualPinMode) {
+            ManualPinModeBar(
+                onPinAtCenter = actions.onPinAtCenter,
+                onCancel = actions.onCancelManualPinMode,
+            )
+        }
+        PoiControls(
+            poiState = poiState,
+            onTogglePoiLayer = actions.onTogglePoiLayer,
+            onToggleCategory = actions.onTogglePoiCategory,
+            onSelectPoi = actions.onSelectPoi,
+            onRetryImport = actions.onRetryPoiImport,
         )
     }
 }

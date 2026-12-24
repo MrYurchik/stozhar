@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **.run()** (15 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **.run()** (16 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **.persistOutcome()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunner.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunOutcome** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
@@ -40,8 +40,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 78 (94%)
-- INFERRED: 5 (6%)
+- EXTRACTED: 78 (93%)
+- INFERRED: 6 (7%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -37,7 +37,7 @@
 - [AndroidBenchmarkMetricsSampler](AndroidBenchmarkMetricsSampler.md) (2 shared connections)
 - [BenchmarkReportExporter](BenchmarkReportExporter.md) (2 shared connections)
 - [EmergencyNumbersBar](EmergencyNumbersBar.md) (2 shared connections)
-- [MgrsConverter](MgrsConverter.md) (2 shared connections)
+- [PoiOverlayLayer](PoiOverlayLayer.md) (2 shared connections)
 - [InMemorySharedPreferences](InMemorySharedPreferences.md) (2 shared connections)
 - [GenerationParams](GenerationParams.md) (1 shared connections)
 - [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (1 shared connections)

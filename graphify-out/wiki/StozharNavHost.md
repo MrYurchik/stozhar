@@ -25,7 +25,7 @@
 - [HomeScreen.kt](HomeScreen.kt.md) (1 shared connections)
 - [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (1 shared connections)
 - [PacksScreenContent](PacksScreenContent.md) (1 shared connections)
-- [PoiDao](PoiDao.md) (1 shared connections)
+- [AppLog](AppLog.md) (1 shared connections)
 - [GuideAssetRepository](GuideAssetRepository.md) (1 shared connections)
 - [GuideDetailScreen.kt](GuideDetailScreen.kt.md) (1 shared connections)
 - [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)

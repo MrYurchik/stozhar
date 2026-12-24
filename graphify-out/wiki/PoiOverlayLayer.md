@@ -1,4 +1,4 @@
-# MgrsConverter
+# PoiOverlayLayer
 
 > 13 nodes · cohesion 0.15
 

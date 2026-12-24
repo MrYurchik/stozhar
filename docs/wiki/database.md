@@ -101,6 +101,29 @@ The same DDL runs in two places:
 - Blank or punctuation-only input returns `null` from `PoiSearch.query`; callers
   show an empty result instead of running SQL.
 
+## Spatial queries, nearest POI and pack import
+
+- `PoiDao.findInBounds(...)` returns stored POIs inside a WGS84 bounding box
+  whose category is one of the requested enum names, ordered by squared degree
+  offset from a center so SQL truncation keeps the closest candidates.
+  `countBySource` and `deleteBySource` scope pack re-imports by provenance.
+- `NearestPoiSearch` (`search/NearestPoiSearch.kt`) holds the pure Kotlin
+  geodesic helpers: `haversineMeters`, `boundingBox` (latitude/longitude
+  rectangle for a radius, cosine-scaled longitude and clamped poles) and
+  `nearest` (category filter, optional max radius, deterministic ordering by
+  distance then id). `GeoBounds` is the shared rectangle type.
+- `MapsforgePoiPackReader` (`poi/MapsforgePoiPackReader.kt`) reads the offline
+  Mapsforge v5 `ukraine.poi` pack with `BundledSQLiteDriver` opened read-only
+  (`SQLITE_OPEN_READONLY`): it resolves pack category ids by English names in
+  `poi_categories`, joins `poi_category_map`, `poi_data` and the `poi_index`
+  R-Tree, and maps tags through `PoiTagMapper` (`poi/PoiTagMapper.kt`), which
+  parses `\r`-separated `key=value` tags into categories, names, addresses,
+  phones and opening hours.
+- The pack is imported into `pois` once per pack version (marker file owned by
+  `:feature:map`), so `PoiSearch`/`pois_fts` can search the same rows offline.
+  Unit tests cover distance/ranking on Kyiv test coordinates; the instrumented
+  `PoiRepositoryTest` exercises the real bundled SQLite driver and Room path.
+
 ## Migrations
 
 Schema history:

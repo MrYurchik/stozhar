@@ -39,10 +39,10 @@
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
 - [AndroidPacksGateway](AndroidPacksGateway.md) (2 shared connections)
 - [PacksViewModel](PacksViewModel.md) (1 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [.sampleRegistry](sampleRegistry.md) (1 shared connections)
 - [SourceCheckException](SourceCheckException.md) (1 shared connections)
 - [PacksGateway](PacksGateway.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [SourceRegistry](SourceRegistry.md) (1 shared connections)
 - [GuidesViewModel](GuidesViewModel.md) (1 shared connections)
 
 ## Source Files

@@ -24,12 +24,12 @@
 
 ## Relationships
 
-- [MapReadyViewport](MapReadyViewport.md) (11 shared connections)
+- [SourceEntry](SourceEntry.md) (11 shared connections)
 - [ZimLibraryDataSource](ZimLibraryDataSource.md) (5 shared connections)
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (2 shared connections)
 - [LibraryResource](LibraryResource.md) (1 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (1 shared connections)
-- [LibraryPreferencesStore](LibraryPreferencesStore.md) (1 shared connections)
+- [LibraryBookmark](LibraryBookmark.md) (1 shared connections)
 - [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (1 shared connections)
 
 ## Source Files

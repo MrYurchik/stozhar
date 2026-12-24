@@ -35,9 +35,9 @@
 
 - [GuidesScreen.kt](GuidesScreen.kt.md) (3 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (3 shared connections)
-- [.query](query.md) (1 shared connections)
+- [StozharTypeConverters](StozharTypeConverters.md) (1 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [SourceRegistry](SourceRegistry.md) (1 shared connections)
 - [PacksScreenContent](PacksScreenContent.md) (1 shared connections)
 - [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
 - [PacksModels.kt](PacksModels.kt.md) (1 shared connections)

@@ -55,7 +55,7 @@ Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-40
 |---|---|---|---|---|
 | APP-301 | Map rendering | APP-101, APP-203 | REVIEW | Branch `feat/APP-301-map-rendering`; `:feature:map` Mapsforge `0.25.0` behind `MapEngine`, OLED dark theme, zoom/pan, OSM attribution, wired into Map tab |
 | APP-302 | Geolocation | APP-301 | REVIEW | Branch `feat/APP-302-geolocation`; platform `LocationManager` GPS without Play Services, accuracy indicator & circle, manual position pin for GPS jamming, clean permission-denied handling |
-| APP-303 | POI | APP-103, APP-301 | TODO | Hospitals, pharmacies, water, fuel, police, DSNS |
+| APP-303 | POI | APP-103, APP-301 | REVIEW | Branch `feat/APP-303-poi-layer`; offline POI layer from the `ukraine.poi` pack, 6 category filters (hospitals, pharmacies, drinking water, fuel, police, DSNS), clustering, detail card and nearest-POI search verified on Kyiv test coordinates |
 | APP-304 | Shelter research | APP-201 | REVIEW | Report `docs/SHELTERS.md`; live source verification done, CP-3 options ready, PR open |
 | APP-305 | Shelter layer | APP-303, APP-304, CP-3 | TODO | Approved sources only |
 | APP-306 | Place search | APP-103, APP-301 | TODO | Settlements, POI names, coordinates |

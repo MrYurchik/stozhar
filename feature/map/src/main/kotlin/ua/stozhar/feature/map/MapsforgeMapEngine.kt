@@ -41,6 +41,7 @@ class MapsforgeMapEngine(
     private val appContext: Context = context.applicationContext
     private val layerHolder = MapsforgeLayerHolder()
     internal val positionOverlay = MapPositionOverlayHolder()
+    internal val poiOverlay = MapPoiOverlayHolder()
     private val controller =
         MapEngineStateController<MapDataStore>(
             minZoomLevel = minZoomLevel,
@@ -94,6 +95,7 @@ class MapsforgeMapEngine(
             onPositionChanged = controller::onViewPositionChanged,
         )
         controller.attachActiveMapIfPresent()
+        poiOverlay.attach(view, appContext.resources.displayMetrics.density)
         positionOverlay.attach(view)
     }
 
@@ -101,6 +103,7 @@ class MapsforgeMapEngine(
     fun detachMapView() {
         controller.cancelPendingLoad()
         positionOverlay.detach(layerHolder.mapView)
+        poiOverlay.detach(layerHolder.mapView)
         layerHolder.destroyLayerAndCache()
         layerHolder.mapView?.destroyAll()
         layerHolder.mapView = null

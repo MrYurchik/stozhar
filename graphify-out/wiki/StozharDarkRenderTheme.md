@@ -20,7 +20,7 @@
 
 ## Relationships
 
-- [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (1 shared connections)
+- [MapsforgeMapEngine](MapsforgeMapEngine.md) (1 shared connections)
 
 ## Source Files
 

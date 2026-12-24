@@ -39,7 +39,7 @@
 - [BenchmarkModels.kt](BenchmarkModels.kt.md) (2 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (1 shared connections)
 - [GuidesViewModel](GuidesViewModel.md) (1 shared connections)
-- [CoordinatesUiState](CoordinatesUiState.md) (1 shared connections)
+- [LibraryRepositorySuggestionTest](LibraryRepositorySuggestionTest.md) (1 shared connections)
 
 ## Source Files
 

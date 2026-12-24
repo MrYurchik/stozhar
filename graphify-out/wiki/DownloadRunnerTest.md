@@ -41,7 +41,7 @@
 - [.runDownload](runDownload.md) (1 shared connections)
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [DownloadPolicy.kt](DownloadPolicy.kt.md) (1 shared connections)
-- [.writeFile](writeFile.md) (1 shared connections)
+- [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 

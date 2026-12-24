@@ -30,7 +30,7 @@
 ## Relationships
 
 - [BenchmarkModels.kt](BenchmarkModels.kt.md) (3 shared connections)
-- [MgrsConverter](MgrsConverter.md) (2 shared connections)
+- [PoiOverlayLayer](PoiOverlayLayer.md) (2 shared connections)
 - [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
 - [BenchmarkReportExporter](BenchmarkReportExporter.md) (1 shared connections)
 - [.sampleReport](sampleReport.md) (1 shared connections)

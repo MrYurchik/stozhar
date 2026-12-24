@@ -27,7 +27,7 @@
 ## Relationships
 
 - [GuideDetailScreen.kt](GuideDetailScreen.kt.md) (5 shared connections)
-- [.query](query.md) (3 shared connections)
+- [StozharTypeConverters](StozharTypeConverters.md) (3 shared connections)
 - [PacksViewModel](PacksViewModel.md) (3 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)
 - [EmergencyNumbersBar](EmergencyNumbersBar.md) (1 shared connections)

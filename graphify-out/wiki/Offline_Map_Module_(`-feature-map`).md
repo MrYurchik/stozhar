@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **Offline Map Module (`:feature:map`)** (8 connections) — `docs/wiki/map-module.md`
+- **Offline Map Module (`:feature:map`)** (9 connections) — `docs/wiki/map-module.md`
 - **What ships in the module** (1 connections) — `docs/wiki/map-module.md`
 - **Architecture** (1 connections) — `docs/wiki/map-module.md`
 - **UI and controls** (1 connections) — `docs/wiki/map-module.md`
@@ -23,7 +23,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 15 (100%)
+- EXTRACTED: 16 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

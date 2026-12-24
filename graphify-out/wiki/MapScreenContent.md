@@ -4,12 +4,12 @@
 
 ## Key Concepts
 
-- **MapScreenContent()** (17 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **PositionState** (16 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **MapScreenActions** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
-- **StozharTheme()** (10 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
-- **MapCameraPosition** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
-- **MapScreenTest** (8 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **MapScreenContent()** (25 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **PositionState** (20 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **MapScreenActions** (20 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- **StozharTheme()** (17 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- **MapScreenTest** (17 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
+- **MapCameraPosition** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
 - **.trackingStateShowsAccuracyIndicator()** (7 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
 - **.permissionDeniedStateRendersCleanlyAndAllowsManualPin()** (6 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
 - **.manualPinModeAndClearActionsInvokeCallbacks()** (6 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
@@ -27,15 +27,15 @@
 ## Relationships
 
 - [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (9 shared connections)
-- [MapScreen](MapScreen.md) (7 shared connections)
+- [MapPositionControls.kt](MapPositionControls.kt.md) (7 shared connections)
 - [LocationModels.kt](LocationModels.kt.md) (4 shared connections)
 - [MapEngineStateController](MapEngineStateController.md) (3 shared connections)
 - [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (2 shared connections)
-- [MapEngine](MapEngine.md) (2 shared connections)
+- [MapEngineState](MapEngineState.md) (2 shared connections)
 - [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
 - [.onCreate](onCreate.md) (1 shared connections)
 - [GeoPoint](GeoPoint.md) (1 shared connections)
-- [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (1 shared connections)
+- [MapsforgeMapEngine](MapsforgeMapEngine.md) (1 shared connections)
 
 ## Source Files
 
@@ -48,8 +48,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 59 (50%)
-- INFERRED: 60 (50%)
+- EXTRACTED: 74 (47%)
+- INFERRED: 83 (53%)
 - AMBIGUOUS: 0 (0%)
 
 ---

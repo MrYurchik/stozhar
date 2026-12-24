@@ -33,12 +33,12 @@
 
 ## Relationships
 
-- [MapReadyViewport](MapReadyViewport.md) (4 shared connections)
+- [SourceEntry](SourceEntry.md) (4 shared connections)
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (4 shared connections)
 - [PacksViewModel](PacksViewModel.md) (3 shared connections)
 - [LibraryResource](LibraryResource.md) (3 shared connections)
 - [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (2 shared connections)
-- [LibraryPreferencesStore](LibraryPreferencesStore.md) (2 shared connections)
+- [LibraryBookmark](LibraryBookmark.md) (2 shared connections)
 - [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 
 ## Source Files

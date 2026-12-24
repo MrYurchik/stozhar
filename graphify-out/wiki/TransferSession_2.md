@@ -18,6 +18,7 @@
 - .pumpBody() `EXTRACTED`
 - .partSize() `EXTRACTED`
 - .pausedOutcome() `EXTRACTED`
+- .prepare() `EXTRACTED`
 - .reportedDownloaded() `EXTRACTED`
 - .restartTransfer() `EXTRACTED`
 - .finishTransfer() `EXTRACTED`
@@ -26,7 +27,6 @@
 - .transfer() `EXTRACTED`
 - .checkFreeSpace() `EXTRACTED`
 - .fetchCandidate() `EXTRACTED`
-- .prepare() `EXTRACTED`
 - .sizeMismatch() `EXTRACTED`
 - .buildRequest() `EXTRACTED`
 - .freeSpaceStop() `EXTRACTED`

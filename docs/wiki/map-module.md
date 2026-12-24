@@ -21,6 +21,14 @@ engine-agnostic `MapEngine` interface (APP-301).
 | `MapPositionOverlayHolder.kt` | Mapsforge overlay holder drawing the GPS accuracy circle, GPS dot, manual position pin, and tap-to-pin layer |
 | `MapPositionControls.kt` | Ukrainian Compose overlay UI for GPS status/accuracy banner, manual pin mode bar, and GPS/pin action buttons |
 | `MapPositionBindings.kt` | Wiring helpers connecting `MapScreen` to `AndroidGpsLocationSource`, `PositionStateController`, and `MapsforgeMapEngine` |
+| `PoiModels.kt` | POI layer defaults, status, cluster and state models (`PoiDefaults`, `PoiLayerState`, `PoiCluster`) |
+| `PoiPackLocator.kt` | Resolves `<filesDir>/packs/poi-ukraine/ukraine.poi` and the import marker file |
+| `PoiRepository.kt` | One-time pack import into Room, viewport and nearest-POI queries, process-wide provider |
+| `PoiClusterer.kt` | Pure Kotlin Web-Mercator grid clustering with dominant category selection |
+| `PoiLayerController.kt` | POI layer state holder (import status, filters, clusters, selection, nearest list) |
+| `MapPoiOverlayHolder.kt` | Mapsforge overlay layer drawing category markers and numbered clusters with tap hit-testing |
+| `PoiControls.kt`, `PoiDetailCard.kt`, `PoiLabels.kt` | Ukrainian POI filter panel, nearest list, detail card and distance/category formatting |
+| `PoiLayerEffects.kt` | Compose effects: import, debounced viewport/nearest loading, overlay updates and tap handling |
 | `assets/mapsforge/stozhar-dark.xml` | Self-contained Mapsforge v5 dark render theme (`#000000` background, amber roads, teal borders) |
 | `res/values/strings.xml` | Ukrainian UI strings, control descriptions and OSM attribution |
 
@@ -106,9 +114,56 @@ This matches `DownloadRuntime` (`filesDir/packs`) and the
   `MapScreenTest` verifies the loading, missing-map (with OSM attribution and
   retry), error, `Ready` overlay states (zoom controls, theme toggle and OSM
   attribution), permission-denied banner and controls, GPS accuracy indicator,
-  and manual pin mode/clear callbacks.
+  manual pin mode/clear callbacks, the POI filter panel, detail card, status
+  states and nearest POI list; `PoiRepositoryTest` imports a Mapsforge v5
+  `.poi` fixture through the bundled SQLite driver into Room and verifies
+  nearest-POI ranking on Kyiv test coordinates, category filters, viewport
+  bounds, idempotent re-import and the missing-pack state.
 - Offline rendering in airplane mode is verified by QA once a valid
   `ukraine.map` file is placed at `<filesDir>/packs/map-ukraine/ukraine.map`.
+
+## POI layer and filters (APP-303)
+
+- **Data source**: the offline Mapsforge POI pack at
+  `<filesDir>/packs/poi-ukraine/ukraine.poi` (the `mapsforge-poi-ukraine`
+  entry in `sources.json`, `packId` `poi-ukraine`). `PoiPackLocator` resolves
+  the path; `PoiRepository` imports the supported categories into the Room
+  `pois` table once per pack version. The import marker
+  `.poi-import-marker` stores pack size, modification time and import format
+  version, so re-opening the map is instant and a re-downloaded pack triggers
+  a clean replace of rows with `sourceId = mapsforge-poi-ukraine`.
+- **Pack format**: Mapsforge v5 `.poi` files are SQLite databases.
+  `MapsforgePoiPackReader` opens the file read-only with `BundledSQLiteDriver`
+  (R-Tree + FTS5 enabled in the bundled SQLite), resolves category ids by their
+  English names in `poi_categories` (`Hospitals`, `Pharmacies`,
+  `Drinking water sources`, `Fuel stations`, `Police stations`,
+  `Fire stations`), reads coordinates from the `poi_index` R-Tree and parses
+  `\r`-separated `key=value` tags with `PoiTagMapper`. Medical clinics are
+  grouped under `HOSPITAL`; fire/rescue stations map to `DSNS`.
+- **Categories and filters**: hospital, pharmacy, drinking water, fuel, police
+  and DSNS (fire station) categories are shown as category-colored markers.
+  The `POI` pill on the map expands a panel with the layer toggle, six filter
+  chips, import status and the nearest-POI list. Each control has a 56 dp touch
+  target and Ukrainian labels from `strings.xml`.
+- **Clustering**: `PoiClusterer` groups POIs in a Web-Mercator grid whose size
+  is held at 56 screen pixels at every zoom level, so zooming in splits
+  clusters until individual markers appear. Clusters show the member count and
+  the dominant category color; tapping a cluster centers the map and zooms in
+  by two levels, tapping a single marker opens the detail card.
+- **Detail card**: shows name (or the category label for unnamed POIs),
+  category, distance from the active GPS or manual position, address, phone,
+  opening hours, source attribution (`OpenStreetMap · ODbL`) and actions
+  *Показати на карті* / *Закрити*.
+- **Nearest-POI search**: `NearestPoiSearch` computes haversine distances,
+  bounding boxes and deterministic ranking (distance, then id) and is shared
+  with place search. `PoiRepository.nearest` pre-filters with the Room
+  bounding-box query and ranks exact distances; the panel lists the nearest
+  POIs around the active position and unit tests verify ordering on Kyiv test
+  coordinates.
+- **States**: importing, pack missing, ready with visible count, empty
+  viewport / filtered-out categories, error with retry, and layer hidden.
+  Viewport queries are debounced by 150 ms and read only the POIs inside the
+  visible map bounds.
 
 ## See also
 

@@ -13,7 +13,7 @@
 
 ## Relationships
 
-- [.query](query.md) (1 shared connections)
+- [StozharTypeConverters](StozharTypeConverters.md) (1 shared connections)
 
 ## Source Files
 

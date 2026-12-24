@@ -1,32 +1,29 @@
 # PoiDao
 
-> 8 nodes · cohesion 0.39
+> 7 nodes · cohesion 0.43
 
 ## Key Concepts
 
-- **ToolsScreen()** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
-- **ToolsTabBar()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
-- **ToolsScreen.kt** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
-- **BoxContent()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
-- **ToolsTab** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
-- **Modifier** (2 connections)
-- **String** (1 connections)
-- **Boolean** (1 connections)
+- **FileFreeSpaceChecker** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
+- **FreeSpaceChecker** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
+- **.usableBytes()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
+- **.usableBytes()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
+- **FreeSpace.kt** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
+- **File** (2 connections)
+- **Long** (2 connections)
 
 ## Relationships
 
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
-- [CompassScreen.kt](CompassScreen.kt.md) (1 shared connections)
-- [FlashlightScreen.kt](FlashlightScreen.kt.md) (1 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 22 (85%)
-- INFERRED: 4 (15%)
+- EXTRACTED: 18 (95%)
+- INFERRED: 1 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

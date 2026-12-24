@@ -1,4 +1,4 @@
-# DownloadCoordinator
+# PoiRepository
 
 > 5 nodes · cohesion 0.50
 

@@ -1,6 +1,6 @@
 # InMemorySharedPreferences
 
-> 35 nodes · cohesion 0.14
+> 34 nodes · cohesion 0.14
 
 ## Key Concepts
 
@@ -21,7 +21,6 @@
 - **.`concurrent save saveAll and delete preserve all surviving pack ids`()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **.getLong()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **Boolean** (4 connections)
-- **.contains()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **.clear()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **SharedPreferencesUpdateCheckStoreTest.kt** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **SharedPreferencesUpdateCheckStoreTest** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
@@ -29,14 +28,15 @@
 - **.getStringSet()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **.getInt()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **.getFloat()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
-- *... and 10 more nodes in this community*
+- **.getBoolean()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- *... and 9 more nodes in this community*
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (10 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (9 shared connections)
 - [BenchmarkActivity](BenchmarkActivity.md) (2 shared connections)
-- [LibraryPreferencesStore](LibraryPreferencesStore.md) (2 shared connections)
-- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
+- [LibraryBookmark](LibraryBookmark.md) (2 shared connections)
+- [PoiRepository](PoiRepository.md) (1 shared connections)
 
 ## Source Files
 
@@ -44,8 +44,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 166 (93%)
-- INFERRED: 13 (7%)
+- EXTRACTED: 165 (93%)
+- INFERRED: 12 (7%)
 - AMBIGUOUS: 0 (0%)
 
 ---

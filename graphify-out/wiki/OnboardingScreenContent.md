@@ -21,7 +21,7 @@
 ## Relationships
 
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
-- [OnboardingFeedbackVisibilityTest](OnboardingFeedbackVisibilityTest.md) (2 shared connections)
+- [OnboardingModels.kt](OnboardingModels.kt.md) (2 shared connections)
 - [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)

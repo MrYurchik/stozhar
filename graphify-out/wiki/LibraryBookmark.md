@@ -1,4 +1,4 @@
-# LibraryPreferencesStore
+# LibraryBookmark
 
 > 31 nodes · cohesion 0.11
 

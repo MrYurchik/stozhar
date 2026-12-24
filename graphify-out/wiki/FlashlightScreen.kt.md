@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [PoiDao](PoiDao.md) (1 shared connections)
+- [AppLog](AppLog.md) (1 shared connections)
 
 ## Source Files
 

@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [MapReadyViewport](MapReadyViewport.md) (4 shared connections)
+- [SourceEntry](SourceEntry.md) (4 shared connections)
 - [LibraryResource](LibraryResource.md) (3 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (2 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (2 shared connections)

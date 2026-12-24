@@ -20,7 +20,7 @@
 ## Relationships
 
 - [ZimItem](ZimItem.md) (12 shared connections)
-- [CoordinatesUiState](CoordinatesUiState.md) (10 shared connections)
+- [LibraryRepositorySuggestionTest](LibraryRepositorySuggestionTest.md) (10 shared connections)
 - [ZimArchive](ZimArchive.md) (1 shared connections)
 
 ## Source Files

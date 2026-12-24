@@ -1,4 +1,4 @@
-# MapScreen
+# MapPositionControls.kt
 
 > 20 nodes · cohesion 0.19
 
@@ -29,9 +29,9 @@
 
 - [MapScreenContent](MapScreenContent.md) (7 shared connections)
 - [LocationModels.kt](LocationModels.kt.md) (3 shared connections)
-- [MapEngine](MapEngine.md) (1 shared connections)
+- [MapEngineState](MapEngineState.md) (1 shared connections)
 - [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (1 shared connections)
-- [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (1 shared connections)
+- [MapsforgeMapEngine](MapsforgeMapEngine.md) (1 shared connections)
 - [MapEngineStateController](MapEngineStateController.md) (1 shared connections)
 
 ## Source Files
@@ -42,8 +42,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 73 (83%)
-- INFERRED: 15 (17%)
+- EXTRACTED: 75 (85%)
+- INFERRED: 13 (15%)
 - AMBIGUOUS: 0 (0%)
 
 ---

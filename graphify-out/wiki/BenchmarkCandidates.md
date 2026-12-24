@@ -14,7 +14,7 @@
 
 ## Relationships
 
-- [MgrsConverter](MgrsConverter.md) (1 shared connections)
+- [PoiOverlayLayer](PoiOverlayLayer.md) (1 shared connections)
 
 ## Source Files
 
