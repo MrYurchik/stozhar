@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 in review).
+Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-405 in review).
 
 ### E0. Infrastructure
 
@@ -70,7 +70,7 @@ Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 in review).
 | APP-402 | Library screen | APP-101, APP-401 | TODO | List, search, read, bookmarks |
 | APP-403 | Guides format | APP-004, APP-102 | REVIEW | Branch `feat/APP-403-guides-format`; `content/guides/` format, verbatim verifier and alpha/release asset gate, PR open |
 | APP-404 | Guide content | APP-403 | REVIEW | Branch `feat/APP-404-guides-content`; 7 verbatim MoH/DSNS guides, dual verification recorded in `docs/guides-content.md`, PR open |
-| APP-405 | Guides screen | APP-101, APP-103, APP-403 | TODO | Cards, search, emergency numbers |
+| APP-405 | Guides screen | APP-101, APP-103, APP-403 | REVIEW | Branch `feat/APP-405-guides-screen`; Room schema v4 `guides` + `guides_fts`, `:feature:guides` UI wired into `:app` (topics, FTS5 search, step-by-step cards, emergency numbers, source/date display, <= 2 taps to critical guide), PR open |
 
 ### E5. Tools
 

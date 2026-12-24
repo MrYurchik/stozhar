@@ -30,8 +30,8 @@
 
 ## Relationships
 
-- [.fetchRange](fetchRange.md) (7 shared connections)
-- [Community 32](Community_32.md) (3 shared connections)
+- [SourceVersion](SourceVersion.md) (7 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files

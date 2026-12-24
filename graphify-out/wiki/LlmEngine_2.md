@@ -35,7 +35,7 @@
 - .engineWithFake() `EXTRACTED`
 - Generation `EXTRACTED`
 - Boolean `EXTRACTED`
-- String `EXTRACTED`
+- [String](String.md) `EXTRACTED`
 - Long `EXTRACTED`
 
 ---

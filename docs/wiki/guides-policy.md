@@ -115,6 +115,17 @@ bilingual PDF with layout-dependent text layers. PLAN.md section 7 requires an
 owner decision for ambiguous PDF recognition, so a PDF source needs owner
 approval before it becomes a guide.
 
+## In-app Guides screen (APP-405)
+
+`:feature:guides` is wired into `:app` (`GuidesScreen` at route `guides` and `GuideDetailScreen` at `guides/{guideId}`), reachable in one tap from the Home screen button (`home_guides_button`). On first load `GuideAssetRepository` parses the variant-filtered `assets/guides/index.json` manifest, strips frontmatter without modifying the verbatim body, and upserts guides into Room (`guides` + `guides_fts`, schema v4) while removing stale rows omitted by the current build variant.
+
+- **Topics**: horizontal `FilterChip` row (`All` + `GuideDomain.entries`).
+- **Search**: offline Room FTS5 prefix search over Ukrainian titles and bodies (`GuideSearch`), ordered with critical guides first, then BM25 relevance.
+- **Step-by-step cards**: `GuideMarkdownParser` maps headings, numbered steps, bullets and paragraphs verbatim; numbered steps render as high-contrast `StepCardView` cards.
+- **Emergency numbers**: `EmergencyNumbersBar` shows 112, 101, 102, 103 and 104 and opens the system dialer (`ACTION_DIAL`, never auto-calls).
+- **Source and date display**: list cards show source host and `source_date`; the detail screen shows `source_date`, `retrieved_at`, verification status badge, `source_url` and an open-original button.
+- **Two-tap access**: Tap 1 on Home opens the guides list with critical guides sorted first; Tap 2 opens the critical guide detail screen.
+
 ## Topics in scope
 
 Pre-medical aid, shelling/attack response, blackout, chemical and radiation
