@@ -23,7 +23,7 @@
 - fromSpec() `EXTRACTED`
 - .backupFile() `EXTRACTED`
 - .spec() `EXTRACTED`
-- [String](String.md) `EXTRACTED`
+- String `EXTRACTED`
 - fromVersion() `EXTRACTED`
 - .deletePart() `EXTRACTED`
 - .partSize() `EXTRACTED`

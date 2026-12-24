@@ -31,7 +31,7 @@
 ## Relationships
 
 - [SourceCheckException](SourceCheckException.md) (7 shared connections)
-- [create](create.md) (3 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files

@@ -25,7 +25,7 @@
 ## Relationships
 
 - [GenerationParams](GenerationParams.md) (6 shared connections)
-- [LlmModels.kt](LlmModels.kt.md) (5 shared connections)
+- [PacksViewModel](PacksViewModel.md) (5 shared connections)
 - [LlmEngineTest](LlmEngineTest.md) (3 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (1 shared connections)
 

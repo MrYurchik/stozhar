@@ -26,7 +26,7 @@
 
 - [LlmEngine](LlmEngine.md) (6 shared connections)
 - [LlmEngineTest](LlmEngineTest.md) (5 shared connections)
-- [LlmModels.kt](LlmModels.kt.md) (2 shared connections)
+- [PacksViewModel](PacksViewModel.md) (2 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (2 shared connections)
 
 ## Source Files

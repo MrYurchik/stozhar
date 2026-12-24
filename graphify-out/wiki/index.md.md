@@ -4,18 +4,18 @@
 
 ## Key Concepts
 
-- **index.md** (18 connections) — `docs/wiki/index.md`
-- **architecture.md** (15 connections) — `docs/wiki/architecture.md`
+- **index.md** (20 connections) — `docs/wiki/index.md`
+- **architecture.md** (16 connections) — `docs/wiki/architecture.md`
 - **data-sources.md** (10 connections) — `docs/wiki/data-sources.md`
 - **workflow.md** (9 connections) — `docs/wiki/workflow.md`
 - **AGENTS.md** (8 connections) — `AGENTS.md`
 - **domain-model.md** (7 connections) — `docs/wiki/domain-model.md`
+- **sources-module.md** (7 connections) — `docs/wiki/sources-module.md`
+- **downloads-module.md** (6 connections) — `docs/wiki/downloads-module.md`
 - **owner-build.md** (6 connections) — `docs/wiki/owner-build.md`
-- **sources-module.md** (6 connections) — `docs/wiki/sources-module.md`
-- **downloads-module.md** (5 connections) — `docs/wiki/downloads-module.md`
+- **ui-shell.md** (6 connections) — `docs/wiki/ui-shell.md`
 - **local-ai.md** (5 connections) — `docs/wiki/local-ai.md`
 - **shelters.md** (5 connections) — `docs/wiki/shelters.md`
-- **ui-shell.md** (5 connections) — `docs/wiki/ui-shell.md`
 - **STATUS.md** (4 connections) — `docs/STATUS.md`
 - **database.md** (4 connections) — `docs/wiki/database.md`
 - **device-profile.md** (4 connections) — `docs/wiki/device-profile.md`
@@ -59,7 +59,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 118 (100%)
+- EXTRACTED: 124 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
