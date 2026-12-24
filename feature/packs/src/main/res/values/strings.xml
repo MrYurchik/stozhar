@@ -139,5 +139,7 @@
     <string name="onboarding_msg_no_storage">Недостатньо вільного місця для жодного набору. Звільніть пам’ять пристрою або пропустіть цей крок.</string>
     <string name="onboarding_msg_offline">Немає підключення до мережі. Підключіться до інтернету для завантаження або пропустіть цей крок.</string>
     <string name="onboarding_msg_partial_failure">Запущено завантажень: %1$d, помилок: %2$d. Перевірте стан у розділі пакетів.</string>
+    <string name="onboarding_msg_partial_offline">Запущено завантажень: %1$d, пропущено без мережі: %2$d. Перевірте стан у розділі пакетів.</string>
+    <string name="onboarding_msg_partial_failure_and_offline">Запущено завантажень: %1$d, помилок: %2$d, пропущено без мережі: %3$d. Перевірте стан у розділі пакетів.</string>
     <string name="onboarding_msg_start_failed">Не вдалося підготувати завантаження обраного набору.</string>
 </resources>

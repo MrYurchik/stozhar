@@ -157,10 +157,11 @@ object OnboardingBundleCalculator {
 
             val allInstalled = downloadablePackIds.isEmpty()
             val requiredStorageBytes =
-                if (remainingDownloadBytes > 0L) {
-                    remainingDownloadBytes + safeHeadroomBytes
-                } else {
-                    0L
+                when {
+                    allInstalled -> 0L
+                    remainingDownloadBytes > 0L -> remainingDownloadBytes + safeHeadroomBytes
+                    unknownSizeCount > 0 -> safeHeadroomBytes
+                    else -> 0L
                 }
             val fitsStorage = requiredStorageBytes <= safeFreeBytes
             val shortfallBytes = (requiredStorageBytes - safeFreeBytes).coerceAtLeast(0L)

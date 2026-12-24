@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
@@ -20,6 +21,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import ua.stozhar.core.ui.theme.StozharDimens
 
@@ -31,14 +33,18 @@ internal fun BundleCard(
 ) {
     val borderColor = bundleBorderColor(bundle = bundle, isSelected = isSelected)
     val borderWidth = if (isSelected && bundle.fitsStorage) 2.dp else 1.dp
+    val selected = isSelected && bundle.fitsStorage
 
     Surface(
-        onClick = onSelect,
-        enabled = bundle.fitsStorage,
         modifier =
             Modifier
                 .fillMaxWidth()
-                .testTag("onboarding_bundle_${bundle.id.name.lowercase()}"),
+                .selectable(
+                    selected = selected,
+                    enabled = bundle.fitsStorage,
+                    role = Role.RadioButton,
+                    onClick = onSelect,
+                ).testTag("onboarding_bundle_${bundle.id.name.lowercase()}"),
         shape = RoundedCornerShape(StozharDimens.CardCorner),
         color = MaterialTheme.colorScheme.surface,
         border = BorderStroke(borderWidth, borderColor),
@@ -47,7 +53,7 @@ internal fun BundleCard(
             modifier = Modifier.padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
-            BundleCardHeader(bundle = bundle, isSelected = isSelected, onSelect = onSelect)
+            BundleCardHeader(bundle = bundle, isSelected = isSelected)
             Text(
                 text = stringResource(bundleDescriptionRes(bundle.id)),
                 style = MaterialTheme.typography.bodyMedium,
@@ -62,7 +68,6 @@ internal fun BundleCard(
 private fun BundleCardHeader(
     bundle: OnboardingBundleUiModel,
     isSelected: Boolean,
-    onSelect: () -> Unit,
 ) {
     val titleColor =
         if (bundle.fitsStorage) {
@@ -76,7 +81,7 @@ private fun BundleCardHeader(
     ) {
         RadioButton(
             selected = isSelected && bundle.fitsStorage,
-            onClick = onSelect,
+            onClick = null,
             enabled = bundle.fitsStorage,
         )
         Spacer(modifier = Modifier.width(8.dp))

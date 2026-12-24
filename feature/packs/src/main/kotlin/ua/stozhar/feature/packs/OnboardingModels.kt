@@ -23,6 +23,7 @@ sealed interface OnboardingMessage {
     data class StartPartialFailure(
         val startedCount: Int,
         val failedCount: Int,
+        val offlineCount: Int = 0,
     ) : OnboardingMessage
 
     data object StartFailed : OnboardingMessage

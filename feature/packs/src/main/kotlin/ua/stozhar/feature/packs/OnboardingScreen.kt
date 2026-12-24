@@ -249,11 +249,14 @@ private fun OnboardingMessageBanner(
             }
 
             is OnboardingMessage.StartPartialFailure -> {
-                stringResource(
-                    R.string.onboarding_msg_partial_failure,
-                    message.startedCount,
-                    message.failedCount,
-                )
+                val (s, f, o) = Triple(message.startedCount, message.failedCount, message.offlineCount)
+                if (o > 0 && f > 0) {
+                    stringResource(R.string.onboarding_msg_partial_failure_and_offline, s, f, o)
+                } else if (o > 0) {
+                    stringResource(R.string.onboarding_msg_partial_offline, s, o)
+                } else {
+                    stringResource(R.string.onboarding_msg_partial_failure, s, f)
+                }
             }
 
             OnboardingMessage.StartFailed -> {

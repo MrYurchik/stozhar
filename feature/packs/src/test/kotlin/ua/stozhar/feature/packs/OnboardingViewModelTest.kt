@@ -15,6 +15,7 @@ import ua.stozhar.core.download.PackUpdateInfo
 import ua.stozhar.core.model.Abi
 import ua.stozhar.core.model.DataSource
 import ua.stozhar.core.model.DeviceProfile
+import ua.stozhar.core.model.PackState
 import ua.stozhar.core.model.PackType
 import ua.stozhar.core.model.SourceType
 import ua.stozhar.core.model.UpdateSignal
@@ -99,6 +100,101 @@ class OnboardingViewModelTest {
     }
 
     @Test
+    fun `refreshed device profile survives subsequent flow emissions`() {
+        val gateway = FakeOnboardingGateway(freeStorageBytes = 100_000_000L, totalRamBytes = 4L * 1024 * 1024 * 1024)
+        val viewModel = newViewModel(gateway)
+
+        assertNull(viewModel.uiState.value.selectedBundleId)
+
+        val updatedFree = 10L * 1024 * 1024 * 1024
+        val updatedRam = 8L * 1024 * 1024 * 1024
+        gateway.freeStorageBytes = updatedFree
+        gateway.totalRamBytes = updatedRam
+        viewModel.refreshEnvironment()
+
+        assertEquals(updatedFree, viewModel.uiState.value.freeStorageBytes)
+        assertEquals(updatedRam, viewModel.uiState.value.totalRamBytes)
+        assertEquals(OnboardingBundleId.RECOMMENDED, viewModel.uiState.value.selectedBundleId)
+
+        // Emit a new downloads snapshot and confirm refreshed profile is retained.
+        gateway.downloads.value =
+            listOf(
+                DownloadRecord(
+                    packId = "settlements-ukraine",
+                    sourceId = "src-settlements-ukraine",
+                    url = "https://example.org/settlements-ukraine",
+                    fileName = "settlements-ukraine.bin",
+                    versionValue = "v1",
+                    totalBytes = 2_397_717L,
+                    downloadedBytes = 1_000_000L,
+                    state = PackState.DOWNLOADING,
+                ),
+            )
+
+        assertEquals(updatedFree, viewModel.uiState.value.freeStorageBytes)
+        assertEquals(updatedRam, viewModel.uiState.value.totalRamBytes)
+        assertEquals(OnboardingBundleId.RECOMMENDED, viewModel.uiState.value.selectedBundleId)
+    }
+
+    @Test
+    fun `partial start failure stays on screen without completing onboarding`() {
+        val gateway =
+            FakeOnboardingGateway(
+                freeStorageBytes = 10L * 1024 * 1024 * 1024,
+                startResult = OnboardingStartResult(startedCount = 2, offlineCount = 0, failedCount = 1),
+            )
+        val viewModel = newViewModel(gateway)
+
+        viewModel.startSelectedBundle()
+
+        assertFalse(gateway.completed)
+        assertFalse(viewModel.uiState.value.completed)
+        assertFalse(viewModel.uiState.value.openPacksOnComplete)
+        assertEquals(
+            OnboardingMessage.StartPartialFailure(startedCount = 2, failedCount = 1, offlineCount = 0),
+            viewModel.uiState.value.message,
+        )
+    }
+
+    @Test
+    fun `mid-loop offline start reports skipped offline packs without completing`() {
+        val gateway =
+            FakeOnboardingGateway(
+                freeStorageBytes = 10L * 1024 * 1024 * 1024,
+                startResult = OnboardingStartResult(startedCount = 1, offlineCount = 2, failedCount = 0),
+            )
+        val viewModel = newViewModel(gateway)
+
+        viewModel.startSelectedBundle()
+
+        assertFalse(gateway.completed)
+        assertFalse(viewModel.uiState.value.completed)
+        assertFalse(viewModel.uiState.value.openPacksOnComplete)
+        assertTrue(viewModel.uiState.value.isOffline)
+        assertEquals(
+            OnboardingMessage.StartPartialFailure(startedCount = 1, failedCount = 0, offlineCount = 2),
+            viewModel.uiState.value.message,
+        )
+    }
+
+    @Test
+    fun `illegal state during start reports start failed`() {
+        val gateway =
+            FakeOnboardingGateway(
+                freeStorageBytes = 10L * 1024 * 1024 * 1024,
+                throwOnStart = IllegalStateException("workmanager unavailable"),
+            )
+        val viewModel = newViewModel(gateway)
+
+        viewModel.startSelectedBundle()
+
+        assertFalse(gateway.completed)
+        assertFalse(viewModel.uiState.value.completed)
+        assertFalse(viewModel.uiState.value.isStartingDownloads)
+        assertEquals(OnboardingMessage.StartFailed, viewModel.uiState.value.message)
+    }
+
+    @Test
     fun `registry load failure recovers on retry`() {
         val gateway = FakeOnboardingGateway(freeStorageBytes = 10L * 1024 * 1024 * 1024, failLoad = true)
         val viewModel = newViewModel(gateway)
@@ -122,8 +218,11 @@ class OnboardingViewModelTest {
 
     private class FakeOnboardingGateway(
         var freeStorageBytes: Long,
+        var totalRamBytes: Long = 6L * 1024 * 1024 * 1024,
         var offline: Boolean = false,
         var failLoad: Boolean = false,
+        var startResult: OnboardingStartResult? = null,
+        var throwOnStart: Throwable? = null,
     ) : OnboardingGateway {
         val downloads = MutableStateFlow<List<DownloadRecord>>(emptyList())
         val updates = MutableStateFlow<List<PackUpdateInfo>>(emptyList())
@@ -147,7 +246,7 @@ class OnboardingViewModelTest {
 
         override suspend fun readDeviceProfile(): DeviceProfile =
             DeviceProfile(
-                totalRamBytes = 6L * 1024 * 1024 * 1024,
+                totalRamBytes = totalRamBytes,
                 availableRamBytes = 3L * 1024 * 1024 * 1024,
                 abi = Abi.ARM64_V8A,
                 freeStorageBytes = freeStorageBytes,
@@ -160,11 +259,16 @@ class OnboardingViewModelTest {
         override fun isOffline(): Boolean = offline
 
         override suspend fun startBundleDownload(packIds: List<String>): OnboardingStartResult {
-            if (offline) {
-                return OnboardingStartResult(startedCount = 0, offlineCount = packIds.size, failedCount = 0)
-            }
-            startedPackIds = packIds
-            return OnboardingStartResult(startedCount = packIds.size, offlineCount = 0, failedCount = 0)
+            throwOnStart?.let { throw it }
+            val result =
+                startResult
+                    ?: if (offline) {
+                        OnboardingStartResult(startedCount = 0, offlineCount = packIds.size, failedCount = 0)
+                    } else {
+                        startedPackIds = packIds
+                        OnboardingStartResult(startedCount = packIds.size, offlineCount = 0, failedCount = 0)
+                    }
+            return result
         }
 
         override fun isCompleted(): Boolean = completed

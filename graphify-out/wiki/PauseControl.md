@@ -39,9 +39,9 @@
 - [.runDownload](runDownload.md) (3 shared connections)
 - [.run](run.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
-- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (1 shared connections)
 - [.writeFile](writeFile.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
 
 ## Source Files
 

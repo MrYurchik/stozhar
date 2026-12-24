@@ -19,6 +19,7 @@ import kotlinx.coroutines.withContext
 import ua.stozhar.core.download.DownloadPolicy
 import ua.stozhar.core.download.DownloadRecord
 import ua.stozhar.core.download.PackUpdateInfo
+import ua.stozhar.core.model.DeviceProfile
 import ua.stozhar.core.sources.SourceEntry
 import ua.stozhar.core.sources.SourceRegistryException
 import java.io.IOException
@@ -40,6 +41,7 @@ class OnboardingViewModel(
 
     private var observeJob: Job? = null
     private var entries: List<SourceEntry> = emptyList()
+    private var latestDeviceProfile: DeviceProfile? = null
     private var latestDownloads: List<DownloadRecord> = emptyList()
     private var latestUpdates: List<PackUpdateInfo> = emptyList()
 
@@ -70,6 +72,7 @@ class OnboardingViewModel(
                 } catch (ignored: IllegalStateException) {
                     return@launch
                 }
+            latestDeviceProfile = profile
             applySnapshot(
                 freeStorageBytes = profile.freeStorageBytes,
                 totalRamBytes = profile.totalRamBytes,
@@ -125,6 +128,12 @@ class OnboardingViewModel(
                         offlineCount = 0,
                         failedCount = bundle.downloadablePackIds.size,
                     )
+                } catch (ignored: IllegalStateException) {
+                    OnboardingStartResult(
+                        startedCount = 0,
+                        offlineCount = 0,
+                        failedCount = bundle.downloadablePackIds.size,
+                    )
                 }
             applyStartResult(result)
         }
@@ -146,13 +155,17 @@ class OnboardingViewModel(
             }
 
             result.startedCount > 0 -> {
-                gateway.markCompleted()
                 _uiState.update {
                     it.copy(
                         isStartingDownloads = false,
-                        isOffline = offline,
-                        message = OnboardingMessage.StartPartialFailure(result.startedCount, result.failedCount),
-                        openPacksOnComplete = true,
+                        isOffline = offline || result.offlineCount > 0,
+                        message =
+                            OnboardingMessage.StartPartialFailure(
+                                startedCount = result.startedCount,
+                                failedCount = result.failedCount,
+                                offlineCount = result.offlineCount,
+                            ),
+                        openPacksOnComplete = false,
                     )
                 }
             }
@@ -225,6 +238,7 @@ class OnboardingViewModel(
                         return@launch
                     }
                 entries = loadedEntries
+                latestDeviceProfile = profile
                 combine(
                     gateway.observeDownloads(),
                     gateway.observeUpdates(),
@@ -233,9 +247,10 @@ class OnboardingViewModel(
                 }.collect { (downloads, updates) ->
                     latestDownloads = downloads
                     latestUpdates = updates
+                    val currentProfile = latestDeviceProfile ?: profile
                     applySnapshot(
-                        freeStorageBytes = profile.freeStorageBytes,
-                        totalRamBytes = profile.totalRamBytes,
+                        freeStorageBytes = currentProfile.freeStorageBytes,
+                        totalRamBytes = currentProfile.totalRamBytes,
                         downloads = downloads,
                         updates = updates,
                     )

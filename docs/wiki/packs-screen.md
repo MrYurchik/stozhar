@@ -51,7 +51,9 @@ tab in `:app`.
 
 `:feature:packs` also provides `OnboardingScreen` (`ONBOARDING_ROUTE = "onboarding"`),
 reachable from the Home screen and from the Packs management screen without
-blocking the Home start destination.
+blocking the Home start destination. Automatic first-run launch based on
+`OnboardingPrefs.isCompleted()` is intentionally deferred and is not yet wired
+into `:app`'s `startDestination`.
 
 | Path | Purpose |
 |---|---|

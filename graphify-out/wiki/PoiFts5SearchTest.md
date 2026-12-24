@@ -1,53 +1,50 @@
 # PoiFts5SearchTest
 
-> 54 nodes · cohesion 0.07
+> 16 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **PoiFts5SearchTest** (19 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.samplePois()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.search()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **PoiDao** (12 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- **PoiEntity** (11 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
-- **StozharDatabase** (9 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **.pharmacy()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.requireQuery()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.observeSearch()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- **PoiFts5Schema** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **builder()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **create()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **.keepsFts5IndexInSyncOnUpdateAndDelete()** (4 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **List** (4 connections)
-- **.search()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- **.onCreate()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **.create()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **String** (3 connections)
-- **.doesNotMixUkrainianAndLatinTokens()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.findsUkrainianPoiByAddress()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.findsUkrainianPoiByNameWithCaseInsensitivePrefix()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.observesSearchResultsAsFlow()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.persistsIndexedPoisAcrossDatabaseReopen()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.requiresAllTermsAndSearchesAcrossNameAndAddress()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.returnsEmptyResultsForBlankOrUnknownText()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- *... and 29 more nodes in this community*
+- **SourceEntry** (27 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **OverpassEntry** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **BundledEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **KiwixEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **SourceEntry.kt** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **BundledSourceAdapter** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **.`keeps entry invariants when constructed directly`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **Long** (4 connections)
+- **String** (4 connections)
+- **SourceAdapters** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **SourceAdapters.kt** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **BundledSourceAdapter.kt** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **String** (1 connections)
 
 ## Relationships
 
-- [GuideEntity](GuideEntity.md) (2 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [DataSource](DataSource.md) (13 shared connections)
+- [SourceCheckException](SourceCheckException.md) (7 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (5 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (3 shared connections)
+- [PackVersion](PackVersion.md) (2 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
+- [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
+- [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 206 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 91 (87%)
+- INFERRED: 14 (13%)
 - AMBIGUOUS: 0 (0%)
 
 ---

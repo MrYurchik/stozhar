@@ -163,6 +163,59 @@ class OnboardingBundleCalculatorTest {
         assertTrue(minimal.fitsStorage)
     }
 
+    @Test
+    fun `all unknown size downloadable bundle requires headroom storage`() {
+        val entries = sampleRegistry()
+        val headroom = 32L * 1024 * 1024
+        val downloads =
+            listOf(
+                "settlements-ukraine",
+                "map-ukraine",
+                "poi-ukraine",
+                "ai-model-qwen3-1-7b-q8",
+            ).map { packId ->
+                DownloadRecord(
+                    packId = packId,
+                    sourceId = "src-$packId",
+                    url = "https://example.org/$packId",
+                    fileName = "$packId.bin",
+                    versionValue = "v1",
+                    totalBytes = 100L,
+                    downloadedBytes = 100L,
+                    state = PackState.INSTALLED,
+                )
+            }
+
+        val insufficient =
+            OnboardingBundleCalculator.buildBundles(
+                entries = entries,
+                downloads = downloads,
+                updates = emptyList(),
+                freeStorageBytes = 0L,
+                headroomBytes = headroom,
+            )
+        val recommendedInsufficient = insufficient.first { it.id == OnboardingBundleId.RECOMMENDED }
+        assertFalse(recommendedInsufficient.allInstalled)
+        assertEquals(0L, recommendedInsufficient.remainingDownloadBytes)
+        assertEquals(1, recommendedInsufficient.unknownSizeCount)
+        assertEquals(headroom, recommendedInsufficient.requiredStorageBytes)
+        assertFalse(recommendedInsufficient.fitsStorage)
+        assertEquals(headroom, recommendedInsufficient.shortfallBytes)
+
+        val sufficient =
+            OnboardingBundleCalculator.buildBundles(
+                entries = entries,
+                downloads = downloads,
+                updates = emptyList(),
+                freeStorageBytes = headroom,
+                headroomBytes = headroom,
+            )
+        val recommendedSufficient = sufficient.first { it.id == OnboardingBundleId.RECOMMENDED }
+        assertEquals(headroom, recommendedSufficient.requiredStorageBytes)
+        assertTrue(recommendedSufficient.fitsStorage)
+        assertEquals(0L, recommendedSufficient.shortfallBytes)
+    }
+
     private fun sampleRegistry(): List<SourceEntry> {
         val routes =
             listOf(

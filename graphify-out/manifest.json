@@ -1,1352 +1,1407 @@
 {
   ".github/ISSUE_TEMPLATE/bug_report.yml": {
-    "mtime": 1798100919.6077952,
+    "mtime": 1798102673.8028436,
     "ast_hash": "3bf9711ebb31decf0fb8b30abc5e0672",
     "semantic_hash": "3bf9711ebb31decf0fb8b30abc5e0672"
   },
   ".github/PULL_REQUEST_TEMPLATE.md": {
-    "mtime": 1798100919.6087682,
+    "mtime": 1798102673.8028436,
     "ast_hash": "4f17b2f30e48bb3ddea34e44846ea870",
     "semantic_hash": "4f17b2f30e48bb3ddea34e44846ea870"
   },
   "README.md": {
-    "mtime": 1798100919.6127684,
+    "mtime": 1798102673.807126,
     "ast_hash": "287a9766da3c4b2fd5d3f22c6f57f9e6",
     "semantic_hash": "287a9766da3c4b2fd5d3f22c6f57f9e6"
   },
   "docs/STATUS.md": {
-    "mtime": 1798101129.943609,
-    "ast_hash": "30d332df70a78969979ceb8b5b36694c",
+    "mtime": 1798102797.8719883,
+    "ast_hash": "7aeba8e3195c1fa592d958993aa9fdd8",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
-    "mtime": 1798100919.7017689,
+    "mtime": 1798102673.955127,
     "ast_hash": "fbb03825d56bf8c3ef9c5b40ff451b25",
     "semantic_hash": "fbb03825d56bf8c3ef9c5b40ff451b25"
   },
   "docs/adr/template.md": {
-    "mtime": 1798100919.702769,
+    "mtime": 1798102673.957127,
     "ast_hash": "6b414987e6ac415de0055a79af564cf5",
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798100919.703769,
-    "ast_hash": "ba7113964a58c5d5535fee67ef0a5ff1",
+    "mtime": 1798102797.8729882,
+    "ast_hash": "7743a4d5f823c84a21b7eecdfff8ea5e",
     "semantic_hash": ""
   },
   "docs/wiki/data-sources.md": {
-    "mtime": 1798100919.7045033,
+    "mtime": 1798102673.958951,
     "ast_hash": "f11a554bfe765667eeb8fbb63465bd21",
     "semantic_hash": "f11a554bfe765667eeb8fbb63465bd21"
   },
   "docs/wiki/decisions.md": {
-    "mtime": 1798100919.7045033,
+    "mtime": 1798102673.9591272,
     "ast_hash": "66bf9a2dc6db9fec4d31f9f28a3c7bc3",
     "semantic_hash": "66bf9a2dc6db9fec4d31f9f28a3c7bc3"
   },
   "docs/wiki/graphify.md": {
-    "mtime": 1798100919.704769,
+    "mtime": 1798102673.961127,
     "ast_hash": "3ef3f10fc1188d381e3a26ede9bced84",
     "semantic_hash": "3ef3f10fc1188d381e3a26ede9bced84"
   },
   "docs/wiki/guides-policy.md": {
-    "mtime": 1798100919.704769,
+    "mtime": 1798102673.9621272,
     "ast_hash": "798d0280b134c7ed6dd7c716ef218bb9",
     "semantic_hash": ""
   },
   "docs/wiki/index.md": {
-    "mtime": 1798100919.705769,
-    "ast_hash": "ddd967ca1b78744f8a23abffe94eccb1",
+    "mtime": 1798102797.8729882,
+    "ast_hash": "eb900cba6ca4fac2498b1ace6de91d27",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
-    "mtime": 1798100919.707769,
+    "mtime": 1798102673.9681273,
     "ast_hash": "1fecea5518da2c3625586c46318a519e",
     "semantic_hash": "1fecea5518da2c3625586c46318a519e"
   },
   "AGENTS.md": {
-    "mtime": 1798100919.6117682,
+    "mtime": 1798102673.807126,
     "ast_hash": "3ec6107a0067b7cd1e3a49955b4b9da3",
     "semantic_hash": "3ec6107a0067b7cd1e3a49955b4b9da3"
   },
   "app/build.gradle.kts": {
-    "mtime": 1798100919.6147683,
-    "ast_hash": "69597eca5f5821bc17b614561c65fb7a",
+    "mtime": 1798102797.8669882,
+    "ast_hash": "b3c4e4c9d4758404ff423488bfa0edbc",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt": {
-    "mtime": 1798100919.6196969,
+    "mtime": 1798102673.816608,
     "ast_hash": "5413920f3ede73fbee8f53904d9011f1",
     "semantic_hash": "5413920f3ede73fbee8f53904d9011f1"
   },
   "app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt": {
-    "mtime": 1798100919.6199458,
+    "mtime": 1798102673.817126,
     "ast_hash": "52d85c4f20eedb738721d281093717f3",
     "semantic_hash": "52d85c4f20eedb738721d281093717f3"
   },
   "build.gradle.kts": {
-    "mtime": 1798100919.6337686,
+    "mtime": 1798102673.837579,
     "ast_hash": "0f5d51d3c271c0fea623cca396c5216d",
     "semantic_hash": "0f5d51d3c271c0fea623cca396c5216d"
   },
   "core/database/build.gradle.kts": {
-    "mtime": 1798100919.6435833,
+    "mtime": 1798102673.8557034,
     "ast_hash": "ea7d9a3a7ba335ba2baadba4c9f162da",
     "semantic_hash": ""
   },
   "core/device/build.gradle.kts": {
-    "mtime": 1798100919.6536222,
+    "mtime": 1798102673.8761265,
     "ast_hash": "6b44af7ad7431fe2c20c9d7bc444059d",
     "semantic_hash": "6b44af7ad7431fe2c20c9d7bc444059d"
   },
   "core/download/build.gradle.kts": {
-    "mtime": 1798100919.6558843,
+    "mtime": 1798102673.8818042,
     "ast_hash": "3dfb65bd0f1bdebdb200d9fb2d75b347",
     "semantic_hash": ""
   },
   "core/llm/build.gradle.kts": {
-    "mtime": 1798100919.6727688,
+    "mtime": 1798102673.8991268,
     "ast_hash": "0d3916bee7aac692a1266c596336e25e",
     "semantic_hash": ""
   },
   "core/model/build.gradle.kts": {
-    "mtime": 1798100919.6797688,
+    "mtime": 1798102673.9111269,
     "ast_hash": "7e86f44d3789dfd7b22dd5a075348094",
     "semantic_hash": "7e86f44d3789dfd7b22dd5a075348094"
   },
   "core/rag/build.gradle.kts": {
-    "mtime": 1798100919.6827688,
+    "mtime": 1798102673.9251268,
     "ast_hash": "18f5acc58b36c8a7e03b38095ea4c162",
     "semantic_hash": "18f5acc58b36c8a7e03b38095ea4c162"
   },
   "core/sources/build.gradle.kts": {
-    "mtime": 1798100919.6839988,
+    "mtime": 1798102673.926127,
     "ast_hash": "b3837fb3009b07fed5a05106b1af6b88",
     "semantic_hash": "b3837fb3009b07fed5a05106b1af6b88"
   },
   "core/ui/build.gradle.kts": {
-    "mtime": 1798100919.691769,
+    "mtime": 1798102673.940127,
     "ast_hash": "60f17890d37b69a5fb532ef848faee61",
     "semantic_hash": "60f17890d37b69a5fb532ef848faee61"
   },
   "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt": {
-    "mtime": 1798100919.692994,
+    "mtime": 1798102673.9428003,
     "ast_hash": "f656425508b0b5f243e08f5f72a4d83a",
     "semantic_hash": "f656425508b0b5f243e08f5f72a4d83a"
   },
   "feature/assistant/build.gradle.kts": {
-    "mtime": 1798100919.708769,
+    "mtime": 1798102673.9697902,
     "ast_hash": "4b45fb8017a979ba7a06cd6a4439f9e8",
     "semantic_hash": "4b45fb8017a979ba7a06cd6a4439f9e8"
   },
   "feature/guides/build.gradle.kts": {
-    "mtime": 1798100919.7094278,
+    "mtime": 1798102673.970127,
     "ast_hash": "ec4010035aaabfbc19cd6f25064d68af",
     "semantic_hash": ""
   },
   "feature/library/build.gradle.kts": {
-    "mtime": 1798100919.714287,
+    "mtime": 1798102673.9811273,
     "ast_hash": "7f7a7feb24d8c5e9fc92c5c0d70d5732",
     "semantic_hash": "7f7a7feb24d8c5e9fc92c5c0d70d5732"
   },
   "feature/map/build.gradle.kts": {
-    "mtime": 1798100919.7147305,
-    "ast_hash": "fe2385e29268ff0f34cf1b9dbf490fcb",
-    "semantic_hash": "fe2385e29268ff0f34cf1b9dbf490fcb"
+    "mtime": 1798102797.8739884,
+    "ast_hash": "68f7dab0d4fbf30e0bca22e127b73e69",
+    "semantic_hash": ""
   },
   "feature/packs/build.gradle.kts": {
-    "mtime": 1798101044.5144799,
+    "mtime": 1798102795.4359713,
     "ast_hash": "89f14332b9a7f8304201835795299c2a",
     "semantic_hash": ""
   },
   "feature/tools/build.gradle.kts": {
-    "mtime": 1798100919.724769,
+    "mtime": 1798102674.0111275,
     "ast_hash": "dd2b2186df1cc4cab7156c6aace21a15",
     "semantic_hash": ""
   },
   "gradlew": {
-    "mtime": 1798100919.7307692,
+    "mtime": 1798102674.0237327,
     "ast_hash": "a43be8432bac3ffd05b3769aa42fe996",
     "semantic_hash": "a43be8432bac3ffd05b3769aa42fe996"
   },
   "scripts/check.sh": {
-    "mtime": 1798100919.8097696,
+    "mtime": 1798102674.1911287,
     "ast_hash": "51ca7de85cf9db564a07321977ff8cbb",
     "semantic_hash": "51ca7de85cf9db564a07321977ff8cbb"
   },
   "scripts/deploy-local.sh": {
-    "mtime": 1798100919.8109112,
+    "mtime": 1798102674.1917644,
     "ast_hash": "e658103adf7404fdf08d21fe36747c8c",
     "semantic_hash": "e658103adf7404fdf08d21fe36747c8c"
   },
   "scripts/env.sh": {
-    "mtime": 1798100919.8109112,
+    "mtime": 1798102674.1917644,
     "ast_hash": "333922f51b51d9bc1e6a10fb6d33812e",
     "semantic_hash": "333922f51b51d9bc1e6a10fb6d33812e"
   },
   "scripts/setup.sh": {
-    "mtime": 1798100919.8109112,
+    "mtime": 1798102674.1923277,
     "ast_hash": "6e74bba56dcd483804254adbc146f946",
     "semantic_hash": "6e74bba56dcd483804254adbc146f946"
   },
   "settings.gradle.kts": {
-    "mtime": 1798100919.8109112,
+    "mtime": 1798102674.1923277,
     "ast_hash": "0ffc96fec6bf0d05f93dc62261a8fc9a",
     "semantic_hash": ""
   },
   ".github/workflows/ci.yml": {
-    "mtime": 1798100919.6097684,
+    "mtime": 1798102673.805126,
     "ast_hash": "5bf784afe2ac45bd2cc4840c15fdef26",
     "semantic_hash": "5bf784afe2ac45bd2cc4840c15fdef26"
   },
   ".maestro/smoke.yaml": {
-    "mtime": 1798100919.6107683,
+    "mtime": 1798102673.806126,
     "ast_hash": "67fa304fc2e2f01ef593bd9f169a47a4",
     "semantic_hash": ""
   },
   "config/detekt/detekt.yml": {
-    "mtime": 1798100919.6348321,
+    "mtime": 1798102673.8393614,
     "ast_hash": "e2bac0dc32d01dcbca7677d477a5199e",
     "semantic_hash": "e2bac0dc32d01dcbca7677d477a5199e"
   },
   "docs/SOURCES.md": {
-    "mtime": 1798100919.700769,
+    "mtime": 1798102673.954127,
     "ast_hash": "bcf4d4bf2937540b9f6fc2e91559f761",
     "semantic_hash": "bcf4d4bf2937540b9f6fc2e91559f761"
   },
   "core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt": {
-    "mtime": 1798100919.680742,
+    "mtime": 1798102673.9141269,
     "ast_hash": "9e9160b87b29fcde58ba111d2f85068a",
     "semantic_hash": "9e9160b87b29fcde58ba111d2f85068a"
   },
   "core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt": {
-    "mtime": 1798100919.6809783,
+    "mtime": 1798102673.9161267,
     "ast_hash": "ffd18ac0fc033ec093b4e325bfc08c83",
     "semantic_hash": "ffd18ac0fc033ec093b4e325bfc08c83"
   },
   "core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt": {
-    "mtime": 1798100919.6809783,
+    "mtime": 1798102673.9161267,
     "ast_hash": "bded02d5b136e90487fcff8ca3771049",
     "semantic_hash": "bded02d5b136e90487fcff8ca3771049"
   },
   "core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt": {
-    "mtime": 1798100919.6809783,
+    "mtime": 1798102673.9161267,
     "ast_hash": "da778c4c9de9c70c8a935ee8f7313666",
     "semantic_hash": "da778c4c9de9c70c8a935ee8f7313666"
   },
   "core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt": {
-    "mtime": 1798100919.6809783,
+    "mtime": 1798102673.9161267,
     "ast_hash": "a1a6ed32acd1a4e4ef51b45346fbef26",
     "semantic_hash": "a1a6ed32acd1a4e4ef51b45346fbef26"
   },
   "core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt": {
-    "mtime": 1798100919.6809783,
+    "mtime": 1798102673.9181268,
     "ast_hash": "31485413e8b41a42b05396b9fd67b6f5",
     "semantic_hash": "31485413e8b41a42b05396b9fd67b6f5"
   },
   "core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt": {
-    "mtime": 1798100919.6809783,
+    "mtime": 1798102673.9191267,
     "ast_hash": "8268f77f7eee40d2ae07d694154c425f",
     "semantic_hash": "8268f77f7eee40d2ae07d694154c425f"
   },
   "core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt": {
-    "mtime": 1798100919.6809783,
+    "mtime": 1798102673.920127,
     "ast_hash": "b0f0fbe8fa800686d006a7138d97ccee",
     "semantic_hash": "b0f0fbe8fa800686d006a7138d97ccee"
   },
   "core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt": {
-    "mtime": 1798100919.682259,
+    "mtime": 1798102673.9216166,
     "ast_hash": "f53cf9d9b0c1995a2cd1b2536a016d21",
     "semantic_hash": "f53cf9d9b0c1995a2cd1b2536a016d21"
   },
   "core/model/src/test/kotlin/ua/stozhar/core/model/DataSourceTest.kt": {
-    "mtime": 1798100919.6825423,
+    "mtime": 1798102673.921951,
     "ast_hash": "62492c3147c5516575ab3800e4c65cb4",
     "semantic_hash": "62492c3147c5516575ab3800e4c65cb4"
   },
   "core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt": {
-    "mtime": 1798100919.6825423,
+    "mtime": 1798102673.921951,
     "ast_hash": "01ffddc199e71a33d73fac260c83c459",
     "semantic_hash": "01ffddc199e71a33d73fac260c83c459"
   },
   "core/model/src/test/kotlin/ua/stozhar/core/model/GeoPointTest.kt": {
-    "mtime": 1798100919.6827688,
+    "mtime": 1798102673.9221268,
     "ast_hash": "5d0c7042d9d3e9354753402acee6a186",
     "semantic_hash": "5d0c7042d9d3e9354753402acee6a186"
   },
   "core/model/src/test/kotlin/ua/stozhar/core/model/GuideDomainTest.kt": {
-    "mtime": 1798100919.6827688,
+    "mtime": 1798102673.923127,
     "ast_hash": "c6ebdf8377f0365ae6f43acaf016f5b5",
     "semantic_hash": "c6ebdf8377f0365ae6f43acaf016f5b5"
   },
   "core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt": {
-    "mtime": 1798100919.6827688,
+    "mtime": 1798102673.9241269,
     "ast_hash": "11e07bfb6798c241958e8553098bbd0e",
     "semantic_hash": "11e07bfb6798c241958e8553098bbd0e"
   },
   "core/model/src/test/kotlin/ua/stozhar/core/model/PoiTest.kt": {
-    "mtime": 1798100919.6827688,
+    "mtime": 1798102673.9251268,
     "ast_hash": "df839169a9d00d1817290e7c3f84ee4e",
     "semantic_hash": "df839169a9d00d1817290e7c3f84ee4e"
   },
   "docs/wiki/domain-model.md": {
-    "mtime": 1798100919.7045033,
+    "mtime": 1798102673.961127,
     "ast_hash": "1cf62dde69d01892f0db576ac3a0dc73",
     "semantic_hash": "1cf62dde69d01892f0db576ac3a0dc73"
   },
   "docs/SHELTERS.md": {
-    "mtime": 1798100919.700769,
+    "mtime": 1798102673.9537883,
     "ast_hash": "4f222f1ad1d745fbfc19fec2b945105e",
     "semantic_hash": "4f222f1ad1d745fbfc19fec2b945105e"
   },
   "docs/wiki/shelters.md": {
-    "mtime": 1798100919.707769,
+    "mtime": 1798102673.9661272,
     "ast_hash": "f01c5026ac5926dc54a98b7dab85e2fc",
     "semantic_hash": "f01c5026ac5926dc54a98b7dab85e2fc"
   },
   "app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt": {
-    "mtime": 1798100919.6227684,
+    "mtime": 1798102673.820126,
     "ast_hash": "58a2d288ee31b44607bfc7d816cf325c",
     "semantic_hash": "58a2d288ee31b44607bfc7d816cf325c"
   },
   "app/src/main/kotlin/ua/stozhar/app/report/ReportExporter.kt": {
-    "mtime": 1798100919.62375,
+    "mtime": 1798102673.8210974,
     "ast_hash": "885fa6b83b3a3798831fef0ae3c27149",
     "semantic_hash": "885fa6b83b3a3798831fef0ae3c27149"
   },
   "app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt": {
-    "mtime": 1798100919.62375,
+    "mtime": 1798102673.8221262,
     "ast_hash": "df8ce8d33727774fc7bdd75ac848d388",
     "semantic_hash": "df8ce8d33727774fc7bdd75ac848d388"
   },
   "app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt": {
-    "mtime": 1798100919.6237683,
+    "mtime": 1798102673.823126,
     "ast_hash": "d0220a06c797b60e2c5d04caf851caf2",
     "semantic_hash": "d0220a06c797b60e2c5d04caf851caf2"
   },
   "app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt": {
-    "mtime": 1798100919.6237683,
+    "mtime": 1798102673.823126,
     "ast_hash": "8ad76e893422f1bd55129a6893b894ee",
     "semantic_hash": "8ad76e893422f1bd55129a6893b894ee"
   },
   "app/src/main/kotlin/ua/stozhar/app/report/SensitiveDataFilter.kt": {
-    "mtime": 1798100919.6247685,
+    "mtime": 1798102673.823126,
     "ast_hash": "4284b0d1f6f26d70ae0fc96c84e8d0a6",
     "semantic_hash": "4284b0d1f6f26d70ae0fc96c84e8d0a6"
   },
   "app/src/test/kotlin/ua/stozhar/app/report/ReportFormatterTest.kt": {
-    "mtime": 1798100919.6307685,
+    "mtime": 1798102673.8321261,
     "ast_hash": "3f957696050118420f9a4d9083bafba8",
     "semantic_hash": "3f957696050118420f9a4d9083bafba8"
   },
   "app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt": {
-    "mtime": 1798100919.6316693,
+    "mtime": 1798102673.8321261,
     "ast_hash": "2a40b4ac4fc376624648b4df3269365e",
     "semantic_hash": "2a40b4ac4fc376624648b4df3269365e"
   },
   "app/src/test/kotlin/ua/stozhar/app/report/SensitiveDataFilterTest.kt": {
-    "mtime": 1798100919.6317685,
+    "mtime": 1798102673.8331263,
     "ast_hash": "76b4901c36d799fc89caa89f26323520",
     "semantic_hash": "76b4901c36d799fc89caa89f26323520"
   },
   "scripts/owner-build.sh": {
-    "mtime": 1798100919.8109112,
+    "mtime": 1798102674.1921287,
     "ast_hash": "5da1afec1cf521d64c93309e86317f63",
     "semantic_hash": ""
   },
   "docs/wiki/owner-build.md": {
-    "mtime": 1798100919.706769,
+    "mtime": 1798102673.964127,
     "ast_hash": "2624bb40fdcbac26fe68bd529fc3954f",
     "semantic_hash": "2624bb40fdcbac26fe68bd529fc3954f"
   },
   "core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt": {
-    "mtime": 1798100919.6542368,
+    "mtime": 1798102673.8781266,
     "ast_hash": "929fb0f384687b43164a0a6a2c259df0",
     "semantic_hash": "929fb0f384687b43164a0a6a2c259df0"
   },
   "core/device/src/main/kotlin/ua/stozhar/core/device/CpuInfoParser.kt": {
-    "mtime": 1798100919.654964,
+    "mtime": 1798102673.8801265,
     "ast_hash": "3e514bba63b586ed7cbcba9bd7b944ea",
     "semantic_hash": "3e514bba63b586ed7cbcba9bd7b944ea"
   },
   "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt": {
-    "mtime": 1798100919.654964,
+    "mtime": 1798102673.8801265,
     "ast_hash": "ac4ac167a214caff2437c43ce2733222",
     "semantic_hash": "ac4ac167a214caff2437c43ce2733222"
   },
   "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt": {
-    "mtime": 1798100919.654964,
+    "mtime": 1798102673.8801265,
     "ast_hash": "70e2f9b769f692b0266ae3de03d4aae8",
     "semantic_hash": "70e2f9b769f692b0266ae3de03d4aae8"
   },
   "core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt": {
-    "mtime": 1798100919.654964,
+    "mtime": 1798102673.8801265,
     "ast_hash": "1d1607d114751b11d74c93d1dbf57b6d",
     "semantic_hash": "1d1607d114751b11d74c93d1dbf57b6d"
   },
   "core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt": {
-    "mtime": 1798100919.6556659,
+    "mtime": 1798102673.8813846,
     "ast_hash": "fa58f5f35a0d76ec3332f39166e86c3c",
     "semantic_hash": "fa58f5f35a0d76ec3332f39166e86c3c"
   },
   "core/device/src/test/kotlin/ua/stozhar/core/device/DeviceCapabilityProfilerTest.kt": {
-    "mtime": 1798100919.6558843,
+    "mtime": 1798102673.8818042,
     "ast_hash": "45ddeb5d5893077b8cb9bdf4130710bd",
     "semantic_hash": "45ddeb5d5893077b8cb9bdf4130710bd"
   },
   "docs/wiki/device-profile.md": {
-    "mtime": 1798100919.7045033,
+    "mtime": 1798102673.961127,
     "ast_hash": "6ca74bac5a188001dea3bd9c34d2f750",
     "semantic_hash": "6ca74bac5a188001dea3bd9c34d2f750"
   },
   "content/guides/tools/tests/__init__.py": {
-    "mtime": 1798100919.6421268,
+    "mtime": 1798102673.8525484,
     "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
     "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "content/guides/tools/tests/test_verify_guides.py": {
-    "mtime": 1798100919.6422753,
+    "mtime": 1798102673.8541265,
     "ast_hash": "b9fe02fd07044a9773e21c97311cbd05",
     "semantic_hash": "b9fe02fd07044a9773e21c97311cbd05"
   },
   "content/guides/tools/verify_guides.py": {
-    "mtime": 1798100919.6422753,
+    "mtime": 1798102673.8551264,
     "ast_hash": "b58709941d8c6c4e9d5ab84106e05ce3",
     "semantic_hash": "b58709941d8c6c4e9d5ab84106e05ce3"
   },
   "content/guides/README.md": {
-    "mtime": 1798100919.6351774,
+    "mtime": 1798102673.8413525,
     "ast_hash": "d8b1a63986a4de54e6bacd3e58de0e83",
     "semantic_hash": "d8b1a63986a4de54e6bacd3e58de0e83"
   },
   "core/sources/src/main/assets/sources.json": {
-    "mtime": 1798100919.6850002,
+    "mtime": 1798102673.927127,
     "ast_hash": "57fc04f850a880dcd42c42df4142f91d",
     "semantic_hash": "57fc04f850a880dcd42c42df4142f91d"
   },
   "core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt": {
-    "mtime": 1798100919.6854734,
+    "mtime": 1798102673.9288957,
     "ast_hash": "afc2711e65002b7094d6f77d93265adc",
     "semantic_hash": "afc2711e65002b7094d6f77d93265adc"
   },
   "core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt": {
-    "mtime": 1798100919.6857688,
+    "mtime": 1798102673.929127,
     "ast_hash": "842e71319050a4a2d3b44c2241c996b5",
     "semantic_hash": "842e71319050a4a2d3b44c2241c996b5"
   },
   "core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt": {
-    "mtime": 1798100919.6857688,
+    "mtime": 1798102673.930127,
     "ast_hash": "f7edde599167c6b79364d439269e1570",
     "semantic_hash": "f7edde599167c6b79364d439269e1570"
   },
   "core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt": {
-    "mtime": 1798100919.6857688,
+    "mtime": 1798102673.930127,
     "ast_hash": "2009543688f32a270b054a3e3beaca76",
     "semantic_hash": "2009543688f32a270b054a3e3beaca76"
   },
   "core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt": {
-    "mtime": 1798100919.6867688,
+    "mtime": 1798102673.930127,
     "ast_hash": "cb96466bb75326f7db6525497f750a36",
     "semantic_hash": "cb96466bb75326f7db6525497f750a36"
   },
   "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt": {
-    "mtime": 1798100919.6867688,
+    "mtime": 1798102673.9311268,
     "ast_hash": "5115c97d46f93c1e271a0c849dc9ec21",
     "semantic_hash": "5115c97d46f93c1e271a0c849dc9ec21"
   },
   "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt": {
-    "mtime": 1798100919.6867688,
+    "mtime": 1798102673.933127,
     "ast_hash": "e02388dc64c01e0030cce4a8d3ecde70",
     "semantic_hash": "e02388dc64c01e0030cce4a8d3ecde70"
   },
   "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt": {
-    "mtime": 1798100919.6867688,
+    "mtime": 1798102673.933127,
     "ast_hash": "5006d3862a274554a446404612f61faf",
     "semantic_hash": "5006d3862a274554a446404612f61faf"
   },
   "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt": {
-    "mtime": 1798100919.6867688,
+    "mtime": 1798102673.9341269,
     "ast_hash": "5ab9d6a37f4396b098aaf508ef686c5b",
     "semantic_hash": "5ab9d6a37f4396b098aaf508ef686c5b"
   },
   "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt": {
-    "mtime": 1798100919.6867688,
+    "mtime": 1798102673.935127,
     "ast_hash": "b826ab927fc326a7c80e8df325c078b3",
     "semantic_hash": "b826ab927fc326a7c80e8df325c078b3"
   },
   "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt": {
-    "mtime": 1798100919.6867688,
+    "mtime": 1798102673.935127,
     "ast_hash": "46b4f14c7b2c860d4c5653c487c0254e",
     "semantic_hash": "46b4f14c7b2c860d4c5653c487c0254e"
   },
   "core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt": {
-    "mtime": 1798100919.6887689,
+    "mtime": 1798102673.938127,
     "ast_hash": "babcb5691b6f740387e89b3bc009155f",
     "semantic_hash": "babcb5691b6f740387e89b3bc009155f"
   },
   "core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt": {
-    "mtime": 1798100919.6887689,
+    "mtime": 1798102673.939127,
     "ast_hash": "356c08dc2605cdef6fffa511c2986416",
     "semantic_hash": "356c08dc2605cdef6fffa511c2986416"
   },
   "core/sources/src/test/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapterTest.kt": {
-    "mtime": 1798100919.690769,
+    "mtime": 1798102673.939127,
     "ast_hash": "7a263e1277062210ae382c854fdd2202",
     "semantic_hash": "7a263e1277062210ae382c854fdd2202"
   },
   "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt": {
-    "mtime": 1798100919.690769,
+    "mtime": 1798102673.939127,
     "ast_hash": "f58fc9b92bd348008dd48a2e02fe0d72",
     "semantic_hash": "f58fc9b92bd348008dd48a2e02fe0d72"
   },
   "core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt": {
-    "mtime": 1798100919.690769,
+    "mtime": 1798102673.940127,
     "ast_hash": "f19c3d6f7c5b03e41c97479ce567dd56",
     "semantic_hash": "f19c3d6f7c5b03e41c97479ce567dd56"
   },
   "core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt": {
-    "mtime": 1798100919.690769,
+    "mtime": 1798102673.940127,
     "ast_hash": "e310e3b935a629626b30a20904d01348",
     "semantic_hash": "e310e3b935a629626b30a20904d01348"
   },
   "docs/wiki/sources-module.md": {
-    "mtime": 1798100919.707769,
+    "mtime": 1798102673.9661272,
     "ast_hash": "dab0b54a104e08d01a8f0b40602e03b9",
     "semantic_hash": "dab0b54a104e08d01a8f0b40602e03b9"
   },
   "core/database/schemas/ua.stozhar.core.database.StozharDatabase/1.json": {
-    "mtime": 1798100919.6438782,
+    "mtime": 1798102673.8561263,
     "ast_hash": "2b0f976b20bcc603ee6dfa7ba2248316",
     "semantic_hash": "2b0f976b20bcc603ee6dfa7ba2248316"
   },
   "core/database/schemas/ua.stozhar.core.database.StozharDatabase/2.json": {
-    "mtime": 1798100919.6440885,
+    "mtime": 1798102673.8567057,
     "ast_hash": "151114692c061d2773024790e43e8d96",
     "semantic_hash": "151114692c061d2773024790e43e8d96"
   },
   "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt": {
-    "mtime": 1798100919.6447685,
+    "mtime": 1798102673.8591263,
     "ast_hash": "e03dae77fcc7e685d45812ddc7eee2b5",
     "semantic_hash": "e03dae77fcc7e685d45812ddc7eee2b5"
   },
   "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt": {
-    "mtime": 1798100919.6447685,
+    "mtime": 1798102673.8595378,
     "ast_hash": "762a1c597102da4ce4c4bfaa2567c1b0",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt": {
-    "mtime": 1798100919.6461458,
+    "mtime": 1798102673.8621562,
     "ast_hash": "05c3ff5ddb3d73e8cf26284d6cae8669",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt": {
-    "mtime": 1798100919.6469102,
+    "mtime": 1798102673.8631313,
     "ast_hash": "22b3a6eef7c58609048fc3698ca3a792",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt": {
-    "mtime": 1798100919.6487687,
+    "mtime": 1798102673.8641264,
     "ast_hash": "1ce0fe39774b14909ebfc0460a64116a",
     "semantic_hash": "1ce0fe39774b14909ebfc0460a64116a"
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt": {
-    "mtime": 1798100919.6501744,
+    "mtime": 1798102673.8661265,
     "ast_hash": "06624d9925b7c71e22e5847b3c183edc",
     "semantic_hash": "06624d9925b7c71e22e5847b3c183edc"
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt": {
-    "mtime": 1798100919.6517634,
+    "mtime": 1798102673.8701265,
     "ast_hash": "49012c1e85ada1a648e15b425bd235f3",
     "semantic_hash": "49012c1e85ada1a648e15b425bd235f3"
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt": {
-    "mtime": 1798100919.6517634,
+    "mtime": 1798102673.8701265,
     "ast_hash": "b123fc03198b66f763425a6db5693b83",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/search/FtsQuery.kt": {
-    "mtime": 1798100919.6517634,
+    "mtime": 1798102673.8701265,
     "ast_hash": "2f5541d9beea51c31236ef9d377575a7",
     "semantic_hash": "2f5541d9beea51c31236ef9d377575a7"
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt": {
-    "mtime": 1798100919.6517687,
+    "mtime": 1798102673.8711605,
     "ast_hash": "dc4c8bbc463464d6d39fa1f8757f8102",
     "semantic_hash": "dc4c8bbc463464d6d39fa1f8757f8102"
   },
   "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt": {
-    "mtime": 1798100919.6527686,
+    "mtime": 1798102673.8721266,
     "ast_hash": "442c2b2df16c7412a4354abb7a393002",
     "semantic_hash": "442c2b2df16c7412a4354abb7a393002"
   },
   "core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt": {
-    "mtime": 1798100919.6527686,
+    "mtime": 1798102673.8751266,
     "ast_hash": "78bb4ffc90c8380d0804bd2a474a61aa",
     "semantic_hash": "78bb4ffc90c8380d0804bd2a474a61aa"
   },
   "docs/wiki/database.md": {
-    "mtime": 1798100919.7045033,
+    "mtime": 1798102673.9591272,
     "ast_hash": "f6131be0c3e338510fa2b8b5ed6265ef",
     "semantic_hash": ""
   },
   "content/guides/guides/blackout-safety.md": {
-    "mtime": 1798100919.6359882,
+    "mtime": 1798102673.8431263,
     "ast_hash": "1cf640f759f10fbfe8ea0210737dd991",
     "semantic_hash": "1cf640f759f10fbfe8ea0210737dd991"
   },
   "content/guides/guides/cbrn-radiation-chemical.md": {
-    "mtime": 1798100919.6359882,
+    "mtime": 1798102673.8441262,
     "ast_hash": "305f33da4a9ac2fbac18764b632ee0f2",
     "semantic_hash": "305f33da4a9ac2fbac18764b632ee0f2"
   },
   "content/guides/guides/first-aid-basic.md": {
-    "mtime": 1798100919.6359882,
+    "mtime": 1798102673.8441262,
     "ast_hash": "d731c11ff332130fd527e71db2a9cd16",
     "semantic_hash": "d731c11ff332130fd527e71db2a9cd16"
   },
   "content/guides/guides/mine-safety.md": {
-    "mtime": 1798100919.6367686,
+    "mtime": 1798102673.8461263,
     "ast_hash": "e14f57a6ac706fee19fca5da84fb19e1",
     "semantic_hash": "e14f57a6ac706fee19fca5da84fb19e1"
   },
   "content/guides/guides/shelling-safety.md": {
-    "mtime": 1798100919.6377685,
+    "mtime": 1798102673.8461263,
     "ast_hash": "b858c39d0d31a4d241ffb7b1eace957f",
     "semantic_hash": "b858c39d0d31a4d241ffb7b1eace957f"
   },
   "content/guides/guides/warmth-hypothermia.md": {
-    "mtime": 1798100919.6387684,
+    "mtime": 1798102673.8471262,
     "ast_hash": "e0238160d4bbdbd6bf8d63c52be0b24d",
     "semantic_hash": "e0238160d4bbdbd6bf8d63c52be0b24d"
   },
   "content/guides/guides/water-disinfection.md": {
-    "mtime": 1798100919.6387684,
+    "mtime": 1798102673.8471262,
     "ast_hash": "f82da790a6e9fb6a16d18df468eb3cab",
     "semantic_hash": "f82da790a6e9fb6a16d18df468eb3cab"
   },
   "content/guides/originals/blackout-safety.txt": {
-    "mtime": 1798100919.6403885,
+    "mtime": 1798102673.8484159,
     "ast_hash": "1da898fdede8fb1bfaae1248b4a3701a",
     "semantic_hash": "1da898fdede8fb1bfaae1248b4a3701a"
   },
   "content/guides/originals/cbrn-radiation-chemical.txt": {
-    "mtime": 1798100919.6407685,
+    "mtime": 1798102673.8484159,
     "ast_hash": "0a704073e1aa77631e9886bb9853602a",
     "semantic_hash": "0a704073e1aa77631e9886bb9853602a"
   },
   "content/guides/originals/first-aid-basic.txt": {
-    "mtime": 1798100919.6407685,
+    "mtime": 1798102673.8484159,
     "ast_hash": "1f22c59dc5bb1bee16763cba83eb6d2a",
     "semantic_hash": "1f22c59dc5bb1bee16763cba83eb6d2a"
   },
   "content/guides/originals/mine-safety.txt": {
-    "mtime": 1798100919.6407685,
+    "mtime": 1798102673.8484159,
     "ast_hash": "273ff9b15f7232532157c00d63b2fa5d",
     "semantic_hash": "273ff9b15f7232532157c00d63b2fa5d"
   },
   "content/guides/originals/shelling-safety.txt": {
-    "mtime": 1798100919.6407685,
+    "mtime": 1798102673.8511264,
     "ast_hash": "e7f47572332210f911a8438f5d9c04d3",
     "semantic_hash": "e7f47572332210f911a8438f5d9c04d3"
   },
   "content/guides/originals/warmth-hypothermia.txt": {
-    "mtime": 1798100919.6407685,
+    "mtime": 1798102673.8511264,
     "ast_hash": "f76b3f03a7970d046149ffef1ed4809b",
     "semantic_hash": "f76b3f03a7970d046149ffef1ed4809b"
   },
   "content/guides/originals/water-disinfection.txt": {
-    "mtime": 1798100919.6407685,
+    "mtime": 1798102673.8511264,
     "ast_hash": "1970862648acf899882b54b11d11290b",
     "semantic_hash": "1970862648acf899882b54b11d11290b"
   },
   "docs/guides-content.md": {
-    "mtime": 1798100919.702769,
+    "mtime": 1798102673.957127,
     "ast_hash": "d2e26e5393a5da6ff78524dad2ebc613",
     "semantic_hash": "d2e26e5393a5da6ff78524dad2ebc613"
   },
   "core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt": {
-    "mtime": 1798100919.6738837,
+    "mtime": 1798102673.9014394,
     "ast_hash": "3a3409af24dc443511705c78d982194c",
     "semantic_hash": "3a3409af24dc443511705c78d982194c"
   },
   "core/llm/src/main/cpp/stozhar_llm_jni.cpp": {
-    "mtime": 1798100919.6745632,
+    "mtime": 1798102673.9025338,
     "ast_hash": "de688a4bbd68f8b6a5368c10676dff18",
     "semantic_hash": "de688a4bbd68f8b6a5368c10676dff18"
   },
   "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt": {
-    "mtime": 1798100919.6765802,
+    "mtime": 1798102673.9031522,
     "ast_hash": "54025c6b61cc64ea229ffa19a033d482",
     "semantic_hash": "54025c6b61cc64ea229ffa19a033d482"
   },
   "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt": {
-    "mtime": 1798100919.676927,
+    "mtime": 1798102673.9035063,
     "ast_hash": "e8bb1abb74a6b9efd539921a0d67505e",
     "semantic_hash": "e8bb1abb74a6b9efd539921a0d67505e"
   },
   "core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt": {
-    "mtime": 1798100919.676927,
+    "mtime": 1798102673.9035063,
     "ast_hash": "33c3dfafab0b2f8cca4820ad8a28b9ce",
     "semantic_hash": "33c3dfafab0b2f8cca4820ad8a28b9ce"
   },
   "core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt": {
-    "mtime": 1798100919.678606,
+    "mtime": 1798102673.9091268,
     "ast_hash": "e1465ab985d5c572cbbcb26403376531",
     "semantic_hash": "e1465ab985d5c572cbbcb26403376531"
   },
   "core/llm/src/main/cpp/CMakeLists.txt": {
-    "mtime": 1798100919.674389,
+    "mtime": 1798102673.9021268,
     "ast_hash": "3e275e595d3b6d3882c4c438f63175a5",
     "semantic_hash": "3e275e595d3b6d3882c4c438f63175a5"
   },
   "docs/wiki/local-ai.md": {
-    "mtime": 1798100919.706769,
+    "mtime": 1798102673.9621272,
     "ast_hash": "bb604ce33c487e4821fa702f9ab3520c",
     "semantic_hash": ""
   },
   "app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt": {
-    "mtime": 1798100919.6177683,
+    "mtime": 1798102673.813126,
     "ast_hash": "db47deb2fc3bf4ece7303921c57e44e9",
     "semantic_hash": "db47deb2fc3bf4ece7303921c57e44e9"
   },
   "app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt": {
-    "mtime": 1798100919.6187685,
+    "mtime": 1798102673.8151262,
     "ast_hash": "50fc4b044c06c7f48fdc60838bb4bd3d",
     "semantic_hash": "50fc4b044c06c7f48fdc60838bb4bd3d"
   },
   "app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt": {
-    "mtime": 1798100919.6217685,
+    "mtime": 1798102673.8181262,
     "ast_hash": "fe3a3f5b2c4a3024b2c842470ed9d343",
     "semantic_hash": "fe3a3f5b2c4a3024b2c842470ed9d343"
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt": {
-    "mtime": 1798101490.4546838,
-    "ast_hash": "1d85b4b3af897a218375fc986e7cf5f8",
+    "mtime": 1798102841.4441016,
+    "ast_hash": "af04326d05d8feb61c7f6b980f0722cb",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt": {
-    "mtime": 1798100919.6227684,
+    "mtime": 1798102673.820126,
     "ast_hash": "98c5fb34e78bfe07863e99ffb7b9e68e",
     "semantic_hash": "98c5fb34e78bfe07863e99ffb7b9e68e"
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt": {
-    "mtime": 1798101097.182347,
+    "mtime": 1798102795.4039712,
     "ast_hash": "d53df3cc0b113ee2fee9dcc1cdd18438",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt": {
-    "mtime": 1798100919.6247685,
+    "mtime": 1798102673.823126,
     "ast_hash": "8dc6db75e1b87e9c81bda7e81ef3ed78",
     "semantic_hash": "8dc6db75e1b87e9c81bda7e81ef3ed78"
   },
   "app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt": {
-    "mtime": 1798101108.1439424,
+    "mtime": 1798102795.418409,
     "ast_hash": "e414c99ad68c52b46b87426cb7fa5e34",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt": {
-    "mtime": 1798100919.6255732,
+    "mtime": 1798102673.8241262,
     "ast_hash": "25e7fd288a21bedbe800f5acb4e7f209",
     "semantic_hash": "25e7fd288a21bedbe800f5acb4e7f209"
   },
   "app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt": {
-    "mtime": 1798100919.6255732,
+    "mtime": 1798102673.8241262,
     "ast_hash": "e247456a95275188019364ccc4f8f647",
     "semantic_hash": "e247456a95275188019364ccc4f8f647"
   },
   "app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt": {
-    "mtime": 1798100919.6255732,
+    "mtime": 1798102673.8251262,
     "ast_hash": "0b7e89f1c499c7103eb0e84ace1a8140",
     "semantic_hash": "0b7e89f1c499c7103eb0e84ace1a8140"
   },
   "app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt": {
-    "mtime": 1798100919.6307685,
+    "mtime": 1798102673.830131,
     "ast_hash": "447b18836794a73597d9756efdec940b",
     "semantic_hash": ""
   },
   "app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt": {
-    "mtime": 1798100919.6317685,
+    "mtime": 1798102673.8331263,
     "ast_hash": "0fa33e1412fbf65e61a6830540396e44",
     "semantic_hash": "0fa33e1412fbf65e61a6830540396e44"
   },
   "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharDimens.kt": {
-    "mtime": 1798100919.6927419,
+    "mtime": 1798102673.9424503,
     "ast_hash": "09247e48877611a4932f5187802a5214",
     "semantic_hash": "09247e48877611a4932f5187802a5214"
   },
   "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharOledPalette.kt": {
-    "mtime": 1798100919.692994,
+    "mtime": 1798102673.9428003,
     "ast_hash": "6e03dc83d8e559eb5a09ad0df443f5e1",
     "semantic_hash": "6e03dc83d8e559eb5a09ad0df443f5e1"
   },
   "core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTypography.kt": {
-    "mtime": 1798100919.692994,
+    "mtime": 1798102673.943127,
     "ast_hash": "94c6686d3dc62148e1444ca542d9e44d",
     "semantic_hash": "94c6686d3dc62148e1444ca542d9e44d"
   },
   "core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt": {
-    "mtime": 1798100919.6935062,
+    "mtime": 1798102673.9462712,
     "ast_hash": "5723bb1325389a15fb4f7d64e90c8a55",
     "semantic_hash": "5723bb1325389a15fb4f7d64e90c8a55"
   },
   "docs/wiki/ui-shell.md": {
-    "mtime": 1798100919.707769,
+    "mtime": 1798102673.9661272,
     "ast_hash": "74be23f0919f68fe6dc0f591e45ed081",
     "semantic_hash": ""
   },
   "core/database/schemas/ua.stozhar.core.database.StozharDatabase/3.json": {
-    "mtime": 1798100919.6440885,
+    "mtime": 1798102673.8567057,
     "ast_hash": "31d6ddab406bde223e521a95ecad3c02",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt": {
-    "mtime": 1798100919.6477685,
+    "mtime": 1798102673.8631313,
     "ast_hash": "06bf078fb73da860b6c04ab20f78e768",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt": {
-    "mtime": 1798100919.6487687,
+    "mtime": 1798102673.8641264,
     "ast_hash": "ac8551d1afd91e02f4a5a745e6b92baf",
     "semantic_hash": ""
   },
   "core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt": {
-    "mtime": 1798100919.6570287,
+    "mtime": 1798102673.8848598,
     "ast_hash": "bacf51283354fa9c56901c29bb54f8b2",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt": {
-    "mtime": 1798100919.657861,
+    "mtime": 1798102673.8859332,
     "ast_hash": "103434d161de782d2942209c11fe96ea",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/AtomicReplace.kt": {
-    "mtime": 1798100919.658054,
+    "mtime": 1798102673.8861265,
     "ast_hash": "d1dc13974034493fd8ec98c2fa8e9109",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt": {
-    "mtime": 1798100919.658054,
+    "mtime": 1798102673.8861265,
     "ast_hash": "b0b178406f701545be50e3b6d6583713",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt": {
-    "mtime": 1798100919.658054,
+    "mtime": 1798102673.8861265,
     "ast_hash": "76da887647458ec0ae729dcb0fe1ce65",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt": {
-    "mtime": 1798100919.658054,
+    "mtime": 1798102673.8861265,
     "ast_hash": "c869c28176be53683477faec801ca107",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt": {
-    "mtime": 1798100919.658054,
+    "mtime": 1798102673.8871267,
     "ast_hash": "4a71df9fabe361dd7feba74603fc13f3",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt": {
-    "mtime": 1798100919.658054,
+    "mtime": 1798102673.8871267,
     "ast_hash": "9f79a234a178b952edefbd9a626eef86",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt": {
-    "mtime": 1798100919.658054,
+    "mtime": 1798102673.8871267,
     "ast_hash": "1ecb8e2fdee3e17558d27cebfd139938",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt": {
-    "mtime": 1798100919.6587687,
+    "mtime": 1798102673.8871267,
     "ast_hash": "32931f6d8b670b29932835068c0ba0bd",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRuntime.kt": {
-    "mtime": 1798100919.6587687,
+    "mtime": 1798102673.8881266,
     "ast_hash": "02d01535c4af23262e8cbaedcb36acc0",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSettings.kt": {
-    "mtime": 1798100919.6587687,
+    "mtime": 1798102673.8881266,
     "ast_hash": "7fad851217a44b72109dd40ec7ae162e",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt": {
-    "mtime": 1798100919.6587687,
+    "mtime": 1798102673.8881266,
     "ast_hash": "6c1d3b3a926bc485ee35589dfdf2c6d1",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt": {
-    "mtime": 1798100919.6587687,
+    "mtime": 1798102673.8881266,
     "ast_hash": "57419864a868be8e2bf4cab204c9d0bc",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt": {
-    "mtime": 1798100919.6587687,
+    "mtime": 1798102673.8881266,
     "ast_hash": "243afaa90378ca0a6b14a480951ca01a",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt": {
-    "mtime": 1798100919.6587687,
+    "mtime": 1798102673.8891265,
     "ast_hash": "0cc7479a23aabb7cefcae9c7c563beef",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt": {
-    "mtime": 1798100919.6607687,
+    "mtime": 1798102673.8891265,
     "ast_hash": "2b699ade2be18e9529d967b3b12020b0",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt": {
-    "mtime": 1798100919.6607687,
+    "mtime": 1798102673.8901267,
     "ast_hash": "f5d36b206bbd536ef2f0c39005e55cbd",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/RetryPolicy.kt": {
-    "mtime": 1798100919.6607687,
+    "mtime": 1798102673.8901267,
     "ast_hash": "9c0c8c301183252258e2e65cd09a9acf",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt": {
-    "mtime": 1798100919.6607687,
+    "mtime": 1798102673.8901267,
     "ast_hash": "64604abef3c2e9a3bd10e531d5d6ccc0",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/AtomicReplaceTest.kt": {
-    "mtime": 1798100919.666242,
+    "mtime": 1798102673.8943758,
     "ast_hash": "f26d0ad330955dbe20734eddbc7cb69f",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt": {
-    "mtime": 1798100919.6665065,
+    "mtime": 1798102673.8946762,
     "ast_hash": "5b94b4413d38b0db31810b10a405bec2",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/DownloadRunnerTest.kt": {
-    "mtime": 1798100919.6665065,
+    "mtime": 1798102673.8946762,
     "ast_hash": "2be3f03be3d55e21d770a0e6bdc44c53",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt": {
-    "mtime": 1798100919.6665065,
+    "mtime": 1798102673.8961267,
     "ast_hash": "86e66bd23828c52cebc3106a2f0fdacd",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/DownloadStorageTest.kt": {
-    "mtime": 1798100919.6707687,
+    "mtime": 1798102673.8971267,
     "ast_hash": "b85ae460ce97ccfd32faa655a400ed0e",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt": {
-    "mtime": 1798100919.6717687,
+    "mtime": 1798102673.8971267,
     "ast_hash": "0d4a0abf499e79e474914e4c7698d2b4",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/PolicyTest.kt": {
-    "mtime": 1798100919.6717687,
+    "mtime": 1798102673.8981266,
     "ast_hash": "9a9e6b1f4bd32908e1586c8fae9ec6b6",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt": {
-    "mtime": 1798100919.6717687,
+    "mtime": 1798102673.8981266,
     "ast_hash": "2f69a0e9ca68d56019dab519026e4a62",
     "semantic_hash": ""
   },
   "docs/wiki/downloads-module.md": {
-    "mtime": 1798100919.704769,
+    "mtime": 1798102673.961127,
     "ast_hash": "9e3ed0261a30643c02544eab92a2824b",
     "semantic_hash": ""
   },
   "benchmark-llm/build.gradle.kts": {
-    "mtime": 1798100919.6317685,
+    "mtime": 1798102673.8341262,
     "ast_hash": "4a3ca27a36d913126ec3c4d722a67125",
     "semantic_hash": ""
   },
   "benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt": {
-    "mtime": 1798100919.6332684,
+    "mtime": 1798102673.8361263,
     "ast_hash": "145d7a2c1517d4f499f58d76131102d9",
     "semantic_hash": ""
   },
   "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/AndroidBenchmarkMetricsSampler.kt": {
-    "mtime": 1798100919.676927,
+    "mtime": 1798102673.9035063,
     "ast_hash": "6a11119c4fcf59c7a1a9a1c6f89058cd",
     "semantic_hash": ""
   },
   "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt": {
-    "mtime": 1798100919.677385,
+    "mtime": 1798102673.9051268,
     "ast_hash": "4202d872f9c5f63613ee3940cb412598",
     "semantic_hash": ""
   },
   "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetrics.kt": {
-    "mtime": 1798100919.677385,
+    "mtime": 1798102673.9051268,
     "ast_hash": "07a16b644795f22df006692614c36a4d",
     "semantic_hash": ""
   },
   "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkModels.kt": {
-    "mtime": 1798100919.677385,
+    "mtime": 1798102673.9061267,
     "ast_hash": "a9a21e65d53df8ab95d1868ddf78fbab",
     "semantic_hash": ""
   },
   "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPrompts.kt": {
-    "mtime": 1798100919.677385,
+    "mtime": 1798102673.9061267,
     "ast_hash": "f392185a4799898b017953d4e682a2c3",
     "semantic_hash": ""
   },
   "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt": {
-    "mtime": 1798100919.677385,
+    "mtime": 1798102673.9061267,
     "ast_hash": "f8f16de2e912cc1b5722df9233c91cd5",
     "semantic_hash": ""
   },
   "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt": {
-    "mtime": 1798100919.677385,
+    "mtime": 1798102673.9061267,
     "ast_hash": "8c65afb98edc760d1d4f2e8afdcc1b82",
     "semantic_hash": ""
   },
   "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunner.kt": {
-    "mtime": 1798100919.6777687,
+    "mtime": 1798102673.9071267,
     "ast_hash": "471d5c46efb30b683fc613f35e12c74e",
     "semantic_hash": ""
   },
   "core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt": {
-    "mtime": 1798100919.6789699,
+    "mtime": 1798102673.9101267,
     "ast_hash": "b74f75e594d6f812da852cd3c5677070",
     "semantic_hash": ""
   },
   "core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt": {
-    "mtime": 1798100919.6791713,
+    "mtime": 1798102673.9111269,
     "ast_hash": "e0751e76fc3a9098583a82811093f0c6",
     "semantic_hash": ""
   },
   "core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunnerTest.kt": {
-    "mtime": 1798100919.6797688,
+    "mtime": 1798102673.9111269,
     "ast_hash": "5a2973213a8f73d3c0d2a895d96301a6",
     "semantic_hash": ""
   },
   "docs/MODELS.md": {
-    "mtime": 1798100919.6979575,
+    "mtime": 1798102673.9531271,
     "ast_hash": "3d787c1035c80e49b5f37ec69de817ec",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt": {
-    "mtime": 1798100919.6607687,
+    "mtime": 1798102673.8901267,
     "ast_hash": "357a614f3d286cb1c31f6efdbfefea10",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt": {
-    "mtime": 1798100919.6607687,
+    "mtime": 1798102673.8901267,
     "ast_hash": "e4a840f7050423705834e3caccc3b9a2",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckFormatter.kt": {
-    "mtime": 1798100919.6607687,
+    "mtime": 1798102673.8911266,
     "ast_hash": "4ac471039ad840b2b3fb7e8ae8f21609",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt": {
-    "mtime": 1798100919.6617687,
+    "mtime": 1798102673.8911266,
     "ast_hash": "2815cc14b6521c462b1908fa37db1013",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt": {
-    "mtime": 1798100919.6647687,
+    "mtime": 1798102673.8921266,
     "ast_hash": "92b00c0c18b022c2989f23d5f6f708e5",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/PackUpdateCheckerTest.kt": {
-    "mtime": 1798100919.6717687,
+    "mtime": 1798102673.8971267,
     "ast_hash": "4254f0a668f248a7b0c7e666370d57df",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt": {
-    "mtime": 1798100919.6717687,
+    "mtime": 1798102673.8981266,
     "ast_hash": "ed7dc359d5141e5ca4b5d9af57d4b5cd",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckFormatterAndPolicyTest.kt": {
-    "mtime": 1798100919.6717687,
+    "mtime": 1798102673.8981266,
     "ast_hash": "6301cc3632dccef88b7c9b82d45af433",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt": {
-    "mtime": 1798100919.6727688,
+    "mtime": 1798102673.8981266,
     "ast_hash": "1a0f596080f20cdd4d781825f84b0a81",
     "semantic_hash": ""
   },
   "app/src/androidTest/kotlin/ua/stozhar/app/GuidesNavigationTest.kt": {
-    "mtime": 1798100919.6169484,
+    "mtime": 1798102673.8127575,
     "ast_hash": "276834da617b4eb44a406f63e147e8e8",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/GuidesRepositoryProvider.kt": {
-    "mtime": 1798100919.6217685,
+    "mtime": 1798102673.8191261,
     "ast_hash": "aa33a1fea340c2297421f988ef3ce63b",
     "semantic_hash": ""
   },
   "core/database/schemas/ua.stozhar.core.database.StozharDatabase/4.json": {
-    "mtime": 1798100919.6440885,
+    "mtime": 1798102673.8567057,
     "ast_hash": "875258c89906fd03f14a0fa845cb4602",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt": {
-    "mtime": 1798100919.6477685,
+    "mtime": 1798102673.8640578,
     "ast_hash": "cfe8efe8f21897650f7af8d304e6d675",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt": {
-    "mtime": 1798100919.6501744,
+    "mtime": 1798102673.8645685,
     "ast_hash": "cfc879c18c8317cd672b81b6fcc8cff3",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt": {
-    "mtime": 1798100919.6507685,
+    "mtime": 1798102673.8681264,
     "ast_hash": "0e8a22f87a095427411658974d97fbd7",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt": {
-    "mtime": 1798100919.6517687,
+    "mtime": 1798102673.8711605,
     "ast_hash": "4f15671047712c866c1de46a14a4b347",
     "semantic_hash": ""
   },
   "core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt": {
-    "mtime": 1798100919.6536222,
+    "mtime": 1798102673.8761265,
     "ast_hash": "5a4681154b61860c21613b173cab7206",
     "semantic_hash": ""
   },
   "feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/EmergencyNumber.kt": {
-    "mtime": 1798100919.7100961,
+    "mtime": 1798102673.9715772,
     "ast_hash": "8083fdca90636ae7d5a9bf01d90435b1",
     "semantic_hash": ""
   },
   "feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepository.kt": {
-    "mtime": 1798100919.710406,
+    "mtime": 1798102673.9731271,
     "ast_hash": "2c74bf63aebbd4883573e1e49bad6683",
     "semantic_hash": ""
   },
   "feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt": {
-    "mtime": 1798100919.710406,
+    "mtime": 1798102673.9741273,
     "ast_hash": "6a37d19475b93d9ce708c88d6b4bc14d",
     "semantic_hash": ""
   },
   "feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParser.kt": {
-    "mtime": 1798100919.710406,
+    "mtime": 1798102673.9741273,
     "ast_hash": "62c07f30f9fa0ada1440dfc54c22bc38",
     "semantic_hash": ""
   },
   "feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/EmergencyNumbersBar.kt": {
-    "mtime": 1798100919.710406,
+    "mtime": 1798102673.9741273,
     "ast_hash": "9d31623a3927984d66d6ad9ff17b39ee",
     "semantic_hash": ""
   },
   "feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt": {
-    "mtime": 1798100919.7109394,
+    "mtime": 1798102673.9751272,
     "ast_hash": "b4298fb02b7b3bb09a954746a08d3649",
     "semantic_hash": ""
   },
   "feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt": {
-    "mtime": 1798100919.7109394,
+    "mtime": 1798102673.9751272,
     "ast_hash": "8a366c635cd9ef2f8b8a344d02fed1ff",
     "semantic_hash": ""
   },
   "feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt": {
-    "mtime": 1798100919.7109394,
+    "mtime": 1798102673.9761271,
     "ast_hash": "da12a33de37cc62306fdbab8adbaab04",
     "semantic_hash": ""
   },
   "feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreenActions.kt": {
-    "mtime": 1798100919.7109394,
+    "mtime": 1798102673.9761271,
     "ast_hash": "3fe90c1e7b3038d1946d0dcc37db0c99",
     "semantic_hash": ""
   },
   "feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt": {
-    "mtime": 1798100919.7109394,
+    "mtime": 1798102673.9761271,
     "ast_hash": "176069767def09363c20691268ddb651",
     "semantic_hash": ""
   },
   "feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideIndexParserTest.kt": {
-    "mtime": 1798100919.714287,
+    "mtime": 1798102673.9801273,
     "ast_hash": "69a2e8bb377e1c976eb258724f307a6a",
     "semantic_hash": ""
   },
   "feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParserTest.kt": {
-    "mtime": 1798100919.714287,
+    "mtime": 1798102673.9801273,
     "ast_hash": "68af061cf9c1a8f7a1eaba33d224c0b8",
     "semantic_hash": ""
   },
   "core/zim/build.gradle.kts": {
-    "mtime": 1798100919.693769,
+    "mtime": 1798102673.9462712,
     "ast_hash": "015c06baacd015879b86bd51730110ed",
     "semantic_hash": ""
   },
   "core/zim/src/androidTest/kotlin/ua/stozhar/core/zim/ZimEngineInstrumentedTest.kt": {
-    "mtime": 1798100919.6953053,
+    "mtime": 1798102673.9476252,
     "ast_hash": "c675c79ed7d2bba0cf5805bf68af9cee",
     "semantic_hash": ""
   },
   "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt": {
-    "mtime": 1798100919.697122,
+    "mtime": 1798102673.949127,
     "ast_hash": "26aff1ba1b3a707af93077fb086f1d74",
     "semantic_hash": ""
   },
   "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt": {
-    "mtime": 1798100919.697511,
+    "mtime": 1798102673.9499404,
     "ast_hash": "470824f79214cd60e5fe743267192139",
     "semantic_hash": ""
   },
   "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt": {
-    "mtime": 1798100919.697511,
+    "mtime": 1798102673.9501271,
     "ast_hash": "b3d989450777102d38d54a7fd4aa0c85",
     "semantic_hash": ""
   },
   "core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt": {
-    "mtime": 1798100919.6979575,
+    "mtime": 1798102673.9524605,
     "ast_hash": "e6ea7ceca0d5af373d941862dd7a23bb",
     "semantic_hash": ""
   },
   "docs/wiki/zim-engine.md": {
-    "mtime": 1798100919.707769,
+    "mtime": 1798102673.9691272,
     "ast_hash": "51dd58c651897086ff9a63af7e7b6fcf",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt": {
-    "mtime": 1798100919.715946,
+    "mtime": 1798102673.9971273,
     "ast_hash": "27bef836dd6c3a7b4fbe53c840e04b7f",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt": {
-    "mtime": 1798100919.716325,
+    "mtime": 1798102673.9981859,
     "ast_hash": "77026cecad0181ca1b61df7139b8bd31",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt": {
-    "mtime": 1798100919.716769,
+    "mtime": 1798102673.9981859,
     "ast_hash": "2fd0dfd44ea3936c2cdeae94958c334c",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt": {
-    "mtime": 1798100919.716769,
+    "mtime": 1798102673.9981859,
     "ast_hash": "d4d37863793799956be4e9f816d815d6",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksComponents.kt": {
-    "mtime": 1798100919.716769,
+    "mtime": 1798102674.0021274,
     "ast_hash": "3ab92ccaed9baf06921202067526f1d3",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt": {
-    "mtime": 1798101096.7849984,
+    "mtime": 1798102795.4529715,
     "ast_hash": "bd9752df9a1aa4b3af36e41820a9e6bf",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt": {
-    "mtime": 1798101505.1907008,
+    "mtime": 1798102795.4559715,
     "ast_hash": "fda6f81dcefe156719a5b3ba7642e9e3",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt": {
-    "mtime": 1798100919.7177691,
+    "mtime": 1798102674.0051274,
     "ast_hash": "2bffaf744a9603f2ab21531258d7d400",
     "semantic_hash": ""
   },
   "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt": {
-    "mtime": 1798100919.7220206,
+    "mtime": 1798102674.007533,
     "ast_hash": "87e1f687db3735e8dde033e81ffda6b0",
     "semantic_hash": ""
   },
   "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksStateMapperTest.kt": {
-    "mtime": 1798100919.722769,
+    "mtime": 1798102674.0101275,
     "ast_hash": "731d0d6f7ba37d8da07dd3d7e5f65e1e",
     "semantic_hash": ""
   },
   "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt": {
-    "mtime": 1798100919.724769,
+    "mtime": 1798102674.0101275,
     "ast_hash": "aa97030bb1686315c2ff4eb21ef28c69",
     "semantic_hash": ""
   },
   "docs/wiki/packs-screen.md": {
-    "mtime": 1798101129.9346478,
-    "ast_hash": "5c2b70c225130be154b632db7dc150db",
+    "mtime": 1798102841.3182902,
+    "ast_hash": "b90fe3ea8f964f158a0c4f3afd344e49",
     "semantic_hash": ""
   },
   "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt": {
-    "mtime": 1798100919.7223217,
+    "mtime": 1798102674.0081275,
     "ast_hash": "6c6b34c71546d8aa50ce2dbe66207aef",
     "semantic_hash": ""
   },
   "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt": {
-    "mtime": 1798100919.7261508,
+    "mtime": 1798102674.014872,
     "ast_hash": "08929ee0dae59ced2a09d1968b4f2171",
     "semantic_hash": ""
   },
   "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt": {
-    "mtime": 1798100919.7264888,
+    "mtime": 1798102674.0161276,
     "ast_hash": "a0e54200f53f5824c0313cf3504cb0e5",
     "semantic_hash": ""
   },
   "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt": {
-    "mtime": 1798100919.7264888,
+    "mtime": 1798102674.0161276,
     "ast_hash": "cca5b6b366fe0ba9e3eae03a21345e83",
     "semantic_hash": ""
   },
   "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt": {
-    "mtime": 1798100919.7264888,
+    "mtime": 1798102674.0161276,
     "ast_hash": "d242bea90c5a421d74afe972d00b59e4",
     "semantic_hash": ""
   },
   "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassState.kt": {
-    "mtime": 1798100919.7264888,
+    "mtime": 1798102674.0161276,
     "ast_hash": "fcfda79fc5265e104a1d1b0e2ecb0bb9",
     "semantic_hash": ""
   },
   "feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt": {
-    "mtime": 1798100919.7297692,
+    "mtime": 1798102674.0221276,
     "ast_hash": "72b396057b88bc1497735191ecf08bb0",
     "semantic_hash": ""
   },
   "docs/wiki/tools-compass.md": {
-    "mtime": 1798100919.707769,
+    "mtime": 1798102673.9661272,
     "ast_hash": "14447585740615b33cd9569d77d3ea3e",
     "semantic_hash": ""
   },
   "feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt": {
-    "mtime": 1798100919.7139752,
+    "mtime": 1798102673.9798563,
     "ast_hash": "bce24070f67e48ac4d316497772a48ea",
     "semantic_hash": ""
   },
+  "feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt": {
+    "mtime": 1798102797.8746579,
+    "ast_hash": "2f2fb45cd04ef6ad431e684470381a90",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt": {
+    "mtime": 1798102797.8779883,
+    "ast_hash": "7cddb0169dab56037bc514ede96ca6ab",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt": {
+    "mtime": 1798102797.8789883,
+    "ast_hash": "703d90efcead2113f9a7aaea854bfda5",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt": {
+    "mtime": 1798102797.8789883,
+    "ast_hash": "098abf2d498ac94e61d164a8a9246ad3",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt": {
+    "mtime": 1798102797.8789883,
+    "ast_hash": "a75fbc7d860c5e44662eab67b48bba95",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt": {
+    "mtime": 1798102797.8789883,
+    "ast_hash": "1dc6e755219a64a6d0fbe36cc728958f",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt": {
+    "mtime": 1798102797.8789883,
+    "ast_hash": "b16dfde040c2c70b18155edfcc3691c2",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt": {
+    "mtime": 1798102797.8799884,
+    "ast_hash": "3b0a6f7aca702aad86384cb61088df47",
+    "semantic_hash": ""
+  },
+  "feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt": {
+    "mtime": 1798102797.8828256,
+    "ast_hash": "ccf9b79af8583ed1fe7beb5112c36c44",
+    "semantic_hash": ""
+  },
+  "feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineControllerTest.kt": {
+    "mtime": 1798102797.883122,
+    "ast_hash": "f4578682297efa6b8616ac47dbdee966",
+    "semantic_hash": ""
+  },
+  "docs/wiki/map-module.md": {
+    "mtime": 1798102797.8729882,
+    "ast_hash": "98cb68423e8978a8fdf9224ac7625ee8",
+    "semantic_hash": ""
+  },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt": {
-    "mtime": 1798101490.859667,
+    "mtime": 1798102795.4369714,
     "ast_hash": "fb17713de8e2495c3ee3fea4a053c0b1",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt": {
-    "mtime": 1798101490.480049,
-    "ast_hash": "6721ed8c50515f9e9f667f7d134098ac",
+    "mtime": 1798102841.302046,
+    "ast_hash": "303974b90186a6f11b0ae2c0063e90f0",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt": {
-    "mtime": 1798101504.519946,
-    "ast_hash": "83d4ab8e9341d349addbb8c046a48601",
+    "mtime": 1798102841.2798543,
+    "ast_hash": "2eee655343e8cd2e87a06c3545c57924",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt": {
-    "mtime": 1798101066.309908,
-    "ast_hash": "dbb832442848650e7892a015b953a158",
+    "mtime": 1798102841.5119789,
+    "ast_hash": "4355b4daec18e2de5242da41f6791e49",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingScreen.kt": {
-    "mtime": 1798101504.8784447,
-    "ast_hash": "3954bc78ac12b2d7c2bcf3ecce663113",
+    "mtime": 1798102841.5173044,
+    "ast_hash": "9df0ac26c7b7b9cab002b623711675b8",
     "semantic_hash": ""
   },
   "feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt": {
-    "mtime": 1798101490.4218462,
-    "ast_hash": "beb450d801f30d496d078784243210a9",
+    "mtime": 1798102874.034512,
+    "ast_hash": "cbabc6bfc14f109866d7596b0d20e8ae",
     "semantic_hash": ""
   },
   "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingBundleCalculatorTest.kt": {
-    "mtime": 1798101513.4075406,
-    "ast_hash": "10cb54b3d722e351abcfb9906ec8457a",
+    "mtime": 1798103044.0413423,
+    "ast_hash": "f287371868f7fc70844759495a204605",
     "semantic_hash": ""
   },
   "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt": {
-    "mtime": 1798101513.4083042,
-    "ast_hash": "160de352d8d589af109d11e39cab0f93",
+    "mtime": 1798102875.6159127,
+    "ast_hash": "2568a2890b0738cda015eeff9606045a",
     "semantic_hash": ""
   }
 }

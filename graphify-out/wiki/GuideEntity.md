@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **GeoPoint** (11 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
+- **GeoPoint** (20 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
 - **StozharTypeConverters** (7 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
 - **Poi** (7 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
 - **String** (6 connections)
@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
+- [MapEngineStateController](MapEngineStateController.md) (2 shared connections)
 - [PackState](PackState.md) (2 shared connections)
 
 ## Source Files
@@ -48,8 +48,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 90 (76%)
-- INFERRED: 28 (24%)
+- EXTRACTED: 97 (76%)
+- INFERRED: 30 (24%)
 - AMBIGUOUS: 0 (0%)
 
 ---

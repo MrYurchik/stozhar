@@ -30,7 +30,7 @@
 
 ## Relationships
 
-- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
+- [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
 
 ## Source Files
 
