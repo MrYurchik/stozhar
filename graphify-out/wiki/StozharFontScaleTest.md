@@ -4,24 +4,24 @@
 
 ## Key Concepts
 
-- **StozharNavHost()** (10 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharNavHost()** (12 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **StozharTheme()** (7 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 - **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharApp.kt** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **StozharApp.kt** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **.setDoubleFontScaleContent()** (3 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
 - **MainActivity** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **NavHostController** (3 connections)
 - **Modifier** (2 connections)
-- **NavHostController** (2 connections)
 - **MainActivity.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
 - **ComponentActivity** (1 connections)
 - **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 
 ## Relationships
 
-- [Community 130](Community_130.md) (1 shared connections)
-- [Community 122](Community_122.md) (1 shared connections)
-- [Community 120](Community_120.md) (1 shared connections)
+- [FakeArchiveHandle](FakeArchiveHandle.md) (1 shared connections)
+- [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
+- [AboutScreen](AboutScreen.md) (1 shared connections)
 - [HomeScreen.kt](HomeScreen.kt.md) (1 shared connections)
 
 ## Source Files
@@ -33,8 +33,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 27 (61%)
-- INFERRED: 17 (39%)
+- EXTRACTED: 30 (62%)
+- INFERRED: 18 (38%)
 - AMBIGUOUS: 0 (0%)
 
 ---

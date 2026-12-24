@@ -24,10 +24,10 @@
 
 ## Relationships
 
-- [Community 126](Community_126.md) (6 shared connections)
-- [MapScreenContent](MapScreenContent.md) (5 shared connections)
+- [GenerationParams](GenerationParams.md) (6 shared connections)
+- [PacksViewModel](PacksViewModel.md) (5 shared connections)
 - [LlmEngineTest](LlmEngineTest.md) (3 shared connections)
-- [Community 37](Community_37.md) (1 shared connections)
+- [JniLlmBridge](JniLlmBridge.md) (1 shared connections)
 
 ## Source Files
 

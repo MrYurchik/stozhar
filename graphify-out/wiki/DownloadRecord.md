@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **DownloadRecord** (34 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
+- **DownloadRecord** (41 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
 - **DownloadStore** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
 - **String** (6 connections)
 - **fromSpec()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
@@ -30,13 +30,13 @@
 
 - [RoomDownloadStore](RoomDownloadStore.md) (7 shared connections)
 - [PackState](PackState.md) (6 shared connections)
-- [Community 146](Community_146.md) (4 shared connections)
-- [Community 148](Community_148.md) (4 shared connections)
-- [Community 149](Community_149.md) (3 shared connections)
-- [Community 147](Community_147.md) (2 shared connections)
-- [Community 143](Community_143.md) (2 shared connections)
+- [.run](run.md) (4 shared connections)
+- [.runDownload](runDownload.md) (4 shared connections)
+- [InMemoryDownloadStore](InMemoryDownloadStore.md) (3 shared connections)
+- [FakePacksGateway](FakePacksGateway.md) (2 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (2 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
-- [Community 137](Community_137.md) (1 shared connections)
+- [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 
 ## Source Files
 
@@ -45,8 +45,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 93 (97%)
-- INFERRED: 3 (3%)
+- EXTRACTED: 98 (95%)
+- INFERRED: 5 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

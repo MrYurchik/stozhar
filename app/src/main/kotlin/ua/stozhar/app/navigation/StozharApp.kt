@@ -29,6 +29,7 @@ import ua.stozhar.feature.guides.ui.GuideDetailScreen
 import ua.stozhar.feature.guides.ui.GuidesScreen
 import ua.stozhar.feature.guides.ui.GuidesViewModel
 import ua.stozhar.feature.map.MapScreen
+import ua.stozhar.feature.packs.PacksScreen
 import ua.stozhar.feature.tools.compass.CompassScreen
 
 /**
@@ -68,6 +69,7 @@ fun StozharApp(modifier: Modifier = Modifier) {
         StozharNavHost(
             navController = navController,
             onGuidesClick = { navController.navigate(GUIDES_ROUTE) },
+            onPacksClick = { navController.navigate(PACKS_ROUTE) },
             onAboutClick = { navController.navigate(ABOUT_ROUTE) },
             modifier =
                 Modifier
@@ -81,6 +83,7 @@ fun StozharApp(modifier: Modifier = Modifier) {
 private fun StozharNavHost(
     navController: NavHostController,
     onGuidesClick: () -> Unit,
+    onPacksClick: () -> Unit,
     onAboutClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -95,6 +98,7 @@ private fun StozharNavHost(
         composable(StozharTopLevelDestination.HOME.route) {
             HomeScreen(
                 onGuidesClick = onGuidesClick,
+                onPacksClick = onPacksClick,
                 onAboutClick = onAboutClick,
                 modifier = Modifier.testTag("screen_home"),
             )
@@ -109,17 +113,28 @@ private fun StozharNavHost(
                 modifier = Modifier.testTag("screen_tools"),
             )
         }
+        composable(PACKS_ROUTE) {
+            PacksScreen(
+                onBack = { popIfCurrent(navController, PACKS_ROUTE) },
+                modifier = Modifier.testTag("screen_packs"),
+            )
+        }
         composable(ABOUT_ROUTE) {
             AboutScreen(
-                onBack = {
-                    // Ignore repeat taps after the first pop already left About.
-                    if (navController.currentDestination?.route == ABOUT_ROUTE) {
-                        navController.popBackStack()
-                    }
-                },
+                onBack = { popIfCurrent(navController, ABOUT_ROUTE) },
                 modifier = Modifier.testTag("screen_about"),
             )
         }
+    }
+}
+
+private fun popIfCurrent(
+    navController: NavHostController,
+    route: String,
+) {
+    // Ignore repeat taps after the first pop already left the screen.
+    if (navController.currentDestination?.route == route) {
+        navController.popBackStack()
     }
 }
 
@@ -133,11 +148,7 @@ private fun NavGraphBuilder.addGuidesDestinations(
         GuidesScreen(
             viewModel = guidesViewModel,
             onGuideClick = { guideId -> navController.navigate(guideDetailRoute(guideId)) },
-            onBack = {
-                if (navController.currentDestination?.route == GUIDES_ROUTE) {
-                    navController.popBackStack()
-                }
-            },
+            onBack = { popIfCurrent(navController, GUIDES_ROUTE) },
         )
     }
     composable(
@@ -148,11 +159,7 @@ private fun NavGraphBuilder.addGuidesDestinations(
         GuideDetailScreen(
             guideId = guideId,
             repository = guidesRepository,
-            onBack = {
-                if (navController.currentDestination?.route == GUIDE_DETAIL_ROUTE) {
-                    navController.popBackStack()
-                }
-            },
+            onBack = { popIfCurrent(navController, GUIDE_DETAIL_ROUTE) },
         )
     }
 }

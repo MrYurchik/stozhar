@@ -57,6 +57,7 @@ private sealed interface ExportState {
 @Composable
 fun HomeScreen(
     onGuidesClick: () -> Unit,
+    onPacksClick: () -> Unit,
     onAboutClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -81,6 +82,11 @@ fun HomeScreen(
         ) {
             Text(text = stringResource(R.string.home_guides_action))
         }
+        HomeActionButton(
+            labelRes = R.string.home_packs_action,
+            onClick = onPacksClick,
+            modifier = Modifier.testTag("home_packs_button"),
+        )
         ExportReportCard(
             state = exportState,
             onExport = {
@@ -90,16 +96,28 @@ fun HomeScreen(
                 }
             },
         )
-        OutlinedButton(
+        HomeActionButton(
+            labelRes = R.string.home_about_action,
             onClick = onAboutClick,
-            modifier =
-                Modifier
-                    .fillMaxWidth()
-                    .heightIn(min = StozharDimens.MinTouchTarget),
-            border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary),
-        ) {
-            Text(text = stringResource(R.string.home_about_action))
-        }
+        )
+    }
+}
+
+@Composable
+private fun HomeActionButton(
+    labelRes: Int,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    OutlinedButton(
+        onClick = onClick,
+        modifier =
+            modifier
+                .fillMaxWidth()
+                .heightIn(min = StozharDimens.MinTouchTarget),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary),
+    ) {
+        Text(text = stringResource(labelRes))
     }
 }
 

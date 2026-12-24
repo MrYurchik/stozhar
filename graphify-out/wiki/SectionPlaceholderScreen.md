@@ -16,7 +16,7 @@
 
 ## Relationships
 
-- [Community 120](Community_120.md) (2 shared connections)
+- [AboutScreen](AboutScreen.md) (2 shared connections)
 - [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
 
 ## Source Files
