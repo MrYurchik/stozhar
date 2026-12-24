@@ -221,7 +221,7 @@ object MgrsConverter {
                 band = band,
                 easting = easting,
                 northingRemainder = northingRemainder,
-            )
+            ) ?: return null
 
         return UtmProjection.utmToLatLon(zone, isNorthern, easting, northing)
     }
@@ -370,6 +370,7 @@ private object UtmProjection {
     private const val CENTRAL_MERIDIAN_OFFSET = 3.0
     private const val BAND_HEIGHT_DEG = 8.0
     private const val BAND_X_SOUTH_DEG = 72.0
+    private const val BAND_EDGE_TOLERANCE_DEG = 0.6
     private const val ROW_CYCLE_M = 2_000_000.0
     private const val NORWAY_SOUTH_DEG = 56.0
     private const val NORWAY_NORTH_DEG = 64.0
@@ -427,10 +428,9 @@ private object UtmProjection {
     }
 
     fun normalizeLongitude(longitude: Double): Double {
-        var lon = longitude
-        while (lon < -HALF_GLOBE_DEG) lon += FULL_GLOBE_DEG
-        while (lon >= HALF_GLOBE_DEG) lon -= FULL_GLOBE_DEG
-        return lon
+        if (!longitude.isFinite()) return longitude
+        val wrapped = (longitude + HALF_GLOBE_DEG) % FULL_GLOBE_DEG
+        return (if (wrapped < 0.0) wrapped + FULL_GLOBE_DEG else wrapped) - HALF_GLOBE_DEG
     }
 
     /**
@@ -441,13 +441,17 @@ private object UtmProjection {
      * Northing at a fixed latitude varies across a zone (it decreases away from the
      * central meridian in the southern hemisphere), so comparing the remainder against
      * a single central-meridian northing is not reliable near band boundaries.
+     *
+     * A candidate may overhang the band edge by up to half an MGRS grid cell
+     * ([BAND_EDGE_TOLERANCE_DEG]); returns `null` when no candidate lies that close
+     * to the band instead of picking a cycle far outside it.
      */
     fun resolveNorthingForBand(
         zone: Int,
         band: Char,
         easting: Double,
         northingRemainder: Double,
-    ): Double {
+    ): Double? {
         val bandIndex = MgrsCoordinate.LATITUDE_BANDS.indexOf(band)
         val bandMinLat = MgrsConverter.MIN_UTM_LATITUDE + bandIndex * BAND_HEIGHT_DEG
         val bandMaxLat = if (band == 'X') MgrsConverter.MAX_UTM_LATITUDE else bandMinLat + BAND_HEIGHT_DEG
@@ -457,26 +461,38 @@ private object UtmProjection {
         val firstK = ceil((minNorthing - northingRemainder) / ROW_CYCLE_M).toInt()
         val lastK = floor((maxNorthing - northingRemainder) / ROW_CYCLE_M).toInt()
         val bandCenterLat = (bandMinLat + bandMaxLat) / 2.0
-        var bestNorthing = northingRemainder
+        var bestNorthing: Double? = null
         var bestScore = Double.MAX_VALUE
         for (k in firstK..lastK) {
             val candidateNorthing = northingRemainder + k * ROW_CYCLE_M
-            val decoded = utmToLatLon(zone, isNorthern, easting, candidateNorthing) ?: continue
-            val lat = decoded.latitude
-            val outsideDeg =
-                when {
-                    lat < bandMinLat -> bandMinLat - lat
-                    lat > bandMaxLat -> lat - bandMaxLat
-                    else -> 0.0
-                }
-            // Prefer a candidate inside the band; break any tie by band-center distance.
-            val score = outsideDeg + abs(lat - bandCenterLat) * 1e-6
-            if (score < bestScore) {
+            val lat = utmToLatLon(zone, isNorthern, easting, candidateNorthing)?.latitude
+            val score = if (lat == null) null else candidateScore(lat, bandMinLat, bandMaxLat, bandCenterLat)
+            if (score != null && score < bestScore) {
                 bestScore = score
                 bestNorthing = candidateNorthing
             }
         }
         return bestNorthing
+    }
+
+    private fun candidateScore(
+        latitude: Double,
+        bandMinLat: Double,
+        bandMaxLat: Double,
+        bandCenterLat: Double,
+    ): Double? {
+        val outsideDeg =
+            when {
+                latitude < bandMinLat -> bandMinLat - latitude
+                latitude > bandMaxLat -> latitude - bandMaxLat
+                else -> 0.0
+            }
+        return if (outsideDeg <= BAND_EDGE_TOLERANCE_DEG) {
+            // Prefer a candidate inside the band; break any tie by band-center distance.
+            outsideDeg + abs(latitude - bandCenterLat) * 1e-6
+        } else {
+            null
+        }
     }
 
     fun centralMeridian(zone: Int): Double = (zone - 1) * ZONE_WIDTH_DEG - HALF_GLOBE_DEG + CENTRAL_MERIDIAN_OFFSET
@@ -571,7 +587,10 @@ private object UtmProjection {
                 (1.0 + 2.0 * t1 + c1) * d3 / 6.0 +
                 (5.0 - 2.0 * c1 + 28.0 * t1 - 3.0 * c1 * c1 + 8.0 * EP2 + 24.0 * t1 * t1) * d5 / 120.0
         val lonRad = lonOriginRad + lonTerm / cosPhi1
-        return GeoPoint.ofOrNull(Math.toDegrees(latRad), Math.toDegrees(lonRad))
+        // A cell centre touching the +/-180 antimeridian can project slightly past
+        // the meridian; wrap it into [-180, 180) so zone 1/60 edge cells decode.
+        val lonDeg = normalizeLongitude(Math.toDegrees(lonRad))
+        return GeoPoint.ofOrNull(Math.toDegrees(latRad), lonDeg)
     }
 
     private fun meridionalArc(phi: Double): Double =

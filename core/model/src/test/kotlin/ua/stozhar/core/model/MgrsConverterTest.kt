@@ -5,6 +5,9 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import java.util.Locale
+import kotlin.math.cos
+import kotlin.math.hypot
 
 class MgrsConverterTest {
     @Test
@@ -223,6 +226,142 @@ class MgrsConverterTest {
     }
 
     @Test
+    fun decodesAntimeridianZoneEdgeReferences() {
+        // GEOTRANS (Python `mgrs` 1.7.1) toLatLon references for valid MGRS
+        // cells touching the zone 1 / zone 60 +/-180 antimeridian edge.
+        // Regression for the wrapped cell-centre longitude rejecting the
+        // correct 2,000,000 m row-cycle candidate.
+        val references =
+            listOf(
+                Triple("1CDM418170", -79.998784, 179.999443),
+                Triple("1CDM4117", -79.994596, 179.982619),
+                Triple("1DCJ533984", -64.009724, 179.999882),
+                Triple("1DCA90", -72.030553, 179.949509),
+                Triple("60DXF00", -72.030553, -179.949509),
+                Triple("1NAA60", 0.045174, 179.990832),
+            )
+        references.forEach { (mgrs, expectedLat, expectedLon) ->
+            val decoded = MgrsConverter.fromMgrsOrNull(mgrs)
+            assertNotNull("Failed to decode $mgrs", decoded)
+            assertTrue(
+                "Longitude out of WGS84 range for $mgrs: ${decoded!!.longitude}",
+                decoded.longitude in -180.0..180.0,
+            )
+            val errorMetres = distanceMetres(decoded.latitude, decoded.longitude, expectedLat, expectedLon)
+            assertTrue(
+                "Decode mismatch for $mgrs: got (${decoded.latitude}, ${decoded.longitude}), " +
+                    "expected ($expectedLat, $expectedLon), error ${formatMetres(errorMetres)} m",
+                errorMetres <= 3.0,
+            )
+        }
+    }
+
+    @Test
+    fun decodesAntimeridianSweepWithinThreeMetresOfGeotrans() {
+        // 852 unique GEOTRANS decode vectors: zones 1 and 60 at longitudes
+        // +/-179.5 ... +/-179.9999 across bands C-X and precisions 1-5.
+        val vectors = loadAntimeridianVectors()
+        assertTrue("Expected a broad antimeridian sweep, got ${vectors.size}", vectors.size >= 800)
+        assertAntimeridianCoverage(vectors)
+        vectors.forEach { (mgrs, expectedLat, expectedLon) ->
+            val decoded = MgrsConverter.fromMgrsOrNull(mgrs)
+            assertNotNull("Failed to decode $mgrs", decoded)
+            assertTrue(
+                "Longitude out of WGS84 range for $mgrs: ${decoded!!.longitude}",
+                decoded.longitude in -180.0..180.0,
+            )
+            assertTrue(
+                "Decoded latitude outside encoded band for $mgrs: ${decoded.latitude}",
+                latitudeInsideEncodedBand(mgrs, decoded.latitude),
+            )
+            val errorMetres = distanceMetres(decoded.latitude, decoded.longitude, expectedLat, expectedLon)
+            assertTrue(
+                "Decode mismatch for $mgrs: got (${decoded.latitude}, ${decoded.longitude}), " +
+                    "expected ($expectedLat, $expectedLon), error ${formatMetres(errorMetres)} m",
+                errorMetres <= 3.0,
+            )
+        }
+    }
+
+    @Test
+    fun rejectsMgrsStringWithNoRowCycleInsideEncodedBand() {
+        // Band J spans -32..-24 degrees but at this easting and row letter every
+        // 2,000,000 m cycle candidate lies more than 5 degrees outside it
+        // (nearest about -37.0 degrees). Reject instead of returning that point.
+        assertNull(MgrsConverter.fromMgrsOrNull("36JWE00"))
+    }
+
+    private fun loadAntimeridianVectors(): List<Triple<String, Double, Double>> {
+        val stream = MgrsConverterTest::class.java.getResourceAsStream(ANTIMERIDIAN_VECTORS_RESOURCE)
+        assertNotNull("Missing test resource $ANTIMERIDIAN_VECTORS_RESOURCE", stream)
+        return stream!!.bufferedReader().useLines { lines ->
+            lines
+                .map { it.trim() }
+                .filter { it.isNotEmpty() && !it.startsWith("#") }
+                .map { parseAntimeridianVector(it) }
+                .toList()
+        }
+    }
+
+    private fun parseAntimeridianVector(line: String): Triple<String, Double, Double> {
+        val parts = line.split(',')
+        assertEquals("Malformed vector row: $line", 3, parts.size)
+        return Triple(parts[0], parts[1].toDouble(), parts[2].toDouble())
+    }
+
+    private fun assertAntimeridianCoverage(vectors: List<Triple<String, Double, Double>>) {
+        val zones = mutableSetOf<Int>()
+        val bands = mutableSetOf<Char>()
+        val precisions = mutableSetOf<Int>()
+        vectors.forEach { (mgrs, _, _) ->
+            val match = MGRS_VECTOR_REGEX.matchEntire(mgrs)
+            assertNotNull("Malformed MGRS vector $mgrs", match)
+            zones += match!!.groupValues[1].toInt()
+            bands += match.groupValues[2][0]
+            precisions += match.groupValues[5].length / 2
+        }
+        assertEquals("Expected zones 1 and 60", setOf(1, 60), zones)
+        assertEquals("Expected all UTM bands C-X", MgrsCoordinate.LATITUDE_BANDS.toSet(), bands)
+        assertEquals("Expected precisions 1-5", setOf(1, 2, 3, 4, 5), precisions)
+    }
+
+    private fun latitudeInsideEncodedBand(
+        mgrs: String,
+        latitude: Double,
+    ): Boolean {
+        val match = MGRS_VECTOR_REGEX.matchEntire(mgrs) ?: return false
+        val band = match.groupValues[2][0]
+        val bandIndex = MgrsCoordinate.LATITUDE_BANDS.indexOf(band)
+        val bandMin = MgrsConverter.MIN_UTM_LATITUDE + bandIndex * BAND_HEIGHT_DEG
+        val bandMax = if (band == 'X') MgrsConverter.MAX_UTM_LATITUDE else bandMin + BAND_HEIGHT_DEG
+        return latitude >= bandMin - 0.1 && latitude <= bandMax + 0.1
+    }
+
+    private fun distanceMetres(
+        actualLat: Double,
+        actualLon: Double,
+        expectedLat: Double,
+        expectedLon: Double,
+    ): Double {
+        val meanLatRad = Math.toRadians((actualLat + expectedLat) / 2.0)
+        val north = (actualLat - expectedLat) * METRES_PER_DEGREE
+        val east = longitudeDelta(actualLon, expectedLon) * METRES_PER_DEGREE * cos(meanLatRad)
+        return hypot(north, east)
+    }
+
+    private fun longitudeDelta(
+        actual: Double,
+        expected: Double,
+    ): Double {
+        var delta = actual - expected
+        while (delta > HALF_TURN_DEG) delta -= FULL_TURN_DEG
+        while (delta < -HALF_TURN_DEG) delta += FULL_TURN_DEG
+        return delta
+    }
+
+    private fun formatMetres(value: Double): String = String.format(Locale.US, "%.2f", value)
+
+    @Test
     fun roundTripsBandBoundariesAcrossAllBandsAndHemispheres() {
         val points = boundaryZonePoints(MgrsCoordinate.LATITUDE_BANDS.toList(), BOUNDARY_LON_OFFSETS_3)
         assertTrue("Expected a large boundary sweep, got ${points.size}", points.size > 500)
@@ -287,6 +426,12 @@ class MgrsConverterTest {
     }
 
     private companion object {
+        const val ANTIMERIDIAN_VECTORS_RESOURCE = "/mgrs_antimeridian_vectors.csv"
+        const val BAND_HEIGHT_DEG = 8.0
+        const val METRES_PER_DEGREE = 111_320.0
+        const val HALF_TURN_DEG = 180.0
+        const val FULL_TURN_DEG = 360.0
+        val MGRS_VECTOR_REGEX = Regex("^(\\d{1,2})([C-HJ-NP-X])([A-HJ-NP-Z])([A-HJ-NP-V])(\\d+)$")
         val BOUNDARY_LAT_OFFSETS: List<Double> = listOf(0.001, 0.01, 0.05)
         val BOUNDARY_LON_OFFSETS_3: List<Double> = listOf(-2.9, 0.0, 2.9)
         val BOUNDARY_LON_OFFSETS_2: List<Double> = listOf(-2.9, 2.9)
