@@ -86,7 +86,7 @@ fun PackCard(
                     color = MaterialTheme.colorScheme.error,
                 )
             }
-            if (!item.isBundled) {
+            if (!item.isBundled && !item.isQueryOnly) {
                 PackActionsRow(item = item, actions = actions)
             }
         }
@@ -239,6 +239,10 @@ private fun resolveStatusText(item: PackItemUiModel): String =
     when {
         item.isBundled -> {
             stringResource(R.string.packs_state_bundled)
+        }
+
+        item.isQueryOnly -> {
+            stringResource(R.string.packs_state_query_only)
         }
 
         item.updateAvailable -> {

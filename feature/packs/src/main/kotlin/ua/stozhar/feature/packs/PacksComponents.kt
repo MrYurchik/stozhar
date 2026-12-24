@@ -194,12 +194,30 @@ internal fun resolveMessageText(message: PacksMessage): String =
             stringResource(R.string.packs_msg_download_offline)
         }
 
-        PacksMessage.DownloadStartFailed -> {
-            stringResource(R.string.packs_msg_download_start_failed)
+        is PacksMessage.DownloadStartFailed -> {
+            val context = LocalContext.current
+            val errorCode = message.errorCode
+            if (errorCode != null) {
+                stringResource(
+                    R.string.packs_msg_download_start_failed_detail,
+                    PackLabels.errorMessage(context, errorCode),
+                )
+            } else {
+                stringResource(R.string.packs_msg_download_start_failed)
+            }
         }
 
-        PacksMessage.UpdateUnavailable -> {
-            stringResource(R.string.packs_msg_update_unavailable)
+        is PacksMessage.UpdateUnavailable -> {
+            val context = LocalContext.current
+            val errorCode = message.errorCode
+            if (errorCode != null) {
+                stringResource(
+                    R.string.packs_msg_update_unavailable_detail,
+                    PackLabels.errorMessage(context, errorCode),
+                )
+            } else {
+                stringResource(R.string.packs_msg_update_unavailable)
+            }
         }
 
         PacksMessage.DeleteFailed -> {

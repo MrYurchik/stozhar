@@ -35,7 +35,9 @@
     <string name="packs_msg_updates_failed">Не вдалося перевірити оновлення.</string>
     <string name="packs_msg_download_offline">Для завантаження потрібне підключення до мережі.</string>
     <string name="packs_msg_download_start_failed">Не вдалося підготувати завантаження пакета.</string>
+    <string name="packs_msg_download_start_failed_detail">Не вдалося підготувати завантаження пакета: %1$s</string>
     <string name="packs_msg_update_unavailable">Дані для оновлення недоступні. Перевірте оновлення ще раз.</string>
+    <string name="packs_msg_update_unavailable_detail">Дані для оновлення недоступні: %1$s</string>
     <string name="packs_msg_delete_failed">Не вдалося видалити файли пакета.</string>
     <string name="packs_msg_deleted">Пакет видалено.</string>
 
@@ -47,6 +49,7 @@
     <string name="packs_state_verifying">Перевірка цілісності…</string>
     <string name="packs_state_installed">Встановлено</string>
     <string name="packs_state_bundled">Вбудовано в застосунок</string>
+    <string name="packs_state_query_only">Онлайн-джерело запитів (не завантажується)</string>
     <string name="packs_state_failed">Помилка</string>
     <string name="packs_state_update_available">Доступне оновлення</string>
     <string name="packs_progress_known">%1$s з %2$s (%3$d%%)</string>

@@ -22,9 +22,15 @@ tab in `:app`.
   available volume space, a persistent Wi-Fi-only toggle, and a manual
   "Check for updates" button.
 - **Download / Update**: resolves live source metadata via
-  `PackUpdateChecker.checkPack()` when no snapshot is cached, or uses
-  `PackUpdateInfo.toDownloadSpec()` directly, and enqueues work via
-  `DownloadCoordinator.enqueue()`. Large packs are never auto-downloaded.
+  `PackUpdateChecker.checkPack()` via `PackUpdateResolver` when no usable
+  snapshot is cached (`FAILED` or incomplete snapshots are re-checked for
+  downloads; cached updates must satisfy `updateAvailable` and have a valid
+  `DownloadSpec`), and enqueues work via `DownloadCoordinator.enqueue()`.
+  Query-only sources such as `OverpassEntry` (`poi-overpass`) are flagged
+  with `isQueryOnly`, hide download/update actions, and display an online
+  query status label. Start failures propagate `errorCode` through
+  `PacksMessage` for localized formatting via `PackLabels.errorMessage()`.
+  Large packs are never auto-downloaded.
 - **Pause / Resume / Retry / Cancel**: delegates directly to
   `DownloadCoordinator` while keeping any previously installed version intact.
 - **Delete**: asks for confirmation in an `AlertDialog`, cancels any active
@@ -44,10 +50,13 @@ tab in `:app`.
 ## Tests
 
 - `PackStorageCalculatorTest`: recursive size, missing dir, free-space lookup.
-- `PacksStateMapperTest`: update/installed merging, bundled packs, lifecycle
-  action flags and failure code mapping.
+- `PackUpdateResolverTest`: cached `FAILED`/incomplete recovery on download and
+  `updateAvailable` gating on update.
+- `PacksStateMapperTest`: update/installed merging, bundled and query-only
+  (`OverpassEntry`) packs, lifecycle action flags and failure code mapping.
 - `PacksViewModelTest`: initial load, empty state, error recovery, offline
-  download, delete confirmation, Wi-Fi-only toggle and update checks.
+  download, action error code propagation, delete confirmation, Wi-Fi-only
+  toggle and update checks.
 
 ## See also
 

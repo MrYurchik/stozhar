@@ -92,6 +92,19 @@ class PacksViewModelTest {
     }
 
     @Test
+    fun `download and update failures propagate error code`() {
+        val gateway = FakePacksGateway(entries = listOf(mapEntry()))
+        gateway.downloadResult = PackActionResult.Failed("no_network")
+        val viewModel = newViewModel(gateway)
+
+        viewModel.downloadPack("map-ukraine")
+        assertEquals(PacksMessage.DownloadStartFailed("no_network"), viewModel.uiState.value.message)
+
+        viewModel.updatePack("map-ukraine")
+        assertEquals(PacksMessage.UpdateUnavailable("no_network"), viewModel.uiState.value.message)
+    }
+
+    @Test
     fun `delete confirmation deletes pack and refreshes storage`() {
         val gateway = FakePacksGateway(entries = listOf(mapEntry()), usedBytes = 1024L)
         val viewModel = newViewModel(gateway)

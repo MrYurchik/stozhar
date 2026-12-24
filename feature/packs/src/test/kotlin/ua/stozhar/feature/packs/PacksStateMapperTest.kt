@@ -17,6 +17,7 @@ import ua.stozhar.core.model.SourceType
 import ua.stozhar.core.model.UpdateSignal
 import ua.stozhar.core.sources.BundledEntry
 import ua.stozhar.core.sources.HttpFileEntry
+import ua.stozhar.core.sources.OverpassEntry
 import java.time.Instant
 
 class PacksStateMapperTest {
@@ -96,6 +97,48 @@ class PacksStateMapperTest {
         assertFalse(item.canDelete)
         assertFalse(item.canUpdate)
         assertFalse(item.canPause)
+    }
+
+    @Test
+    fun `overpass entry is flagged query-only and disables download and update`() {
+        val overpass =
+            OverpassEntry(
+                id = "overpass-poi",
+                packId = "poi-overpass",
+                packType = PackType.POI,
+                dataSource =
+                    DataSource(
+                        id = "overpass-poi",
+                        type = SourceType.OVERPASS,
+                        url = "https://overpass.example.org/api/interpreter",
+                        updateSignal = UpdateSignal.QUERY_DATE,
+                        license = "ODbL",
+                        attribution = "OSM",
+                    ),
+                endpoints = listOf("https://overpass.example.org/api/interpreter"),
+                probeQuery = "[out:json];node(0,0,0,0);out 1;",
+            )
+        val update =
+            PackUpdateInfo(
+                packId = "poi-overpass",
+                sourceId = "overpass-poi",
+                status = PackUpdateStatus.UPDATE_AVAILABLE,
+                availableVersionValue = "2026-12-23T00:00:00Z",
+            )
+
+        val item =
+            PacksStateMapper
+                .mapItems(
+                    entries = listOf(overpass),
+                    downloads = emptyList(),
+                    updates = listOf(update),
+                    sizesByPackId = emptyMap(),
+                ).single()
+
+        assertTrue(item.isQueryOnly)
+        assertFalse(item.canDownload)
+        assertFalse(item.canUpdate)
+        assertFalse(item.updateAvailable)
     }
 
     @Test

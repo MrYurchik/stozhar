@@ -260,11 +260,15 @@ class PacksViewModel(
                 }
 
                 PackActionResult.UpdateUnavailable -> {
-                    PacksMessage.UpdateUnavailable
+                    PacksMessage.UpdateUnavailable()
                 }
 
                 is PackActionResult.Failed -> {
-                    if (isUpdate) PacksMessage.UpdateUnavailable else PacksMessage.DownloadStartFailed
+                    if (isUpdate) {
+                        PacksMessage.UpdateUnavailable(result.errorCode)
+                    } else {
+                        PacksMessage.DownloadStartFailed(result.errorCode)
+                    }
                 }
             }
         _uiState.update {

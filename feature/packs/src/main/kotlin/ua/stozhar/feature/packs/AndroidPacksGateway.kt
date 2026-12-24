@@ -8,6 +8,7 @@ import ua.stozhar.core.download.DownloadRecord
 import ua.stozhar.core.download.DownloadRuntime
 import ua.stozhar.core.download.NetworkStatus
 import ua.stozhar.core.download.PackUpdateInfo
+import ua.stozhar.core.download.PackUpdateStatus
 import ua.stozhar.core.download.UpdateCheckSummary
 import ua.stozhar.core.sources.SourceEntry
 import ua.stozhar.core.sources.SourceRegistry
@@ -55,7 +56,11 @@ class AndroidPacksGateway(
         if (isOffline()) {
             PackActionResult.Offline
         } else {
-            val resolved = runtime.updateStore.find(packId) ?: runtime.updateChecker.checkPack(packId)
+            val resolved =
+                PackUpdateResolver.resolveForDownload(
+                    cached = runtime.updateStore.find(packId),
+                    fetchRemote = { runtime.updateChecker.checkPack(packId) },
+                )
             val spec = resolved?.toDownloadSpec()
             when {
                 spec != null -> {
@@ -93,13 +98,11 @@ class AndroidPacksGateway(
         if (isOffline()) {
             PackActionResult.Offline
         } else {
-            val cached = runtime.updateStore.find(packId)
             val refreshed =
-                if (cached?.toDownloadSpec() != null) {
-                    cached
-                } else {
-                    runtime.updateChecker.checkPack(packId)?.takeIf { it.updateAvailable }
-                }
+                PackUpdateResolver.resolveForUpdate(
+                    cached = runtime.updateStore.find(packId),
+                    fetchRemote = { runtime.updateChecker.checkPack(packId) },
+                )
             val spec = refreshed?.toDownloadSpec()
             when {
                 spec != null -> {
@@ -125,5 +128,42 @@ class AndroidPacksGateway(
             runtime.updateStore.delete(packId)
         }
         return deleted
+    }
+}
+
+/**
+ * Chooses whether a cached [PackUpdateInfo] snapshot can be reused before
+ * starting a download or update, or whether a fresh remote check is needed.
+ */
+internal object PackUpdateResolver {
+    /**
+     * Reuses [cached] only when it is not a failed snapshot and produces a
+     * complete [ua.stozhar.core.download.DownloadSpec]; otherwise calls [fetchRemote].
+     */
+    suspend fun resolveForDownload(
+        cached: PackUpdateInfo?,
+        fetchRemote: suspend () -> PackUpdateInfo?,
+    ): PackUpdateInfo? {
+        val reusable =
+            cached?.takeIf {
+                it.status != PackUpdateStatus.FAILED && it.toDownloadSpec() != null
+            }
+        return reusable ?: fetchRemote()
+    }
+
+    /**
+     * Reuses [cached] only when it reports an available update with a complete
+     * [ua.stozhar.core.download.DownloadSpec]; otherwise calls [fetchRemote] and
+     * keeps the result only if an update is available.
+     */
+    suspend fun resolveForUpdate(
+        cached: PackUpdateInfo?,
+        fetchRemote: suspend () -> PackUpdateInfo?,
+    ): PackUpdateInfo? {
+        val reusable =
+            cached?.takeIf {
+                it.updateAvailable && it.toDownloadSpec() != null
+            }
+        return reusable ?: fetchRemote()?.takeIf { it.updateAvailable }
     }
 }

@@ -8,6 +8,7 @@ import ua.stozhar.core.download.UpdateCheckSummary
 import ua.stozhar.core.model.PackState
 import ua.stozhar.core.model.PackType
 import ua.stozhar.core.sources.BundledEntry
+import ua.stozhar.core.sources.OverpassEntry
 import ua.stozhar.core.sources.SourceEntry
 import java.time.Instant
 
@@ -25,6 +26,7 @@ data class PackItemUiModel(
     val packType: PackType,
     val fileName: String?,
     val isBundled: Boolean,
+    val isQueryOnly: Boolean = false,
     val state: PackState,
     val downloadedBytes: Long,
     val totalBytes: Long?,
@@ -64,13 +66,13 @@ data class PackItemUiModel(
                         state == PackState.FAILED
                 )
 
-    /** True when the pack has not been downloaded yet. */
+    /** True when the pack can be downloaded by the user. */
     val canDownload: Boolean
-        get() = !isBundled && state == PackState.NOT_INSTALLED
+        get() = !isBundled && !isQueryOnly && state == PackState.NOT_INSTALLED
 
     /** True when a newer version is available for an installed pack. */
     val canUpdate: Boolean
-        get() = !isBundled && state == PackState.INSTALLED && updateAvailable
+        get() = !isBundled && !isQueryOnly && state == PackState.INSTALLED && updateAvailable
 
     /** True when the card should render an active or paused progress indicator. */
     val showProgress: Boolean
@@ -117,9 +119,13 @@ sealed interface PacksMessage {
 
     data object DownloadOffline : PacksMessage
 
-    data object DownloadStartFailed : PacksMessage
+    data class DownloadStartFailed(
+        val errorCode: String? = null,
+    ) : PacksMessage
 
-    data object UpdateUnavailable : PacksMessage
+    data class UpdateUnavailable(
+        val errorCode: String? = null,
+    ) : PacksMessage
 
     data object DeleteFailed : PacksMessage
 
@@ -208,6 +214,7 @@ object PacksStateMapper {
             val download = downloadsByPack[entry.packId]
             val update = updatesByPack[entry.packId]
             val isBundled = entry is BundledEntry
+            val isQueryOnly = entry is OverpassEntry
             val state =
                 when {
                     isBundled -> PackState.INSTALLED
@@ -220,12 +227,13 @@ object PacksStateMapper {
                 packType = entry.packType,
                 fileName = download?.fileName ?: update?.resolvedFileName ?: entry.fileName,
                 isBundled = isBundled,
+                isQueryOnly = isQueryOnly,
                 state = state,
                 downloadedBytes = download?.downloadedBytes ?: 0L,
                 totalBytes = download?.totalBytes,
                 expectedSizeBytes = entry.expectedSizeBytes,
                 diskSizeBytes = sizesByPackId[entry.packId] ?: 0L,
-                updateAvailable = !isBundled && update?.status == PackUpdateStatus.UPDATE_AVAILABLE,
+                updateAvailable = !isBundled && !isQueryOnly && update?.status == PackUpdateStatus.UPDATE_AVAILABLE,
                 availablePublishedAt = update?.availablePublishedAt,
                 availableSizeBytes = update?.availableSizeBytes,
                 errorCode = download?.errorCode ?: update?.errorCode,
