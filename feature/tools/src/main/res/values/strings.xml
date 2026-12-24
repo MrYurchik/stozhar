@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compass tool (APP-501) -->
+    <string name="compass_title">Компас</string>
+    <string name="compass_loading">Отримання даних із датчиків…</string>
+    <string name="compass_azimuth_format">%1$d°</string>
+    <string name="compass_azimuth_content_description">Азимут %1$d градусів, %2$s</string>
+
+    <!-- Cardinal abbreviations drawn on the dial -->
+    <string name="compass_dir_n">Пн</string>
+    <string name="compass_dir_e">Сх</string>
+    <string name="compass_dir_s">Пд</string>
+    <string name="compass_dir_w">Зх</string>
+
+    <!-- Full cardinal and intercardinal names -->
+    <string name="compass_dir_full_n">Північ</string>
+    <string name="compass_dir_full_ne">Північний схід</string>
+    <string name="compass_dir_full_e">Схід</string>
+    <string name="compass_dir_full_se">Південний схід</string>
+    <string name="compass_dir_full_s">Південь</string>
+    <string name="compass_dir_full_sw">Південний захід</string>
+    <string name="compass_dir_full_w">Захід</string>
+    <string name="compass_dir_full_nw">Північний захід</string>
+
+    <!-- Sensor accuracy -->
+    <string name="compass_accuracy_heading">Точність датчика</string>
+    <string name="compass_accuracy_high">Висока</string>
+    <string name="compass_accuracy_medium">Середня</string>
+    <string name="compass_accuracy_low">Низька</string>
+    <string name="compass_accuracy_unreliable">Ненадійна</string>
+    <string name="compass_accuracy_unknown">Невідома</string>
+    <string name="compass_field_strength_format">Магнітне поле: %1$.0f мкТл</string>
+
+    <!-- Calibration prompt -->
+    <string name="compass_calibration_title">Потрібне калібрування</string>
+    <string name="compass_calibration_body">Повільно опишіть телефоном у повітрі вісімку (∞), плавно нахиляючи й повертаючи його в усіх напрямках. Тримайте пристрій подалі від металу, магнітів, автомобілів та іншої електроніки.</string>
+    <string name="compass_calibration_toggle_show">Як калібрувати</string>
+    <string name="compass_calibration_toggle_hide">Сховати інструкцію</string>
+
+    <!-- Missing magnetometer explanation -->
+    <string name="compass_unavailable_title">Магнітометр відсутній</string>
+    <string name="compass_unavailable_body">На цьому пристрої немає датчика магнітного поля (магнітометра) або потрібних датчиків орієнтації, тому цифровий компас не може визначити напрямок на північ.</string>
+    <string name="compass_unavailable_tips_title">Як орієнтуватися без компаса</string>
+    <string name="compass_unavailable_tips_body">Використовуйте орієнтири на карті, напрямок сонця (вдень воно на півдні близько полудня) або Полярну зірку вночі. Також можуть допомогти помітні споруди, дороги та рельєф місцевості.</string>
+</resources>

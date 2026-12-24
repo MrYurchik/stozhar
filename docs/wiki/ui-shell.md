@@ -47,8 +47,9 @@ and appear in this order:
 - `guides` and `guides/{guideId}` are secondary routes (APP-405) reached from
   the Home screen button (`home_guides_button`), allowing a critical emergency
   guide to open in two taps or fewer.
-- Map, Library, Assistant and Tools render `SectionPlaceholderScreen` until
-  their feature modules land; Home carries the APP-007 diagnostic report
+- Map, Library and Assistant render `SectionPlaceholderScreen` until
+  their feature modules land; Tools renders the offline compass (`CompassScreen`
+  in `:feature:tools`, APP-501); Home carries the APP-007 diagnostic report
   export and the About entry point.
 - Screens use `StozharScreenColumn`, a vertically scrollable container with
   20 dp horizontal padding, so content never clips at large font scales.

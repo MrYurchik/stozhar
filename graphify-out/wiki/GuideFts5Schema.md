@@ -5,7 +5,7 @@
 ## Key Concepts
 
 - **SourceEntry** (27 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **OverpassEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **OverpassEntry** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
 - **BundledEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **KiwixEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
@@ -24,10 +24,10 @@
 ## Relationships
 
 - [DataSource](DataSource.md) (13 shared connections)
-- [SourceCheckException](SourceCheckException.md) (7 shared connections)
-- [OverpassAdapter](OverpassAdapter.md) (5 shared connections)
+- [.fetchRange](fetchRange.md) (7 shared connections)
+- [SourceVersion](SourceVersion.md) (5 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
-- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (3 shared connections)
+- [SourceCheckException](SourceCheckException.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
 - [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
@@ -43,8 +43,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 91 (88%)
-- INFERRED: 13 (12%)
+- EXTRACTED: 91 (87%)
+- INFERRED: 14 (13%)
 - AMBIGUOUS: 0 (0%)
 
 ---

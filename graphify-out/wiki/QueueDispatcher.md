@@ -1,4 +1,4 @@
-# FakeNativeBridge
+# QueueDispatcher
 
 > 7 nodes · cohesion 0.29
 

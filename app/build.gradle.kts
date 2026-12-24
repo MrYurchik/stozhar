@@ -127,6 +127,7 @@ dependencies {
     implementation(project(":core:database"))
     implementation(project(":feature:guides"))
     implementation(project(":feature:packs"))
+    implementation(project(":feature:tools"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)

@@ -30,7 +30,7 @@
 ## Relationships
 
 - [DownloadRecord](DownloadRecord.md) (6 shared connections)
-- [LlmConfig](LlmConfig.md) (3 shared connections)
+- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (3 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [GuideEntity](GuideEntity.md) (2 shared connections)
 - [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)

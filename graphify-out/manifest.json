@@ -15,8 +15,8 @@
     "semantic_hash": "287a9766da3c4b2fd5d3f22c6f57f9e6"
   },
   "docs/STATUS.md": {
-    "mtime": 1798085230.465766,
-    "ast_hash": "e8ef41c38ee6b5c2b475e85d8acff8aa",
+    "mtime": 1798087921.7362099,
+    "ast_hash": "b38cccdf3180062d4c4a0b9e6d5c32b3",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -30,8 +30,8 @@
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798085230.4677658,
-    "ast_hash": "89e5bfbcbd46bfebfd0ab65fb2c8477d",
+    "mtime": 1798087921.7362099,
+    "ast_hash": "ba7113964a58c5d5535fee67ef0a5ff1",
     "semantic_hash": ""
   },
   "docs/wiki/data-sources.md": {
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/index.md": {
-    "mtime": 1798085285.381533,
-    "ast_hash": "34a2574a38b06ed01905a5bb07151654",
+    "mtime": 1798087921.7362099,
+    "ast_hash": "ddd967ca1b78744f8a23abffe94eccb1",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
@@ -70,8 +70,8 @@
     "semantic_hash": "3ec6107a0067b7cd1e3a49955b4b9da3"
   },
   "app/build.gradle.kts": {
-    "mtime": 1798085282.8504584,
-    "ast_hash": "c57f8b5b6cda18dc63a6b13fd64c0cb2",
+    "mtime": 1798098862.1311958,
+    "ast_hash": "69597eca5f5821bc17b614561c65fb7a",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/MainActivity.kt": {
@@ -160,9 +160,9 @@
     "semantic_hash": ""
   },
   "feature/tools/build.gradle.kts": {
-    "mtime": 1798083139.7350395,
-    "ast_hash": "632e665e17b93d877a6f3e4841cdc9df",
-    "semantic_hash": "632e665e17b93d877a6f3e4841cdc9df"
+    "mtime": 1798087921.7362099,
+    "ast_hash": "dd2b2186df1cc4cab7156c6aace21a15",
+    "semantic_hash": ""
   },
   "gradlew": {
     "mtime": 1798083139.7375166,
@@ -720,8 +720,8 @@
     "semantic_hash": "fe3a3f5b2c4a3024b2c842470ed9d343"
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt": {
-    "mtime": 1798085290.2588139,
-    "ast_hash": "e075ffe2f0b02efe1334ecd81524180a",
+    "mtime": 1798098862.5016356,
+    "ast_hash": "a9b64a90921b7df85e160154a309b0bb",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt": {
@@ -790,8 +790,8 @@
     "semantic_hash": "5723bb1325389a15fb4f7d64e90c8a55"
   },
   "docs/wiki/ui-shell.md": {
-    "mtime": 1798085230.4737659,
-    "ast_hash": "e6cf04c52f381fb36dfaa8868bfb1a6a",
+    "mtime": 1798087921.7362099,
+    "ast_hash": "74be23f0919f68fe6dc0f591e45ed081",
     "semantic_hash": ""
   },
   "core/database/schemas/ua.stozhar.core.database.StozharDatabase/3.json": {
@@ -1267,6 +1267,41 @@
   "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt": {
     "mtime": 1798087068.3986206,
     "ast_hash": "6c6b34c71546d8aa50ce2dbe66207aef",
+    "semantic_hash": ""
+  },
+  "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt": {
+    "mtime": 1798087921.738448,
+    "ast_hash": "08929ee0dae59ced2a09d1968b4f2171",
+    "semantic_hash": ""
+  },
+  "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt": {
+    "mtime": 1798087921.7387736,
+    "ast_hash": "a0e54200f53f5824c0313cf3504cb0e5",
+    "semantic_hash": ""
+  },
+  "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt": {
+    "mtime": 1798087921.7387736,
+    "ast_hash": "cca5b6b366fe0ba9e3eae03a21345e83",
+    "semantic_hash": ""
+  },
+  "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt": {
+    "mtime": 1798087921.7387736,
+    "ast_hash": "d242bea90c5a421d74afe972d00b59e4",
+    "semantic_hash": ""
+  },
+  "feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassState.kt": {
+    "mtime": 1798087921.7387736,
+    "ast_hash": "fcfda79fc5265e104a1d1b0e2ecb0bb9",
+    "semantic_hash": ""
+  },
+  "feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt": {
+    "mtime": 1798087921.7398307,
+    "ast_hash": "72b396057b88bc1497735191ecf08bb0",
+    "semantic_hash": ""
+  },
+  "docs/wiki/tools-compass.md": {
+    "mtime": 1798087921.7362099,
+    "ast_hash": "14447585740615b33cd9569d77d3ea3e",
     "semantic_hash": ""
   }
 }

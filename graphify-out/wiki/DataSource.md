@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **DataSource** (19 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
+- **DataSource** (20 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
 - **SourceRegistry** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
 - **SourceEntryFactory** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **.httpFileEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
@@ -34,8 +34,8 @@
 ## Relationships
 
 - [GuideFts5Schema](GuideFts5Schema.md) (13 shared connections)
-- [BenchmarkModels.kt](BenchmarkModels.kt.md) (2 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [GuideDomain](GuideDomain.md) (2 shared connections)
+- [.fetchRange](fetchRange.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
@@ -56,7 +56,7 @@
 ## Audit Trail
 
 - EXTRACTED: 212 (85%)
-- INFERRED: 36 (15%)
+- INFERRED: 37 (15%)
 - AMBIGUOUS: 0 (0%)
 
 ---

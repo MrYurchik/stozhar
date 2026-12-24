@@ -1,4 +1,4 @@
-# BenchmarkModels.kt
+# GuideDomain
 
 > 20 nodes · cohesion 0.17
 
@@ -27,7 +27,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [.fetchRange](fetchRange.md) (2 shared connections)
 - [DataSource](DataSource.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
 

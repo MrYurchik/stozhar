@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **StozharNavHost()** (10 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharNavHost()** (11 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **StozharApp.kt** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
@@ -33,8 +33,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 30 (71%)
-- INFERRED: 12 (29%)
+- EXTRACTED: 30 (70%)
+- INFERRED: 13 (30%)
 - AMBIGUOUS: 0 (0%)
 
 ---

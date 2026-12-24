@@ -20,7 +20,7 @@
 
 - [SectionPlaceholderScreen](SectionPlaceholderScreen.md) (2 shared connections)
 - [formatAppVersion](formatAppVersion.md) (2 shared connections)
-- [EmergencyNumbersBar](EmergencyNumbersBar.md) (1 shared connections)
+- [drawCompassFace](drawCompassFace.md) (1 shared connections)
 - [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
 
 ## Source Files

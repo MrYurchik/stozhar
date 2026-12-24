@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
+- [SourceVersion](SourceVersion.md) (2 shared connections)
 - [DataSource](DataSource.md) (1 shared connections)
 - [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 
