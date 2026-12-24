@@ -34,6 +34,7 @@ kotlin {
 dependencies {
     implementation(project(":core:model"))
     implementation(project(":core:ui"))
+    implementation(project(":core:device"))
     implementation(project(":core:sources"))
     implementation(project(":core:download"))
 

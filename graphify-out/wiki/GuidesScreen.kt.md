@@ -24,7 +24,7 @@
 
 ## Relationships
 
-- [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
+- [.writeFile](writeFile.md) (1 shared connections)
 
 ## Source Files
 

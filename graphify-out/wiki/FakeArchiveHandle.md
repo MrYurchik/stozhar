@@ -11,7 +11,7 @@
 
 ## Relationships
 
-- [DownloadDao](DownloadDao.md) (1 shared connections)
+- [SourceRegistry](SourceRegistry.md) (1 shared connections)
 
 ## Source Files
 

@@ -1,36 +1,52 @@
 # .writeFile
 
-> 12 nodes · cohesion 0.38
+> 26 nodes · cohesion 0.19
 
 ## Key Concepts
 
-- **HomeScreen.kt** (11 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **ExportState** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **HomeScreen()** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **exportReport()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Modifier** (5 connections)
-- **ExportReportButton()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **ExportStatusMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Failed** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Saved** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Idle** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **InProgress** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Context** (1 connections)
+- **FileVerifier.kt** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.verify()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.verifyChecksum()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.openAndProbe()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **DefaultFileVerifier** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **FileOpenCheck** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **File** (6 connections)
+- **.of()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **VerificationOutcome** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.canOpen()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **ByteArray** (5 connections)
+- **.hasZipHeader()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.readFully()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **FileVerifier** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.verify()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **IntegrityFailure** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **Invalid** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.toHex()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **Unreadable** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **Valid** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **ChecksumMismatch** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **Boolean** (3 connections)
+- **String** (3 connections)
+- **Sha256Digest** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **SizeMismatch** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- *... and 1 more nodes in this community*
 
 ## Relationships
 
-- [DownloadNotifications.kt](DownloadNotifications.kt.md) (2 shared connections)
-- [HomeScreen.kt](HomeScreen.kt.md) (1 shared connections)
-- [DownloadDao](DownloadDao.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (2 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
+- [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)
+- [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 55 (93%)
-- INFERRED: 4 (7%)
+- EXTRACTED: 129 (98%)
+- INFERRED: 3 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

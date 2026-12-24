@@ -12,7 +12,7 @@
 
 ## Relationships
 
-- [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
+- [ControllerHarness](ControllerHarness.md) (1 shared connections)
 
 ## Source Files
 

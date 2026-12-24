@@ -1,4 +1,4 @@
-# DeviceCapabilityProfilerTest
+# OnboardingBundleUiModel
 
 > 10 nodes · cohesion 0.27
 
@@ -17,7 +17,7 @@
 
 ## Relationships
 
-- [FakePacksGateway](FakePacksGateway.md) (2 shared connections)
+- [ControllerHarness](ControllerHarness.md) (2 shared connections)
 
 ## Source Files
 
