@@ -34,6 +34,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 | [guides-policy.md](guides-policy.md) | Verified emergency guide rules, metadata, Markdown format, stored originals, CI/release gate, published guide inventory (full report in `docs/guides-content.md`) | Touching guide content, guide format, AI answers about critical topics |
 | [graphify.md](graphify.md) | Graph artifacts, queries, update and export commands | Before coding and after changing code/docs |
 | [local-ai.md](local-ai.md) | `:core:llm` llama.cpp pin, JNI bridge, engine API, 16 KB pages and tests | Working on local inference, assistant or model tasks |
+| [tools-compass.md](tools-compass.md) | `:feature:tools` offline compass, sensor accuracy, calibration prompt and missing-magnetometer fallback | Working on the Tools tab, compass or sensor-backed tools |
 
 ## Graph entry points
 
