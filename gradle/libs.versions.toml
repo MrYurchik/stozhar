@@ -37,6 +37,9 @@ ktlintGradle = "15.0.1"
 ktlint = "1.8.0"
 detekt = "1.23.8"
 
+# Offline maps (LGPLv3, GPLv3-compatible)
+mapsforge = "0.25.0"
+
 [libraries]
 # Kotlin / coroutines
 kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
@@ -91,6 +94,13 @@ androidx-test-runner = { module = "androidx.test:runner", version.ref = "android
 androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", version.ref = "espresso" }
 androidx-compose-ui-test-junit4 = { module = "androidx.compose.ui:ui-test-junit4" }
 androidx-compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest" }
+
+# Offline maps (Mapsforge, LGPLv3)
+mapsforge-core = { module = "org.mapsforge:mapsforge-core", version.ref = "mapsforge" }
+mapsforge-map = { module = "org.mapsforge:mapsforge-map", version.ref = "mapsforge" }
+mapsforge-map-reader = { module = "org.mapsforge:mapsforge-map-reader", version.ref = "mapsforge" }
+mapsforge-map-android = { module = "org.mapsforge:mapsforge-map-android", version.ref = "mapsforge" }
+mapsforge-themes = { module = "org.mapsforge:mapsforge-themes", version.ref = "mapsforge" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

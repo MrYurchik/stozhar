@@ -20,6 +20,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 |---|---|---|
 | [architecture.md](architecture.md) | Module layout, dependencies, stack, storage and AI direction | Planning a change, adding a module or dependency |
 | [ui-shell.md](ui-shell.md) | Pure-black OLED theme, five-tab bottom navigation, accessibility and About screen | Working on screens, theme tokens, navigation or APP-101 consumers |
+| [map-module.md](map-module.md) | `:feature:map`: `MapEngine` interface, offline Mapsforge engine, dark OLED theme, zoom/pan and OSM attribution | Working on map rendering, geolocation, POI, shelters, search, routes or markers |
 | [domain-model.md](domain-model.md) | Shared `:core:model` contracts: packs, versions, sources, POI, device and guide domain | Working on models, storage, downloads, maps, guides or AI routing |
 | [database.md](database.md) | Room, BundledSQLiteDriver, FTS5 tables, search queries and migrations | Working on `:core:database` or any stored data |
 | [downloads-module.md](downloads-module.md) | `:core:download`: resumable WorkManager downloader, `.part` files, atomic replace, verification, Wi-Fi-only toggle and notifications | Working on downloads, pause/resume, integrity checks or the packs screen |

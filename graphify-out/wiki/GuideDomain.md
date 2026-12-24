@@ -27,7 +27,7 @@
 
 ## Relationships
 
-- [.fetchRange](fetchRange.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (2 shared connections)
 - [DataSource](DataSource.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
 
