@@ -18,6 +18,7 @@ import ua.stozhar.app.R
 import ua.stozhar.app.ui.AboutScreen
 import ua.stozhar.app.ui.HomeScreen
 import ua.stozhar.app.ui.SectionPlaceholderScreen
+import ua.stozhar.feature.map.MapScreen
 
 /**
  * Root composable: bottom navigation between the five top-level tabs plus the
@@ -82,11 +83,7 @@ private fun StozharNavHost(
             )
         }
         composable(StozharTopLevelDestination.MAP.route) {
-            SectionPlaceholderScreen(
-                titleRes = R.string.tab_map,
-                bodyRes = R.string.map_placeholder,
-                modifier = Modifier.testTag("screen_map"),
-            )
+            MapScreen(modifier = Modifier.testTag("screen_map"))
         }
         composable(StozharTopLevelDestination.LIBRARY.route) {
             SectionPlaceholderScreen(

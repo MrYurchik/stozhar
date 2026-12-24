@@ -1,6 +1,6 @@
 # DataSource
 
-> 50 nodes · cohesion 0.09
+> 49 nodes · cohesion 0.09
 
 ## Key Concepts
 
@@ -29,7 +29,7 @@
 - **.optionalText()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
 - **SourceRegistry.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
 - **parse()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- *... and 25 more nodes in this community*
+- *... and 24 more nodes in this community*
 
 ## Relationships
 
@@ -55,7 +55,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 210 (87%)
+- EXTRACTED: 209 (87%)
 - INFERRED: 32 (13%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,0 +1,18 @@
+<resources>
+    <string name="map_loading">Завантаження офлайн-карти…</string>
+    <string name="map_missing_title">Офлайн-карта ще не завантажена</string>
+    <string name="map_missing_body">Щоб користуватися картою України без інтернету, завантажте пакет карти %1$s у розділі пакетів.</string>
+    <string name="map_missing_path_label">Очікуваний шлях: %1$s</string>
+    <string name="map_error_title">Не вдалося відкрити карту</string>
+    <string name="map_error_body">Файл карти пошкоджено або недоступний: %1$s</string>
+    <string name="map_retry">Повторити спробу</string>
+    <string name="map_zoom_in">Наблизити карту</string>
+    <string name="map_zoom_out">Віддалити карту</string>
+    <string name="map_theme_dark">Темна тема</string>
+    <string name="map_theme_light">Світла тема</string>
+    <string name="map_theme_switch_to_light">Увімкнути світлу тему карти</string>
+    <string name="map_theme_switch_to_dark">Увімкнути темну тему карти</string>
+    <string name="map_zoom_level">Масштаб %1$d</string>
+    <string name="map_offline_badge">Офлайн</string>
+    <string name="map_osm_attribution">© OpenStreetMap contributors · ODbL</string>
+</resources>

@@ -31,7 +31,7 @@
 ## Relationships
 
 - [DownloadRecord](DownloadRecord.md) (6 shared connections)
-- [resolveFailureMessage](resolveFailureMessage.md) (3 shared connections)
+- [MapEngineState](MapEngineState.md) (3 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)
 - [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)

@@ -80,7 +80,8 @@ capabilities for pack and model selection (see
 resumable WorkManager downloader with `.part` staging, atomic replacement and
 integrity verification described in [downloads-module.md](downloads-module.md),
 and `:core:llm` adds the llama.cpp JNI engine described in
-[local-ai.md](local-ai.md). `content/guides/` defines the emergency guide
+[local-ai.md](local-ai.md). `:feature:map` implements offline Mapsforge
+rendering behind `MapEngine` (see [map-module.md](map-module.md)). `content/guides/` defines the emergency guide
 format and the verbatim verification gate; `:feature:guides` generates variant
 guide assets (alpha hides unverified guides, release fails on unverified or
 edited text). `:app` also provides the minified `alpha` owner build type,

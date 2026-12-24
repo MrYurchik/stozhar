@@ -53,7 +53,7 @@ Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-103, APP-104, APP-202, 
 
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
-| APP-301 | Map rendering | APP-101, APP-203 | TODO | Mapsforge via `MapEngine` |
+| APP-301 | Map rendering | APP-101, APP-203 | REVIEW | Branch `feat/APP-301-map-rendering`; `:feature:map` Mapsforge `0.25.0` behind `MapEngine`, OLED dark theme, zoom/pan, OSM attribution, wired into Map tab |
 | APP-302 | Geolocation | APP-301 | TODO | GPS without Google Play Services, manual position |
 | APP-303 | POI | APP-103, APP-301 | TODO | Hospitals, pharmacies, water, fuel, police, DSNS |
 | APP-304 | Shelter research | APP-201 | REVIEW | Report `docs/SHELTERS.md`; live source verification done, CP-3 options ready, PR open |

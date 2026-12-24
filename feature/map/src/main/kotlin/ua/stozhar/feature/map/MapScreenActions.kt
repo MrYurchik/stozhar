@@ -1,0 +1,183 @@
+package ua.stozhar.feature.map
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.sizeIn
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Immutable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.dp
+import org.mapsforge.map.android.view.MapView
+import ua.stozhar.core.ui.theme.StozharDimens
+
+/**
+ * Callbacks used by [MapScreenContent] to keep composable signatures compact.
+ */
+@Immutable
+internal data class MapScreenActions(
+    val onRetry: () -> Unit = {},
+    val onZoomIn: () -> Unit = {},
+    val onZoomOut: () -> Unit = {},
+    val onToggleTheme: (MapTheme) -> Unit = {},
+    val attachMapView: (MapView) -> Unit = {},
+    val detachMapView: () -> Unit = {},
+)
+
+@Composable
+internal fun MapTopStatusBar(
+    zoomLevel: Int,
+    theme: MapTheme,
+    onToggleTheme: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Row(
+        modifier =
+            modifier
+                .fillMaxWidth()
+                .padding(12.dp),
+        horizontalArrangement = Arrangement.SpaceBetween,
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        MapInfoPill(
+            text =
+                "${stringResource(R.string.map_offline_badge)} · " +
+                    stringResource(R.string.map_zoom_level, zoomLevel),
+        )
+        val themeActionLabel =
+            if (theme == MapTheme.DARK) {
+                stringResource(R.string.map_theme_switch_to_light)
+            } else {
+                stringResource(R.string.map_theme_switch_to_dark)
+            }
+        val themeLabel =
+            if (theme == MapTheme.DARK) {
+                stringResource(R.string.map_theme_dark)
+            } else {
+                stringResource(R.string.map_theme_light)
+            }
+        Surface(
+            onClick = onToggleTheme,
+            shape = RoundedCornerShape(12.dp),
+            color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.92f),
+            contentColor = MaterialTheme.colorScheme.onSurface,
+            modifier =
+                Modifier
+                    .heightIn(min = StozharDimens.MinTouchTarget)
+                    .semantics { contentDescription = themeActionLabel }
+                    .testTag("map_theme_toggle"),
+        ) {
+            Box(
+                modifier = Modifier.padding(horizontal = 16.dp),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(
+                    text = themeLabel,
+                    style = MaterialTheme.typography.labelLarge,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+internal fun MapZoomControls(
+    onZoomIn: () -> Unit,
+    onZoomOut: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Column(
+        modifier = modifier.padding(end = 12.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        ZoomControlButton(
+            symbol = "+",
+            description = stringResource(R.string.map_zoom_in),
+            onClick = onZoomIn,
+            testTag = "map_zoom_in",
+        )
+        ZoomControlButton(
+            symbol = "−",
+            description = stringResource(R.string.map_zoom_out),
+            onClick = onZoomOut,
+            testTag = "map_zoom_out",
+        )
+    }
+}
+
+@Composable
+private fun MapInfoPill(
+    text: String,
+    modifier: Modifier = Modifier,
+) {
+    Surface(
+        shape = RoundedCornerShape(12.dp),
+        color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.92f),
+        contentColor = MaterialTheme.colorScheme.onSurface,
+        modifier = modifier,
+    ) {
+        Text(
+            text = text,
+            style = MaterialTheme.typography.labelLarge,
+            modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
+        )
+    }
+}
+
+@Composable
+private fun ZoomControlButton(
+    symbol: String,
+    description: String,
+    onClick: () -> Unit,
+    testTag: String,
+) {
+    Surface(
+        onClick = onClick,
+        shape = RoundedCornerShape(12.dp),
+        color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.92f),
+        contentColor = MaterialTheme.colorScheme.onSurface,
+        modifier =
+            Modifier
+                .sizeIn(
+                    minWidth = StozharDimens.MinTouchTarget,
+                    minHeight = StozharDimens.MinTouchTarget,
+                ).semantics { contentDescription = description }
+                .testTag(testTag),
+    ) {
+        Box(contentAlignment = Alignment.Center) {
+            Text(
+                text = symbol,
+                style = MaterialTheme.typography.headlineSmall,
+            )
+        }
+    }
+}
+
+@Composable
+internal fun OsmAttributionBadge(modifier: Modifier = Modifier) {
+    Surface(
+        shape = RoundedCornerShape(8.dp),
+        color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.92f),
+        contentColor = MaterialTheme.colorScheme.onSurface,
+        modifier = modifier.testTag("map_osm_attribution"),
+    ) {
+        Text(
+            text = stringResource(R.string.map_osm_attribution),
+            style = MaterialTheme.typography.labelSmall,
+            modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+        )
+    }
+}
