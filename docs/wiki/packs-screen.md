@@ -82,7 +82,11 @@ use Apache-2.0 Qwen3 models.
   size overrides, unknown Kiwix size tracking, exact storage boundary blocking
   and all-installed behavior.
 - `OnboardingViewModelTest`: default bundle selection, blocked selection
-  rejection, no-storage recovery, offline guard, skip flow and retry recovery.
+  rejection, no-storage recovery, offline guard, skip flow and retry recovery,
+  plus `refreshed device profile survives subsequent flow emissions`,
+  `partial start failure stays on screen without completing onboarding`,
+  `mid-loop offline start reports skipped offline packs without completing`,
+  and `illegal state during start reports start failed`.
 
 ## See also
 
