@@ -24,6 +24,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 | [database.md](database.md) | Room, BundledSQLiteDriver, FTS5 tables, search queries and migrations | Working on `:core:database` or any stored data |
 | [downloads-module.md](downloads-module.md) | `:core:download`: resumable WorkManager downloader, `.part` files, atomic replace, verification, Wi-Fi-only toggle and notifications | Working on downloads, pause/resume, integrity checks or the packs screen |
 | [packs-screen.md](packs-screen.md) | `:feature:packs`: packs management UI, used storage, download/pause/update/delete actions and offline/empty/error states | Working on the packs screen or `:app` packs navigation |
+| [zim-engine.md](zim-engine.md) | `:core:zim`: offline ZIM archive reader, full-text index search and suggestions backed by `org.kiwix:libkiwix:2.7.0` | Working on Wikipedia/ZIM reading, search, `:feature:library` or `:core:rag` |
 | [device-profile.md](device-profile.md) | `:core:device` capability profiler: RAM, ABI, CPU features, storage and Android version detection | Working on device profiling, pack selection or model recommendations |
 | [workflow.md](workflow.md) | Roles, branch/PR lifecycle, checks, definition of done, forbidden actions | Starting or handing off any task |
 | [owner-build.md](owner-build.md) | Alpha build type, external owner signing, `scripts/owner-build.sh` artifacts, in-app report export | Building an owner checkpoint APK or changing diagnostics |

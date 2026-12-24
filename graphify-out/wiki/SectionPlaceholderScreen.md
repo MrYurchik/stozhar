@@ -18,7 +18,6 @@
 
 - [AboutScreen](AboutScreen.md) (2 shared connections)
 - [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
 
 ## Source Files
 

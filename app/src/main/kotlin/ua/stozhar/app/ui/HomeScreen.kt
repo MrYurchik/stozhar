@@ -21,6 +21,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
@@ -55,6 +56,7 @@ private sealed interface ExportState {
  */
 @Composable
 fun HomeScreen(
+    onGuidesClick: () -> Unit,
     onPacksClick: () -> Unit,
     onAboutClick: () -> Unit,
     modifier: Modifier = Modifier,
@@ -70,37 +72,29 @@ fun HomeScreen(
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onBackground,
         )
-        Surface(
-            modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(StozharDimens.CardCorner),
-            color = MaterialTheme.colorScheme.surface,
-            contentColor = MaterialTheme.colorScheme.onSurface,
-            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        Button(
+            onClick = onGuidesClick,
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = StozharDimens.MinTouchTarget)
+                    .testTag("home_guides_button"),
         ) {
-            Column(
-                modifier = Modifier.padding(16.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
-            ) {
-                Text(
-                    text = stringResource(R.string.home_export_hint),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                ExportReportButton(
-                    state = exportState,
-                    onExport = {
-                        exportState = ExportState.InProgress
-                        scope.launch {
-                            exportState = exportReport(context)
-                        }
-                    },
-                )
-                ExportStatusMessage(state = exportState)
-            }
+            Text(text = stringResource(R.string.home_guides_action))
         }
         HomeActionButton(
             labelRes = R.string.home_packs_action,
             onClick = onPacksClick,
+            modifier = Modifier.testTag("home_packs_button"),
+        )
+        ExportReportCard(
+            state = exportState,
+            onExport = {
+                exportState = ExportState.InProgress
+                scope.launch {
+                    exportState = exportReport(context)
+                }
+            },
         )
         HomeActionButton(
             labelRes = R.string.home_about_action,
@@ -124,6 +118,37 @@ private fun HomeActionButton(
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary),
     ) {
         Text(text = stringResource(labelRes))
+    }
+}
+
+@Composable
+private fun ExportReportCard(
+    state: ExportState,
+    onExport: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Surface(
+        modifier = modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(StozharDimens.CardCorner),
+        color = MaterialTheme.colorScheme.surface,
+        contentColor = MaterialTheme.colorScheme.onSurface,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+    ) {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Text(
+                text = stringResource(R.string.home_export_hint),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            ExportReportButton(
+                state = state,
+                onExport = onExport,
+            )
+            ExportStatusMessage(state = state)
+        }
     }
 }
 

@@ -1,16 +1,22 @@
 package ua.stozhar.app.navigation
 
+import android.net.Uri
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import ua.stozhar.app.R
 
 /**
  * Routes of the navigation graph. Top-level destinations are shown in the
- * bottom tab bar; [ABOUT_ROUTE] and [PACKS_ROUTE] open as secondary screens
- * with a back action.
+ * bottom tab bar; [ABOUT_ROUTE], [PACKS_ROUTE], [GUIDES_ROUTE] and
+ * [GUIDE_DETAIL_ROUTE] open as secondary screens with a back action.
  */
 const val ABOUT_ROUTE = "about"
 const val PACKS_ROUTE = "packs"
+const val GUIDES_ROUTE = "guides"
+const val GUIDE_DETAIL_ARG = "guideId"
+const val GUIDE_DETAIL_ROUTE = "guides/{$GUIDE_DETAIL_ARG}"
+
+fun guideDetailRoute(guideId: String): String = "$GUIDES_ROUTE/${Uri.encode(guideId)}"
 
 enum class StozharTopLevelDestination(
     val route: String,

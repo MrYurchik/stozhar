@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **Emergency Guide Policy** (7 connections) — `docs/wiki/guides-policy.md`
+- **Emergency Guide Policy** (8 connections) — `docs/wiki/guides-policy.md`
 - **Guide metadata and statuses** (4 connections) — `docs/wiki/guides-policy.md`
 - **AI behavior** (1 connections) — `docs/wiki/guides-policy.md`
 - **Allowed sources** (1 connections) — `docs/wiki/guides-policy.md`
@@ -25,7 +25,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 19 (100%)
+- EXTRACTED: 20 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

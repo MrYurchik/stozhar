@@ -1,4 +1,4 @@
-# BenchmarkModels.kt
+# AndroidBenchmarkMetricsSampler
 
 > 20 nodes · cohesion 0.17
 
@@ -27,7 +27,7 @@
 
 ## Relationships
 
-- [.fetchRange](fetchRange.md) (2 shared connections)
+- [SourceVersion](SourceVersion.md) (2 shared connections)
 - [SourceEntry](SourceEntry.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
 

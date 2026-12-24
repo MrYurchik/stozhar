@@ -1,0 +1,46 @@
+<resources>
+    <string name="guides_title">Екстрені інструкції</string>
+    <string name="guides_back">Назад</string>
+    <string name="guides_search_placeholder">Пошук інструкцій…</string>
+    <string name="guides_search_clear">Очистити пошук</string>
+
+    <!-- Topic filters -->
+    <string name="guides_topic_all">Усі</string>
+    <string name="guides_topic_medicine">Домедична</string>
+    <string name="guides_topic_safety">Безпека</string>
+    <string name="guides_topic_survival">Виживання</string>
+    <string name="guides_topic_general">Загальне</string>
+
+    <!-- Emergency numbers -->
+    <string name="guides_emergency_heading">Номери екстрених служб</string>
+    <string name="guides_emergency_112">Єдиний номер</string>
+    <string name="guides_emergency_101">ДСНС</string>
+    <string name="guides_emergency_102">Поліція</string>
+    <string name="guides_emergency_103">Швидка</string>
+    <string name="guides_emergency_104">Газ</string>
+    <string name="guides_emergency_dial_description">Набрати номер %1$s (%2$s)</string>
+    <string name="guides_dial_error">Не вдалося відкрити додаток для дзвінків.</string>
+
+    <!-- Status and badges -->
+    <string name="guides_critical_badge">Критична</string>
+    <string name="guides_status_verified">Перевірено за джерелом</string>
+    <string name="guides_status_draft">Чернетка</string>
+    <string name="guides_status_blocked">Заблоковано</string>
+
+    <!-- List states -->
+    <string name="guides_loading">Завантаження інструкцій…</string>
+    <string name="guides_empty_all">Немає доступних інструкцій.</string>
+    <string name="guides_empty_filtered">За вашим запитом інструкцій не знайдено.</string>
+    <string name="guides_error_load">Не вдалося завантажити інструкції.</string>
+    <string name="guides_retry">Спробувати ще раз</string>
+    <string name="guides_meta_line">%1$s · %2$s</string>
+
+    <!-- Detail screen -->
+    <string name="guides_source_heading">Джерело та перевірка</string>
+    <string name="guides_source_date_format">Дата документа: %1$s</string>
+    <string name="guides_retrieved_date_format">Збережено: %1$s</string>
+    <string name="guides_open_source">Відкрити оригінал</string>
+    <string name="guides_link_error">Не вдалося відкрити посилання. Перевірте, чи є на пристрої браузер.</string>
+    <string name="guides_step_label">Крок %1$s</string>
+    <string name="guides_not_found">Інструкцію не знайдено.</string>
+</resources>
