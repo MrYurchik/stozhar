@@ -5,8 +5,8 @@
 ## Key Concepts
 
 - **drawCompassFace()** (11 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
-- **CompassDial()** (10 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 - **CompassDial.kt** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDial()** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 - **drawCardinalLabels()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 - **Float** (6 connections)
 - **Offset** (6 connections)
@@ -25,7 +25,6 @@
 
 ## Relationships
 
-- [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (1 shared connections)
 - [CompassMath](CompassMath.md) (1 shared connections)
 - [CompassScreen.kt](CompassScreen.kt.md) (1 shared connections)
 - [ZimLibraryDataSource](ZimLibraryDataSource.md) (1 shared connections)
@@ -36,8 +35,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 87 (97%)
-- INFERRED: 3 (3%)
+- EXTRACTED: 87 (98%)
+- INFERRED: 2 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

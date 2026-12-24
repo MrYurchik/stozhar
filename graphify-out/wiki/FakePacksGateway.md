@@ -35,7 +35,7 @@
 
 - [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (3 shared connections)
 - [PacksModels.kt](PacksModels.kt.md) (3 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [DownloadStore](DownloadStore.md) (2 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
 - [AndroidPacksGateway](AndroidPacksGateway.md) (2 shared connections)
 - [PacksViewModel](PacksViewModel.md) (1 shared connections)

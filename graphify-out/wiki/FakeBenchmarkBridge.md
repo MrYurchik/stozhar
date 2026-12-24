@@ -1,4 +1,4 @@
-# LlmConfig
+# FakeBenchmarkBridge
 
 > 13 nodes · cohesion 0.23
 
@@ -20,7 +20,7 @@
 
 ## Relationships
 
-- [BenchmarkRunner](BenchmarkRunner.md) (5 shared connections)
+- [BenchmarkModels.kt](BenchmarkModels.kt.md) (5 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (4 shared connections)
 - [LlmEngineTest](LlmEngineTest.md) (4 shared connections)
 - [LlmEngine](LlmEngine.md) (3 shared connections)

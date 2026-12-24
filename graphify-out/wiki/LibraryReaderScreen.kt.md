@@ -37,7 +37,7 @@
 - [LibraryResource](LibraryResource.md) (3 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (2 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (2 shared connections)
-- [LibraryArchive](LibraryArchive.md) (1 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (1 shared connections)
 
 ## Source Files

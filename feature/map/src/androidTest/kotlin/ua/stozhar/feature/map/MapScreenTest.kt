@@ -3,6 +3,7 @@ package ua.stozhar.feature.map
 import android.app.Application
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -11,6 +12,10 @@ import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
 import org.mapsforge.map.android.graphics.AndroidGraphicFactory
+import ua.stozhar.core.database.search.PoiDistance
+import ua.stozhar.core.model.GeoPoint
+import ua.stozhar.core.model.Poi
+import ua.stozhar.core.model.PoiCategory
 import ua.stozhar.core.ui.theme.StozharTheme
 
 class MapScreenTest {
@@ -217,4 +222,263 @@ class MapScreenTest {
         assertEquals(1, canceled)
         assertEquals(1, cleared)
     }
+
+    @Test
+    fun poiFilterPanelShowsAllCategoriesAndInvokesCallbacks() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        AndroidGraphicFactory.createInstance(app)
+        val toggledCategories = mutableListOf<PoiCategory>()
+        var layerToggles = 0
+        val pharmacy = poi("poi/pharmacy", "Аптека «Дніпро»", PoiCategory.PHARMACY, 50.4510, 30.5234)
+
+        composeRule.setContent {
+            StozharTheme {
+                MapScreenContent(
+                    state = readyState(),
+                    poiState =
+                        PoiLayerState(
+                            status = PoiLayerStatus.Ready(importedCount = 7),
+                            clusters =
+                                listOf(
+                                    PoiCluster(listOf(pharmacy), pharmacy.location, PoiCategory.PHARMACY),
+                                ),
+                        ),
+                    actions =
+                        MapScreenActions(
+                            onTogglePoiLayer = { layerToggles += 1 },
+                            onTogglePoiCategory = { category -> toggledCategories.add(category) },
+                        ),
+                )
+            }
+        }
+
+        composeRule.onNodeWithTag("poi_panel_toggle").assertIsDisplayed()
+        composeRule.onNodeWithTag("poi_filter_panel").assertDoesNotExist()
+        composeRule.onNodeWithTag("poi_panel_toggle").performClick()
+
+        composeRule.onNodeWithTag("poi_filter_panel").assertIsDisplayed()
+        composeRule.onNodeWithText("Лікарні").assertIsDisplayed()
+        composeRule.onNodeWithText("Аптеки").assertIsDisplayed()
+        composeRule.onNodeWithText("Питна вода").assertIsDisplayed()
+        composeRule.onNodeWithText("АЗС").assertIsDisplayed()
+        composeRule.onNodeWithText("Поліція").assertIsDisplayed()
+        composeRule.onNodeWithText("ДСНС").assertIsDisplayed()
+        composeRule.onNodeWithText("POI у видимій області: 1").assertIsDisplayed()
+
+        composeRule.onNodeWithTag("poi_filter_PHARMACY").performClick()
+        composeRule.onNodeWithTag("poi_filter_DSNS").performClick()
+        composeRule.onNodeWithTag("poi_layer_toggle").performClick()
+
+        assertEquals(listOf(PoiCategory.PHARMACY, PoiCategory.DSNS), toggledCategories)
+        assertEquals(1, layerToggles)
+    }
+
+    @Test
+    fun poiDetailCardShowsFieldsDistanceSourceAndActions() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        AndroidGraphicFactory.createInstance(app)
+        val hospital =
+            Poi(
+                id = "poi/hospital",
+                name = "Лікарня швидкої допомоги",
+                category = PoiCategory.HOSPITAL,
+                location = GeoPoint(50.4510, 30.5234),
+                sourceId = PoiDefaults.SOURCE_ID,
+                address = "вул. Шевченка, 10, Київ",
+                phone = "+380441112233",
+                openingHours = "24/7",
+            )
+        var shownOnMap = 0
+        var closed = 0
+
+        composeRule.setContent {
+            StozharTheme {
+                MapScreenContent(
+                    state = readyState(zoomLevel = 17),
+                    positionState =
+                        PositionState(
+                            gpsStatus =
+                                GpsStatus.Tracking(
+                                    LocationFix(
+                                        point = GeoPoint(50.4501, 30.5234),
+                                        accuracyMeters = 12f,
+                                        timestampMillis = 1_000L,
+                                        provider = "gps",
+                                    ),
+                                ),
+                        ),
+                    poiState = PoiLayerState(status = PoiLayerStatus.Ready(7), selectedPoi = hospital),
+                    actions =
+                        MapScreenActions(
+                            onShowPoiOnMap = { shownOnMap += 1 },
+                            onClosePoiDetails = { closed += 1 },
+                        ),
+                )
+            }
+        }
+
+        composeRule.onNodeWithTag("poi_detail_card").assertIsDisplayed()
+        composeRule.onNodeWithText("Лікарня швидкої допомоги").assertIsDisplayed()
+        composeRule.onNodeWithText("Лікарні").assertIsDisplayed()
+        composeRule.onNodeWithText("Адреса: вул. Шевченка, 10, Київ").assertIsDisplayed()
+        composeRule.onNodeWithText("Телефон: +380441112233").assertIsDisplayed()
+        composeRule.onNodeWithText("Години роботи: 24/7").assertIsDisplayed()
+        composeRule.onNodeWithText("Відстань: 100 м").assertIsDisplayed()
+        composeRule.onNodeWithText("Джерело: OpenStreetMap · ODbL").assertIsDisplayed()
+
+        composeRule.onNodeWithTag("poi_show_on_map").performClick()
+        composeRule.onNodeWithTag("poi_close").performClick()
+
+        assertEquals(1, shownOnMap)
+        assertEquals(1, closed)
+    }
+
+    @Test
+    fun poiPanelShowsPackMissingState() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        AndroidGraphicFactory.createInstance(app)
+
+        composeRule.setContent {
+            StozharTheme {
+                MapScreenContent(
+                    state = readyState(),
+                    poiState = PoiLayerState(status = PoiLayerStatus.PackMissing),
+                    actions = MapScreenActions(),
+                )
+            }
+        }
+
+        composeRule.onNodeWithTag("poi_panel_toggle").performClick()
+        composeRule.onNodeWithText("Пакет POI ще не завантажено").assertIsDisplayed()
+        composeRule.onNodeWithTag("poi_retry").assertDoesNotExist()
+    }
+
+    @Test
+    fun poiPanelShowsErrorTextAndRetryInvokesCallback() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        AndroidGraphicFactory.createInstance(app)
+        var retries = 0
+
+        composeRule.setContent {
+            StozharTheme {
+                MapScreenContent(
+                    state = readyState(),
+                    poiState = PoiLayerState(status = PoiLayerStatus.Error("database is locked")),
+                    actions = MapScreenActions(onRetryPoiImport = { retries += 1 }),
+                )
+            }
+        }
+
+        composeRule.onNodeWithTag("poi_panel_toggle").performClick()
+        composeRule.onNodeWithText("Не вдалося прочитати пакет POI: database is locked").assertIsDisplayed()
+        composeRule.onNodeWithTag("poi_retry").performClick()
+
+        assertEquals(1, retries)
+    }
+
+    @Test
+    fun poiPanelShowsEmptyStateWhenNoVisiblePois() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        AndroidGraphicFactory.createInstance(app)
+
+        composeRule.setContent {
+            StozharTheme {
+                MapScreenContent(
+                    state = readyState(),
+                    poiState =
+                        PoiLayerState(
+                            status = PoiLayerStatus.Ready(importedCount = 7),
+                            isLayerVisible = true,
+                        ),
+                    actions = MapScreenActions(),
+                )
+            }
+        }
+
+        composeRule.onNodeWithTag("poi_panel_toggle").performClick()
+        composeRule.onNodeWithText("Немає POI у видимій області для вибраних категорій").assertIsDisplayed()
+    }
+
+    @Test
+    fun poiPanelHidesFiltersWhenLayerDisabled() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        AndroidGraphicFactory.createInstance(app)
+
+        composeRule.setContent {
+            StozharTheme {
+                MapScreenContent(
+                    state = readyState(),
+                    poiState =
+                        PoiLayerState(
+                            status = PoiLayerStatus.Ready(importedCount = 7),
+                            isLayerVisible = false,
+                        ),
+                    actions = MapScreenActions(),
+                )
+            }
+        }
+
+        composeRule.onNodeWithTag("poi_panel_toggle").performClick()
+        composeRule.onNodeWithText("Шар POI вимкнено").assertIsDisplayed()
+        composeRule.onNodeWithTag("poi_filter_PHARMACY").assertDoesNotExist()
+    }
+
+    @Test
+    fun poiNearestListShowsDistancesAndSelectsPoi() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        AndroidGraphicFactory.createInstance(app)
+        val pharmacy = poi("poi/pharmacy", "Аптека «Дніпро»", PoiCategory.PHARMACY, 50.4510, 30.5234)
+        val hospital = poi("poi/hospital", "Лікарня швидкої допомоги", PoiCategory.HOSPITAL, 50.4600, 30.5234)
+        val selected = mutableListOf<Poi>()
+
+        composeRule.setContent {
+            StozharTheme {
+                MapScreenContent(
+                    state = readyState(),
+                    poiState =
+                        PoiLayerState(
+                            status = PoiLayerStatus.Ready(importedCount = 7),
+                            nearest =
+                                listOf(
+                                    PoiDistance(pharmacy, distanceMeters = 100.0),
+                                    PoiDistance(hospital, distanceMeters = 1_100.0),
+                                ),
+                        ),
+                    actions = MapScreenActions(onSelectPoi = { poi -> selected.add(poi) }),
+                )
+            }
+        }
+
+        composeRule.onNodeWithTag("poi_panel_toggle").performClick()
+        composeRule.onNodeWithText("Найближчі POI").assertIsDisplayed()
+        composeRule.onNodeWithText("Аптека «Дніпро»").assertIsDisplayed()
+        composeRule.onNodeWithText("[Аптеки] 100 м").assertIsDisplayed()
+        composeRule.onNodeWithText("[Лікарні] 1,1 км").assertIsDisplayed()
+
+        composeRule.onAllNodesWithTag("poi_nearest_item")[0].performClick()
+
+        assertEquals(listOf(pharmacy), selected)
+    }
+
+    private fun readyState(zoomLevel: Int = 10): MapEngineState.Ready =
+        MapEngineState.Ready(
+            position = MapCameraPosition(MapDefaults.UkraineCenter, zoomLevel = zoomLevel),
+            mapFilePath = "/data/files/packs/map-ukraine/ukraine.map",
+            theme = MapTheme.DARK,
+        )
+
+    private fun poi(
+        id: String,
+        name: String,
+        category: PoiCategory,
+        latitude: Double,
+        longitude: Double,
+    ): Poi =
+        Poi(
+            id = id,
+            name = name,
+            category = category,
+            location = GeoPoint(latitude, longitude),
+            sourceId = PoiDefaults.SOURCE_ID,
+        )
 }

@@ -34,7 +34,7 @@
 ## Relationships
 
 - [OnboardingViewModel](OnboardingViewModel.md) (4 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [DownloadStore](DownloadStore.md) (2 shared connections)
 - [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
 - [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
 - [SourceRegistry](SourceRegistry.md) (1 shared connections)

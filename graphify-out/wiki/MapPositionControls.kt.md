@@ -1,4 +1,4 @@
-# MapReadyViewport
+# MapPositionControls.kt
 
 > 20 nodes · cohesion 0.19
 
@@ -42,8 +42,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 73 (83%)
-- INFERRED: 15 (17%)
+- EXTRACTED: 75 (85%)
+- INFERRED: 13 (15%)
 - AMBIGUOUS: 0 (0%)
 
 ---

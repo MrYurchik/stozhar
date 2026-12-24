@@ -18,6 +18,7 @@ import ua.stozhar.core.database.entity.PoiEntity
  * [ua.stozhar.core.database.search.PoiSearch].
  */
 @Dao
+@Suppress("TooManyFunctions")
 interface PoiDao {
     @Upsert
     suspend fun upsert(poi: PoiEntity)
@@ -34,11 +35,46 @@ interface PoiDao {
     @Query("SELECT COUNT(*) FROM pois")
     suspend fun count(): Int
 
+    @Query("SELECT COUNT(*) FROM pois WHERE sourceId = :sourceId")
+    suspend fun countBySource(sourceId: String): Int
+
     @Query("DELETE FROM pois")
     suspend fun deleteAll()
 
     @Query("DELETE FROM pois WHERE id = :id")
     suspend fun deleteById(id: String)
+
+    @Query("DELETE FROM pois WHERE sourceId = :sourceId")
+    suspend fun deleteBySource(sourceId: String)
+
+    /**
+     * Returns stored POIs inside the WGS84 bounding box whose category is one
+     * of [categories] (enum names as stored by `StozharTypeConverters`).
+     *
+     * Rows are ordered by squared degree offset from the given center, which
+     * keeps the closest candidates when [limit] truncates the result; callers
+     * compute the exact geodesic distance afterwards with
+     * [ua.stozhar.core.database.search.NearestPoiSearch].
+     */
+    @Suppress("LongParameterList")
+    @Query(
+        "SELECT * FROM pois WHERE latitude >= :minLatitude AND latitude <= :maxLatitude " +
+            "AND longitude >= :minLongitude AND longitude <= :maxLongitude " +
+            "AND category IN (:categories) " +
+            "ORDER BY (latitude - :centerLatitude) * (latitude - :centerLatitude) + " +
+            "(longitude - :centerLongitude) * (longitude - :centerLongitude), id " +
+            "LIMIT :limit",
+    )
+    suspend fun findInBounds(
+        minLatitude: Double,
+        maxLatitude: Double,
+        minLongitude: Double,
+        maxLongitude: Double,
+        centerLatitude: Double,
+        centerLongitude: Double,
+        categories: List<String>,
+        limit: Int,
+    ): List<PoiEntity>
 
     @RawQuery(observedEntities = [PoiEntity::class])
     suspend fun search(query: SupportSQLiteQuery): List<PoiEntity>

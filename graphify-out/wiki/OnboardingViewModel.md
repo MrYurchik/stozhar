@@ -28,7 +28,7 @@
 ## Relationships
 
 - [FakeOnboardingGateway](FakeOnboardingGateway.md) (4 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [DownloadStore](DownloadStore.md) (2 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
 - [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (1 shared connections)

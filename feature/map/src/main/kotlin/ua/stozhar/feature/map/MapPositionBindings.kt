@@ -40,12 +40,15 @@ internal fun handleLocationResume(
 }
 
 /** Builds stateless UI callbacks connecting [MapScreenContent] to map and GPS engines. */
+@Suppress("LongParameterList")
 internal fun buildMapScreenActions(
     engine: MapsforgeMapEngine,
     locator: MapPackLocator,
     positionController: PositionStateController,
     locationSource: AndroidGpsLocationSource,
     requestPermissions: () -> Unit,
+    poiController: PoiLayerController,
+    onRetryPoiImport: () -> Unit,
 ): MapScreenActions =
     MapScreenActions(
         onRetry = { engine.loadMap(locator.ukraineMapFile()) },
@@ -70,6 +73,21 @@ internal fun buildMapScreenActions(
         },
         onCancelManualPinMode = { positionController.setManualPinMode(false) },
         onClearManualPin = { positionController.clearManualPosition() },
+        onTogglePoiLayer = {
+            poiController.setLayerVisible(!poiController.state.value.isLayerVisible)
+        },
+        onTogglePoiCategory = poiController::toggleCategory,
+        onSelectPoi = poiController::selectPoi,
+        onShowPoiOnMap = { poi ->
+            engine.setCenter(poi.location)
+            val zoom =
+                (engine.state.value as? MapEngineState.Ready)?.position?.zoomLevel ?: MapDefaults.DEFAULT_ZOOM
+            if (zoom < PoiDefaults.POI_FOCUS_ZOOM) {
+                engine.setZoom(PoiDefaults.POI_FOCUS_ZOOM)
+            }
+        },
+        onClosePoiDetails = { poiController.selectPoi(null) },
+        onRetryPoiImport = onRetryPoiImport,
         attachMapView = engine::attachMapView,
         detachMapView = engine::detachMapView,
     )

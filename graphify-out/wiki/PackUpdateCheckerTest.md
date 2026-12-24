@@ -38,7 +38,7 @@
 - [SourceRegistry](SourceRegistry.md) (2 shared connections)
 - [DownloadPolicy.kt](DownloadPolicy.kt.md) (1 shared connections)
 - [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [DownloadStore](DownloadStore.md) (1 shared connections)
 
 ## Source Files
 

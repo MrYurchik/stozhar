@@ -39,7 +39,7 @@
 - [LibraryResource](LibraryResource.md) (3 shared connections)
 - [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (2 shared connections)
 - [LibraryBookmark](LibraryBookmark.md) (2 shared connections)
-- [LibraryArchive](LibraryArchive.md) (1 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 
 ## Source Files
 

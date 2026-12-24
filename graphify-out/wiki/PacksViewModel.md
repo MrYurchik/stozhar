@@ -35,7 +35,7 @@
 
 - [GuidesScreen.kt](GuidesScreen.kt.md) (3 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (3 shared connections)
-- [GuideDomain](GuideDomain.md) (1 shared connections)
+- [StozharTypeConverters](StozharTypeConverters.md) (1 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
 - [SourceRegistry](SourceRegistry.md) (1 shared connections)
 - [PacksScreenContent](PacksScreenContent.md) (1 shared connections)

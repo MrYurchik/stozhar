@@ -1,9 +1,10 @@
-# GuideDomain
+# StozharTypeConverters
 
 > 14 nodes · cohesion 0.22
 
 ## Key Concepts
 
+- **PoiCategory** (25 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
 - **GuideDomain** (9 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
 - **StozharTypeConverters** (7 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
 - **String** (6 connections)
@@ -13,7 +14,6 @@
 - **.toPackState()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
 - **.fromGuideDomain()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
 - **.toGuideDomain()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
-- **PoiCategory** (3 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
 - **.onSelectDomain()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
 - **Poi.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
 - **StozharTypeConverters.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
@@ -38,8 +38,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 49 (98%)
-- INFERRED: 1 (2%)
+- EXTRACTED: 71 (99%)
+- INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **Database (`:core:database`)** (7 connections) — `docs/wiki/database.md`
+- **Database (`:core:database`)** (8 connections) — `docs/wiki/database.md`
 - **database.md** (4 connections) — `docs/wiki/database.md`
 - **Schema** (3 connections) — `docs/wiki/database.md`
 - **Stack** (2 connections) — `docs/wiki/database.md`
@@ -26,7 +26,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 23 (100%)
+- EXTRACTED: 24 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

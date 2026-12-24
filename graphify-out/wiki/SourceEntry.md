@@ -24,7 +24,7 @@
 
 ## Relationships
 
-- [LibraryArchive](LibraryArchive.md) (11 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (11 shared connections)
 - [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (4 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (4 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)

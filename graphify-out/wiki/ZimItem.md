@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [ZimSuggestion](ZimSuggestion.md) (14 shared connections)
+- [LibraryRepositorySuggestionTest](LibraryRepositorySuggestionTest.md) (14 shared connections)
 - [executeSearch](executeSearch.md) (12 shared connections)
 - [ZimArchive](ZimArchive.md) (6 shared connections)
 - [FakeArchiveHandle](FakeArchiveHandle.md) (5 shared connections)

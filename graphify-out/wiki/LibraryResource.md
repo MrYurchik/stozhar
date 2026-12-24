@@ -27,7 +27,7 @@
 - [FakeLibraryDataSource](FakeLibraryDataSource.md) (4 shared connections)
 - [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (3 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (3 shared connections)
-- [LibraryArchive](LibraryArchive.md) (1 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 - [LibraryBookmark](LibraryBookmark.md) (1 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
 
