@@ -28,7 +28,7 @@
 - [.runDownload](runDownload.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [PackState](PackState.md) (1 shared connections)
-- [PauseControl](PauseControl.md) (1 shared connections)
+- [createDefault](createDefault.md) (1 shared connections)
 
 ## Source Files
 

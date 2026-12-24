@@ -20,7 +20,7 @@
 ## Relationships
 
 - [DownloadRecord](DownloadRecord.md) (4 shared connections)
-- [PauseControl](PauseControl.md) (3 shared connections)
+- [createDefault](createDefault.md) (3 shared connections)
 - [.enqueue](enqueue.md) (2 shared connections)
 - [.run](run.md) (2 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)

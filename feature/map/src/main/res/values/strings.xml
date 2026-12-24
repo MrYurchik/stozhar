@@ -16,4 +16,22 @@
     <string name="map_offline_badge">Офлайн</string>
     <string name="map_status_badge">%1$s · %2$s</string>
     <string name="map_osm_attribution">© OpenStreetMap contributors · ODbL</string>
+    <string name="map_gps_button">Моє місце (GPS)</string>
+    <string name="map_manual_pin_button">Ручна точка</string>
+    <string name="map_manual_pin_active_button">Скасувати точку</string>
+    <string name="map_manual_pin_hint">Торкніться карти або закріпіть позицію в центрі (при РЕБ / глушінні GPS)</string>
+    <string name="map_manual_pin_at_center">Закріпити в центрі</string>
+    <string name="map_manual_pin_cancel">Скасувати</string>
+    <string name="map_manual_pin_clear">Скинути</string>
+    <string name="map_manual_pin_label">Ручна точка: %1$s</string>
+    <string name="map_gps_searching">Пошук сигналу GPS…</string>
+    <string name="map_gps_permission_denied">Доступ до геолокації вимкнено — доступна ручна точка</string>
+    <string name="map_gps_provider_disabled">GPS вимкнено в налаштуваннях пристрою</string>
+    <string name="map_gps_unavailable">GPS недоступний на цьому пристрої</string>
+    <string name="map_gps_accuracy_value">GPS ±%1$d м · %2$s</string>
+    <string name="map_gps_accuracy_unknown">GPS · точність невідома</string>
+    <string name="map_gps_quality_high">висока</string>
+    <string name="map_gps_quality_medium">середня</string>
+    <string name="map_gps_quality_low">слабка</string>
+    <string name="map_gps_quality_unknown">невідома</string>
 </resources>

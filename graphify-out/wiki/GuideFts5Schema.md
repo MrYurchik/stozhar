@@ -1,36 +1,40 @@
 # GuideFts5Schema
 
-> 12 nodes · cohesion 0.38
+> 12 nodes · cohesion 0.19
 
 ## Key Concepts
 
-- **HomeScreen.kt** (11 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **ExportState** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **HomeScreen()** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **exportReport()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Modifier** (5 connections)
-- **ExportReportButton()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **ExportStatusMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Failed** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Saved** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Idle** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **InProgress** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Context** (1 connections)
+- **StozharNavHost()** (14 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharTheme()** (10 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- **StozharApp.kt** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **NavHostController** (4 connections)
+- **.setDoubleFontScaleContent()** (3 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
+- **MainActivity** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **Modifier** (2 connections)
+- **MainActivity.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **ComponentActivity** (1 connections)
+- **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 
 ## Relationships
 
-- [DeviceProfile](DeviceProfile.md) (2 shared connections)
-- [ReportExporter](ReportExporter.md) (1 shared connections)
-- [SourceRegistry](SourceRegistry.md) (1 shared connections)
+- [FakeArchiveHandle](FakeArchiveHandle.md) (1 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
+- [ControllerHarness](ControllerHarness.md) (1 shared connections)
+- [PositionState](PositionState.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
+- `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 55 (93%)
-- INFERRED: 4 (7%)
+- EXTRACTED: 35 (62%)
+- INFERRED: 21 (38%)
 - AMBIGUOUS: 0 (0%)
 
 ---

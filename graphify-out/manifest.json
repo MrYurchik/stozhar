@@ -15,8 +15,8 @@
     "semantic_hash": "287a9766da3c4b2fd5d3f22c6f57f9e6"
   },
   "docs/STATUS.md": {
-    "mtime": 1798134961.858477,
-    "ast_hash": "3a3c2d3558ff009a038dbf1aab16cfc7",
+    "mtime": 1798136961.2019699,
+    "ast_hash": "3731c34be5664ae561e72fa0644bdaa6",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -150,8 +150,8 @@
     "semantic_hash": ""
   },
   "feature/map/build.gradle.kts": {
-    "mtime": 1798134961.9198828,
-    "ast_hash": "68f7dab0d4fbf30e0bca22e127b73e69",
+    "mtime": 1798136961.2039697,
+    "ast_hash": "a6cc2eadeeb65f03091d52d98cf7a1a9",
     "semantic_hash": ""
   },
   "feature/packs/build.gradle.kts": {
@@ -1310,8 +1310,8 @@
     "semantic_hash": ""
   },
   "feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt": {
-    "mtime": 1798134961.9231393,
-    "ast_hash": "2f2fb45cd04ef6ad431e684470381a90",
+    "mtime": 1798136961.20497,
+    "ast_hash": "fd7e94af274026ccb1b63f0df469d932",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt": {
@@ -1330,18 +1330,18 @@
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt": {
-    "mtime": 1798134961.926357,
-    "ast_hash": "a75fbc7d860c5e44662eab67b48bba95",
+    "mtime": 1798136961.2059698,
+    "ast_hash": "53a0d2c59ac72c540f5ebe64da9cd28f",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt": {
-    "mtime": 1798134961.926357,
-    "ast_hash": "1dc6e755219a64a6d0fbe36cc728958f",
+    "mtime": 1798136961.2069697,
+    "ast_hash": "1042d5bab216b57ebb01d168f677bc52",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt": {
-    "mtime": 1798134961.926357,
-    "ast_hash": "b16dfde040c2c70b18155edfcc3691c2",
+    "mtime": 1798136961.2079697,
+    "ast_hash": "08abd4ae5b6e6f3aa1e72d299a18a779",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt": {
@@ -1360,8 +1360,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/map-module.md": {
-    "mtime": 1798134961.8664773,
-    "ast_hash": "98cb68423e8978a8fdf9224ac7625ee8",
+    "mtime": 1798136961.2039697,
+    "ast_hash": "0e66e365f438e781de309d168a78b0fc",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/LibraryDataSourceProvider.kt": {
@@ -1512,6 +1512,41 @@
   "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt": {
     "mtime": 1798134961.9504778,
     "ast_hash": "7ca290d4ca92e36d2410a1af567c9e0d",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt": {
+    "mtime": 1798136961.20497,
+    "ast_hash": "9e51057e20363ebbb2b0f109b7edcc32",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt": {
+    "mtime": 1798136961.20497,
+    "ast_hash": "a94320423d0a0477f9c9c4988ee103d6",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt": {
+    "mtime": 1798136961.2059698,
+    "ast_hash": "6606ffbca5971f277b71d5f4eea93b5f",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt": {
+    "mtime": 1798136961.2059698,
+    "ast_hash": "c9804bf5e34e75e67864ad58657153f0",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt": {
+    "mtime": 1798136961.2059698,
+    "ast_hash": "8796248a494fc73b14a3371844932ff6",
+    "semantic_hash": ""
+  },
+  "feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt": {
+    "mtime": 1798136961.2079697,
+    "ast_hash": "ab758d5547097bf002ae9d80a4e79238",
+    "semantic_hash": ""
+  },
+  "feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt": {
+    "mtime": 1798136961.2089698,
+    "ast_hash": "aa95567f73b52aaeeef55ed97cc16dac",
     "semantic_hash": ""
   },
   "feature/packs/src/androidTest/kotlin/ua/stozhar/feature/packs/OnboardingFeedbackVisibilityTest.kt": {

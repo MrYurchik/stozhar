@@ -28,7 +28,7 @@
 
 ## Relationships
 
-- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
+- [PositionState](PositionState.md) (1 shared connections)
 
 ## Source Files
 

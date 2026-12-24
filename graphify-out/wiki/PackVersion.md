@@ -38,7 +38,7 @@
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
 - [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
 - [GuideDomain](GuideDomain.md) (2 shared connections)
-- [PackType](PackType.md) (1 shared connections)
+- [DataSource](DataSource.md) (1 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)

@@ -16,7 +16,7 @@
 
 ## Relationships
 
-- [SourceRegistry](SourceRegistry.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 
 ## Source Files
 

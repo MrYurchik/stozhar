@@ -33,7 +33,7 @@
 - [.run](run.md) (4 shared connections)
 - [.runDownload](runDownload.md) (4 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (3 shared connections)
-- [FakePacksGateway](FakePacksGateway.md) (2 shared connections)
+- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (2 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (2 shared connections)
 - [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
