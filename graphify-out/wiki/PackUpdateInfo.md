@@ -1,6 +1,6 @@
 # PackUpdateInfo
 
-> 15 nodes · cohesion 0.25
+> 16 nodes · cohesion 0.25
 
 ## Key Concepts
 
@@ -19,16 +19,12 @@
 - **LfsDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
 - **RevisionDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
 - **TreeItemDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **T** (1 connections)
 
 ## Relationships
 
-<<<<<<< HEAD:graphify-out/wiki/HuggingFaceAdapter.md
-- [SourceCheckException](SourceCheckException.md) (4 shared connections)
-- [create](create.md) (3 shared connections)
-=======
 - [.fetchRange](fetchRange.md) (4 shared connections)
 - [Community 32](Community_32.md) (3 shared connections)
->>>>>>> origin/main:graphify-out/wiki/PackUpdateInfo.md
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
@@ -40,7 +36,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 68 (96%)
+- EXTRACTED: 69 (96%)
 - INFERRED: 3 (4%)
 - AMBIGUOUS: 0 (0%)
 

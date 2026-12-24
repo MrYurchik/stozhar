@@ -22,15 +22,9 @@
 
 ## Relationships
 
-<<<<<<< HEAD
-- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
-- [create](create.md) (1 shared connections)
-=======
 - [SourceVersion](SourceVersion.md) (2 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
 - [Community 32](Community_32.md) (1 shared connections)
->>>>>>> origin/main
 
 ## Source Files
 

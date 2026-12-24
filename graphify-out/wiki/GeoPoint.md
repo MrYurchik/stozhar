@@ -34,7 +34,7 @@
 ## Relationships
 
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
-- [DownloadNotifications](DownloadNotifications.md) (2 shared connections)
+- [PackState](PackState.md) (2 shared connections)
 
 ## Source Files
 

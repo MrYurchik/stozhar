@@ -35,15 +35,6 @@
 
 - [.fetchRange](fetchRange.md) (7 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
-<<<<<<< HEAD
-- [create](create.md) (2 shared connections)
-- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
-- [AndroidBenchmarkMetricsSampler](AndroidBenchmarkMetricsSampler.md) (2 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
-- [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
-- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
-- [DownloadNotifications](DownloadNotifications.md) (1 shared connections)
-=======
 - [Community 32](Community_32.md) (2 shared connections)
 - [SourceVersion](SourceVersion.md) (2 shared connections)
 - [BenchmarkModels.kt](BenchmarkModels.kt.md) (2 shared connections)
@@ -51,7 +42,6 @@
 - [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 - [SourceCheckException](SourceCheckException.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
->>>>>>> origin/main
 
 ## Source Files
 

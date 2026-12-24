@@ -1,8 +1,4 @@
-<<<<<<<< HEAD:graphify-out/wiki/AndroidBenchmarkMetricsSampler.md
-# AndroidBenchmarkMetricsSampler
-========
 # BenchmarkModels.kt
->>>>>>>> origin/main:graphify-out/wiki/BenchmarkModels.kt.md
 
 > 20 nodes · cohesion 0.17
 

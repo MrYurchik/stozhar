@@ -1,8 +1,4 @@
-<<<<<<<< HEAD:graphify-out/wiki/ZimItem.md
-# ZimItem
-========
 # PackUpdateCheckerTest
->>>>>>>> origin/main:graphify-out/wiki/PackUpdateCheckerTest.md
 
 > 9 nodes · cohesion 0.22
 

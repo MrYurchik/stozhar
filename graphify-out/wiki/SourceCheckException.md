@@ -30,19 +30,9 @@
 
 ## Relationships
 
-<<<<<<< HEAD
-- [OverpassAdapter](OverpassAdapter.md) (8 shared connections)
-- [create](create.md) (7 shared connections)
-- [PackVersion](PackVersion.md) (7 shared connections)
-- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (7 shared connections)
-- [HuggingFaceAdapter](HuggingFaceAdapter.md) (4 shared connections)
-- [DataSource](DataSource.md) (2 shared connections)
-- [AndroidBenchmarkMetricsSampler](AndroidBenchmarkMetricsSampler.md) (2 shared connections)
-=======
 - [.fetchRange](fetchRange.md) (7 shared connections)
 - [Community 32](Community_32.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
->>>>>>> origin/main
 
 ## Source Files
 
