@@ -1,4 +1,4 @@
-# PoiTest
+# PoiFts5Schema
 
 > 11 nodes · cohesion 0.44
 
@@ -18,7 +18,7 @@
 
 ## Relationships
 
-- [Emergency Guides Content](Emergency_Guides_Content.md) (3 shared connections)
+- [RadioDirectoryParserTest](RadioDirectoryParserTest.md) (3 shared connections)
 
 ## Source Files
 

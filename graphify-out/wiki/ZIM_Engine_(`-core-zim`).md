@@ -22,10 +22,10 @@
 
 ## Relationships
 
-- [Emergency Guides Content](Emergency_Guides_Content.md) (3 shared connections)
-- [Community 264](Community_264.md) (2 shared connections)
+- [RadioDirectoryParserTest](RadioDirectoryParserTest.md) (3 shared connections)
+- [GuidesHeader](GuidesHeader.md) (2 shared connections)
 - [signingValue](signingValue.md) (1 shared connections)
-- [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (1 shared connections)
+- [VerifyRadioTest](VerifyRadioTest.md) (1 shared connections)
 
 ## Source Files
 

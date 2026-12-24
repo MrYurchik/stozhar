@@ -1,29 +1,27 @@
 # build.gradle.kts
 
-> 6 nodes · cohesion 0.60
+> 6 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **OnboardingModels.kt** (10 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **OnboardingMessage** (7 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **NoStorageAvailable** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **Offline** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **StartPartialFailure** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **StartFailed** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **Offline Library Screen (`:feature:library`)** (6 connections) — `docs/wiki/library-screen.md`
+- **Features** (1 connections) — `docs/wiki/library-screen.md`
+- **Persistence** (1 connections) — `docs/wiki/library-screen.md`
+- **Manifest integration** (1 connections) — `docs/wiki/library-screen.md`
+- **Tests** (1 connections) — `docs/wiki/library-screen.md`
+- **See also** (1 connections) — `docs/wiki/library-screen.md`
 
 ## Relationships
 
-- [StozharFontScaleTest](StozharFontScaleTest.md) (2 shared connections)
-- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
-- [.toEntity](toEntity.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- `docs/wiki/library-screen.md`
 
 ## Audit Trail
 
-- EXTRACTED: 25 (100%)
+- EXTRACTED: 11 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

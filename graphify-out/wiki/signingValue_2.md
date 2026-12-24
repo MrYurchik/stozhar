@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **ToolsScreen()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
+- **ToolsScreen()** (10 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
 - **ToolsTabBar()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
 - **ToolsScreen.kt** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
 - **BoxContent()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt`
@@ -25,8 +25,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 22 (81%)
-- INFERRED: 5 (19%)
+- EXTRACTED: 23 (79%)
+- INFERRED: 6 (21%)
 - AMBIGUOUS: 0 (0%)
 
 ---

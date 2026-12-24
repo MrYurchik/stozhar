@@ -26,9 +26,9 @@
 ## Relationships
 
 - [PositionStateController](PositionStateController.md) (1 shared connections)
-- [NearestPoiSearchTest](NearestPoiSearchTest.md) (1 shared connections)
+- [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)
 - [.nearest](nearest.md) (1 shared connections)
-- [DeviceProfile](DeviceProfile.md) (1 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
 
 ## Source Files
 

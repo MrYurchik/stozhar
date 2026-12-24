@@ -19,13 +19,13 @@
 
 ## Relationships
 
-- [DeviceProfile](DeviceProfile.md) (4 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (4 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (3 shared connections)
 - [.sizesByPackId](sizesByPackId.md) (2 shared connections)
 - [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [BenchmarkMetrics](BenchmarkMetrics.md) (1 shared connections)
-- [NearestPoiSearchTest](NearestPoiSearchTest.md) (1 shared connections)
+- [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)
 
 ## Source Files
 

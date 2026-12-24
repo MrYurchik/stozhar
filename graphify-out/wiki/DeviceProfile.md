@@ -1,59 +1,49 @@
 # DeviceProfile
 
-> 24 nodes · cohesion 0.13
+> 19 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **DownloadRecord** (51 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **DownloadStore** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **String** (6 connections)
-- **fromSpec()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **.updateState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.updateAttempts()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **RoomDownloadStoreMappingTest** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
-- **.find()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **Long** (3 connections)
-- **.updateProgress()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **DownloadRecord.kt** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **.upsert()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.delete()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **Flow** (2 connections)
-- **.`record survives a round trip through the room entity`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
-- **.`entity from an older schema without total bytes falls back to expected size`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
-- **Float** (1 connections)
-- **Long** (1 connections)
-- **DownloadStore.kt** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
+- **GuidesScreen.kt** (10 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **GuidesScreenContent()** (10 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **Modifier** (8 connections)
+- **guideListItems()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **TopicFilterRow()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **GuideListCard()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **domainLabelRes()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
+- **GuidesScreen()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **GuideSearchField()** (5 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **TopicChip()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **EmptyState()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **GuidesUiState** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **LoadingState()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **ErrorState()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **GuidesScreenActions** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreenActions.kt`
+- **String** (2 connections)
+- **Boolean** (2 connections)
 - **Int** (1 connections)
-- **List** (1 connections)
-- **RoomDownloadStoreMappingTest.kt** (1 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
+- **GuidesScreenActions.kt** (1 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreenActions.kt`
 
 ## Relationships
 
-- [.nearest](nearest.md) (7 shared connections)
-- [NearestPoiSearchTest](NearestPoiSearchTest.md) (6 shared connections)
-- [BenchmarkMetrics](BenchmarkMetrics.md) (5 shared connections)
-- [create](create.md) (5 shared connections)
-- [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (4 shared connections)
-- [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (4 shared connections)
-- [GuideContentBlock](GuideContentBlock.md) (4 shared connections)
-- [.toEntity](toEntity.md) (2 shared connections)
-- [StozharThemeTest](StozharThemeTest.md) (2 shared connections)
-- [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (2 shared connections)
-- [Shared Domain Contracts](Shared_Domain_Contracts.md) (2 shared connections)
-- [PackItemUiModel](PackItemUiModel.md) (1 shared connections)
+- [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (5 shared connections)
+- [StozharNavHost](StozharNavHost.md) (3 shared connections)
+- [OfflineReaderResponse](OfflineReaderResponse.md) (3 shared connections)
+- [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
+- [RadioDirectoryRepository](RadioDirectoryRepository.md) (1 shared connections)
+- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreenActions.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 110 (92%)
-- INFERRED: 10 (8%)
+- EXTRACTED: 81 (87%)
+- INFERRED: 12 (13%)
 - AMBIGUOUS: 0 (0%)
 
 ---

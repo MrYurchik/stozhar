@@ -33,13 +33,13 @@
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (3 shared connections)
+- [SourceCheckException](SourceCheckException.md) (3 shared connections)
 - [GuideSearchTest](GuideSearchTest.md) (3 shared connections)
 - [StozharThemeTest](StozharThemeTest.md) (2 shared connections)
 - [Shared Domain Contracts](Shared_Domain_Contracts.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
-- [DeviceProfile](DeviceProfile.md) (1 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
 
 ## Source Files
 

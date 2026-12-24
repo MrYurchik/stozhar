@@ -33,12 +33,12 @@
 
 ## Relationships
 
-- [DeviceProfile](DeviceProfile.md) (7 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (7 shared connections)
 - [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (2 shared connections)
-- [SourceVersion](SourceVersion.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (2 shared connections)
 - [PositionStateController](PositionStateController.md) (1 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
-- [NearestPoiSearchTest](NearestPoiSearchTest.md) (1 shared connections)
+- [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)
 - [PackLabels](PackLabels.md) (1 shared connections)
 
 ## Source Files

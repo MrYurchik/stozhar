@@ -1,4 +1,4 @@
-# UpdateCheckFormatter
+# .completeUpdate
 
 > 1 nodes · cohesion 1.00
 

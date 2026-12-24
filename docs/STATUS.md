@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-405 merged, APP-301 in review).
+Last updated: 2026-12-25 (APP-505 radio directory in review).
 
 ### E0. Infrastructure
 
@@ -80,7 +80,7 @@ Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-40
 | APP-502 | Flashlight and SOS | APP-101 | REVIEW | Branch `feat/APP-502-flashlight-sos`; `:feature:tools` steady torch, ITU SOS Morse signal, `ToolsScreen` tab host, unit tests for timing and off-on-stop, PR open |
 | APP-503 | Coordinates | APP-101, APP-102 | REVIEW | Branch `feat/APP-503-coordinates`; `:core:model` `MgrsConverter` + `:feature:tools` offline converter UI with one-tap copy, PR open; QA fix `fix/APP-503-coordinates-copy-banner-state` pins the copy confirmation in the viewport and keeps entered state across Activity recreation |
 | APP-504 | Battery saving | APP-101, APP-302 | REVIEW | Branch `feat/APP-504-battery-saver`; app-wide switch in `:feature:tools` (Економія tab) backed by `PowerSaveSettings` in `:core:ui`: GPS cadence 10 s / 20 m with live re-registration, navigation transitions off, local AI gate + Assistant notice, immediate effect |
-| APP-505 | Radio directory | APP-101, APP-103, APP-201 | TODO | Ukrainian radio frequencies by region |
+| APP-505 | Radio directory | APP-101, APP-103, APP-201 | REVIEW | Branch `feat/APP-505-radio-directory`; offline Ukrainian Radio frequencies by oblast (`content/radio` + validated APK asset + Room schema v5), Tools → Радіо tab displays frequencies with source and dates offline |
 
 ### E6. Local AI
 

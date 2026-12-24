@@ -34,12 +34,12 @@
 ## Relationships
 
 - [.toEntity](toEntity.md) (4 shared connections)
-- [DeviceProfile](DeviceProfile.md) (2 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (2 shared connections)
 - [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
 - [.spec](spec.md) (1 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
 - [DeviceCapabilityProfilerTest](DeviceCapabilityProfilerTest.md) (1 shared connections)
-- [SourceVersion](SourceVersion.md) (1 shared connections)
+- [SourceCheckException](SourceCheckException.md) (1 shared connections)
 - [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 - [create](create.md) (1 shared connections)
 - [Task statuses](Task_statuses.md) (1 shared connections)

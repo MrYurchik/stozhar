@@ -23,7 +23,7 @@
 
 ## Relationships
 
-- [FileFreeSpaceChecker](FileFreeSpaceChecker.md) (3 shared connections)
+- [RadioDirectoryContent](RadioDirectoryContent.md) (3 shared connections)
 - [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 - [.spec](spec.md) (1 shared connections)
 

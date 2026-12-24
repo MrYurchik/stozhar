@@ -7,15 +7,16 @@
 - **PacksViewModel** (26 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
 - **GuidesViewModel** (12 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
 - **String** (7 connections)
+- **ViewModel** (5 connections)
 - **.refreshStorageSnapshot()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
 - **.applyActionResult()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
-- **ViewModel** (4 connections)
 - **.syncGuides()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
 - **.create()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
 - **.create()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
 - **GuidesViewModel.kt** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
 - **.handleSyncError()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
 - **Factory** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **ViewModelProvider** (3 connections)
 - **Factory** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
 - **.downloadPack()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
 - **.pausePack()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
@@ -24,7 +25,6 @@
 - **factory()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
 - **.onSearchQueryChange()** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
 - **.onRetry()** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
-- **ViewModelProvider** (2 connections)
 - **PacksViewModel.kt** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
 - **.retryLoad()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
 - **.refreshEnvironment()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [DeviceProfileTest](DeviceProfileTest.md) (3 shared connections)
+- [DeviceProfile](DeviceProfile.md) (3 shared connections)
 - [LibraryResource](LibraryResource.md) (3 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)
 - [.toEntity](toEntity.md) (1 shared connections)
@@ -50,7 +50,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 142 (100%)
+- EXTRACTED: 144 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

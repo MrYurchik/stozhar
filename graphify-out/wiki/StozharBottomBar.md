@@ -35,7 +35,7 @@
 - [OnboardingGateway](OnboardingGateway.md) (2 shared connections)
 - [BenchmarkMetrics](BenchmarkMetrics.md) (2 shared connections)
 - [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (1 shared connections)
-- [NearestPoiSearchTest](NearestPoiSearchTest.md) (1 shared connections)
+- [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)
 - [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (1 shared connections)
 - [__init__.py](__init__.py.md) (1 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
