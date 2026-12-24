@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (4 shared connections)
+- [SourceVersion](SourceVersion.md) (4 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (3 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)

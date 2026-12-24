@@ -126,6 +126,7 @@ dependencies {
     implementation(project(":core:ui"))
     implementation(project(":core:database"))
     implementation(project(":feature:guides"))
+    implementation(project(":feature:library"))
     implementation(project(":feature:map"))
     implementation(project(":feature:packs"))
     implementation(project(":feature:tools"))

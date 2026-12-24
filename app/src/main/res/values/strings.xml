@@ -17,7 +17,6 @@
 
     <!-- Placeholder screens for sections implemented in later tasks -->
     <string name="section_in_development">Розділ у розробці</string>
-    <string name="library_placeholder">Тут з’явиться офлайн-бібліотека Wikipedia та збережені матеріали.</string>
     <string name="assistant_placeholder">Тут з’являться локальний AI-помічник, який працює без інтернету.</string>
 
     <!-- About screen -->

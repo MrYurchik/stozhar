@@ -27,7 +27,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [SourceVersion](SourceVersion.md) (2 shared connections)
 - [DataSource](DataSource.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
 

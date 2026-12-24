@@ -67,7 +67,7 @@ Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 merged, APP-40
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
 | APP-401 | ZIM engine | APP-203 | REVIEW | Branch `feat/APP-401-zim-engine`; `:core:zim` integrating `org.kiwix:libkiwix:2.7.0`, article reading, full-text search and suggestions, PR open |
-| APP-402 | Library screen | APP-101, APP-401 | TODO | List, search, read, bookmarks |
+| APP-402 | Library screen | APP-101, APP-401 | REVIEW | Branch `feat/APP-402-library-screen`; `:feature:library` ZIM list, search, OLED offline reader, bookmarks, font size control, explicit external-link confirmation; PR open |
 | APP-403 | Guides format | APP-004, APP-102 | REVIEW | Branch `feat/APP-403-guides-format`; `content/guides/` format, verbatim verifier and alpha/release asset gate, PR open |
 | APP-404 | Guide content | APP-403 | REVIEW | Branch `feat/APP-404-guides-content`; 7 verbatim MoH/DSNS guides, dual verification recorded in `docs/guides-content.md`, PR open |
 | APP-405 | Guides screen | APP-101, APP-103, APP-403 | REVIEW | Branch `feat/APP-405-guides-screen`; Room schema v4 `guides` + `guides_fts`, `:feature:guides` UI wired into `:app` (topics, FTS5 search, step-by-step cards, emergency numbers, source/date display, <= 2 taps to critical guide), PR open |

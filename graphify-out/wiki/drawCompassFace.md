@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **openExternalLink()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
+- **openExternalLink()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
 - **ExternalLink.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
 - **Boolean** (1 connections)
 - **Context** (1 connections)
@@ -20,8 +20,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 8 (80%)
-- INFERRED: 2 (20%)
+- EXTRACTED: 8 (73%)
+- INFERRED: 3 (27%)
 - AMBIGUOUS: 0 (0%)
 
 ---

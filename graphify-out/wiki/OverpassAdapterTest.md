@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
+- [OverpassEntry](OverpassEntry.md) (2 shared connections)
 - [DataSource](DataSource.md) (1 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
 
