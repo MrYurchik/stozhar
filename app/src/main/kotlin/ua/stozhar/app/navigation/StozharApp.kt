@@ -33,7 +33,7 @@ import ua.stozhar.feature.library.ui.LibraryScreen
 import ua.stozhar.feature.library.ui.LibraryViewModel
 import ua.stozhar.feature.map.MapScreen
 import ua.stozhar.feature.packs.PacksScreen
-import ua.stozhar.feature.tools.compass.CompassScreen
+import ua.stozhar.feature.tools.ToolsScreen
 
 /**
  * Root composable: bottom navigation between the five top-level tabs plus the
@@ -113,7 +113,7 @@ private fun StozharNavHost(
         addLibraryDestination()
         addPlaceholderDestinations()
         composable(StozharTopLevelDestination.TOOLS.route) {
-            CompassScreen(
+            ToolsScreen(
                 modifier = Modifier.testTag("screen_tools"),
             )
         }

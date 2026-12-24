@@ -4,12 +4,12 @@
 - cluster-only mode — file stats not available
 
 ## Summary
-- 3281 nodes · 6611 edges · 242 communities (177 shown, 65 thin omitted)
-- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 327 edges (avg confidence: 0.8)
+- 3354 nodes · 6750 edges · 240 communities (174 shown, 66 thin omitted)
+- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 335 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `1ff1ba9f`
+- Built from commit: `22676ac0`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -68,12 +68,12 @@
 - [[_COMMUNITY_GenerateGuideAssetsTask|GenerateGuideAssetsTask]]
 - [[_COMMUNITY_Pull Request Template Node|Pull Request Template Node]]
 - [[_COMMUNITY_Offline-First Architecture|Offline-First Architecture]]
-- [[_COMMUNITY_SourceCheckException|SourceCheckException]]
+- [[_COMMUNITY_KiwixCatalogAdapter|KiwixCatalogAdapter]]
 - [[_COMMUNITY_GuideEntity|GuideEntity]]
 - [[_COMMUNITY_DeviceCapabilityProfilerTest|DeviceCapabilityProfilerTest]]
 - [[_COMMUNITY_DataSource|DataSource]]
 - [[_COMMUNITY_GuideDomainTest|GuideDomainTest]]
-- [[_COMMUNITY_DownloadDao|DownloadDao]]
+- [[_COMMUNITY_FlashlightScreen.kt|FlashlightScreen.kt]]
 - [[_COMMUNITY_Stozhar Shelter Data Sources — Verification Report (APP-304)|Stozhar Shelter Data Sources — Verification Report (APP-304)]]
 - [[_COMMUNITY_Shared Domain Contracts|Shared Domain Contracts]]
 - [[_COMMUNITY_ReportFormatterTest|ReportFormatterTest]]
@@ -83,14 +83,14 @@
 - [[_COMMUNITY_SensitiveDataFilter|SensitiveDataFilter]]
 - [[_COMMUNITY_CpuInfoParser|CpuInfoParser]]
 - [[_COMMUNITY_CpuInfoParserTest|CpuInfoParserTest]]
-- [[_COMMUNITY_Data Sources|Data Sources]]
+- [[_COMMUNITY_data-sources|data-sources.md]]
 - [[_COMMUNITY_write_guide|write_guide]]
 - [[_COMMUNITY_verify_guides.py|verify_guides.py]]
-- [[_COMMUNITY_Emergency Guides Content|Emergency Guides Content]]
+- [[_COMMUNITY_Emergency Guide Content and Dual Verification (APP-404)|Emergency Guide Content and Dual Verification (APP-404)]]
 - [[_COMMUNITY_decisions|decisions.md]]
 - [[_COMMUNITY_Owner Builds and Report Export|Owner Builds and Report Export]]
 - [[_COMMUNITY_cbrn-radiation-chemical|cbrn-radiation-chemical.md]]
-- [[_COMMUNITY_Shelter Data Sources|Shelter Data Sources]]
+- [[_COMMUNITY_GuideFts5Schema|GuideFts5Schema]]
 - [[_COMMUNITY_HuggingFaceAdapterTest|HuggingFaceAdapterTest]]
 - [[_COMMUNITY_Stozhar LLM Wiki — Index|Stozhar LLM Wiki — Index]]
 - [[_COMMUNITY_KiwixCatalogAdapterTest|KiwixCatalogAdapterTest]]
@@ -112,8 +112,9 @@
 - [[_COMMUNITY_Алгоритм дій під час обстрілів|Алгоритм дій під час обстрілів]]
 - [[_COMMUNITY_PackUpdateCheckerTest|PackUpdateCheckerTest]]
 - [[_COMMUNITY_LlmEngineTest|LlmEngineTest]]
-- [[_COMMUNITY_OverpassEntry|OverpassEntry]]
-- [[_COMMUNITY_SourceVersion|SourceVersion]]
+- [[_COMMUNITY_SourceRegistryException|SourceRegistryException]]
+- [[_COMMUNITY_OverpassAdapter|OverpassAdapter]]
+- [[_COMMUNITY_SourceCheckException|SourceCheckException]]
 - [[_COMMUNITY_Local AI Engine (`corellm`)|Local AI Engine (`:core:llm`)]]
 - [[_COMMUNITY_HomeScreen.kt|HomeScreen.kt]]
 - [[_COMMUNITY_AboutScreen|AboutScreen]]
@@ -192,7 +193,7 @@
 - [[_COMMUNITY_EmergencyNumbersBar|EmergencyNumbersBar]]
 - [[_COMMUNITY_MapsforgeLayerHolder|MapsforgeLayerHolder]]
 - [[_COMMUNITY_ofOrNull|ofOrNull]]
-- [[_COMMUNITY_ZIM Engine (`corezim`)|ZIM Engine (`:core:zim`)]]
+- [[_COMMUNITY_Tools Compass (`featuretools`)|Tools: Compass (`:feature:tools`)]]
 - [[_COMMUNITY_LibraryBookmark|LibraryBookmark]]
 - [[_COMMUNITY_PackItemUiModel|PackItemUiModel]]
 - [[_COMMUNITY_CompassScreen.kt|CompassScreen.kt]]
@@ -202,7 +203,7 @@
 - [[_COMMUNITY_StozharNavHost|StozharNavHost]]
 - [[_COMMUNITY_MapsforgeMapEngine|MapsforgeMapEngine]]
 - [[_COMMUNITY_PacksStateMapperTest|PacksStateMapperTest]]
-- [[_COMMUNITY_Packs Management Screen (`featurepacks`)|Packs Management Screen (`:feature:packs`)]]
+- [[_COMMUNITY_On-Device LLM Candidates and Benchmark (`APP-602`  `CP-1`)|On-Device LLM Candidates and Benchmark (`APP-602` / `CP-1`)]]
 - [[_COMMUNITY_PackStorageCalculatorTest|PackStorageCalculatorTest]]
 - [[_COMMUNITY_MapPackLocator|MapPackLocator]]
 - [[_COMMUNITY_BenchmarkReportExporter|BenchmarkReportExporter]]
@@ -211,23 +212,20 @@
 - [[_COMMUNITY_.sampleReport|.sampleReport]]
 - [[_COMMUNITY_GuideAssetRepositoryTest|GuideAssetRepositoryTest]]
 - [[_COMMUNITY_FakeLibraryDataSource|FakeLibraryDataSource]]
-- [[_COMMUNITY_Tools Compass (`featuretools`)|Tools: Compass (`:feature:tools`)]]
+- [[_COMMUNITY_Emergency Guides Content|Emergency Guides Content]]
 - [[_COMMUNITY_.onCreate|.onCreate]]
 - [[_COMMUNITY_LibraryReaderScreen.kt|LibraryReaderScreen.kt]]
 - [[_COMMUNITY_GuidesViewModel|GuidesViewModel]]
-- [[_COMMUNITY_.newSession|.newSession]]
+- [[_COMMUNITY_DownloadPolicy.kt|DownloadPolicy.kt]]
 - [[_COMMUNITY_LibraryUrlResolver|LibraryUrlResolver]]
-- [[_COMMUNITY_DownloadStorage|DownloadStorage]]
-- [[_COMMUNITY_FileVerifier.kt|FileVerifier.kt]]
-- [[_COMMUNITY_.openAndProbe|.openAndProbe]]
+- [[_COMMUNITY_Tools Flashlight & SOS Morse (`featuretools`)|Tools: Flashlight & SOS Morse (`:feature:tools`)]]
+- [[_COMMUNITY_StozharFontScaleTest|StozharFontScaleTest]]
 - [[_COMMUNITY_.spec|.spec]]
 - [[_COMMUNITY_LibraryUrlResolverTest|LibraryUrlResolverTest]]
 - [[_COMMUNITY_AndroidCompassSensorSource|AndroidCompassSensorSource]]
 - [[_COMMUNITY_CompassMath|CompassMath]]
 - [[_COMMUNITY_SensorComputationState|SensorComputationState]]
-- [[_COMMUNITY_DownloadSpec|DownloadSpec]]
 - [[_COMMUNITY_domainLabelRes|domainLabelRes]]
-- [[_COMMUNITY_.spec|.spec]]
 - [[_COMMUNITY_CompassMathTest|CompassMathTest]]
 - [[_COMMUNITY_FileFreeSpaceChecker|FileFreeSpaceChecker]]
 - [[_COMMUNITY_Offline Library Screen (`featurelibrary`)|Offline Library Screen (`:feature:library`)]]
@@ -254,8 +252,8 @@
   app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt → feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt
 - `StozharNavHost()` --calls--> `PacksScreen()`  [INFERRED]
   app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt → feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksScreen.kt
-- `StozharNavHost()` --calls--> `CompassScreen()`  [INFERRED]
-  app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt → feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassScreen.kt
+- `StozharNavHost()` --calls--> `ToolsScreen()`  [INFERRED]
+  app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt → feature/tools/src/main/kotlin/ua/stozhar/feature/tools/ToolsScreen.kt
 - `addGuidesDestinations()` --calls--> `GuideDetailScreen()`  [INFERRED]
   app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt → feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt
 - `addGuidesDestinations()` --calls--> `GuidesScreen()`  [INFERRED]
@@ -270,7 +268,7 @@
 - **Agent Operating Rules** — agents_agent_manual, docs_wiki_workflow_workflow_doc, docs_wiki_guides_policy_guides_policy_doc, docs_wiki_graphify_graphify_doc [INFERRED 0.75]
 - **ADR Governance Process** — docs_adr_readme_adr_index, docs_adr_template_adr_template, docs_wiki_decisions_decisions_doc [EXTRACTED 0.95]
 
-## Communities (242 total, 65 thin omitted)
+## Communities (240 total, 66 thin omitted)
 
 ### Community 1 - "Status Board and Task Tracking"
 Cohesion: 0.14
@@ -293,8 +291,8 @@ Cohesion: 0.12
 Nodes (17): 10. Repository layout, 1. Immutable decisions, 2. Language policy, 3. Roles, 4. Development process, 5. Definition of Done, 6. Guide content rules, 7. Owner checkpoints (+9 more)
 
 ### Community 15 - "Stozhar Data Sources — Verification Report (APP-201)"
-Cohesion: 0.09
-Nodes (21): 1. Candidate matrix (verified 2026-12-23 in `docs/SOURCES.md`), 2. Benchmark suite (50 Ukrainian prompts), 3. Metrics collected per prompt and model, 4. Running CP-1 on a physical phone, 5. CP-1 device results (pending), 6. Final selection and RAM thresholds (pending CP-1), Licensing notes, On-Device LLM Candidates and Benchmark (`APP-602` / `CP-1`) (+13 more)
+Cohesion: 0.15
+Nodes (13): 1. Map — Mapsforge `ukraine.map`, 2. POI — Mapsforge `ukraine.poi`, 3. Additional POI — Overpass API (per oblast), 4. Settlements — GeoNames `UA.zip`, 5. Routes — BRouter segments, 6. Wikipedia — Kiwix catalogue and ZIM files, 7. AI models — Hugging Face, 8. Guides — `content/guides/` in the APK (+5 more)
 
 ### Community 16 - "stozhar_llm_jni.cpp"
 Cohesion: 0.07
@@ -330,7 +328,7 @@ Nodes (5): Checklist, How to verify, Related task, Screenshots / screen recordin
 
 ### Community 32 - "PoiFts5SearchTest"
 Cohesion: 0.05
-Nodes (30): Context, List, String, SupportSQLiteQuery, PoiFts5SearchTest, Flow, Int, List (+22 more)
+Nodes (26): Context, List, String, SupportSQLiteQuery, PoiFts5SearchTest, DownloadDao, Flow, Int (+18 more)
 
 ### Community 37 - "JniLlmBridge"
 Cohesion: 0.14
@@ -344,9 +342,9 @@ Nodes (18): PackUpdateInfo, create(), Context, Flow, List, Long, Map, SharedPref
 Cohesion: 0.25
 Nodes (6): DefaultTask, DirectoryProperty, GenerateGuideAssetsTask, String, Property, RegularFileProperty
 
-### Community 68 - "SourceCheckException"
-Cohesion: 0.19
-Nodes (14): CatalogItem, childElements(), childText(), elementName(), KiwixCatalogAdapter, Boolean, Instant, List (+6 more)
+### Community 68 - "KiwixCatalogAdapter"
+Cohesion: 0.20
+Nodes (12): CatalogItem, childElements(), childText(), elementName(), KiwixCatalogAdapter, Boolean, Instant, List (+4 more)
 
 ### Community 69 - "GuideEntity"
 Cohesion: 0.20
@@ -360,9 +358,9 @@ Nodes (19): ActivityManager, AndroidDeviceProbe, Long, Pair, Set, String, Device
 Cohesion: 0.21
 Nodes (8): PackType, DataSource, UpdateSignal, DataSourceTest, Boolean, String, SourceEntryFactory, SourceDto
 
-### Community 73 - "DownloadDao"
-Cohesion: 0.18
-Nodes (7): DownloadDao, Flow, Int, List, Long, String, DownloadEntity
+### Community 73 - "FlashlightScreen.kt"
+Cohesion: 0.06
+Nodes (43): CameraManager, FlashlightContent(), FlashlightErrorCard(), FlashlightModeButton(), FlashlightReadySection(), FlashlightScreen(), FlashlightSosLegendCard(), FlashlightStatusCard() (+35 more)
 
 ### Community 74 - "Stozhar Shelter Data Sources — Verification Report (APP-304)"
 Cohesion: 0.08
@@ -388,9 +386,9 @@ Nodes (8): Components, Detected characteristics, Device Capability Profiler, Mod
 Cohesion: 0.43
 Nodes (4): CpuInfoParser, List, Set, String
 
-### Community 83 - "Data Sources"
-Cohesion: 0.29
-Nodes (7): Corrections and caveats found by APP-201, Data Sources, Device and packs, Registry and adapters, Rules, See also, Verified sources
+### Community 83 - "data-sources.md"
+Cohesion: 0.12
+Nodes (13): Corrections and caveats found by APP-201, Data Sources, Device and packs, Registry and adapters, Rules, See also, Verified sources, Attribution (APP-703) (+5 more)
 
 ### Community 84 - "write_guide"
 Cohesion: 0.08
@@ -400,9 +398,9 @@ Nodes (14): CoreModelConsistencyTest, default_meta(), MetadataValidationTest, Or
 Cohesion: 0.07
 Nodes (42): collapse_whitespace(), describe_difference(), emit_assets(), Guide, main(), normalize_markdown(), normalize_newlines(), normalize_original() (+34 more)
 
-### Community 86 - "Emergency Guides Content"
-Cohesion: 0.11
-Nodes (16): Adding a guide (APP-404 workflow), Build and CI behavior, Emergency Guides Content, Guide format, Layout, Running the verifier, Stored originals and verbatim comparison, 1. Sources and metadata (+8 more)
+### Community 86 - "Emergency Guide Content and Dual Verification (APP-404)"
+Cohesion: 0.22
+Nodes (9): 1. Sources and metadata, 2. How the text was captured, 3. What each guide contains, 4. Dual verification record, 5. Re-verifying, Emergency Guide Content and Dual Verification (APP-404), Findings recorded by the second pass (non-blocking), Pass 1 — author check (2026-12-23) (+1 more)
 
 ### Community 87 - "decisions.md"
 Cohesion: 0.12
@@ -416,9 +414,9 @@ Nodes (7): Alpha build type, Export report, Owner build script, Owner Builds and
 Cohesion: 0.10
 Nodes (19): 1. Оповіщення населення, 2. Пункти збору та транспорт, 3. Етапність евакуації, 4. Розміщення на місці, Алгоритм евакуації, Вдома, На вулиці, Правила евакуації під час радіаційної небезпеки (+11 more)
 
-### Community 90 - "Shelter Data Sources"
-Cohesion: 0.33
-Nodes (6): Attribution (APP-703), CP-3 options, Hard rules, See also, Shelter Data Sources, Verified machine-readable sources (2026-12-23)
+### Community 90 - "GuideFts5Schema"
+Cohesion: 0.14
+Nodes (13): GuideFts5Callback, GuideFts5Schema, List, SQLiteConnection, String, SupportSQLiteDatabase, List, SQLiteConnection (+5 more)
 
 ### Community 91 - "HuggingFaceAdapterTest"
 Cohesion: 0.27
@@ -445,15 +443,15 @@ Cohesion: 0.15
 Nodes (13): Adapter contract, Bundled, Dependencies, HTTP file, Hugging Face, Kiwix catalogue, Overpass, See also (+5 more)
 
 ### Community 99 - "MapEngineStateController"
-Cohesion: 0.14
+Cohesion: 0.16
 Nodes (11): MapCameraPosition, MapTheme, Boolean, File, Int, Job, StateFlow, MapEngineBackend (+3 more)
 
 ### Community 100 - "TransferSession"
-Cohesion: 0.07
-Nodes (42): String, StozharDatabaseMigrationTest, AttemptOutcome, ByteRange, Complete, DownloadEngine, Failed, Installed (+34 more)
+Cohesion: 0.06
+Nodes (45): String, StozharDatabaseMigrationTest, AttemptOutcome, ByteRange, Complete, DownloadEngine, Failed, Installed (+37 more)
 
 ### Community 102 - "Database (`:core:database`)"
-Cohesion: 0.20
+Cohesion: 0.18
 Nodes (10): Consumers, Database (`:core:database`), Downloads table, FTS5 table and triggers, Migrations, Schema, Search, Stack (+2 more)
 
 ### Community 103 - "InMemorySharedPreferences"
@@ -492,13 +490,17 @@ Nodes (7): InMemoryUpdateCheckStore, Flow, List, Long, MockWebServer, String, Pa
 Cohesion: 0.20
 Nodes (10): NativeGenerationResult, FakeNativeBridge, Boolean, Class, Long, Pair, String, Throwable (+2 more)
 
-### Community 116 - "OverpassEntry"
-Cohesion: 0.17
-Nodes (12): BundledSourceAdapter, EndpointFailure, Instant, String, Osm3sDto, OverpassAdapter, OverpassResponseDto, BundledEntry (+4 more)
+### Community 115 - "SourceRegistryException"
+Cohesion: 0.35
+Nodes (6): SourceRegistryException, E, List, String, RegistryDto, SourceRegistryParser
 
-### Community 117 - "SourceVersion"
+### Community 116 - "OverpassAdapter"
+Cohesion: 0.29
+Nodes (7): EndpointFailure, Instant, String, Osm3sDto, OverpassAdapter, OverpassResponseDto, IOException
+
+### Community 117 - "SourceCheckException"
 Cohesion: 0.19
-Nodes (15): contentRangeTotal(), HttpFileSourceAdapter, HttpUrl, Instant, List, Long, Pair, Response (+7 more)
+Nodes (16): contentRangeTotal(), HttpFileSourceAdapter, HttpUrl, Instant, List, Long, Pair, Response (+8 more)
 
 ### Community 118 - "Local AI Engine (`:core:llm`)"
 Cohesion: 0.20
@@ -549,8 +551,8 @@ Cohesion: 0.14
 Nodes (12): DownloadResumeInstrumentedTest, Context, decodeMirrors(), encodeMirrors(), Flow, Int, List, Long (+4 more)
 
 ### Community 137 - "DownloadEngineTest"
-Cohesion: 0.12
-Nodes (17): Int, Long, RetryPolicy, DownloadEngineTest, Boolean, ByteArray, File, Int (+9 more)
+Cohesion: 0.06
+Nodes (36): DownloadSpec, fromVersion(), isHttpUrl(), isSafeFileName(), Boolean, List, String, backupFileName() (+28 more)
 
 ### Community 138 - "DownloadCoordinator"
 Cohesion: 0.22
@@ -561,11 +563,11 @@ Cohesion: 0.19
 Nodes (12): Call, PauseControl, configure(), createDefault(), DownloadRuntime, from(), Boolean, Context (+4 more)
 
 ### Community 140 - ".writeFile"
-Cohesion: 0.25
-Nodes (5): FileVerifierTest, ByteArray, File, String, sha256Hex()
+Cohesion: 0.11
+Nodes (21): ChecksumMismatch, DefaultFileVerifier, FileOpenCheck, FileVerifier, IntegrityFailure, Invalid, Boolean, ByteArray (+13 more)
 
 ### Community 141 - "PackState"
-Cohesion: 0.13
+Cohesion: 0.14
 Nodes (18): buildUpdatesAvailableNotification(), canPostNotifications(), DownloadNotifications, FailureMessage, Http, Boolean, Context, ForegroundInfo (+10 more)
 
 ### Community 142 - "DownloadRecord"
@@ -597,8 +599,8 @@ Cohesion: 0.32
 Nodes (5): DownloadWorker, ForegroundInfo, Long, Result, WorkerListener
 
 ### Community 149 - "LibraryViewModel"
-Cohesion: 0.10
-Nodes (10): LibraryTab, Boolean, Int, Job, StateFlow, String, Throwable, LibraryReaderState (+2 more)
+Cohesion: 0.09
+Nodes (13): LibraryTab, Factory, Boolean, Class, Int, Job, StateFlow, String (+5 more)
 
 ### Community 150 - "PacksViewModel"
 Cohesion: 0.08
@@ -609,8 +611,8 @@ Cohesion: 0.40
 Nodes (6): DownloadWork, Boolean, Context, OneTimeWorkRequest, String, ExistingWorkPolicy
 
 ### Community 152 - "Downloads Module (`:core:download`)"
-Cohesion: 0.20
-Nodes (10): Downloads Module (`:core:download`), Notifications, See also, State machine, Tests, Transfer, resume and failure behaviour, Update checker (APP-204), Usage (+2 more)
+Cohesion: 0.12
+Nodes (16): Downloads Module (`:core:download`), Notifications, See also, State machine, Tests, Transfer, resume and failure behaviour, Update checker (APP-204), Usage (+8 more)
 
 ### Community 154 - "QueueDispatcher"
 Cohesion: 0.29
@@ -698,7 +700,7 @@ Nodes (18): DeletePackDialog(), EmptyStateCard(), ErrorStateCard(), String, Load
 
 ### Community 178 - "ZimBackend.kt"
 Cohesion: 0.26
-Nodes (10): Archive, createSuggestionSearcher(), ensureNativeLoaded(), Context, LibkiwixRuntime, metadataOrNull(), readArchiveInfo(), ZimRuntime (+2 more)
+Nodes (10): Archive, createSearcher(), ensureNativeLoaded(), Context, LibkiwixRuntime, metadataOrNull(), readArchiveInfo(), ZimRuntime (+2 more)
 
 ### Community 179 - ".toEntity"
 Cohesion: 0.36
@@ -710,26 +712,26 @@ Nodes (9): ZimEngineInstrumentedTest, Boolean, File, Int, List, String, T, ZimAr
 
 ### Community 181 - "ZimLibraryDataSource"
 Cohesion: 0.15
-Nodes (15): LibraryArchive, LibrarySearchHit, LibrarySearchOutcome, createDefault(), defaultDirectories(), discoverZimFiles(), Context, File (+7 more)
+Nodes (16): LibraryArchive, LibraryArticle, LibrarySearchHit, LibrarySearchOutcome, createDefault(), defaultDirectories(), discoverZimFiles(), Context (+8 more)
 
 ### Community 186 - "LlmConfig"
 Cohesion: 0.23
 Nodes (9): Int, Completed, GenerationEvent, LlmConfig, LlmException, LlmNativeException, StopReason, Token (+1 more)
 
 ### Community 187 - "SourceEntry"
-Cohesion: 0.15
-Nodes (16): AssetManager, SourceType, SourceEntry, InputStream, List, Map, String, load() (+8 more)
+Cohesion: 0.16
+Nodes (16): AssetManager, SourceType, BundledSourceAdapter, BundledEntry, KiwixEntry, Long, String, OverpassEntry (+8 more)
 
 ### Community 188 - "executeSearch"
 Cohesion: 0.15
-Nodes (19): computeHasMore(), createSearcher(), drainSearchHits(), executeSearch(), executeSuggest(), Int, List, Long (+11 more)
+Nodes (19): computeHasMore(), createSuggestionSearcher(), drainSearchHits(), executeSearch(), executeSuggest(), Int, List, Long (+11 more)
 
 ### Community 189 - "GeoPoint"
-Cohesion: 0.13
-Nodes (7): toEntity(), toModel(), PoiEntityTest, GeoPoint, Poi, GeoPointTest, PoiTest
+Cohesion: 0.16
+Nodes (5): PoiEntityTest, GeoPoint, Poi, GeoPointTest, PoiTest
 
 ### Community 190 - "MapEngineState"
-Cohesion: 0.13
+Cohesion: 0.12
 Nodes (13): Error, Idle, Double, File, Int, StateFlow, String, Loading (+5 more)
 
 ### Community 191 - "PackUpdateInfo.kt"
@@ -760,13 +762,13 @@ Nodes (11): DisplayModel, Context, XmlRenderTheme, ManagedTileRendererLayer, Map
 Cohesion: 0.67
 Nodes (5): isValidLatitude(), isValidLongitude(), Boolean, Double, ofOrNull()
 
-### Community 198 - "ZIM Engine (`:core:zim`)"
-Cohesion: 0.33
-Nodes (6): Dependency and licensing, Future integration notes, Native lifecycle and JNI quirks, Public API, Testing, ZIM Engine (`:core:zim`)
+### Community 198 - "Tools: Compass (`:feature:tools`)"
+Cohesion: 0.15
+Nodes (12): Accessibility & UI, Components, See also, Sensor behavior, Tests, Tools: Compass (`:feature:tools`), Dependency and licensing, Future integration notes (+4 more)
 
 ### Community 199 - "LibraryBookmark"
-Cohesion: 0.11
-Nodes (12): Context, LibraryDataSourceProvider, BookmarkManager, Boolean, List, String, LibraryBookmark, Int (+4 more)
+Cohesion: 0.09
+Nodes (15): Context, LibraryDataSourceProvider, BookmarkManager, Boolean, List, String, LibraryBookmark, Int (+7 more)
 
 ### Community 200 - "PackItemUiModel"
 Cohesion: 0.32
@@ -785,16 +787,16 @@ Cohesion: 0.33
 Nodes (6): Collection, File, Long, Map, String, PackStorageCalculator
 
 ### Community 206 - "StozharNavHost"
-Cohesion: 0.22
-Nodes (10): StozharFontScaleTest, addGuidesDestinations(), addLibraryDestination(), addPlaceholderDestinations(), Modifier, String, popIfCurrent(), StozharApp() (+2 more)
+Cohesion: 0.40
+Nodes (9): addGuidesDestinations(), addLibraryDestination(), addPlaceholderDestinations(), Modifier, String, popIfCurrent(), StozharApp(), StozharNavHost() (+1 more)
 
 ### Community 207 - "MapsforgeMapEngine"
-Cohesion: 0.17
+Cohesion: 0.16
 Nodes (8): MapViewHost(), configureMapView(), Double, File, Int, StateFlow, MapsforgeMapEngine, MapView
 
-### Community 209 - "Packs Management Screen (`:feature:packs`)"
-Cohesion: 0.33
-Nodes (6): Controls and states, Navigation and accessibility, Packs Management Screen (`:feature:packs`), See also, Tests, What ships in the module
+### Community 209 - "On-Device LLM Candidates and Benchmark (`APP-602` / `CP-1`)"
+Cohesion: 0.25
+Nodes (8): 1. Candidate matrix (verified 2026-12-23 in `docs/SOURCES.md`), 2. Benchmark suite (50 Ukrainian prompts), 3. Metrics collected per prompt and model, 4. Running CP-1 on a physical phone, 5. CP-1 device results (pending), 6. Final selection and RAM thresholds (pending CP-1), Licensing notes, On-Device LLM Candidates and Benchmark (`APP-602` / `CP-1`)
 
 ### Community 211 - "MapPackLocator"
 Cohesion: 0.18
@@ -813,12 +815,12 @@ Cohesion: 0.29
 Nodes (7): Architecture, Map file location, Offline Map Module (`:feature:map`), See also, UI and controls, Verification, What ships in the module
 
 ### Community 217 - "FakeLibraryDataSource"
-Cohesion: 0.16
-Nodes (8): LibraryArticle, FakeLibraryDataSource, InMemoryLibraryPreferencesStore, Int, List, Long, String, LibraryViewModelTest
+Cohesion: 0.26
+Nodes (4): FakeLibraryDataSource, Long, String, LibraryViewModelTest
 
-### Community 218 - "Tools: Compass (`:feature:tools`)"
-Cohesion: 0.33
-Nodes (6): Accessibility & UI, Components, See also, Sensor behavior, Tests, Tools: Compass (`:feature:tools`)
+### Community 218 - "Emergency Guides Content"
+Cohesion: 0.29
+Nodes (7): Adding a guide (APP-404 workflow), Build and CI behavior, Emergency Guides Content, Guide format, Layout, Running the verifier, Stored originals and verbatim comparison
 
 ### Community 219 - ".onCreate"
 Cohesion: 0.40
@@ -829,56 +831,40 @@ Cohesion: 0.17
 Nodes (24): archiveId, Any, Boolean, LibraryResource, BookmarkToggleButton(), createOfflineWebView(), emptyResponse(), FontSizeControlBar() (+16 more)
 
 ### Community 221 - "GuidesViewModel"
-Cohesion: 0.11
-Nodes (14): Factory, GuidesUiState, GuidesViewModel, Boolean, Class, StateFlow, String, T (+6 more)
-
-### Community 222 - ".newSession"
 Cohesion: 0.14
-Nodes (10): ConnectivityManager, AndroidNetworkMonitor, DownloadObserver, DownloadPolicy, Boolean, Long, NetworkBlockReason, NetworkGate (+2 more)
+Nodes (11): Factory, GuidesUiState, GuidesViewModel, Boolean, Class, StateFlow, String, T (+3 more)
+
+### Community 222 - "DownloadPolicy.kt"
+Cohesion: 0.23
+Nodes (7): ConnectivityManager, AndroidNetworkMonitor, Boolean, NetworkBlockReason, NetworkGate, NetworkMonitor, NetworkStatus
 
 ### Community 223 - "LibraryUrlResolver"
 Cohesion: 0.31
 Nodes (7): ExternalLink, Ignored, InternalArticle, String, URI, LibraryLinkAction, LibraryUrlResolver
 
-### Community 224 - "DownloadStorage"
-Cohesion: 0.27
-Nodes (7): backupFileName(), DownloadStorage, Boolean, File, Long, String, partFileName()
-
-### Community 225 - "FileVerifier.kt"
-Cohesion: 0.38
-Nodes (9): ChecksumMismatch, DefaultFileVerifier, FileVerifier, IntegrityFailure, Invalid, SizeMismatch, Unreadable, Valid (+1 more)
-
-### Community 226 - ".openAndProbe"
-Cohesion: 0.32
-Nodes (7): FileOpenCheck, Boolean, ByteArray, File, String, Sha256Digest, FileInputStream
+### Community 224 - "Tools: Flashlight & SOS Morse (`:feature:tools`)"
+Cohesion: 0.29
+Nodes (7): Accessibility & UI, Components, Morse timing, Safety & lifecycle behavior, See also, Tests, Tools: Flashlight & SOS Morse (`:feature:tools`)
 
 ### Community 227 - ".spec"
 Cohesion: 0.23
 Nodes (4): DownloadSpecTest, List, Long, String
 
 ### Community 229 - "AndroidCompassSensorSource"
-Cohesion: 0.24
-Nodes (7): CompassAccuracy, accuracyOrUnknown(), AndroidCompassSensorSource, CompassSensorSource, Boolean, Flow, CompassReading
+Cohesion: 0.27
+Nodes (6): accuracyOrUnknown(), AndroidCompassSensorSource, CompassSensorSource, Boolean, Flow, CompassReading
 
 ### Community 230 - "CompassMath"
-Cohesion: 0.40
-Nodes (4): CardinalDirection, CompassMath, Float, Int
+Cohesion: 0.35
+Nodes (5): CardinalDirection, CompassAccuracy, CompassMath, Float, Int
 
 ### Community 231 - "SensorComputationState"
 Cohesion: 0.44
 Nodes (5): Float, Int, SensorComputationState, FloatArray, SensorEvent
 
-### Community 232 - "DownloadSpec"
-Cohesion: 0.33
-Nodes (7): DownloadSpec, fromVersion(), isHttpUrl(), isSafeFileName(), Boolean, List, String
-
 ### Community 233 - "domainLabelRes"
 Cohesion: 0.29
 Nodes (9): GuideBadgesRow(), domainLabelRes(), extractSourceHost(), GuidesHeader(), Color, Int, Modifier, String (+1 more)
-
-### Community 234 - ".spec"
-Cohesion: 0.22
-Nodes (5): DownloadSpecTestFixtures, DownloadStorageTest, List, Long, String
 
 ### Community 236 - "FileFreeSpaceChecker"
 Cohesion: 0.43
@@ -901,24 +887,24 @@ Cohesion: 0.40
 Nodes (4): ExternalLinkConfirmationDialog(), ExternalLinkErrorBanner(), Modifier, String
 
 ## Knowledge Gaps
-- **344 isolated node(s):** `model`, `ctx`, `vocab`, `batch`, `n_ctx` (+339 more)
+- **350 isolated node(s):** `model`, `ctx`, `vocab`, `batch`, `n_ctx` (+345 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **65 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **66 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `StozharNavHost()` connect `StozharNavHost` to `MapScreenContent`, `FlashlightScreen.kt`, `PacksScreenContent`, `HomeScreen.kt`, `AboutScreen`?**
+  _High betweenness centrality (0.122) - this node is a cross-community bridge._
 - **Why does `PackUpdateInfo` connect `PackUpdateInfo` to `UpdateCheckFormatter`, `PacksGateway`, `InMemorySharedPreferences`, `AndroidPacksGateway`, `PackUpdateChecker`, `.completeUpdate`, `PackState`, `PackUpdateCheckerTest`, `PacksStateMapperTest`, `FakePacksGateway`, `PackUpdateInfo.kt`?**
-  _High betweenness centrality (0.103) - this node is a cross-community bridge._
-- **Why does `StozharNavHost()` connect `StozharNavHost` to `MapScreenContent`, `CompassScreen.kt`, `PacksScreenContent`, `HomeScreen.kt`, `AboutScreen`?**
-  _High betweenness centrality (0.096) - this node is a cross-community bridge._
-- **Why does `DownloadRecord` connect `DownloadRecord` to `RoomDownloadStore`, `PacksGateway`, `DownloadSpec`, `DownloadEngineTest`, `DownloadCoordinator`, `AndroidPacksGateway`, `PackState`, `DownloadRunnerTest`, `PackUpdateCheckerTest`, `PacksStateMapperTest`, `.run`, `FakePacksGateway`, `.runDownload`?**
-  _High betweenness centrality (0.082) - this node is a cross-community bridge._
+  _High betweenness centrality (0.097) - this node is a cross-community bridge._
+- **Why does `DownloadRecord` connect `DownloadRecord` to `RoomDownloadStore`, `PacksGateway`, `DownloadEngineTest`, `DownloadCoordinator`, `AndroidPacksGateway`, `PackState`, `DownloadRunnerTest`, `PackUpdateCheckerTest`, `PacksStateMapperTest`, `.run`, `FakePacksGateway`, `.runDownload`?**
+  _High betweenness centrality (0.080) - this node is a cross-community bridge._
 - **Are the 7 inferred relationships involving `PackUpdateInfo` (e.g. with `.`concurrent save saveAll and delete preserve all surviving pack ids`()` and `.`persists and reloads all snapshot fields across store instances`()`) actually correct?**
   _`PackUpdateInfo` has 7 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 5 inferred relationships involving `DownloadRecord` (e.g. with `.installPack()` and `.`record progress fraction tolerates unknown and zero totals`()`) actually correct?**
   _`DownloadRecord` has 5 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `A parsed guide file and its metadata.`, `Result of a verification run.`, `Normalize CRLF and CR line endings to LF.` to the rest of the system?**
-  _363 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _369 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Status Board and Task Tracking` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
