@@ -24,10 +24,10 @@
 ## Relationships
 
 - [SourceCheckException](SourceCheckException.md) (4 shared connections)
-- [SourceEntry](SourceEntry.md) (3 shared connections)
+- [OverpassEntry](OverpassEntry.md) (3 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 

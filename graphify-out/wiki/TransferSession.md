@@ -38,7 +38,7 @@
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
 - [PackState](PackState.md) (2 shared connections)
 - [String](String.md) (2 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [StozharDatabaseMigrationTest](StozharDatabaseMigrationTest.md) (1 shared connections)
 

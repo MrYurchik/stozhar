@@ -1,6 +1,8 @@
 package ua.stozhar.core.download
 
 import java.time.Instant
+import java.time.ZonedDateTime
+import java.time.format.DateTimeFormatter
 
 /** Outcome of comparing an installed pack version with its remote source. */
 enum class PackUpdateStatus {
@@ -52,11 +54,24 @@ data class PackUpdateInfo(
     /**
      * Converts this available update into a [DownloadSpec] when all required
      * download fields are present, or returns `null` otherwise.
+     *
+     * [validator] is sent as HTTP `If-Range` on resume and must be either a
+     * quoted strong `ETag` (RFC 9110 §13.1.5) or a valid RFC 1123 HTTP date.
+     * When [validator] is omitted, [availableVersionValue] is forwarded only
+     * if it already satisfies that format; unquoted ETags, weak ETags, Kiwix
+     * filenames, Hugging Face commit SHAs and Overpass ISO timestamps yield
+     * `null` so the downloader safely omits `If-Range`.
      */
-    fun toDownloadSpec(): DownloadSpec? {
+    fun toDownloadSpec(validator: String? = null): DownloadSpec? {
         val version = availableVersionValue?.takeIf { it.isNotBlank() }
         val url = resolvedUrl?.takeIf { it.isNotBlank() }
         val fileName = resolvedFileName?.takeIf { it.isNotBlank() }
+        val httpValidator =
+            if (validator != null) {
+                sanitizeHttpIfRangeValidator(validator)
+            } else {
+                sanitizeHttpIfRangeValidator(version)
+            }
         return if (version != null && url != null && fileName != null) {
             DownloadSpec(
                 packId = packId,
@@ -65,7 +80,7 @@ data class PackUpdateInfo(
                 mirrors = mirrors,
                 fileName = fileName,
                 versionValue = version,
-                validator = version,
+                validator = httpValidator,
                 expectedSha256 = availableSha256,
                 expectedSizeBytes = availableSizeBytes,
             )
@@ -74,6 +89,35 @@ data class PackUpdateInfo(
         }
     }
 }
+
+/**
+ * Returns a trimmed raw HTTP `If-Range` validator (quoted strong `ETag` or
+ * RFC 1123 HTTP date), or `null` when [raw] is not a valid `If-Range` token.
+ *
+ * Weak ETags (`W/"..."`) are rejected because RFC 9110 §13.1.5 requires
+ * strong comparison for `If-Range`.
+ */
+internal fun sanitizeHttpIfRangeValidator(raw: String?): String? {
+    val trimmed = raw?.trim()?.takeIf { it.isNotEmpty() }
+    return when {
+        trimmed == null -> null
+        isStrongQuotedEtag(trimmed) -> trimmed
+        isRfc1123HttpDate(trimmed) -> trimmed
+        else -> null
+    }
+}
+
+private fun isStrongQuotedEtag(value: String): Boolean =
+    value.length >= 2 &&
+        value.startsWith('\"') &&
+        value.endsWith('\"') &&
+        !value.substring(1, value.length - 1).contains('\"') &&
+        value.none { it == '\r' || it == '\n' }
+
+private fun isRfc1123HttpDate(value: String): Boolean =
+    runCatching {
+        ZonedDateTime.parse(value, DateTimeFormatter.RFC_1123_DATE_TIME)
+    }.isSuccess
 
 /** Aggregated result of one manual or periodic update check pass. */
 data class UpdateCheckSummary(
@@ -93,7 +137,9 @@ data class UpdateCheckSummary(
  *
  * By design [autoDownloadEnabled] defaults to `false`: large offline packs
  * (hundreds of megabytes to gigabytes) are never downloaded automatically
- * during background or manual update checks.
+ * during background or manual update checks. Note that [PackUpdateChecker] and
+ * [UpdateCheckWorker] do not enqueue downloads regardless of this flag; it is
+ * preserved as an explicit policy contract for future UI/settings gating.
  */
 data class UpdateCheckPolicy(
     val periodicIntervalHours: Long = DEFAULT_INTERVAL_HOURS,

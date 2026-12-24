@@ -6,6 +6,7 @@ import androidx.work.Constraints
 import androidx.work.CoroutineWorker
 import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.ExistingWorkPolicy
+import androidx.work.ListenableWorker
 import androidx.work.NetworkType
 import androidx.work.OneTimeWorkRequest
 import androidx.work.OneTimeWorkRequestBuilder
@@ -21,8 +22,8 @@ import java.util.concurrent.TimeUnit
  *
  * Checks only metadata (via [PackUpdateChecker.checkAll]); it never enqueues
  * downloads for large files. When one or more updates are detected, it posts
- * a single Ukrainian notification ("Доступне оновлення") so the user can
- * review the date and size and start the update manually.
+ * a single Ukrainian notification (`R.string.update_notification_title`) so the
+ * user can review the date and size and start the update manually.
  */
 class UpdateCheckWorker(
     appContext: Context,
@@ -40,14 +41,7 @@ class UpdateCheckWorker(
         if (summary.hasUpdates) {
             runtime.notifications.notifyUpdatesAvailable(summary.updatesAvailable)
         }
-        return Result.success(
-            workDataOf(
-                KEY_CHECKED_COUNT to summary.checkedCount,
-                KEY_UPDATES_COUNT to summary.updatesAvailable.size,
-                KEY_FAILURE_COUNT to summary.failures.size,
-                KEY_SKIPPED_OFFLINE to summary.skippedOffline,
-            ),
-        )
+        return resolveUpdateCheckResult(summary, runAttemptCount)
     }
 
     companion object {
@@ -81,6 +75,9 @@ object UpdateCheckWork {
 
     /** Unique WorkManager name of a manual one-time update check. */
     const val MANUAL_WORK_NAME: String = "stozhar-update-check-manual"
+
+    /** Maximum number of WorkManager attempts before reporting a check failure as finished. */
+    internal const val MAX_RETRY_ATTEMPTS = 3
 
     private const val BACKOFF_SECONDS = 30L
 
@@ -120,7 +117,8 @@ object UpdateCheckWork {
                     .Builder()
                     .setRequiredNetworkType(NetworkType.CONNECTED)
                     .build(),
-            ).addTag(TAG)
+            ).setBackoffCriteria(BackoffPolicy.EXPONENTIAL, BACKOFF_SECONDS, TimeUnit.SECONDS)
+            .addTag(TAG)
             .build()
 
     /** Schedules the periodic background update check with [ExistingPeriodicWorkPolicy.KEEP]. */
@@ -156,5 +154,34 @@ object UpdateCheckWork {
                 ExistingWorkPolicy.REPLACE,
                 manualRequest(includeUninstalled),
             )
+    }
+}
+
+/**
+ * Maps an [UpdateCheckSummary] and [runAttemptCount] to a WorkManager result.
+ *
+ * Retries with exponential backoff when at least one pack check failed online
+ * and retry attempts remain; otherwise finishes with summary output data.
+ */
+internal fun resolveUpdateCheckResult(
+    summary: UpdateCheckSummary,
+    runAttemptCount: Int,
+    maxRetryAttempts: Int = UpdateCheckWork.MAX_RETRY_ATTEMPTS,
+): ListenableWorker.Result {
+    val output =
+        workDataOf(
+            UpdateCheckWorker.KEY_CHECKED_COUNT to summary.checkedCount,
+            UpdateCheckWorker.KEY_UPDATES_COUNT to summary.updatesAvailable.size,
+            UpdateCheckWorker.KEY_FAILURE_COUNT to summary.failures.size,
+            UpdateCheckWorker.KEY_SKIPPED_OFFLINE to summary.skippedOffline,
+        )
+    val shouldRetry =
+        !summary.skippedOffline &&
+            summary.failures.isNotEmpty() &&
+            runAttemptCount + 1 < maxRetryAttempts
+    return if (shouldRetry) {
+        ListenableWorker.Result.retry()
+    } else {
+        ListenableWorker.Result.success(output)
     }
 }

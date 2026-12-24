@@ -950,43 +950,53 @@
     "semantic_hash": ""
   },
   "docs/wiki/downloads-module.md": {
-    "mtime": 1798066892.7141032,
-    "ast_hash": "a008eb2a6b21d1334ea40f155ee70ab2",
+    "mtime": 1798068339.5465012,
+    "ast_hash": "9e3ed0261a30643c02544eab92a2824b",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt": {
-    "mtime": 1798066805.2170115,
-    "ast_hash": "f704bee828bab19f68c955d575fb2213",
+    "mtime": 1798068294.1923745,
+    "ast_hash": "357a614f3d286cb1c31f6efdbfefea10",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt": {
-    "mtime": 1798066805.278099,
-    "ast_hash": "f7b8867283560746bf63002d8f41c435",
+    "mtime": 1798080974.863136,
+    "ast_hash": "e4a840f7050423705834e3caccc3b9a2",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckFormatter.kt": {
-    "mtime": 1798066648.5711744,
-    "ast_hash": "389b0ee2a8df087e313ea437b0ae4341",
+    "mtime": 1798068336.6136093,
+    "ast_hash": "4ac471039ad840b2b3fb7e8ae8f21609",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt": {
-    "mtime": 1798066892.74466,
-    "ast_hash": "625ce4fca651aad083596284b7817570",
+    "mtime": 1798068290.2487276,
+    "ast_hash": "2815cc14b6521c462b1908fa37db1013",
     "semantic_hash": ""
   },
   "core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt": {
-    "mtime": 1798066648.6725965,
-    "ast_hash": "708c690cadf8c1774fb84053bc9b39e7",
+    "mtime": 1798080976.1050084,
+    "ast_hash": "92b00c0c18b022c2989f23d5f6f708e5",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/PackUpdateCheckerTest.kt": {
-    "mtime": 1798066680.589527,
-    "ast_hash": "8fe3eed5f930be10cd7aee95d36d0e3b",
+    "mtime": 1798068339.3641627,
+    "ast_hash": "4254f0a668f248a7b0c7e666370d57df",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckFormatterAndPolicyTest.kt": {
-    "mtime": 1798066680.6361063,
-    "ast_hash": "7cd56dbdea17fa58816be564d9712b7e",
+    "mtime": 1798080976.2504926,
+    "ast_hash": "6301cc3632dccef88b7c9b82d45af433",
+    "semantic_hash": ""
+  },
+  "core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt": {
+    "mtime": 1798080977.460975,
+    "ast_hash": "ed7dc359d5141e5ca4b5d9af57d4b5cd",
+    "semantic_hash": ""
+  },
+  "core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt": {
+    "mtime": 1798068339.2426133,
+    "ast_hash": "1a0f596080f20cdd4d781825f84b0a81",
     "semantic_hash": ""
   }
 }

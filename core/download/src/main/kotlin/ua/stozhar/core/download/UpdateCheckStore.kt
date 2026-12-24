@@ -44,9 +44,10 @@ interface UpdateCheckStore {
  * Each field is stored under a flat `pack:<packId>:<field>` key so arbitrary
  * ETag values, URLs and version tokens require no custom escaping.
  */
-class SharedPreferencesUpdateCheckStore private constructor(
+class SharedPreferencesUpdateCheckStore internal constructor(
     private val preferences: SharedPreferences,
 ) : UpdateCheckStore {
+    private val lock = Any()
     private val state = MutableStateFlow(loadAll())
 
     override suspend fun find(packId: String): PackUpdateInfo? = state.value[packId]
@@ -59,27 +60,31 @@ class SharedPreferencesUpdateCheckStore private constructor(
 
     override suspend fun saveAll(items: List<PackUpdateInfo>) {
         if (items.isEmpty()) return
-        val updated = state.value.toMutableMap()
-        val ids = preferences.getStringSet(KEY_PACK_IDS, emptySet())?.toMutableSet() ?: mutableSetOf()
-        preferences.edit {
-            items.forEach { info ->
-                ids.add(info.packId)
-                updated[info.packId] = info
-                writeInfo(info)
+        synchronized(lock) {
+            val updated = state.value.toMutableMap()
+            val ids = preferences.getStringSet(KEY_PACK_IDS, emptySet())?.toMutableSet() ?: mutableSetOf()
+            preferences.edit {
+                items.forEach { info ->
+                    ids.add(info.packId)
+                    updated[info.packId] = info
+                    writeInfo(info)
+                }
+                putStringSet(KEY_PACK_IDS, ids)
             }
-            putStringSet(KEY_PACK_IDS, ids)
+            state.value = updated
         }
-        state.value = updated
     }
 
     override suspend fun delete(packId: String) {
-        val ids = preferences.getStringSet(KEY_PACK_IDS, emptySet())?.toMutableSet() ?: mutableSetOf()
-        ids.remove(packId)
-        preferences.edit {
-            removeInfo(packId)
-            putStringSet(KEY_PACK_IDS, ids)
+        synchronized(lock) {
+            val ids = preferences.getStringSet(KEY_PACK_IDS, emptySet())?.toMutableSet() ?: mutableSetOf()
+            ids.remove(packId)
+            preferences.edit {
+                removeInfo(packId)
+                putStringSet(KEY_PACK_IDS, ids)
+            }
+            state.value = state.value - packId
         }
-        state.value = state.value - packId
     }
 
     override fun observe(packId: String): Flow<PackUpdateInfo?> = state.map { it[packId] }

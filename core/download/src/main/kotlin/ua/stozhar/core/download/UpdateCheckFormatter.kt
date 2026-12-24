@@ -24,11 +24,13 @@ object UpdateCheckFormatter {
     fun statusText(
         context: Context,
         status: PackUpdateStatus,
-    ): String =
+    ): String = context.getString(statusStringResId(status))
+
+    internal fun statusStringResId(status: PackUpdateStatus): Int =
         when (status) {
-            PackUpdateStatus.UPDATE_AVAILABLE -> context.getString(R.string.update_status_available)
-            PackUpdateStatus.UP_TO_DATE -> context.getString(R.string.update_status_up_to_date)
-            PackUpdateStatus.FAILED -> context.getString(R.string.update_status_failed)
+            PackUpdateStatus.UPDATE_AVAILABLE -> R.string.update_status_available
+            PackUpdateStatus.UP_TO_DATE -> R.string.update_status_up_to_date
+            PackUpdateStatus.FAILED -> R.string.update_status_failed
         }
 
     /**
@@ -39,11 +41,24 @@ object UpdateCheckFormatter {
         context: Context,
         info: PackUpdateInfo,
         zoneId: ZoneId = ZoneId.systemDefault(),
+    ): String? =
+        formatMetaParts(
+            info = info,
+            zoneId = zoneId,
+            formatSize = { bytes -> Formatter.formatShortFileSize(context, bytes) },
+            combine = { date, size -> context.getString(R.string.update_meta_date_and_size, date, size) },
+        )
+
+    internal fun formatMetaParts(
+        info: PackUpdateInfo,
+        zoneId: ZoneId = ZoneId.systemDefault(),
+        formatSize: (Long) -> String,
+        combine: (date: String, size: String) -> String,
     ): String? {
         val date = info.availablePublishedAt?.let { formatDate(it, zoneId) }
-        val size = info.availableSizeBytes?.let { Formatter.formatShortFileSize(context, it) }
+        val size = info.availableSizeBytes?.let(formatSize)
         return when {
-            date != null && size != null -> context.getString(R.string.update_meta_date_and_size, date, size)
+            date != null && size != null -> combine(date, size)
             date != null -> date
             size != null -> size
             else -> null
@@ -61,8 +76,10 @@ object UpdateCheckFormatter {
             .format(instant)
 
     /**
-     * Pure-JVM byte size formatter for non-Android callers and unit tests.
-     * Android UI code should prefer [Formatter.formatShortFileSize].
+     * Pure-JVM byte size formatter using binary (1024-byte) units for
+     * non-Android callers and unit tests.
+     * Android UI code should prefer [Formatter.formatShortFileSize] (which uses
+     * decimal 1000-byte units on modern Android).
      */
     fun formatSizeBytes(bytes: Long): String =
         when {

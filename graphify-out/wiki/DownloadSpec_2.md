@@ -29,10 +29,10 @@
 - .partSize() `EXTRACTED`
 - .targetFile() `EXTRACTED`
 - .verify() `EXTRACTED`
+- .toDownloadSpec() `EXTRACTED`
 - .enqueue() `EXTRACTED`
 - Boolean `EXTRACTED`
 - .toSpec() `EXTRACTED`
-- .toDownloadSpec() `EXTRACTED`
 
 ---
 

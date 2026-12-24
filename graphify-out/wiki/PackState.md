@@ -29,11 +29,11 @@
 
 ## Relationships
 
-- [DownloadStore](DownloadStore.md) (6 shared connections)
-- [DownloadNotifications.kt](DownloadNotifications.kt.md) (3 shared connections)
+- [DownloadRecord](DownloadRecord.md) (6 shared connections)
+- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (3 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 - [String](String.md) (1 shared connections)

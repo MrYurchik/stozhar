@@ -222,11 +222,50 @@ class PackUpdateCheckerTest {
 
             val result = subject.checkPack("map-ukraine")!!
 
-            assertEquals(PackUpdateStatus.FAILED, result.status)
+            assertEquals(PackUpdateStatus.UPDATE_AVAILABLE, result.status)
+            assertTrue(result.updateAvailable)
             assertEquals(PackUpdateChecker.CODE_SOURCE_CHECK_FAILED, result.errorCode)
             assertEquals("etag-v2", result.availableVersionValue)
             assertEquals(900_000_000L, result.availableSizeBytes)
             assertEquals(previous.availablePublishedAt, result.availablePublishedAt)
+        }
+
+    @Test
+    fun `checkAll includes preserved update failures in summary failures`() =
+        runBlocking {
+            installPack(version = "etag-v1")
+            val previous =
+                PackUpdateInfo(
+                    packId = "map-ukraine",
+                    sourceId = "mapsforge-map-ukraine",
+                    status = PackUpdateStatus.UPDATE_AVAILABLE,
+                    installedVersionValue = "etag-v1",
+                    availableVersionValue = "etag-v2",
+                    checkedAt = 100L,
+                )
+            updateStore.save(previous)
+            server.enqueue(MockResponse.Builder().code(503).build())
+            val subject = checker(registryWithHttpPack())
+
+            val summary = subject.checkAll()
+
+            assertEquals(1, summary.checkedCount)
+            assertEquals(1, summary.updatesAvailable.size)
+            assertEquals(1, summary.failures.size)
+            assertEquals(PackUpdateChecker.CODE_SOURCE_CHECK_FAILED, summary.failures.first().errorCode)
+        }
+
+    @Test
+    fun `offline checkPack with no previous snapshot records installed version`() =
+        runBlocking {
+            installPack(version = "etag-v1")
+            val subject = checker(registryWithHttpPack(), network = NetworkStatus.NONE)
+
+            val result = subject.checkPack("map-ukraine")!!
+
+            assertEquals(PackUpdateStatus.FAILED, result.status)
+            assertEquals("etag-v1", result.installedVersionValue)
+            assertEquals(NetworkBlockReason.NO_NETWORK.code, result.errorCode)
         }
 
     @Test

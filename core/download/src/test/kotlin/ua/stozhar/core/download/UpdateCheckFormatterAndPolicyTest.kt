@@ -67,6 +67,97 @@ class UpdateCheckFormatterAndPolicyTest {
         assertNotNull(spec)
         assertEquals("map-ukraine", spec!!.packId)
         assertEquals("etag-2", spec.versionValue)
+        assertNull(spec.validator)
         assertEquals(900_000_000L, spec.expectedSizeBytes)
+    }
+
+    @Test
+    fun `toDownloadSpec validates HTTP If-Range validators`() {
+        fun infoWithVersion(version: String) =
+            PackUpdateInfo(
+                packId = "map-ukraine",
+                sourceId = "mapsforge-map-ukraine",
+                status = PackUpdateStatus.UPDATE_AVAILABLE,
+                availableVersionValue = version,
+                resolvedUrl = "https://example.org/pack.bin",
+                resolvedFileName = "pack.bin",
+                checkedAt = 1L,
+            )
+
+        // Strong quoted ETag is forwarded verbatim.
+        assertEquals("\"etag-v2\"", infoWithVersion("\"etag-v2\"").toDownloadSpec()!!.validator)
+        // Unquoted ETag from normalized source token is dropped.
+        assertNull(infoWithVersion("etag-v2").toDownloadSpec()!!.validator)
+        // Weak ETag is invalid for If-Range (RFC 9110 §13.1.5).
+        assertNull(infoWithVersion("W/\"etag-v2\"").toDownloadSpec()!!.validator)
+        // Valid RFC 1123 HTTP date is forwarded verbatim.
+        val rfc1123 = "Wed, 23 Dec 2026 12:00:00 GMT"
+        assertEquals(rfc1123, infoWithVersion(rfc1123).toDownloadSpec()!!.validator)
+        // Non-HTTP source tokens (Kiwix filename, HF commit SHA, Overpass ISO timestamp) yield null.
+        assertNull(infoWithVersion("wikipedia_uk_all_maxi_2026-12.zim").toDownloadSpec()!!.validator)
+        assertNull(infoWithVersion("0123456789abcdef0123456789abcdef01234567").toDownloadSpec()!!.validator)
+        assertNull(infoWithVersion("2026-12-23T12:00:00Z").toDownloadSpec()!!.validator)
+        // Explicit validator override is validated identically.
+        assertEquals("\"raw-v3\"", infoWithVersion("etag-v2").toDownloadSpec(validator = "\"raw-v3\"")!!.validator)
+        assertNull(infoWithVersion("\"etag-v2\"").toDownloadSpec(validator = "unquoted")!!.validator)
+    }
+
+    @Test
+    fun `statusStringResId maps every status to its Ukrainian string resource`() {
+        assertEquals(
+            R.string.update_status_available,
+            UpdateCheckFormatter.statusStringResId(PackUpdateStatus.UPDATE_AVAILABLE),
+        )
+        assertEquals(
+            R.string.update_status_up_to_date,
+            UpdateCheckFormatter.statusStringResId(PackUpdateStatus.UP_TO_DATE),
+        )
+        assertEquals(
+            R.string.update_status_failed,
+            UpdateCheckFormatter.statusStringResId(PackUpdateStatus.FAILED),
+        )
+    }
+
+    @Test
+    fun `formatMetaParts handles date, size, both and neither`() {
+        val published = Instant.parse("2026-12-23T12:00:00Z")
+        val base =
+            PackUpdateInfo(
+                packId = "map-ukraine",
+                sourceId = "mapsforge-map-ukraine",
+                status = PackUpdateStatus.UPDATE_AVAILABLE,
+                checkedAt = 1L,
+            )
+        val combine: (String, String) -> String = { date, size -> "$date · $size" }
+        val sizeFmt: (Long) -> String = { bytes -> UpdateCheckFormatter.formatSizeBytes(bytes) }
+
+        assertNull(UpdateCheckFormatter.formatMetaParts(base, ZoneOffset.UTC, sizeFmt, combine))
+        assertEquals(
+            "23.12.2026",
+            UpdateCheckFormatter.formatMetaParts(
+                base.copy(availablePublishedAt = published),
+                ZoneOffset.UTC,
+                sizeFmt,
+                combine,
+            ),
+        )
+        assertEquals(
+            "2.0 KB",
+            UpdateCheckFormatter.formatMetaParts(
+                base.copy(availableSizeBytes = 2_048L),
+                ZoneOffset.UTC,
+                sizeFmt,
+                combine,
+            ),
+        )
+        assertEquals(
+            "23.12.2026 · 2.0 KB",
+            UpdateCheckFormatter.formatMetaParts(
+                base.copy(availablePublishedAt = published, availableSizeBytes = 2_048L),
+                ZoneOffset.UTC,
+                sizeFmt,
+                combine,
+            ),
+        )
     }
 }

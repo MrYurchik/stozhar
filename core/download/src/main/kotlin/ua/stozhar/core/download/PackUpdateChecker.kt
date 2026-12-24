@@ -22,7 +22,11 @@ import java.io.IOException
  *
  * Large pack files are never downloaded automatically: the checker only records
  * metadata (version token, publication date and size) so the UI can show
- * "Доступне оновлення" and let the user decide when to update.
+ * `R.string.update_status_available` and let the user decide when to update.
+ * When a transient error occurs for a pack that already has a discovered update
+ * different from the installed version, status remains
+ * [PackUpdateStatus.UPDATE_AVAILABLE] and [PackUpdateInfo.errorCode] records
+ * the failure so the UI keeps surfacing the available update.
  */
 class PackUpdateChecker(
     private val registry: SourceRegistry,
@@ -50,7 +54,7 @@ class PackUpdateChecker(
         val previous = updateStore.find(packId)
         val result =
             if (entry !is BundledEntry && NetworkGate.blockReason(networkMonitor.current(), wifiOnly = false) != null) {
-                previous ?: offlineSnapshot(entry, clock())
+                previous ?: offlineSnapshot(entry, installedVersion(entry.packId), clock())
             } else {
                 checkEntry(entry, previous)
             }
@@ -99,7 +103,7 @@ class PackUpdateChecker(
         return UpdateCheckSummary(
             checkedCount = results.size,
             updatesAvailable = results.filter { it.updateAvailable },
-            failures = results.filter { it.status == PackUpdateStatus.FAILED },
+            failures = results.filter { it.errorCode != null },
             checkedAt = now,
         )
     }
@@ -171,12 +175,14 @@ class PackUpdateChecker(
 
     private fun offlineSnapshot(
         entry: SourceEntry,
+        installed: PackVersion?,
         checkedAt: Long,
     ): PackUpdateInfo =
         PackUpdateInfo(
             packId = entry.packId,
             sourceId = entry.id,
             status = PackUpdateStatus.FAILED,
+            installedVersionValue = installed?.value,
             checkedAt = checkedAt,
             errorCode = NetworkBlockReason.NO_NETWORK.code,
         )
@@ -187,11 +193,17 @@ class PackUpdateChecker(
         previous: PackUpdateInfo?,
         checkedAt: Long,
         errorCode: String,
-    ): PackUpdateInfo =
-        PackUpdateInfo(
+    ): PackUpdateInfo {
+        val hasPreservedUpdate =
+            installed != null &&
+                !previous?.availableVersionValue.isNullOrBlank() &&
+                previous?.availableVersionValue != installed.value
+        val status =
+            if (hasPreservedUpdate) PackUpdateStatus.UPDATE_AVAILABLE else PackUpdateStatus.FAILED
+        return PackUpdateInfo(
             packId = entry.packId,
             sourceId = entry.id,
-            status = PackUpdateStatus.FAILED,
+            status = status,
             installedVersionValue = installed?.value,
             availableVersionValue = previous?.availableVersionValue,
             availablePublishedAt = previous?.availablePublishedAt,
@@ -203,7 +215,9 @@ class PackUpdateChecker(
             checkedAt = checkedAt,
             errorCode = errorCode,
         )
+    }
 
+    // Note: performs one lookup per registry entry because DownloadStore has no bulk read API.
     private suspend fun DownloadStore.findInstalledPackIds(): List<String> =
         run {
             val result = mutableListOf<String>()

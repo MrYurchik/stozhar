@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **PackVersion** (33 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+- **PackVersion** (34 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 - **DataPackTest** (11 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **.pack()** (10 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
 - **DataPack** (6 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
@@ -35,10 +35,10 @@
 
 - [SourceCheckException](SourceCheckException.md) (7 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
-- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
+- [OverpassEntry](OverpassEntry.md) (2 shared connections)
+- [SourceVersion](SourceVersion.md) (2 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
@@ -52,7 +52,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 106 (91%)
+- EXTRACTED: 107 (91%)
 - INFERRED: 11 (9%)
 - AMBIGUOUS: 0 (0%)
 
