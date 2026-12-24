@@ -1,16 +1,16 @@
-# GeoPoint
+# GuideEntity
 
 > 36 nodes · cohesion 0.09
 
 ## Key Concepts
 
 - **GeoPoint** (11 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
+- **StozharTypeConverters** (7 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
 - **Poi** (7 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
-- **StozharTypeConverters** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
+- **String** (6 connections)
 - **ofOrNull()** (5 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
 - **GeoPointTest** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/GeoPointTest.kt`
 - **PoiTest** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PoiTest.kt`
-- **String** (4 connections)
 - **GeoPoint.kt** (4 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
 - **isValidLatitude()** (4 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
 - **isValidLongitude()** (4 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
@@ -48,8 +48,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 86 (75%)
-- INFERRED: 28 (25%)
+- EXTRACTED: 90 (76%)
+- INFERRED: 28 (24%)
 - AMBIGUOUS: 0 (0%)
 
 ---

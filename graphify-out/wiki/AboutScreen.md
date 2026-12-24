@@ -20,8 +20,8 @@
 
 - [SectionPlaceholderScreen](SectionPlaceholderScreen.md) (2 shared connections)
 - [formatAppVersion](formatAppVersion.md) (2 shared connections)
-- [openExternalLink](openExternalLink.md) (1 shared connections)
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- [EmergencyNumbersBar](EmergencyNumbersBar.md) (1 shared connections)
+- [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
 
 ## Source Files
 

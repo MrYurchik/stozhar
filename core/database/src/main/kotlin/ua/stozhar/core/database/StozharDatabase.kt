@@ -7,9 +7,12 @@ import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
 import androidx.sqlite.driver.bundled.BundledSQLiteDriver
 import ua.stozhar.core.database.dao.DownloadDao
+import ua.stozhar.core.database.dao.GuideDao
 import ua.stozhar.core.database.dao.PoiDao
 import ua.stozhar.core.database.entity.DownloadEntity
+import ua.stozhar.core.database.entity.GuideEntity
 import ua.stozhar.core.database.entity.PoiEntity
+import ua.stozhar.core.database.fts.GuideFts5Callback
 import ua.stozhar.core.database.fts.PoiFts5Callback
 import ua.stozhar.core.database.migration.DatabaseMigrations
 
@@ -20,16 +23,18 @@ import ua.stozhar.core.database.migration.DatabaseMigrations
  * - version 1: relational tables only (`pois`).
  * - version 2: FTS5 search index (`pois_fts`) with sync triggers over `pois`.
  * - version 3: `downloads` table with the durable state of pack downloads.
+ * - version 4: `guides` table and FTS5 search index (`guides_fts`) for offline guides.
  *
  * Room has no FTS5 entity annotations, so the virtual tables and triggers are
- * created by [PoiFts5Callback] on a fresh install and by
- * [DatabaseMigrations.MIGRATION_1_2] on upgrade. Both paths run the same SQL.
+ * created by [PoiFts5Callback] / [GuideFts5Callback] on a fresh install and by
+ * [DatabaseMigrations.MIGRATION_1_2] / [DatabaseMigrations.MIGRATION_3_4] on upgrade.
+ * Both paths run the same SQL.
  *
  * The database always uses [BundledSQLiteDriver] so every device ships the
  * same SQLite build with FTS5 enabled instead of relying on the OS version.
  */
 @Database(
-    entities = [PoiEntity::class, DownloadEntity::class],
+    entities = [PoiEntity::class, DownloadEntity::class, GuideEntity::class],
     version = StozharDatabase.VERSION,
     exportSchema = true,
 )
@@ -39,16 +44,18 @@ abstract class StozharDatabase : RoomDatabase() {
 
     abstract fun downloadDao(): DownloadDao
 
+    abstract fun guideDao(): GuideDao
+
     companion object {
         /** Default database file name on the device. */
         const val NAME = "stozhar.db"
 
         /** Current schema version; see the class documentation for the history. */
-        const val VERSION = 3
+        const val VERSION = 4
 
         /**
          * Returns a builder wired with the bundled SQLite driver, every known
-         * migration and the FTS5 schema callback.
+         * migration and the FTS5 schema callbacks.
          */
         fun builder(
             context: Context,
@@ -57,6 +64,7 @@ abstract class StozharDatabase : RoomDatabase() {
             val builder = Room.databaseBuilder(context.applicationContext, StozharDatabase::class.java, name)
             builder.setDriver(BundledSQLiteDriver())
             builder.addCallback(PoiFts5Callback)
+            builder.addCallback(GuideFts5Callback)
             DatabaseMigrations.ALL.forEach { migration -> builder.addMigrations(migration) }
             return builder
         }

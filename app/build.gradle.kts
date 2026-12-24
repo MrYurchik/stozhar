@@ -124,6 +124,8 @@ kotlin {
 dependencies {
     implementation(project(":core:model"))
     implementation(project(":core:ui"))
+    implementation(project(":core:database"))
+    implementation(project(":feature:guides"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)

@@ -32,7 +32,7 @@
 - [DownloadStore](DownloadStore.md) (6 shared connections)
 - [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (3 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
-- [GeoPoint](GeoPoint.md) (2 shared connections)
+- [GuideEntity](GuideEntity.md) (2 shared connections)
 - [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)

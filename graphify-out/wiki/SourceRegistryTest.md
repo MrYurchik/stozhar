@@ -30,7 +30,7 @@
 
 ## Relationships
 
-- [Community 32](Community_32.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 
 ## Source Files
 

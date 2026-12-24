@@ -125,6 +125,53 @@ class StozharDatabaseMigrationTest {
         }
     }
 
+    @Test
+    fun migration3To4CreatesGuidesTableAndFts5Index() {
+        helper.createDatabase(3).apply {
+            execSQL(
+                "INSERT INTO downloads (packId, sourceId, url, mirrors, fileName, versionValue, validator, " +
+                    "expectedSha256, expectedSizeBytes, totalBytes, downloadedBytes, state, errorCode, attempts, " +
+                    "updatedAt) VALUES ('map-ukraine', 'mapsforge-map-ukraine', " +
+                    "'https://download.mapsforge.org/maps/v5/europe/ukraine.map', '', 'ukraine.map', " +
+                    "'3417f621-65c30ce9c8d16', '\"3417f621-65c30ce9c8d16\"', NULL, 873985569, 873985569, " +
+                    "100, 'PAUSED', NULL, 1, 1798060391000)",
+            )
+            close()
+        }
+
+        val migrated =
+            helper.runMigrationsAndValidate(
+                StozharDatabase.VERSION,
+                DatabaseMigrations.ALL.toList(),
+            )
+
+        migrated.prepare("SELECT state FROM downloads WHERE packId = ?").use { statement ->
+            statement.bindText(1, "map-ukraine")
+            assertTrue("Expected the downloads row to survive migration", statement.step())
+            assertEquals("PAUSED", statement.getText(0))
+        }
+
+        migrated.execSQL(
+            "INSERT INTO guides (id, title, domain, critical, sourceUrl, sourceDate, retrievedAt, " +
+                "sourceSha256, status, bodyMarkdown, assetFile) VALUES (" +
+                "'first-aid-basic', 'МОЗ нагадує: базові правила домедичної допомоги', 'medicine', 1, " +
+                "'https://moz.gov.ua/uk/moz-nagadue-bazovi-pravila-domedichnoi-dopomogi', '2022-10-10', " +
+                "'2026-12-23', 'abc', 'source_verified', '1. Зупиніть кровотечу турнікетом.', " +
+                "'guides/first-aid-basic.md')",
+        )
+
+        migrated
+            .prepare(
+                "SELECT guides.id FROM guides JOIN guides_fts ON guides_fts.rowid = guides.rowid " +
+                    "WHERE guides_fts MATCH ?",
+            ).use { statement ->
+                statement.bindText(1, "\"турнікет\"*")
+                assertTrue("Expected an FTS5 match in guides_fts", statement.step())
+                assertEquals("first-aid-basic", statement.getText(0))
+                assertFalse("Expected a single FTS5 match", statement.step())
+            }
+    }
+
     private fun androidx.sqlite.SQLiteConnection.queryFirstId(
         match: String,
         expected: (String) -> Boolean,
