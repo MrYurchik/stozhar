@@ -31,7 +31,11 @@
 - [PauseControl](PauseControl.md) (3 shared connections)
 - [DownloadStore](DownloadStore.md) (2 shared connections)
 - [DownloadRecord](DownloadRecord.md) (1 shared connections)
+<<<<<<< HEAD
 - [ZimArchive](ZimArchive.md) (1 shared connections)
+=======
+- [.runDownload](runDownload.md) (1 shared connections)
+>>>>>>> origin/main
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)

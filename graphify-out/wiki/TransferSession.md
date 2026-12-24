@@ -36,11 +36,16 @@
 - [PauseControl](PauseControl.md) (5 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (3 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
+<<<<<<< HEAD
 - [DownloadNotifications](DownloadNotifications.md) (2 shared connections)
 - [FakeArchiveHandle](FakeArchiveHandle.md) (2 shared connections)
+=======
+- [PackState](PackState.md) (2 shared connections)
+- [.persistOutcome](persistOutcome.md) (2 shared connections)
+>>>>>>> origin/main
 - [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
-- [StozharDatabaseMigrationTest](StozharDatabaseMigrationTest.md) (1 shared connections)
+- [InMemorySharedPreferences](InMemorySharedPreferences.md) (1 shared connections)
 
 ## Source Files
 

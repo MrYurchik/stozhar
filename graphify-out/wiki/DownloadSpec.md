@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **DownloadSpec** (22 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
+- **DownloadSpec** (23 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
 - **DownloadStorage** (13 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
 - **.spec()** (11 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
 - **DownloadSpecTest** (9 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
@@ -40,7 +40,7 @@
 - [DownloadStore](DownloadStore.md) (2 shared connections)
 - [FileVerifier.kt](FileVerifier.kt.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
-- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
+- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 
 ## Source Files
@@ -52,7 +52,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 156 (98%)
+- EXTRACTED: 157 (98%)
 - INFERRED: 4 (2%)
 - AMBIGUOUS: 0 (0%)
 

@@ -11,9 +11,15 @@
 - **.resumesAfterProcessDeathWithRealRoomStoreAndInstallsVerifiedFile()** (8 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
 - **String** (8 connections)
 - **String** (6 connections)
+<<<<<<< HEAD
 - **RoomDownloadStore.kt** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
 - **decodeMirrors()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
 - **encodeMirrors()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+=======
+- **decodeMirrors()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **encodeMirrors()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **RoomDownloadStore.kt** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+>>>>>>> origin/main
 - **.observe()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
 - **toRecord()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
 - **.bundledEntry()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
@@ -34,15 +40,26 @@
 ## Relationships
 
 - [DownloadStore](DownloadStore.md) (7 shared connections)
+<<<<<<< HEAD
 - [DownloadNotifications](DownloadNotifications.md) (2 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
 - [create](create.md) (2 shared connections)
+=======
+- [PackState](PackState.md) (2 shared connections)
+- [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
+- [DownloadSpec](DownloadSpec.md) (2 shared connections)
+- [Community 32](Community_32.md) (2 shared connections)
+>>>>>>> origin/main
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
+<<<<<<< HEAD
 - [DataSource](DataSource.md) (1 shared connections)
+=======
+- [SourceEntry](SourceEntry.md) (1 shared connections)
+>>>>>>> origin/main
 
 ## Source Files
 
@@ -56,8 +73,13 @@
 
 ## Audit Trail
 
+<<<<<<< HEAD
 - EXTRACTED: 188 (91%)
 - INFERRED: 18 (9%)
+=======
+- EXTRACTED: 188 (90%)
+- INFERRED: 20 (10%)
+>>>>>>> origin/main
 - AMBIGUOUS: 0 (0%)
 
 ---

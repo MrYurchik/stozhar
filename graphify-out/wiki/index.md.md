@@ -59,7 +59,11 @@
 
 ## Audit Trail
 
+<<<<<<< HEAD
 - EXTRACTED: 120 (100%)
+=======
+- EXTRACTED: 118 (100%)
+>>>>>>> origin/main
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

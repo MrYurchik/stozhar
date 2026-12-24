@@ -5,6 +5,8 @@ import android.content.pm.PackageManager
 import android.os.Build
 import okhttp3.OkHttpClient
 import ua.stozhar.core.database.StozharDatabase
+import ua.stozhar.core.sources.SourceAdapters
+import ua.stozhar.core.sources.SourceRegistry
 import java.io.File
 import java.time.Duration
 import java.util.concurrent.ConcurrentHashMap
@@ -25,12 +27,15 @@ import java.util.concurrent.atomic.AtomicLong
  * can stop an in-flight transfer immediately instead of waiting for the
  * WorkManager cancellation to be delivered.
  */
+@Suppress("LongParameterList")
 class DownloadRuntime(
     val storage: DownloadStorage,
     val store: DownloadStore,
     val engine: DownloadEngine,
     val notifications: DownloadNotifications,
     val settings: DownloadSettings,
+    val updateStore: UpdateCheckStore,
+    val updateChecker: PackUpdateChecker,
 ) {
     private val controls = ConcurrentHashMap<String, PauseControl>()
     private val generations = ConcurrentHashMap<String, AtomicLong>()
@@ -103,15 +108,34 @@ class DownloadRuntime(
                     .connectTimeout(Duration.ofSeconds(CONNECT_TIMEOUT_SECONDS))
                     .readTimeout(Duration.ofSeconds(READ_TIMEOUT_SECONDS))
                     .build()
+            val networkMonitor = AndroidNetworkMonitor(applicationContext)
+            val appVersion = versionName(applicationContext)
+            val resolvedUserAgent = "Stozhar/$appVersion (Android)"
             val engine =
                 DownloadEngine(
                     client = client,
                     storage = storage,
-                    networkMonitor = AndroidNetworkMonitor(applicationContext),
-                    userAgent = userAgent(applicationContext),
+                    networkMonitor = networkMonitor,
+                    userAgent = resolvedUserAgent,
                     freeSpaceChecker = FileFreeSpaceChecker(),
                     verifier = DefaultFileVerifier(),
                     retryPolicy = RetryPolicy(),
+                )
+            val registry = SourceRegistry.load(applicationContext.assets)
+            val adapters =
+                SourceAdapters.create(
+                    client = client,
+                    userAgent = resolvedUserAgent,
+                    appVersionProvider = { appVersion },
+                )
+            val updateStore = SharedPreferencesUpdateCheckStore.create(applicationContext)
+            val updateChecker =
+                PackUpdateChecker(
+                    registry = registry,
+                    adapters = adapters,
+                    downloadStore = store,
+                    updateStore = updateStore,
+                    networkMonitor = networkMonitor,
                 )
             return DownloadRuntime(
                 storage = storage,
@@ -119,12 +143,9 @@ class DownloadRuntime(
                 engine = engine,
                 notifications = DownloadNotifications(applicationContext),
                 settings = DownloadSettings.create(applicationContext),
+                updateStore = updateStore,
+                updateChecker = updateChecker,
             )
-        }
-
-        private fun userAgent(context: Context): String {
-            val version = versionName(context)
-            return "Stozhar/$version (Android)"
         }
 
         private fun versionName(context: Context): String =

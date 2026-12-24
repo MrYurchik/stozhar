@@ -25,7 +25,11 @@
 
 - [DownloadRunnerTest](DownloadRunnerTest.md) (5 shared connections)
 - [DownloadStore](DownloadStore.md) (4 shared connections)
+<<<<<<< HEAD:graphify-out/wiki/FakeArchiveHandle.md
 - [ZimArchive](ZimArchive.md) (2 shared connections)
+=======
+- [.runDownload](runDownload.md) (2 shared connections)
+>>>>>>> origin/main:graphify-out/wiki/persistOutcome.md
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [DownloadNotifications](DownloadNotifications.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
