@@ -13,9 +13,9 @@ the third tab (**Координати**) inside `ToolsScreen` in `:feature:tools
 | `core/model/src/test/.../MgrsConverterTest.kt` | Unit tests covering Ukrainian reference points, global points, band-boundary round trips (both hemispheres), latitude band-edge decodes (GEOTRANS references, precisions 1-5), antimeridian zone-edge decodes (GEOTRANS sweep), precision truncation, special zones, polar rejection, invalid strings, and WGS84 decimal/DMS parsing |
 | `core/model/src/test/resources/mgrs_antimeridian_vectors.csv` | GEOTRANS (`mgrs` 1.7.1) decode reference vectors for zones 1 and 60 near the +/-180 antimeridian (bands C-X, precisions 1-5) |
 | `core/model/src/test/resources/mgrs_band_edge_vectors.csv` | GEOTRANS (`mgrs` 1.7.1) encode -> decode reference vectors near northern and southern latitude-band boundaries across zones, columns and precisions 1-5 |
-| `feature/tools/.../coordinates/CoordinatesState.kt` | `CoordinateInputMode`, `CopiedCoordinate`, `CoordinatesUiState`, and pure transition helpers (`withConvertedInput`, `withInputMode`, `withPrecision`) |
-| `feature/tools/.../coordinates/CoordinatesScreen.kt` | Stateful `CoordinatesScreen` (Android `ClipboardManager`) and stateless OLED `CoordinatesContent` UI |
-| `feature/tools/src/test/.../coordinates/CoordinatesStateTest.kt` | Unit tests for default state, mode switching, error states, polar handling, and precision changes |
+| `feature/tools/.../coordinates/CoordinatesState.kt` | `CoordinateInputMode`, `CopiedCoordinate`, `CoordinatesUiState`, and pure transition helpers (`withConvertedInput`, `withInputMode`, `withPrecision`, `restoreCoordinatesUiState`) |
+| `feature/tools/.../coordinates/CoordinatesScreen.kt` | Stateful `CoordinatesScreen` (Android `ClipboardManager`, `rememberSaveable` + `CoordinatesUiStateSaver`) and stateless OLED `CoordinatesContent` UI with a viewport-pinned copy confirmation banner |
+| `feature/tools/src/test/.../coordinates/CoordinatesStateTest.kt` | Unit tests for default state, mode switching, error states, polar handling, precision changes, restored state across Activity recreation, and the `Saver` round trip |
 | `feature/tools/.../ToolsScreen.kt` | Hosts `COMPASS`, `FLASHLIGHT`, and `COORDINATES` tabs |
 
 ## Conversion details
@@ -61,8 +61,24 @@ the third tab (**Координати**) inside `ToolsScreen` in `:feature:tools
   offline example.
 - Offers three copyable output cards: WGS84 decimal, WGS84 DMS, and MGRS
   (`100 m`, `10 m`, `1 m` precision selectors).
-- One-tap copy uses Android `ClipboardManager` and displays a polite `liveRegion`
-  confirmation banner.
+- One-tap copy uses Android `ClipboardManager`. The confirmation banner is
+  pinned to the top of the coordinates viewport (inside a `Box`, outside the
+  vertical scroll container) instead of being inserted into the scrolling
+  column: tapping «Копіювати» on the MGRS card or the lower DMS card, which are
+  only reachable after scrolling, keeps the `Скопійовано …` confirmation on
+  screen and never shifts the tapped card. The banner keeps a polite
+  `liveRegion` announcement for TalkBack and is cleared by the next input,
+  mode, precision or clear action.
+- Input mode, input text, precision and the resolved point survive Activity
+  recreation (rotation, font-scale change, «Don't keep activities»):
+  `CoordinatesScreen` holds the state in `rememberSaveable` with
+  `CoordinatesUiStateSaver`. `restoreCoordinatesUiState` rebuilds the parsed
+  point, formatted outputs and error state from the saved fields, and drops the
+  transient copy confirmation, so the restored state is identical to the state
+  before recreation (including MGRS mode after a precision change, where the
+  input field holds a truncated grid reference while the WGS84 outputs keep the
+  full-precision point). The scroll position is restored by
+  `rememberScrollState`.
 - Requires no runtime permissions and no network access.
 
 ## See also

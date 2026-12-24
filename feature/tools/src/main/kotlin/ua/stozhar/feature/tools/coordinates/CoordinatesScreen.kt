@@ -7,6 +7,7 @@ import androidx.annotation.StringRes
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -29,7 +30,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.Saver
+import androidx.compose.runtime.saveable.listSaver
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -48,6 +51,7 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import ua.stozhar.core.model.GeoPoint
 import ua.stozhar.core.ui.theme.StozharDimens
 import ua.stozhar.feature.tools.R
 
@@ -59,6 +63,38 @@ private data class OutputCardModel(
 )
 
 /**
+ * Persists the user-editable coordinates state across Activity recreation
+ * (rotation, font-scale change, «Don't keep activities»).
+ *
+ * The input mode, input text, precision and the resolved point are stored;
+ * [restoreCoordinatesUiState] rebuilds the derived outputs. The point is kept
+ * as `NaN` when no coordinate could be resolved (empty or invalid input), so
+ * the restored state is identical to the state before recreation.
+ */
+internal val CoordinatesUiStateSaver: Saver<CoordinatesUiState, Any> =
+    listSaver(
+        save = { state ->
+            listOf(
+                state.inputMode.name,
+                state.inputText,
+                state.precision,
+                state.point?.latitude ?: Double.NaN,
+                state.point?.longitude ?: Double.NaN,
+            )
+        },
+        restore = { saved ->
+            val latitude = saved[3] as Double
+            val longitude = saved[4] as Double
+            restoreCoordinatesUiState(
+                inputMode = CoordinateInputMode.valueOf(saved[0] as String),
+                inputText = saved[1] as String,
+                precision = saved[2] as Int,
+                point = if (latitude.isNaN() || longitude.isNaN()) null else GeoPoint(latitude, longitude),
+            )
+        },
+    )
+
+/**
  * Stateful entry point for the offline WGS84 / MGRS coordinates converter tool.
  *
  * Uses the platform [ClipboardManager] for one-tap copying with zero network
@@ -67,7 +103,9 @@ private data class OutputCardModel(
 @Composable
 fun CoordinatesScreen(modifier: Modifier = Modifier) {
     val context = LocalContext.current
-    var state by remember { mutableStateOf(CoordinatesUiState()) }
+    var state by rememberSaveable(stateSaver = CoordinatesUiStateSaver) {
+        mutableStateOf(CoordinatesUiState())
+    }
 
     CoordinatesContent(
         state = state,
@@ -96,48 +134,66 @@ fun CoordinatesContent(
     actions: CoordinatesActions,
     modifier: Modifier = Modifier,
 ) {
-    Column(
+    Box(
         modifier =
             modifier
                 .fillMaxSize()
-                .background(MaterialTheme.colorScheme.background)
-                .verticalScroll(rememberScrollState())
-                .padding(horizontal = StozharDimens.ScreenPadding, vertical = 16.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp),
+                .background(MaterialTheme.colorScheme.background),
     ) {
-        Text(
-            text = stringResource(R.string.coordinates_title),
-            style = MaterialTheme.typography.headlineSmall,
-            color = MaterialTheme.colorScheme.onBackground,
-            modifier = Modifier.semantics { heading() },
-        )
-        ModeToggleRow(selectedMode = state.inputMode, onSelect = actions.onModeSelect)
-        CoordinatesInputField(state = state, onInputChange = actions.onInputChange)
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
-            verticalAlignment = Alignment.CenterVertically,
+        Column(
+            modifier =
+                Modifier
+                    .fillMaxSize()
+                    .verticalScroll(rememberScrollState())
+                    .padding(horizontal = StozharDimens.ScreenPadding, vertical = 16.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
-            OutlinedButton(
-                onClick = actions.onClear,
+            Text(
+                text = stringResource(R.string.coordinates_title),
+                style = MaterialTheme.typography.headlineSmall,
+                color = MaterialTheme.colorScheme.onBackground,
+                modifier = Modifier.semantics { heading() },
+            )
+            ModeToggleRow(selectedMode = state.inputMode, onSelect = actions.onModeSelect)
+            CoordinatesInputField(state = state, onInputChange = actions.onInputChange)
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                OutlinedButton(
+                    onClick = actions.onClear,
+                    modifier =
+                        Modifier
+                            .weight(1f)
+                            .heightIn(min = StozharDimens.MinTouchTarget)
+                            .testTag("coordinates_clear"),
+                ) {
+                    Text(text = stringResource(R.string.coordinates_clear))
+                }
+                PrecisionRow(
+                    selectedPrecision = state.precision,
+                    onSelect = actions.onPrecisionSelect,
+                    modifier = Modifier.weight(2f),
+                )
+            }
+            CoordinateOutputCards(state = state, onCopy = actions.onCopy)
+            Spacer(modifier = Modifier.height(8.dp))
+            ConverterNoteCard()
+        }
+        // Copy confirmation is pinned to the top of the viewport outside the
+        // scrolling content: tapping «Копіювати» on a card that is only
+        // visible after scrolling (MGRS or the lower DMS card) keeps the
+        // feedback on screen and never shifts the card being tapped.
+        state.copiedCoordinate?.let { copied ->
+            CopiedBanner(
+                copied = copied,
                 modifier =
                     Modifier
-                        .weight(1f)
-                        .heightIn(min = StozharDimens.MinTouchTarget)
-                        .testTag("coordinates_clear"),
-            ) {
-                Text(text = stringResource(R.string.coordinates_clear))
-            }
-            PrecisionRow(
-                selectedPrecision = state.precision,
-                onSelect = actions.onPrecisionSelect,
-                modifier = Modifier.weight(2f),
+                        .align(Alignment.TopCenter)
+                        .padding(horizontal = StozharDimens.ScreenPadding, vertical = 8.dp),
             )
         }
-        state.copiedCoordinate?.let { CopiedBanner(it) }
-        CoordinateOutputCards(state = state, onCopy = actions.onCopy)
-        Spacer(modifier = Modifier.height(8.dp))
-        ConverterNoteCard()
     }
 }
 
@@ -181,7 +237,10 @@ private fun CoordinatesInputField(
 }
 
 @Composable
-private fun CopiedBanner(copied: CopiedCoordinate) {
+private fun CopiedBanner(
+    copied: CopiedCoordinate,
+    modifier: Modifier = Modifier,
+) {
     val copiedLabelRes =
         when (copied) {
             CopiedCoordinate.WGS84_DECIMAL -> R.string.coordinates_copied_wgs84
@@ -190,13 +249,14 @@ private fun CopiedBanner(copied: CopiedCoordinate) {
         }
     Surface(
         modifier =
-            Modifier
+            modifier
                 .fillMaxWidth()
                 .testTag("coordinates_copied_banner")
                 .semantics { liveRegion = LiveRegionMode.Polite },
         shape = RoundedCornerShape(StozharDimens.CardCorner),
         color = MaterialTheme.colorScheme.secondaryContainer,
         contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+        shadowElevation = 4.dp,
     ) {
         Text(
             text = stringResource(copiedLabelRes),
