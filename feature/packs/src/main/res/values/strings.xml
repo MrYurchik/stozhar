@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen chrome -->
+    <string name="packs_title">Пакети даних</string>
+    <string name="packs_subtitle">Завантажте офлайн-пакети для роботи без інтернету. Встановлені дані зберігаються на пристрої.</string>
+    <string name="packs_action_back">Назад</string>
+    <string name="packs_action_dismiss">Закрити</string>
+
+    <!-- Storage summary and settings -->
+    <string name="packs_storage_heading">Сховище</string>
+    <string name="packs_storage_used">Використано: %1$s</string>
+    <string name="packs_storage_free">Вільно: %1$s</string>
+    <string name="packs_storage_pack_size">На пристрої: %1$s</string>
+    <string name="packs_storage_expected_size">Орієнтовний розмір: %1$s</string>
+    <string name="packs_wifi_only_label">Завантажувати лише через Wi-Fi</string>
+    <string name="packs_wifi_only_hint">Мобільний інтернет не витрачатиметься на великі файли.</string>
+    <string name="packs_check_updates">Перевірити оновлення</string>
+    <string name="packs_checking_updates">Перевірка оновлень…</string>
+
+    <!-- Screen states -->
+    <string name="packs_loading">Завантаження списку пакетів…</string>
+    <string name="packs_empty_title">Немає доступних пакетів</string>
+    <string name="packs_empty_body">Реєстр джерел порожній. Спробуйте оновити список.</string>
+    <string name="packs_error_title">Не вдалося завантажити список</string>
+    <string name="packs_error_body">Перевірте цілісність даних застосунку та спробуйте ще раз.</string>
+    <string name="packs_action_retry_load">Спробувати ще раз</string>
+    <string name="packs_offline_title">Немає підключення до мережі</string>
+    <string name="packs_offline_body">Встановлені пакети працюють офлайн. Завантаження та перевірка оновлень потребують інтернету.</string>
+
+    <!-- Feedback messages -->
+    <string name="packs_msg_updates_up_to_date">Усі встановлені пакети актуальні.</string>
+    <string name="packs_msg_updates_found">Доступно оновлень: %1$d</string>
+    <string name="packs_msg_updates_offline">Перевірка неможлива: немає підключення до мережі.</string>
+    <string name="packs_msg_updates_partial_error">Перевірку завершено, але деякі джерела не відповіли (%1$d).</string>
+    <string name="packs_msg_updates_failed">Не вдалося перевірити оновлення.</string>
+    <string name="packs_msg_download_offline">Для завантаження потрібне підключення до мережі.</string>
+    <string name="packs_msg_download_start_failed">Не вдалося підготувати завантаження пакета.</string>
+    <string name="packs_msg_update_unavailable">Дані для оновлення недоступні. Перевірте оновлення ще раз.</string>
+    <string name="packs_msg_delete_failed">Не вдалося видалити файли пакета.</string>
+    <string name="packs_msg_deleted">Пакет видалено.</string>
+
+    <!-- Pack states -->
+    <string name="packs_state_not_installed">Не встановлено</string>
+    <string name="packs_state_queued">У черзі</string>
+    <string name="packs_state_downloading">Завантаження…</string>
+    <string name="packs_state_paused">Призупинено</string>
+    <string name="packs_state_verifying">Перевірка цілісності…</string>
+    <string name="packs_state_installed">Встановлено</string>
+    <string name="packs_state_bundled">Вбудовано в застосунок</string>
+    <string name="packs_state_failed">Помилка</string>
+    <string name="packs_state_update_available">Доступне оновлення</string>
+    <string name="packs_progress_known">%1$s з %2$s (%3$d%%)</string>
+    <string name="packs_progress_unknown">Завантажено %1$s</string>
+    <string name="packs_update_meta">Оновлення: %1$s</string>
+    <string name="packs_update_meta_date_size">%1$s · %2$s</string>
+
+    <!-- Pack actions -->
+    <string name="packs_action_download">Завантажити</string>
+    <string name="packs_action_pause">Пауза</string>
+    <string name="packs_action_resume">Продовжити</string>
+    <string name="packs_action_retry">Повторити</string>
+    <string name="packs_action_cancel">Скасувати</string>
+    <string name="packs_action_update">Оновити</string>
+    <string name="packs_action_delete">Видалити</string>
+
+    <!-- Delete confirmation dialog -->
+    <string name="packs_delete_dialog_title">Видалити пакет?</string>
+    <string name="packs_delete_dialog_body">Пакет «%1$s» буде видалено з пристрою. Звільниться %2$s.</string>
+    <string name="packs_delete_dialog_confirm">Видалити</string>
+    <string name="packs_delete_dialog_cancel">Скасувати</string>
+
+    <!-- Error reasons -->
+    <string name="packs_error_wifi_required">Потрібен Wi-Fi або вимкніть обмеження «Лише через Wi-Fi».</string>
+    <string name="packs_error_no_network">Немає підключення до мережі.</string>
+    <string name="packs_error_insufficient_space">Недостатньо вільного місця на пристрої.</string>
+    <string name="packs_error_integrity">Помилка перевірки цілісності файлу.</string>
+    <string name="packs_error_io">Помилка з’єднання або запису файлу.</string>
+    <string name="packs_error_storage">Помилка доступу до сховища.</string>
+    <string name="packs_error_source_check">Не вдалося отримати дані від джерела.</string>
+    <string name="packs_error_http">Помилка сервера (HTTP %1$d).</string>
+    <string name="packs_error_unknown">Невідома помилка.</string>
+
+    <!-- Pack types -->
+    <string name="packs_type_map">Карта</string>
+    <string name="packs_type_poi">Точки інтересу</string>
+    <string name="packs_type_settlements">Населені пункти</string>
+    <string name="packs_type_routes">Маршрути</string>
+    <string name="packs_type_wikipedia">Wikipedia</string>
+    <string name="packs_type_ai_model">AI-модель</string>
+    <string name="packs_type_guides">Інструкції</string>
+    <string name="packs_type_other">Інше</string>
+
+    <!-- Known pack display titles -->
+    <string name="packs_name_map_ukraine">Карта України (Mapsforge)</string>
+    <string name="packs_name_poi_ukraine">Точки інтересу України</string>
+    <string name="packs_name_poi_overpass">Точки інтересу (Overpass)</string>
+    <string name="packs_name_settlements_ukraine">Населені пункти України (GeoNames)</string>
+    <string name="packs_name_routes_tile">Маршрути: %1$s</string>
+    <string name="packs_name_wiki_med_mini">Wikipedia (медицина, mini)</string>
+    <string name="packs_name_wiki_med_nopic">Wikipedia (медицина, без фото)</string>
+    <string name="packs_name_wiki_top_mini">Wikipedia (топ статей, mini)</string>
+    <string name="packs_name_wiki_top_nopic">Wikipedia (топ статей, без фото)</string>
+    <string name="packs_name_wiki_all_mini">Wikipedia (повна, mini)</string>
+    <string name="packs_name_model_qwen3_1_7b_q8">AI-модель Qwen3 1.7B (Q8_0)</string>
+    <string name="packs_name_model_qwen3_4b_q4_k_m">AI-модель Qwen3 4B (Q4_K_M)</string>
+    <string name="packs_name_model_gemma3_1b_q4_k_m">AI-модель Gemma 3 1B (Q4_K_M)</string>
+    <string name="packs_name_guides">Перевірені інструкції</string>
+</resources>

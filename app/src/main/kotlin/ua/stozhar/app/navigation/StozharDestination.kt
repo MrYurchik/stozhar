@@ -6,9 +6,11 @@ import ua.stozhar.app.R
 
 /**
  * Routes of the navigation graph. Top-level destinations are shown in the
- * bottom tab bar; [ABOUT_ROUTE] opens as a secondary screen with a back action.
+ * bottom tab bar; [ABOUT_ROUTE] and [PACKS_ROUTE] open as secondary screens
+ * with a back action.
  */
 const val ABOUT_ROUTE = "about"
+const val PACKS_ROUTE = "packs"
 
 enum class StozharTopLevelDestination(
     val route: String,

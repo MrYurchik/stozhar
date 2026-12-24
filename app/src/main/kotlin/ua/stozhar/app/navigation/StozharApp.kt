@@ -18,6 +18,7 @@ import ua.stozhar.app.R
 import ua.stozhar.app.ui.AboutScreen
 import ua.stozhar.app.ui.HomeScreen
 import ua.stozhar.app.ui.SectionPlaceholderScreen
+import ua.stozhar.feature.packs.PacksScreen
 
 /**
  * Root composable: bottom navigation between the five top-level tabs plus the
@@ -55,6 +56,7 @@ fun StozharApp(modifier: Modifier = Modifier) {
     ) { innerPadding ->
         StozharNavHost(
             navController = navController,
+            onPacksClick = { navController.navigate(PACKS_ROUTE) },
             onAboutClick = { navController.navigate(ABOUT_ROUTE) },
             modifier =
                 Modifier
@@ -67,6 +69,7 @@ fun StozharApp(modifier: Modifier = Modifier) {
 @Composable
 private fun StozharNavHost(
     navController: NavHostController,
+    onPacksClick: () -> Unit,
     onAboutClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -77,6 +80,7 @@ private fun StozharNavHost(
     ) {
         composable(StozharTopLevelDestination.HOME.route) {
             HomeScreen(
+                onPacksClick = onPacksClick,
                 onAboutClick = onAboutClick,
                 modifier = Modifier.testTag("screen_home"),
             )
@@ -109,16 +113,27 @@ private fun StozharNavHost(
                 modifier = Modifier.testTag("screen_tools"),
             )
         }
+        composable(PACKS_ROUTE) {
+            PacksScreen(
+                onBack = { popIfCurrent(navController, PACKS_ROUTE) },
+                modifier = Modifier.testTag("screen_packs"),
+            )
+        }
         composable(ABOUT_ROUTE) {
             AboutScreen(
-                onBack = {
-                    // Ignore repeat taps after the first pop already left About.
-                    if (navController.currentDestination?.route == ABOUT_ROUTE) {
-                        navController.popBackStack()
-                    }
-                },
+                onBack = { popIfCurrent(navController, ABOUT_ROUTE) },
                 modifier = Modifier.testTag("screen_about"),
             )
         }
+    }
+}
+
+private fun popIfCurrent(
+    navController: NavHostController,
+    route: String,
+) {
+    // Ignore repeat taps after the first pop already left the screen.
+    if (navController.currentDestination?.route == route) {
+        navController.popBackStack()
     }
 }
