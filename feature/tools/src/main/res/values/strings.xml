@@ -43,9 +43,10 @@
     <string name="compass_unavailable_tips_title">Як орієнтуватися без компаса</string>
     <string name="compass_unavailable_tips_body">Використовуйте орієнтири на карті, напрямок сонця (вдень воно на півдні близько полудня) або Полярну зірку вночі. Також можуть допомогти помітні споруди, дороги та рельєф місцевості.</string>
 
-    <!-- Tools tab switcher (APP-502) -->
+    <!-- Tools tab switcher (APP-502, APP-503) -->
     <string name="tools_tab_compass">Компас</string>
     <string name="tools_tab_flashlight">Ліхтарик</string>
+    <string name="tools_tab_coordinates">Координати</string>
 
     <!-- Flashlight & SOS Morse tool (APP-502) -->
     <string name="flashlight_title">Ліхтарик і SOS</string>
@@ -63,4 +64,31 @@
     <string name="flashlight_error_body">Не вдалося керувати спалахом. Перевірте, чи не використовує камеру інший застосунок.</string>
     <string name="flashlight_sos_legend_title">Таймінг сигналу SOS</string>
     <string name="flashlight_sos_legend_body">Стандарт Морзе (ITU): 3 короткі спалахи (S), 3 довгі (O), 3 короткі (S), потім пауза перед повтором. Світло автоматично вимикається під час зупинки або виходу з екрана.</string>
+
+    <!-- Coordinates converter tool (APP-503) -->
+    <string name="coordinates_title">Координати</string>
+    <string name="coordinates_mode_wgs84">WGS84</string>
+    <string name="coordinates_mode_mgrs">MGRS</string>
+    <string name="coordinates_input_label_wgs84">Координати WGS84</string>
+    <string name="coordinates_input_label_mgrs">Координати MGRS</string>
+    <string name="coordinates_input_placeholder_wgs84">50.45010, 30.52340</string>
+    <string name="coordinates_input_placeholder_mgrs">36U UA 24182 91607</string>
+    <string name="coordinates_clear">Очистити</string>
+    <string name="coordinates_precision_100m">100 м</string>
+    <string name="coordinates_precision_10m">10 м</string>
+    <string name="coordinates_precision_1m">1 м</string>
+    <string name="coordinates_wgs84_label">WGS84 (десяткові)</string>
+    <string name="coordinates_wgs84_dms_label">WGS84 (град/мін/сек)</string>
+    <string name="coordinates_mgrs_label">MGRS</string>
+    <string name="coordinates_copy">Копіювати</string>
+    <string name="coordinates_copy_card">Копіювати: %1$s</string>
+    <string name="coordinates_empty_value">—</string>
+    <string name="coordinates_copied_wgs84">Скопійовано WGS84 (десяткові)</string>
+    <string name="coordinates_copied_dms">Скопійовано WGS84 (град/мін/сек)</string>
+    <string name="coordinates_copied_mgrs">Скопійовано MGRS</string>
+    <string name="coordinates_error_invalid_wgs84">Некоректний формат WGS84. Приклад: 50.45010, 30.52340 або 50°27′00.4″N 30°31′24.2″E</string>
+    <string name="coordinates_error_invalid_mgrs">Некоректний формат MGRS. Приклад: 36U UA 24182 91607</string>
+    <string name="coordinates_error_polar_unsupported">MGRS у цьому конвертері підтримує широту від -80° до 84° (без полярних зон UPS).</string>
+    <string name="coordinates_note_title">Про конвертер</string>
+    <string name="coordinates_note_body">Конвертація працює повністю офлайн на еліпсоїді WGS84 (UTM/MGRS). За замовчуванням показано координати центру Києва як приклад.</string>
 </resources>

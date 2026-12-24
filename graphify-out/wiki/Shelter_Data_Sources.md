@@ -13,7 +13,7 @@
 
 ## Relationships
 
-- [StozharTypeConverters](StozharTypeConverters.md) (1 shared connections)
+- [GuideDomain](GuideDomain.md) (1 shared connections)
 
 ## Source Files
 

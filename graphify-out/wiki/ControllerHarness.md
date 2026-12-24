@@ -31,7 +31,7 @@
 ## Relationships
 
 - [LlmEngineTest](LlmEngineTest.md) (1 shared connections)
-- [GeoPoint](GeoPoint.md) (1 shared connections)
+- [Poi](Poi.md) (1 shared connections)
 
 ## Source Files
 

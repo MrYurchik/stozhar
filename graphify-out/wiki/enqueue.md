@@ -1,32 +1,39 @@
 # .enqueue
 
-> 10 nodes · cohesion 0.40
+> 12 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **.enqueue()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **String** (6 connections)
-- **DownloadWork** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.request()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.uniqueWorkName()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.cancel()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **DownloadPolicy.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- **NetworkStatus** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- **AndroidNetworkMonitor** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt`
+- **.blockReason()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- **NetworkMonitor** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- **.current()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt`
+- **NetworkBlockReason** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- **.current()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- **NetworkGate** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
 - **Boolean** (2 connections)
-- **Context** (2 connections)
-- **OneTimeWorkRequest** (1 connections)
-- **ExistingWorkPolicy** (1 connections)
+- **AndroidNetworkMonitor.kt** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt`
+- **ConnectivityManager** (1 connections)
 
 ## Relationships
 
-- [.runDownload](runDownload.md) (2 shared connections)
+- [PauseControl](PauseControl.md) (3 shared connections)
+- [TransferSession](TransferSession.md) (2 shared connections)
+- [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
+- [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 38 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 37 (97%)
+- INFERRED: 1 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

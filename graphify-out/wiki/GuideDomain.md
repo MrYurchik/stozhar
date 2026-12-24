@@ -1,4 +1,4 @@
-# StozharTypeConverters
+# GuideDomain
 
 > 14 nodes · cohesion 0.22
 
@@ -26,7 +26,7 @@
 - [GuideEntity](GuideEntity.md) (1 shared connections)
 - [Shelter Data Sources](Shelter_Data_Sources.md) (1 shared connections)
 - [GuideAssetRepository](GuideAssetRepository.md) (1 shared connections)
-- [GeoPoint](GeoPoint.md) (1 shared connections)
+- [Poi](Poi.md) (1 shared connections)
 - [PacksViewModel](PacksViewModel.md) (1 shared connections)
 
 ## Source Files

@@ -20,9 +20,9 @@
 ## Relationships
 
 - [BenchmarkActivity](BenchmarkActivity.md) (2 shared connections)
-- [BenchmarkModels.kt](BenchmarkModels.kt.md) (2 shared connections)
+- [BenchmarkRunner](BenchmarkRunner.md) (2 shared connections)
 - [PoiOverlayLayer](PoiOverlayLayer.md) (1 shared connections)
-- [.sampleReport](sampleReport.md) (1 shared connections)
+- [BenchmarkModels.kt](BenchmarkModels.kt.md) (1 shared connections)
 
 ## Source Files
 

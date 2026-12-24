@@ -2,7 +2,7 @@
 
 > God node · 34 connections · `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 
-**Community:** [SourceRegistry](SourceRegistry.md)
+**Community:** [SourceEntry](SourceEntry.md)
 
 ## Connections by Relation
 
@@ -11,7 +11,7 @@
 
 ### implements
 - HttpFileEntry `EXTRACTED`
-- OverpassEntry `EXTRACTED`
+- [OverpassEntry](OverpassEntry.md) `EXTRACTED`
 - BundledEntry `EXTRACTED`
 - HuggingFaceEntry `EXTRACTED`
 - KiwixEntry `EXTRACTED`
@@ -20,9 +20,9 @@
 - [PacksViewModel](PacksViewModel.md) `EXTRACTED`
 - [DataSource](DataSource.md) `EXTRACTED`
 - [OnboardingViewModel](OnboardingViewModel.md) `EXTRACTED`
-- [SourceRegistry](SourceRegistry.md) `EXTRACTED`
+- SourceRegistry `EXTRACTED`
 - .sampleRegistry() `EXTRACTED`
-- PackType `EXTRACTED`
+- [PackType](PackType.md) `EXTRACTED`
 - .toEntry() `EXTRACTED`
 - .mapItems() `EXTRACTED`
 - .selectEntries() `EXTRACTED`

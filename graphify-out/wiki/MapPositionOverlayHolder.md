@@ -29,7 +29,7 @@
 ## Relationships
 
 - [MapScreenContent](MapScreenContent.md) (2 shared connections)
-- [GeoPoint](GeoPoint.md) (1 shared connections)
+- [Poi](Poi.md) (1 shared connections)
 
 ## Source Files
 

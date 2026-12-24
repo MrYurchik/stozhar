@@ -35,7 +35,7 @@
 - [OnboardingModels.kt](OnboardingModels.kt.md) (1 shared connections)
 - [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
 - [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
-- [SourceRegistry](SourceRegistry.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 - [PacksViewModel](PacksViewModel.md) (1 shared connections)
 - [OnboardingScreenContent](OnboardingScreenContent.md) (1 shared connections)
 

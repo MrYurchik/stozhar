@@ -35,7 +35,7 @@
 
 - [DownloadStore](DownloadStore.md) (6 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
-- [StozharTypeConverters](StozharTypeConverters.md) (2 shared connections)
+- [GuideDomain](GuideDomain.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)

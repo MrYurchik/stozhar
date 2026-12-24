@@ -34,8 +34,8 @@
 - [MapEngineState](MapEngineState.md) (2 shared connections)
 - [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
 - [.onCreate](onCreate.md) (1 shared connections)
-- [GeoPoint](GeoPoint.md) (1 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (1 shared connections)
+- [Poi](Poi.md) (1 shared connections)
+- [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (1 shared connections)
 
 ## Source Files
 

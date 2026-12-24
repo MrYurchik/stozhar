@@ -30,7 +30,7 @@
 
 ## Relationships
 
-- [SourceRegistry](SourceRegistry.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 
