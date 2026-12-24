@@ -37,9 +37,9 @@
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 - [.run](run.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [.runDownload](runDownload.md) (1 shared connections)
 - [LibraryViewModel](LibraryViewModel.md) (1 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
+- [DataPackTest](DataPackTest.md) (1 shared connections)
 
 ## Source Files
 

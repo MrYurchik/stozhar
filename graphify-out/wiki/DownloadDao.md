@@ -21,7 +21,7 @@
 
 - [DeviceProfile](DeviceProfile.md) (2 shared connections)
 - [ReportExporter](ReportExporter.md) (1 shared connections)
-- [SourceRegistry](SourceRegistry.md) (1 shared connections)
+- [SourceRegistryException](SourceRegistryException.md) (1 shared connections)
 
 ## Source Files
 

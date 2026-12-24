@@ -23,12 +23,12 @@
 
 ## Relationships
 
-- [PackType](PackType.md) (13 shared connections)
-- [SourceCheckException](SourceCheckException.md) (7 shared connections)
-- [OverpassAdapter](OverpassAdapter.md) (5 shared connections)
+- [DataSource](DataSource.md) (13 shared connections)
+- [PackVersion](PackVersion.md) (7 shared connections)
+- [OverpassEntry](OverpassEntry.md) (5 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
-- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (3 shared connections)
-- [PackVersion](PackVersion.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (3 shared connections)
+- [DataPackTest](DataPackTest.md) (2 shared connections)
 - [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
 - [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
