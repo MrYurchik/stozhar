@@ -23,7 +23,7 @@
 
 ## Relationships
 
-- [DataSource](DataSource.md) (13 shared connections)
+- [PackType](PackType.md) (13 shared connections)
 - [SourceCheckException](SourceCheckException.md) (7 shared connections)
 - [OverpassAdapter](OverpassAdapter.md) (5 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)

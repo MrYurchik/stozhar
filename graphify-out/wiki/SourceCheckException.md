@@ -38,8 +38,8 @@
 - [PackVersion](PackVersion.md) (7 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (7 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (4 shared connections)
-- [DataSource](DataSource.md) (2 shared connections)
-- [StozharTypeConverters](StozharTypeConverters.md) (2 shared connections)
+- [PackType](PackType.md) (2 shared connections)
+- [GuideDomain](GuideDomain.md) (2 shared connections)
 
 ## Source Files
 

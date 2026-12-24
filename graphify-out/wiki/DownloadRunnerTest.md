@@ -27,7 +27,7 @@
 
 - [LibraryViewModel](LibraryViewModel.md) (8 shared connections)
 - [.run](run.md) (5 shared connections)
-- [DownloadCoordinator](DownloadCoordinator.md) (3 shared connections)
+- [DownloadSpec](DownloadSpec.md) (3 shared connections)
 - [PauseControl](PauseControl.md) (3 shared connections)
 - [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)

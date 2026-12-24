@@ -33,9 +33,9 @@
 
 ## Relationships
 
-- [createDefault](createDefault.md) (5 shared connections)
+- [PauseControl](PauseControl.md) (5 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (3 shared connections)
-- [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
+- [DownloadSpec](DownloadSpec.md) (2 shared connections)
 - [PackState](PackState.md) (2 shared connections)
 - [.run](run.md) (2 shared connections)
 - [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)

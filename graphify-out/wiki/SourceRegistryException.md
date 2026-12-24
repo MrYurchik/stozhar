@@ -22,7 +22,7 @@
 - [FakeArchiveHandle](FakeArchiveHandle.md) (1 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
 - [ControllerHarness](ControllerHarness.md) (1 shared connections)
-- [DownloadDao](DownloadDao.md) (1 shared connections)
+- [CoordinatesUiState](CoordinatesUiState.md) (1 shared connections)
 
 ## Source Files
 

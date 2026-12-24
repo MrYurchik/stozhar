@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
+- [DownloadSpec](DownloadSpec.md) (2 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)
