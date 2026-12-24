@@ -33,16 +33,16 @@
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (7 shared connections)
+- [DownloadStore](DownloadStore.md) (7 shared connections)
 - [PackState](PackState.md) (2 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [domainLabelRes](domainLabelRes.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 

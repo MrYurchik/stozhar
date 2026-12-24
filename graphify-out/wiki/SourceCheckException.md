@@ -30,8 +30,8 @@
 
 ## Relationships
 
-- [.fetchRange](fetchRange.md) (7 shared connections)
-- [SourceEntry](SourceEntry.md) (3 shared connections)
+- [SourceVersion](SourceVersion.md) (7 shared connections)
+- [domainLabelRes](domainLabelRes.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files

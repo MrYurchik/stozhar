@@ -1,4 +1,4 @@
-# DownloadCoordinator
+# RoomDownloadStoreMappingTest
 
 > 15 nodes · cohesion 0.22
 
@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [DownloadStore](DownloadStore.md) (2 shared connections)
 - [DownloadSpec](DownloadSpec.md) (1 shared connections)
 
 ## Source Files

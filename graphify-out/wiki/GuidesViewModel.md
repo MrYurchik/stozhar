@@ -20,10 +20,10 @@
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (4 shared connections)
+- [DownloadStore](DownloadStore.md) (4 shared connections)
 - [PauseControl](PauseControl.md) (3 shared connections)
 - [GuideDetailScreen.kt](GuideDetailScreen.kt.md) (2 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 

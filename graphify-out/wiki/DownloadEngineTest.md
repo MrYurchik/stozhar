@@ -40,7 +40,7 @@
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [DownloadStore](DownloadStore.md) (1 shared connections)
 
 ## Source Files
 

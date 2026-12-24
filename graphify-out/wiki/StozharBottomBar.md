@@ -16,7 +16,7 @@
 
 ## Relationships
 
-- [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
+- [StozharNavHost](StozharNavHost.md) (1 shared connections)
 
 ## Source Files
 

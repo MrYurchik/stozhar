@@ -34,7 +34,6 @@
     <string name="guides_error_load">Не вдалося завантажити інструкції.</string>
     <string name="guides_retry">Спробувати ще раз</string>
     <string name="guides_meta_line">%1$s · %2$s</string>
-    <string name="guides_meta_date">Дата джерела: %1$s</string>
 
     <!-- Detail screen -->
     <string name="guides_source_heading">Джерело та перевірка</string>

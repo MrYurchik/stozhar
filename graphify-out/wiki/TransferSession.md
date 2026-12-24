@@ -37,9 +37,10 @@
 - [DownloadEngineTest](DownloadEngineTest.md) (3 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
 - [PackState](PackState.md) (2 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [DownloadDao](DownloadDao.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
+- [StozharDatabaseMigrationTest](StozharDatabaseMigrationTest.md) (1 shared connections)
 
 ## Source Files
 
@@ -50,7 +51,7 @@
 ## Audit Trail
 
 - EXTRACTED: 531 (99%)
-- INFERRED: 3 (1%)
+- INFERRED: 4 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

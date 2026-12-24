@@ -4,6 +4,8 @@ import android.content.res.AssetManager
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import ua.stozhar.core.database.dao.GuideDao
 import ua.stozhar.core.database.entity.GuideEntity
@@ -18,6 +20,8 @@ class GuideAssetRepository(
     private val assetManager: AssetManager,
     private val guideDao: GuideDao,
 ) {
+    private val syncMutex = Mutex()
+
     @Volatile
     private var synced = false
 
@@ -28,28 +32,31 @@ class GuideAssetRepository(
      */
     suspend fun syncFromAssets(force: Boolean = false) {
         if (synced && !force) return
-        withContext(Dispatchers.IO) {
-            val indexJson =
-                assetManager.open(INDEX_ASSET_PATH).bufferedReader(Charsets.UTF_8).use { reader ->
-                    reader.readText()
+        syncMutex.withLock {
+            if (synced && !force) return@withLock
+            withContext(Dispatchers.IO) {
+                val indexJson =
+                    assetManager.open(INDEX_ASSET_PATH).bufferedReader(Charsets.UTF_8).use { reader ->
+                        reader.readText()
+                    }
+                val entries = GuideIndexParser.parseIndex(indexJson)
+                val entities =
+                    entries.map { entry ->
+                        val assetPath = "$ASSETS_DIR/${entry.file}"
+                        val rawMarkdown =
+                            assetManager.open(assetPath).bufferedReader(Charsets.UTF_8).use { reader ->
+                                reader.readText()
+                            }
+                        GuideIndexParser.toEntity(entry, rawMarkdown)
+                    }
+                if (entities.isEmpty()) {
+                    guideDao.deleteAll()
+                } else {
+                    guideDao.upsertAll(entities)
+                    guideDao.deleteNotIn(entities.map { it.id })
                 }
-            val entries = GuideIndexParser.parseIndex(indexJson)
-            val entities =
-                entries.map { entry ->
-                    val assetPath = "$ASSETS_DIR/${entry.file}"
-                    val rawMarkdown =
-                        assetManager.open(assetPath).bufferedReader(Charsets.UTF_8).use { reader ->
-                            reader.readText()
-                        }
-                    GuideIndexParser.toEntity(entry, rawMarkdown)
-                }
-            if (entities.isEmpty()) {
-                guideDao.deleteAll()
-            } else {
-                guideDao.upsertAll(entities)
-                guideDao.deleteNotIn(entities.map { it.id })
+                synced = true
             }
-            synced = true
         }
     }
 

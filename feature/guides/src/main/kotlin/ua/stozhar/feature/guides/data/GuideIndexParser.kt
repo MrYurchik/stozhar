@@ -31,10 +31,12 @@ data class GuideIndexEntry(
  * frontmatter from a guide Markdown file without modifying the body text.
  */
 object GuideIndexParser {
+    private const val FRONTMATTER_OPEN = "---\n"
+    private const val FRONTMATTER_CLOSE = "\n---\n"
+    private const val FRONTMATTER_TRAILING_CLOSE = "\n---"
     private val json = Json { ignoreUnknownKeys = true }
 
-    fun parseIndex(rawJson: String): List<GuideIndexEntry> =
-        json.decodeFromString<GuideIndexDocument>(rawJson).guides
+    fun parseIndex(rawJson: String): List<GuideIndexEntry> = json.decodeFromString<GuideIndexDocument>(rawJson).guides
 
     /**
      * Returns the verbatim body after the leading YAML frontmatter block
@@ -44,13 +46,22 @@ object GuideIndexParser {
     fun stripFrontmatter(rawMarkdown: String): String {
         val withoutBom = rawMarkdown.removePrefix("\uFEFF")
         val normalized = withoutBom.replace("\r\n", "\n").replace("\r", "\n")
-        if (!normalized.startsWith("---\n")) return normalized.trim()
-        val closingIndex = normalized.indexOf("\n---\n", startIndex = 4)
-        if (closingIndex == -1) {
-            val trailingClose = normalized.indexOf("\n---", startIndex = 4)
-            return if (trailingClose == -1) normalized.trim() else normalized.substring(trailingClose + 4).trim()
+        return if (!normalized.startsWith(FRONTMATTER_OPEN)) {
+            normalized.trim()
+        } else {
+            val startOffset = FRONTMATTER_OPEN.length
+            val closingIndex = normalized.indexOf(FRONTMATTER_CLOSE, startIndex = startOffset)
+            if (closingIndex != -1) {
+                normalized.substring(closingIndex + FRONTMATTER_CLOSE.length).trim()
+            } else {
+                val trailingClose = normalized.indexOf(FRONTMATTER_TRAILING_CLOSE, startIndex = startOffset)
+                if (trailingClose == -1) {
+                    normalized.trim()
+                } else {
+                    normalized.substring(trailingClose + FRONTMATTER_TRAILING_CLOSE.length).trim()
+                }
+            }
         }
-        return normalized.substring(closingIndex + 5).trim()
     }
 
     fun toEntity(

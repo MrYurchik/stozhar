@@ -81,34 +81,15 @@ fun HomeScreen(
         ) {
             Text(text = stringResource(R.string.home_guides_action))
         }
-        Surface(
-            modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(StozharDimens.CardCorner),
-            color = MaterialTheme.colorScheme.surface,
-            contentColor = MaterialTheme.colorScheme.onSurface,
-            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
-        ) {
-            Column(
-                modifier = Modifier.padding(16.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
-            ) {
-                Text(
-                    text = stringResource(R.string.home_export_hint),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                ExportReportButton(
-                    state = exportState,
-                    onExport = {
-                        exportState = ExportState.InProgress
-                        scope.launch {
-                            exportState = exportReport(context)
-                        }
-                    },
-                )
-                ExportStatusMessage(state = exportState)
-            }
-        }
+        ExportReportCard(
+            state = exportState,
+            onExport = {
+                exportState = ExportState.InProgress
+                scope.launch {
+                    exportState = exportReport(context)
+                }
+            },
+        )
         OutlinedButton(
             onClick = onAboutClick,
             modifier =
@@ -118,6 +99,37 @@ fun HomeScreen(
             border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary),
         ) {
             Text(text = stringResource(R.string.home_about_action))
+        }
+    }
+}
+
+@Composable
+private fun ExportReportCard(
+    state: ExportState,
+    onExport: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Surface(
+        modifier = modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(StozharDimens.CardCorner),
+        color = MaterialTheme.colorScheme.surface,
+        contentColor = MaterialTheme.colorScheme.onSurface,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+    ) {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Text(
+                text = stringResource(R.string.home_export_hint),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            ExportReportButton(
+                state = state,
+                onExport = onExport,
+            )
+            ExportStatusMessage(state = state)
         }
     }
 }

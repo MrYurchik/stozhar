@@ -6,6 +6,7 @@ import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Rule
@@ -34,7 +35,8 @@ class GuidesNavigationTest {
                 .isNotEmpty()
         }
 
-        // Tap 2: Guides -> Critical guide detail
+        // Tap 2: Guides -> Critical guide detail (scroll in case of smaller viewports / large font)
+        composeRule.onNodeWithTag("screen_guides").performScrollToNode(hasTestTag("guide_card_first-aid-basic"))
         composeRule.onNodeWithTag("guide_card_first-aid-basic").performClick()
         composeRule.onNodeWithTag("screen_guide_detail").assertIsDisplayed()
         composeRule.waitUntil(timeoutMillis = 10_000) {
@@ -68,6 +70,7 @@ class GuidesNavigationTest {
                     .fetchSemanticsNodes()
                     .isEmpty()
         }
+        composeRule.onNodeWithTag("screen_guides").performScrollToNode(hasTestTag("guide_card_first-aid-basic"))
         composeRule.onNodeWithTag("guide_card_first-aid-basic").assertIsDisplayed()
     }
 }

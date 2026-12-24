@@ -32,9 +32,9 @@ sealed interface GuideContentBlock {
  * and paragraphs.
  */
 object GuideMarkdownParser {
-    private val headingRegex = Regex("^(#{1,6})\s+(.*)$")
-    private val stepRegex = Regex("^(\d+)\.\s+(.*)$")
-    private val bulletRegex = Regex("^[-*+]\s+(.*)$")
+    private val headingRegex = Regex("""^(#{1,6})\s+(.*)$""")
+    private val stepRegex = Regex("""^(\d+)\.\s+(.*)$""")
+    private val bulletRegex = Regex("""^[-*+]\s+(.*)$""")
 
     fun parse(bodyMarkdown: String): List<GuideContentBlock> {
         val blocks = mutableListOf<GuideContentBlock>()
@@ -50,41 +50,52 @@ object GuideMarkdownParser {
 
         for (rawLine in lines) {
             val line = rawLine.trim()
-            if (line.isEmpty()) {
-                flushParagraph()
-                continue
+            val block = if (line.isEmpty()) null else matchBlock(line)
+            when {
+                line.isEmpty() -> {
+                    flushParagraph()
+                }
+
+                block != null -> {
+                    flushParagraph()
+                    blocks.add(block)
+                }
+
+                else -> {
+                    paragraphBuffer.add(line)
+                }
             }
-            val headingMatch = headingRegex.matchEntire(line)
-            if (headingMatch != null) {
-                flushParagraph()
-                blocks.add(
-                    GuideContentBlock.Heading(
-                        level = headingMatch.groupValues[1].length,
-                        text = headingMatch.groupValues[2].trim(),
-                    ),
-                )
-                continue
-            }
-            val stepMatch = stepRegex.matchEntire(line)
-            if (stepMatch != null) {
-                flushParagraph()
-                blocks.add(
-                    GuideContentBlock.StepCard(
-                        number = stepMatch.groupValues[1],
-                        text = stepMatch.groupValues[2].trim(),
-                    ),
-                )
-                continue
-            }
-            val bulletMatch = bulletRegex.matchEntire(line)
-            if (bulletMatch != null) {
-                flushParagraph()
-                blocks.add(GuideContentBlock.BulletItem(bulletMatch.groupValues[1].trim()))
-                continue
-            }
-            paragraphBuffer.add(line)
         }
         flushParagraph()
         return blocks
+    }
+
+    private fun matchBlock(line: String): GuideContentBlock? {
+        val headingMatch = headingRegex.matchEntire(line)
+        val stepMatch = stepRegex.matchEntire(line)
+        val bulletMatch = bulletRegex.matchEntire(line)
+        return when {
+            headingMatch != null -> {
+                GuideContentBlock.Heading(
+                    level = headingMatch.groupValues[1].length,
+                    text = headingMatch.groupValues[2].trim(),
+                )
+            }
+
+            stepMatch != null -> {
+                GuideContentBlock.StepCard(
+                    number = stepMatch.groupValues[1],
+                    text = stepMatch.groupValues[2].trim(),
+                )
+            }
+
+            bulletMatch != null -> {
+                GuideContentBlock.BulletItem(bulletMatch.groupValues[1].trim())
+            }
+
+            else -> {
+                null
+            }
+        }
     }
 }

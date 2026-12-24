@@ -26,10 +26,10 @@
 - .transfer() `EXTRACTED`
 - .checkFreeSpace() `EXTRACTED`
 - .fetchCandidate() `EXTRACTED`
+- .prepare() `EXTRACTED`
 - .sizeMismatch() `EXTRACTED`
 - .buildRequest() `EXTRACTED`
 - .freeSpaceStop() `EXTRACTED`
-- .prepare() `EXTRACTED`
 
 ### references
 - Long `EXTRACTED`

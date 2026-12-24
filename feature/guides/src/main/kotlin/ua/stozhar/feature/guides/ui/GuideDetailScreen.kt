@@ -22,6 +22,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -36,6 +37,7 @@ import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.CancellationException
 import ua.stozhar.core.database.entity.GuideEntity
 import ua.stozhar.core.ui.theme.StozharDimens
 import ua.stozhar.feature.guides.R
@@ -53,6 +55,8 @@ private sealed interface GuideDetailState {
     ) : GuideDetailState
 
     data object NotFound : GuideDetailState
+
+    data object Error : GuideDetailState
 }
 
 /**
@@ -68,20 +72,29 @@ fun GuideDetailScreen(
     modifier: Modifier = Modifier,
 ) {
     var state by remember(guideId) { mutableStateOf<GuideDetailState>(GuideDetailState.Loading) }
+    var reloadKey by remember(guideId) { mutableIntStateOf(0) }
 
-    LaunchedEffect(guideId) {
-        val guide = runCatching { repository.getGuideById(guideId) }.getOrNull()
+    LaunchedEffect(guideId, reloadKey) {
+        state = GuideDetailState.Loading
         state =
-            if (guide != null) {
-                GuideDetailState.Ready(guide = guide, blocks = GuideMarkdownParser.parse(guide.bodyMarkdown))
-            } else {
-                GuideDetailState.NotFound
+            try {
+                val guide = repository.getGuideById(guideId)
+                if (guide != null) {
+                    GuideDetailState.Ready(guide = guide, blocks = GuideMarkdownParser.parse(guide.bodyMarkdown))
+                } else {
+                    GuideDetailState.NotFound
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (_: Exception) {
+                GuideDetailState.Error
             }
     }
 
     GuideDetailContent(
         state = state,
         onBack = onBack,
+        onRetry = { reloadKey += 1 },
         modifier = modifier,
     )
 }
@@ -90,25 +103,19 @@ fun GuideDetailScreen(
 private fun GuideDetailContent(
     state: GuideDetailState,
     onBack: () -> Unit,
+    onRetry: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
     when (state) {
         GuideDetailState.Loading -> {
-            Column(
-                modifier = modifier.fillMaxSize().padding(StozharDimens.ScreenPadding).testTag("screen_guide_detail"),
-                verticalArrangement = Arrangement.spacedBy(16.dp),
-            ) {
-                GuidesHeader(title = stringResource(R.string.guides_title), onBack = onBack)
+            GuideDetailMessageScaffold(onBack = onBack, modifier = modifier) {
                 CircularProgressIndicator(color = MaterialTheme.colorScheme.primary)
             }
         }
+
         GuideDetailState.NotFound -> {
-            Column(
-                modifier = modifier.fillMaxSize().padding(StozharDimens.ScreenPadding).testTag("screen_guide_detail"),
-                verticalArrangement = Arrangement.spacedBy(16.dp),
-            ) {
-                GuidesHeader(title = stringResource(R.string.guides_title), onBack = onBack)
+            GuideDetailMessageScaffold(onBack = onBack, modifier = modifier) {
                 Text(
                     text = stringResource(R.string.guides_not_found),
                     style = MaterialTheme.typography.bodyLarge,
@@ -116,6 +123,24 @@ private fun GuideDetailContent(
                 )
             }
         }
+
+        GuideDetailState.Error -> {
+            GuideDetailMessageScaffold(onBack = onBack, modifier = modifier) {
+                Text(
+                    text = stringResource(R.string.guides_error_load),
+                    modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.error,
+                )
+                Button(
+                    onClick = onRetry,
+                    modifier = Modifier.fillMaxWidth().heightIn(min = StozharDimens.MinTouchTarget),
+                ) {
+                    Text(text = stringResource(R.string.guides_retry))
+                }
+            }
+        }
+
         is GuideDetailState.Ready -> {
             val guide = state.guide
             LazyColumn(
@@ -127,26 +152,33 @@ private fun GuideDetailContent(
                     ),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
-                item {
-                    GuidesHeader(title = guide.title, onBack = onBack)
-                }
-                item {
-                    GuideBadgesRow(guide = guide)
-                }
+                item { GuidesHeader(title = guide.title, onBack = onBack) }
+                item { GuideBadgesRow(guide = guide) }
                 item {
                     SourceMetadataCard(
                         guide = guide,
                         onOpenSource = { openGuideSourceLink(context, guide.sourceUrl) },
                     )
                 }
-                items(state.blocks) { block ->
-                    GuideBlockItem(block = block)
-                }
-                item {
-                    EmergencyNumbersBar()
-                }
+                items(state.blocks) { block -> GuideBlockItem(block = block) }
+                item { EmergencyNumbersBar() }
             }
         }
+    }
+}
+
+@Composable
+private fun GuideDetailMessageScaffold(
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier,
+    content: @Composable () -> Unit,
+) {
+    Column(
+        modifier = modifier.fillMaxSize().padding(StozharDimens.ScreenPadding).testTag("screen_guide_detail"),
+        verticalArrangement = Arrangement.spacedBy(16.dp),
+    ) {
+        GuidesHeader(title = stringResource(R.string.guides_title), onBack = onBack)
+        content()
     }
 }
 
@@ -258,9 +290,11 @@ private fun GuideBlockItem(block: GuideContentBlock) {
                 color = MaterialTheme.colorScheme.primary,
             )
         }
+
         is GuideContentBlock.StepCard -> {
             StepCardView(step = block)
         }
+
         is GuideContentBlock.BulletItem -> {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -279,6 +313,7 @@ private fun GuideBlockItem(block: GuideContentBlock) {
                 )
             }
         }
+
         is GuideContentBlock.Paragraph -> {
             Text(
                 text = block.text,

@@ -1,6 +1,5 @@
 package ua.stozhar.feature.guides.ui
 
-import android.net.Uri
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
@@ -12,8 +11,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -21,8 +20,6 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilterChipDefaults
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
@@ -33,11 +30,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -62,11 +57,14 @@ fun GuidesScreen(
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     GuidesScreenContent(
         state = state,
-        onSearchQueryChange = viewModel::onSearchQueryChange,
-        onSelectDomain = viewModel::onSelectDomain,
-        onGuideClick = onGuideClick,
-        onRetry = viewModel::onRetry,
-        onBack = onBack,
+        actions =
+            GuidesScreenActions(
+                onSearchQueryChange = viewModel::onSearchQueryChange,
+                onSelectDomain = viewModel::onSelectDomain,
+                onGuideClick = onGuideClick,
+                onRetry = viewModel::onRetry,
+                onBack = onBack,
+            ),
         modifier = modifier,
     )
 }
@@ -74,11 +72,7 @@ fun GuidesScreen(
 @Composable
 fun GuidesScreenContent(
     state: GuidesUiState,
-    onSearchQueryChange: (String) -> Unit,
-    onSelectDomain: (GuideDomain?) -> Unit,
-    onGuideClick: (String) -> Unit,
-    onRetry: () -> Unit,
-    onBack: () -> Unit,
+    actions: GuidesScreenActions,
     modifier: Modifier = Modifier,
 ) {
     LazyColumn(
@@ -93,80 +87,58 @@ fun GuidesScreenContent(
         item {
             GuidesHeader(
                 title = stringResource(R.string.guides_title),
-                onBack = onBack,
+                onBack = actions.onBack,
             )
         }
-        item {
-            EmergencyNumbersBar()
-        }
+        item { EmergencyNumbersBar() }
         item {
             GuideSearchField(
                 query = state.searchQuery,
-                onQueryChange = onSearchQueryChange,
+                onQueryChange = actions.onSearchQueryChange,
             )
         }
         item {
             TopicFilterRow(
                 selectedDomain = state.selectedDomain,
-                onSelectDomain = onSelectDomain,
+                onSelectDomain = actions.onSelectDomain,
             )
         }
-        when {
-            state.isLoading && state.guides.isEmpty() -> {
-                item {
-                    LoadingState()
-                }
-            }
-            state.hasError && state.guides.isEmpty() -> {
-                item {
-                    ErrorState(onRetry = onRetry)
-                }
-            }
-            state.guides.isEmpty() -> {
-                item {
-                    val isFiltered = state.searchQuery.isNotBlank() || state.selectedDomain != null
-                    EmptyState(isFiltered = isFiltered)
-                }
-            }
-            else -> {
-                items(items = state.guides, key = { it.id }) { guide ->
-                    GuideListCard(
-                        guide = guide,
-                        onClick = { onGuideClick(guide.id) },
-                    )
-                }
-            }
-        }
+        guideListItems(state = state, onGuideClick = actions.onGuideClick, onRetry = actions.onRetry)
     }
 }
 
-@Composable
-internal fun GuidesHeader(
-    title: String,
-    onBack: () -> Unit,
-    modifier: Modifier = Modifier,
+private fun LazyListScope.guideListItems(
+    state: GuidesUiState,
+    onGuideClick: (String) -> Unit,
+    onRetry: () -> Unit,
 ) {
-    Row(
-        modifier = modifier.fillMaxWidth(),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
-    ) {
-        IconButton(
-            onClick = onBack,
-            modifier = Modifier.size(StozharDimens.MinTouchTarget),
-        ) {
-            Icon(
-                painter = painterResource(R.drawable.ic_guides_back),
-                contentDescription = stringResource(R.string.guides_back),
-                tint = MaterialTheme.colorScheme.onBackground,
-            )
+    when {
+        state.isLoading && state.guides.isEmpty() -> {
+            item { LoadingState() }
         }
-        Text(
-            text = title,
-            modifier = Modifier.weight(1f).semantics { heading() },
-            style = MaterialTheme.typography.headlineSmall,
-            color = MaterialTheme.colorScheme.onBackground,
-        )
+
+        state.hasError && state.guides.isEmpty() -> {
+            item { ErrorState(onRetry = onRetry) }
+        }
+
+        state.guides.isEmpty() -> {
+            item {
+                val isFiltered = state.searchQuery.isNotBlank() || state.selectedDomain != null
+                EmptyState(isFiltered = isFiltered)
+            }
+        }
+
+        else -> {
+            if (state.hasError) {
+                item { ErrorState(onRetry = onRetry) }
+            }
+            items(items = state.guides, key = { it.id }) { guide ->
+                GuideListCard(
+                    guide = guide,
+                    onClick = { onGuideClick(guide.id) },
+                )
+            }
+        }
     }
 }
 
@@ -249,7 +221,7 @@ private fun GuideListCard(
     modifier: Modifier = Modifier,
 ) {
     val domainLabel = stringResource(domainLabelRes(guide.domain))
-    val sourceHost = rememberSourceHost(guide.sourceUrl)
+    val sourceHost = extractSourceHost(guide.sourceUrl)
     Surface(
         modifier =
             modifier
@@ -302,28 +274,6 @@ private fun GuideListCard(
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
-    }
-}
-
-@Composable
-internal fun StatusBadge(
-    text: String,
-    color: androidx.compose.ui.graphics.Color,
-    modifier: Modifier = Modifier,
-) {
-    Surface(
-        modifier = modifier,
-        shape = RoundedCornerShape(8.dp),
-        border = BorderStroke(1.dp, color),
-        color = MaterialTheme.colorScheme.background,
-    ) {
-        Text(
-            text = text,
-            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
-            style = MaterialTheme.typography.labelSmall,
-            fontWeight = FontWeight.Bold,
-            color = color,
-        )
     }
 }
 
@@ -384,14 +334,3 @@ private fun ErrorState(
         }
     }
 }
-
-internal fun domainLabelRes(domain: GuideDomain): Int =
-    when (domain) {
-        GuideDomain.MEDICINE -> R.string.guides_topic_medicine
-        GuideDomain.SAFETY -> R.string.guides_topic_safety
-        GuideDomain.SURVIVAL -> R.string.guides_topic_survival
-        GuideDomain.GENERAL -> R.string.guides_topic_general
-    }
-
-internal fun rememberSourceHost(url: String): String =
-    Uri.parse(url).host?.removePrefix("www.") ?: url

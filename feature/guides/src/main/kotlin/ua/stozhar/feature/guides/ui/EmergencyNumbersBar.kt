@@ -75,36 +75,10 @@ fun EmergencyNumbersBar(
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 numbers.forEach { entry ->
-                    val label = stringResource(entry.labelRes)
-                    val dialDescription =
-                        stringResource(
-                            R.string.guides_emergency_dial_description,
-                            entry.number,
-                            label,
-                        )
-                    OutlinedButton(
-                        onClick = { dialFailed = !dialEmergencyNumber(context, entry.number) },
-                        modifier =
-                            Modifier
-                                .heightIn(min = StozharDimens.MinTouchTarget)
-                                .testTag("emergency_dial_${entry.number}")
-                                .semantics { contentDescription = dialDescription },
-                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.error),
-                    ) {
-                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Text(
-                                text = entry.number,
-                                style = MaterialTheme.typography.titleMedium,
-                                fontWeight = FontWeight.Bold,
-                                color = MaterialTheme.colorScheme.error,
-                            )
-                            Text(
-                                text = label,
-                                style = MaterialTheme.typography.labelSmall,
-                                color = MaterialTheme.colorScheme.onSurface,
-                            )
-                        }
-                    }
+                    EmergencyNumberChip(
+                        entry = entry,
+                        onDialResult = { ok -> dialFailed = !ok },
+                    )
                 }
             }
             if (dialFailed) {
@@ -115,6 +89,44 @@ fun EmergencyNumbersBar(
                     color = MaterialTheme.colorScheme.error,
                 )
             }
+        }
+    }
+}
+
+@Composable
+private fun EmergencyNumberChip(
+    entry: EmergencyNumber,
+    onDialResult: (Boolean) -> Unit,
+) {
+    val context = LocalContext.current
+    val label = stringResource(entry.labelRes)
+    val dialDescription =
+        stringResource(
+            R.string.guides_emergency_dial_description,
+            entry.number,
+            label,
+        )
+    OutlinedButton(
+        onClick = { onDialResult(dialEmergencyNumber(context, entry.number)) },
+        modifier =
+            Modifier
+                .heightIn(min = StozharDimens.MinTouchTarget)
+                .testTag("emergency_dial_${entry.number}")
+                .semantics { contentDescription = dialDescription },
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.error),
+    ) {
+        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Text(
+                text = entry.number,
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.error,
+            )
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurface,
+            )
         }
     }
 }

@@ -133,7 +133,7 @@ class StozharDatabaseMigrationTest {
                     "expectedSha256, expectedSizeBytes, totalBytes, downloadedBytes, state, errorCode, attempts, " +
                     "updatedAt) VALUES ('map-ukraine', 'mapsforge-map-ukraine', " +
                     "'https://download.mapsforge.org/maps/v5/europe/ukraine.map', '', 'ukraine.map', " +
-                    "'3417f621-65c30ce9c8d16', '"3417f621-65c30ce9c8d16"', NULL, 873985569, 873985569, " +
+                    "'3417f621-65c30ce9c8d16', '\"3417f621-65c30ce9c8d16\"', NULL, 873985569, 873985569, " +
                     "100, 'PAUSED', NULL, 1, 1798060391000)",
             )
             close()
@@ -160,15 +160,16 @@ class StozharDatabaseMigrationTest {
                 "'guides/first-aid-basic.md')",
         )
 
-        migrated.prepare(
-            "SELECT guides.id FROM guides JOIN guides_fts ON guides_fts.rowid = guides.rowid " +
-                "WHERE guides_fts MATCH ?",
-        ).use { statement ->
-            statement.bindText(1, "\"турнікет\"*")
-            assertTrue("Expected an FTS5 match in guides_fts", statement.step())
-            assertEquals("first-aid-basic", statement.getText(0))
-            assertFalse("Expected a single FTS5 match", statement.step())
-        }
+        migrated
+            .prepare(
+                "SELECT guides.id FROM guides JOIN guides_fts ON guides_fts.rowid = guides.rowid " +
+                    "WHERE guides_fts MATCH ?",
+            ).use { statement ->
+                statement.bindText(1, "\"турнікет\"*")
+                assertTrue("Expected an FTS5 match in guides_fts", statement.step())
+                assertEquals("first-aid-basic", statement.getText(0))
+                assertFalse("Expected a single FTS5 match", statement.step())
+            }
     }
 
     private fun androidx.sqlite.SQLiteConnection.queryFirstId(

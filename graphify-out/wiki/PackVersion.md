@@ -33,12 +33,12 @@
 
 ## Relationships
 
-- [.fetchRange](fetchRange.md) (7 shared connections)
+- [SourceVersion](SourceVersion.md) (7 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
-- [SourceVersion](SourceVersion.md) (2 shared connections)
+- [domainLabelRes](domainLabelRes.md) (2 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
 - [SourceCheckException](SourceCheckException.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
