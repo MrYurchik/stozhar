@@ -29,16 +29,16 @@
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (6 shared connections)
-- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (3 shared connections)
+- [DownloadStore](DownloadStore.md) (6 shared connections)
+- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (3 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
-- [String](String.md) (1 shared connections)
-- [UpdateCheckWork](UpdateCheckWork.md) (1 shared connections)
-- [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
+- [.persistOutcome](persistOutcome.md) (1 shared connections)
+- [.runDownload](runDownload.md) (1 shared connections)
+- [InMemoryDownloadStore](InMemoryDownloadStore.md) (1 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files

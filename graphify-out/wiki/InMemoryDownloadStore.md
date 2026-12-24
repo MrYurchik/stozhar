@@ -1,4 +1,4 @@
-# PackUpdateChecker
+# InMemoryDownloadStore
 
 > 13 nodes · cohesion 0.24
 
@@ -21,7 +21,7 @@
 ## Relationships
 
 - [DownloadRunnerTest](DownloadRunnerTest.md) (8 shared connections)
-- [DownloadRecord](DownloadRecord.md) (3 shared connections)
+- [DownloadStore](DownloadStore.md) (3 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 
 ## Source Files

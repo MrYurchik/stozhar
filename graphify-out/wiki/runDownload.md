@@ -1,4 +1,4 @@
-# UpdateCheckWork
+# .runDownload
 
 > 12 nodes · cohesion 0.28
 
@@ -19,10 +19,10 @@
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (4 shared connections)
+- [DownloadStore](DownloadStore.md) (4 shared connections)
 - [PauseControl](PauseControl.md) (3 shared connections)
-- [InMemorySharedPreferences](InMemorySharedPreferences.md) (2 shared connections)
-- [String](String.md) (2 shared connections)
+- [.enqueue](enqueue.md) (2 shared connections)
+- [.persistOutcome](persistOutcome.md) (2 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 

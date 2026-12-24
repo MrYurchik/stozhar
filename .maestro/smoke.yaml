@@ -1,9 +1,11 @@
 appId: ua.stozhar.app.dev
 ---
-# Smoke flow: the app cold-starts and renders its centered placeholder screen.
+# Smoke flow: the app cold-starts and renders the APP-101 home screen.
+# Assert unique Ukrainian home controls ("Головна" appears twice: heading + tab).
 - launchApp:
     clearState: false
 - extendedWaitUntil:
-    visible: "Каркас застосунку"
+    visible: "Про додаток"
     timeout: 15000
-- assertVisible: "Каркас застосунку"
+- assertVisible: "Про додаток"
+- assertVisible: "Експортувати звіт"

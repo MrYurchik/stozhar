@@ -15,8 +15,8 @@
     "semantic_hash": "287a9766da3c4b2fd5d3f22c6f57f9e6"
   },
   "docs/STATUS.md": {
-    "mtime": 1798066893.0832844,
-    "ast_hash": "e555482bef58807d1e35c114d647d15b",
+    "mtime": 1798081463.8751166,
+    "ast_hash": "fa4590e763f5384ebe94b2e11fe976f6",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -105,9 +105,9 @@
     "semantic_hash": ""
   },
   "core/llm/build.gradle.kts": {
-    "mtime": 1798066509.221055,
-    "ast_hash": "72a6252ed42c35571ff52c37afbdf206",
-    "semantic_hash": "72a6252ed42c35571ff52c37afbdf206"
+    "mtime": 1798081435.4487534,
+    "ast_hash": "0d3916bee7aac692a1266c596336e25e",
+    "semantic_hash": ""
   },
   "core/model/build.gradle.kts": {
     "mtime": 1798066509.2223256,
@@ -190,9 +190,9 @@
     "semantic_hash": "6e74bba56dcd483804254adbc146f946"
   },
   "settings.gradle.kts": {
-    "mtime": 1798066509.2514145,
-    "ast_hash": "5cfe004c9bc5bb9f38a061f366163824",
-    "semantic_hash": "5cfe004c9bc5bb9f38a061f366163824"
+    "mtime": 1798081435.4857538,
+    "ast_hash": "171a26676ce218a82885e6b8995d4d59",
+    "semantic_hash": ""
   },
   ".github/workflows/ci.yml": {
     "mtime": 1798066509.2080548,
@@ -200,9 +200,9 @@
     "semantic_hash": "5bf784afe2ac45bd2cc4840c15fdef26"
   },
   ".maestro/smoke.yaml": {
-    "mtime": 1798066509.2080548,
-    "ast_hash": "e9282e478384e7251378bb5db8d56a92",
-    "semantic_hash": "e9282e478384e7251378bb5db8d56a92"
+    "mtime": 1798081435.4447534,
+    "ast_hash": "67fa304fc2e2f01ef593bd9f169a47a4",
+    "semantic_hash": ""
   },
   "config/detekt/detekt.yml": {
     "mtime": 1798066509.215096,
@@ -350,9 +350,9 @@
     "semantic_hash": "76b4901c36d799fc89caa89f26323520"
   },
   "scripts/owner-build.sh": {
-    "mtime": 1798066509.2514145,
-    "ast_hash": "8d8f699399d4cd4f68cf075bc163c94e",
-    "semantic_hash": "8d8f699399d4cd4f68cf075bc163c94e"
+    "mtime": 1798081435.4857538,
+    "ast_hash": "5da1afec1cf521d64c93309e86317f63",
+    "semantic_hash": ""
   },
   "docs/wiki/owner-build.md": {
     "mtime": 1798066509.2263987,
@@ -700,9 +700,9 @@
     "semantic_hash": "3e275e595d3b6d3882c4c438f63175a5"
   },
   "docs/wiki/local-ai.md": {
-    "mtime": 1798066509.2263987,
-    "ast_hash": "1052d5e44b21d7874c556d9be0f6925b",
-    "semantic_hash": "1052d5e44b21d7874c556d9be0f6925b"
+    "mtime": 1798081435.4547534,
+    "ast_hash": "bb604ce33c487e4821fa702f9ab3520c",
+    "semantic_hash": ""
   },
   "app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt": {
     "mtime": 1798066509.2107255,
@@ -954,6 +954,76 @@
     "ast_hash": "9e3ed0261a30643c02544eab92a2824b",
     "semantic_hash": ""
   },
+  "benchmark-llm/build.gradle.kts": {
+    "mtime": 1798081435.4457533,
+    "ast_hash": "4a3ca27a36d913126ec3c4d722a67125",
+    "semantic_hash": ""
+  },
+  "benchmark-llm/src/main/kotlin/ua/stozhar/benchmark/llm/BenchmarkActivity.kt": {
+    "mtime": 1798081435.4468153,
+    "ast_hash": "145d7a2c1517d4f499f58d76131102d9",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/AndroidBenchmarkMetricsSampler.kt": {
+    "mtime": 1798081435.4507535,
+    "ast_hash": "6a11119c4fcf59c7a1a9a1c6f89058cd",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt": {
+    "mtime": 1798081435.4507535,
+    "ast_hash": "4202d872f9c5f63613ee3940cb412598",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetrics.kt": {
+    "mtime": 1798081435.4507535,
+    "ast_hash": "07a16b644795f22df006692614c36a4d",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkModels.kt": {
+    "mtime": 1798081435.4507535,
+    "ast_hash": "a9a21e65d53df8ab95d1868ddf78fbab",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPrompts.kt": {
+    "mtime": 1798081435.4507535,
+    "ast_hash": "f392185a4799898b017953d4e682a2c3",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt": {
+    "mtime": 1798081435.4507535,
+    "ast_hash": "f8f16de2e912cc1b5722df9233c91cd5",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt": {
+    "mtime": 1798081435.4507535,
+    "ast_hash": "8c65afb98edc760d1d4f2e8afdcc1b82",
+    "semantic_hash": ""
+  },
+  "core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunner.kt": {
+    "mtime": 1798081435.4517534,
+    "ast_hash": "471d5c46efb30b683fc613f35e12c74e",
+    "semantic_hash": ""
+  },
+  "core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt": {
+    "mtime": 1798081435.4517534,
+    "ast_hash": "b74f75e594d6f812da852cd3c5677070",
+    "semantic_hash": ""
+  },
+  "core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt": {
+    "mtime": 1798081435.4527888,
+    "ast_hash": "e0751e76fc3a9098583a82811093f0c6",
+    "semantic_hash": ""
+  },
+  "core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunnerTest.kt": {
+    "mtime": 1798081435.4527888,
+    "ast_hash": "5a2973213a8f73d3c0d2a895d96301a6",
+    "semantic_hash": ""
+  },
+  "docs/MODELS.md": {
+    "mtime": 1798081435.4527888,
+    "ast_hash": "3d787c1035c80e49b5f37ec69de817ec",
+    "semantic_hash": ""
+  },
   "core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt": {
     "mtime": 1798068294.1923745,
     "ast_hash": "357a614f3d286cb1c31f6efdbfefea10",
@@ -984,14 +1054,14 @@
     "ast_hash": "4254f0a668f248a7b0c7e666370d57df",
     "semantic_hash": ""
   },
-  "core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckFormatterAndPolicyTest.kt": {
-    "mtime": 1798080976.2504926,
-    "ast_hash": "6301cc3632dccef88b7c9b82d45af433",
-    "semantic_hash": ""
-  },
   "core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt": {
     "mtime": 1798080977.460975,
     "ast_hash": "ed7dc359d5141e5ca4b5d9af57d4b5cd",
+    "semantic_hash": ""
+  },
+  "core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckFormatterAndPolicyTest.kt": {
+    "mtime": 1798080976.2504926,
+    "ast_hash": "6301cc3632dccef88b7c9b82d45af433",
     "semantic_hash": ""
   },
   "core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt": {

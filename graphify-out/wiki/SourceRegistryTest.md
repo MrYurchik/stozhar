@@ -30,7 +30,7 @@
 
 ## Relationships
 
-- [OverpassEntry](OverpassEntry.md) (1 shared connections)
+- [Community 32](Community_32.md) (1 shared connections)
 
 ## Source Files
 

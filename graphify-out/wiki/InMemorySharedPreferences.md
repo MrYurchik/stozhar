@@ -1,31 +1,30 @@
 # InMemorySharedPreferences
 
-> 9 nodes · cohesion 0.40
+> 8 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **.enqueue()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **DownloadWork** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **String** (6 connections)
-- **.request()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.cancel()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.uniqueWorkName()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **Boolean** (2 connections)
-- **Context** (2 connections)
-- **ExistingWorkPolicy** (1 connections)
+- **StozharDatabaseMigrationTest** (6 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
+- **.queryFirstId()** (4 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
+- **.migration1To2CreatesFts5IndexAndBackfillsExistingPois()** (2 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
+- **StozharDatabaseMigrationTest.kt** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
+- **String** (1 connections)
+- **.deleteDatabaseFile()** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
+- **.migration2To3CreatesDownloadsTableAndKeepsPoiSearch()** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
+- **MigrationTestHelper** (1 connections)
 
 ## Relationships
 
-- [UpdateCheckWork](UpdateCheckWork.md) (2 shared connections)
+- [TransferSession](TransferSession.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 37 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 16 (94%)
+- INFERRED: 1 (6%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,37 +1,30 @@
 # PackUpdateCheckerTest
 
-> 15 nodes · cohesion 0.22
+> 9 nodes · cohesion 0.22
 
 ## Key Concepts
 
-- **DownloadCoordinator** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **String** (5 connections)
-- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.resume()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.cancel()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.enqueue()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.pause()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.retry()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **.setWifiOnly()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **Boolean** (2 connections)
-- **Flow** (2 connections)
-- **DownloadCoordinator.kt** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
-- **Context** (1 connections)
-- **List** (1 connections)
+- **Emergency Guide Content and Dual Verification (APP-404)** (6 connections) — `docs/guides-content.md`
+- **4. Dual verification record** (4 connections) — `docs/guides-content.md`
+- **1. Sources and metadata** (1 connections) — `docs/guides-content.md`
+- **2. How the text was captured** (1 connections) — `docs/guides-content.md`
+- **3. What each guide contains** (1 connections) — `docs/guides-content.md`
+- **5. Re-verifying** (1 connections) — `docs/guides-content.md`
+- **Findings recorded by the second pass (non-blocking)** (1 connections) — `docs/guides-content.md`
+- **Pass 1 — author check (2026-12-23)** (1 connections) — `docs/guides-content.md`
+- **Pass 2 — independent second-agent check (2026-12-23)** (1 connections) — `docs/guides-content.md`
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
-- [DownloadSpec](DownloadSpec.md) (1 shared connections)
+- [Emergency Guides Content](Emergency_Guides_Content.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- `docs/guides-content.md`
 
 ## Audit Trail
 
-- EXTRACTED: 49 (100%)
+- EXTRACTED: 17 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -13,13 +13,13 @@
 - **owner-build.md** (6 connections) — `docs/wiki/owner-build.md`
 - **sources-module.md** (6 connections) — `docs/wiki/sources-module.md`
 - **downloads-module.md** (5 connections) — `docs/wiki/downloads-module.md`
+- **local-ai.md** (5 connections) — `docs/wiki/local-ai.md`
 - **shelters.md** (5 connections) — `docs/wiki/shelters.md`
 - **ui-shell.md** (5 connections) — `docs/wiki/ui-shell.md`
 - **STATUS.md** (4 connections) — `docs/STATUS.md`
 - **database.md** (4 connections) — `docs/wiki/database.md`
 - **device-profile.md** (4 connections) — `docs/wiki/device-profile.md`
 - **graphify.md** (4 connections) — `docs/wiki/graphify.md`
-- **local-ai.md** (4 connections) — `docs/wiki/local-ai.md`
 - **SHELTERS.md** (3 connections) — `docs/SHELTERS.md`
 
 ## Relationships
@@ -59,7 +59,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 117 (100%)
+- EXTRACTED: 118 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
