@@ -35,8 +35,8 @@
 
 - [JniLlmBridge](JniLlmBridge.md) (6 shared connections)
 - [GenerationParams](GenerationParams.md) (5 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (5 shared connections)
-- [ControllerHarness](ControllerHarness.md) (4 shared connections)
+- [LlmModels.kt](LlmModels.kt.md) (5 shared connections)
+- [QueueDispatcher](QueueDispatcher.md) (4 shared connections)
 - [LlmEngine](LlmEngine.md) (3 shared connections)
 
 ## Source Files

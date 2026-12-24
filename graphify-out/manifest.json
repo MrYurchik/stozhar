@@ -15,8 +15,8 @@
     "semantic_hash": "287a9766da3c4b2fd5d3f22c6f57f9e6"
   },
   "docs/STATUS.md": {
-    "mtime": 1798084480.350451,
-    "ast_hash": "084779142972c5bb04a1fc8a44968d3a",
+    "mtime": 1798085273.270153,
+    "ast_hash": "1993e1fb4782a87c05815d298a9bad54",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -30,8 +30,8 @@
     "semantic_hash": "6b414987e6ac415de0055a79af564cf5"
   },
   "docs/wiki/architecture.md": {
-    "mtime": 1798082745.1017346,
-    "ast_hash": "480cccacf30c823eef4d7dade35a3f3e",
+    "mtime": 1798085273.270153,
+    "ast_hash": "e9cbce7eb63a8f55e745df8edaff9add",
     "semantic_hash": ""
   },
   "docs/wiki/data-sources.md": {
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/index.md": {
-    "mtime": 1798082745.102383,
-    "ast_hash": "cf62cb17514c4aa642cb0508525d7691",
+    "mtime": 1798085273.271153,
+    "ast_hash": "c3840192dd294f6a3e8a0b0c8c88d480",
     "semantic_hash": ""
   },
   "docs/wiki/workflow.md": {
@@ -190,8 +190,8 @@
     "semantic_hash": "6e74bba56dcd483804254adbc146f946"
   },
   "settings.gradle.kts": {
-    "mtime": 1798082747.3923998,
-    "ast_hash": "171a26676ce218a82885e6b8995d4d59",
+    "mtime": 1798085273.3901541,
+    "ast_hash": "0ffc96fec6bf0d05f93dc62261a8fc9a",
     "semantic_hash": ""
   },
   ".github/workflows/ci.yml": {
@@ -1169,6 +1169,41 @@
     "ast_hash": "68af061cf9c1a8f7a1eaba33d224c0b8",
     "semantic_hash": ""
   },
+  "core/zim/build.gradle.kts": {
+    "mtime": 1798085273.252153,
+    "ast_hash": "015c06baacd015879b86bd51730110ed",
+    "semantic_hash": ""
+  },
+  "core/zim/src/androidTest/kotlin/ua/stozhar/core/zim/ZimEngineInstrumentedTest.kt": {
+    "mtime": 1798085273.2531822,
+    "ast_hash": "c675c79ed7d2bba0cf5805bf68af9cee",
+    "semantic_hash": ""
+  },
+  "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt": {
+    "mtime": 1798085273.261153,
+    "ast_hash": "26aff1ba1b3a707af93077fb086f1d74",
+    "semantic_hash": ""
+  },
+  "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt": {
+    "mtime": 1798085273.265153,
+    "ast_hash": "470824f79214cd60e5fe743267192139",
+    "semantic_hash": ""
+  },
+  "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt": {
+    "mtime": 1798085273.265153,
+    "ast_hash": "b3d989450777102d38d54a7fd4aa0c85",
+    "semantic_hash": ""
+  },
+  "core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt": {
+    "mtime": 1798085273.268153,
+    "ast_hash": "e6ea7ceca0d5af373d941862dd7a23bb",
+    "semantic_hash": ""
+  },
+  "docs/wiki/zim-engine.md": {
+    "mtime": 1798085273.272153,
+    "ast_hash": "51dd58c651897086ff9a63af7e7b6fcf",
+    "semantic_hash": ""
+  },
   "feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt": {
     "mtime": 1798082991.8841681,
     "ast_hash": "2f2fb45cd04ef6ad431e684470381a90",
@@ -1180,8 +1215,8 @@
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngineStateController.kt": {
-    "mtime": 1798084112.3701468,
-    "ast_hash": "2241b80b17f27c53a99d68d207434cc2",
+    "mtime": 1798084785.6731262,
+    "ast_hash": "6a59bee780eeba412db3e0d65faaaf06",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt": {

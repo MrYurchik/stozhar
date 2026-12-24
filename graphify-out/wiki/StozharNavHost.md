@@ -1,4 +1,4 @@
-# MapScreenContent
+# StozharNavHost
 
 > 12 nodes · cohesion 0.19
 
@@ -19,10 +19,10 @@
 
 ## Relationships
 
-- [MapsforgeLayerHolder](MapsforgeLayerHolder.md) (1 shared connections)
-- [MapEngineState](MapEngineState.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [FakeArchiveHandle](FakeArchiveHandle.md) (1 shared connections)
+- [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
 - [AboutScreen](AboutScreen.md) (1 shared connections)
+- [HomeScreen.kt](HomeScreen.kt.md) (1 shared connections)
 
 ## Source Files
 

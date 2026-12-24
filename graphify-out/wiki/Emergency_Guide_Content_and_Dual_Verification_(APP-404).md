@@ -1,4 +1,4 @@
-# Emergency Guides Content
+# Emergency Guide Content and Dual Verification (APP-404)
 
 > 10 nodes · cohesion 0.22
 

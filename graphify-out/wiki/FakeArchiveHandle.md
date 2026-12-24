@@ -1,4 +1,4 @@
-# MapsforgeLayerHolder
+# FakeArchiveHandle
 
 > 4 nodes · cohesion 0.50
 
@@ -11,7 +11,7 @@
 
 ## Relationships
 
-- [MapScreenContent](MapScreenContent.md) (1 shared connections)
+- [StozharNavHost](StozharNavHost.md) (1 shared connections)
 
 ## Source Files
 

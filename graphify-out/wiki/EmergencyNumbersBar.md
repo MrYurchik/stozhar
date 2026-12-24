@@ -12,7 +12,7 @@
 
 ## Relationships
 
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [AboutScreen](AboutScreen.md) (1 shared connections)
 
 ## Source Files
 

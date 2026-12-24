@@ -1,32 +1,39 @@
 # MapEngineState
 
-> 9 nodes · cohesion 0.31
+> 12 nodes · cohesion 0.28
 
 ## Key Concepts
 
-- **StozharBottomBar()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- **BottomBarItem()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- **StozharTopLevelDestination** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt`
-- **StozharBottomBar.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- **Modifier** (2 connections)
-- **StozharDestination.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt`
-- **Boolean** (1 connections)
-- **List** (1 connections)
-- **String** (1 connections)
+- **.runDownload()** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.finish()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **DownloadWorker** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **WorkerListener** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.trySetForeground()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.onProgress()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.onState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **DownloadWorker.kt** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.doWork()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **Long** (3 connections)
+- **CoroutineWorker** (2 connections)
+- **ForegroundInfo** (1 connections)
 
 ## Relationships
 
-- [MapScreenContent](MapScreenContent.md) (1 shared connections)
+- [DownloadStore](DownloadStore.md) (4 shared connections)
+- [PauseControl](PauseControl.md) (3 shared connections)
+- [ControllerHarness](ControllerHarness.md) (2 shared connections)
+- [.run](run.md) (2 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
+- [PackState](PackState.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 23 (96%)
-- INFERRED: 1 (4%)
+- EXTRACTED: 53 (96%)
+- INFERRED: 2 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

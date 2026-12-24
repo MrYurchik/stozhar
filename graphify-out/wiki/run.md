@@ -1,10 +1,10 @@
-# .persistOutcome
+# .run
 
 > 16 nodes · cohesion 0.27
 
 ## Key Concepts
 
-- **.run()** (13 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **.run()** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **.persistOutcome()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunner.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunOutcome** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
@@ -24,8 +24,8 @@
 ## Relationships
 
 - [DownloadRunnerTest](DownloadRunnerTest.md) (5 shared connections)
-- [DownloadRecord](DownloadRecord.md) (4 shared connections)
-- [.runDownload](runDownload.md) (2 shared connections)
+- [DownloadStore](DownloadStore.md) (4 shared connections)
+- [MapEngineState](MapEngineState.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
@@ -36,8 +36,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 78 (96%)
-- INFERRED: 3 (4%)
+- EXTRACTED: 78 (95%)
+- INFERRED: 4 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

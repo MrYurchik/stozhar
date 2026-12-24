@@ -1,36 +1,36 @@
 # AboutScreen
 
-> 12 nodes · cohesion 0.38
+> 11 nodes · cohesion 0.45
 
 ## Key Concepts
 
-- **HomeScreen.kt** (10 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **ExportState** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **exportReport()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **HomeScreen()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **ExportReportButton()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **ExportStatusMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Modifier** (4 connections)
-- **Failed** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Saved** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Idle** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **InProgress** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
-- **Context** (1 connections)
+- **AboutScreen()** (10 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **AboutScreen.kt** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **Modifier** (6 connections)
+- **LicenseCard()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **SourceCard()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **AboutSection()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **AboutHeader()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **LinkErrorMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **rememberAppVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- **String** (3 connections)
+- **AppVersion** (1 connections)
 
 ## Relationships
 
-- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (2 shared connections)
-- [ReportExporter](ReportExporter.md) (1 shared connections)
-- [MapScreenContent](MapScreenContent.md) (1 shared connections)
+- [SectionPlaceholderScreen](SectionPlaceholderScreen.md) (2 shared connections)
+- [formatAppVersion](formatAppVersion.md) (2 shared connections)
+- [EmergencyNumbersBar](EmergencyNumbersBar.md) (1 shared connections)
+- [StozharNavHost](StozharNavHost.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 52 (93%)
-- INFERRED: 4 (7%)
+- EXTRACTED: 50 (89%)
+- INFERRED: 6 (11%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,4 +1,4 @@
-# PackUpdateInfo.kt
+# SectionPlaceholderScreen
 
 > 9 nodes · cohesion 0.28
 
@@ -16,8 +16,8 @@
 
 ## Relationships
 
-- [SourceEntry](SourceEntry.md) (2 shared connections)
 - [AboutScreen](AboutScreen.md) (2 shared connections)
+- [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
 
 ## Source Files
 

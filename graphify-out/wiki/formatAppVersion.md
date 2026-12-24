@@ -1,4 +1,4 @@
-# GeoPoint
+# formatAppVersion
 
 > 10 nodes · cohesion 0.27
 
@@ -17,7 +17,7 @@
 
 ## Relationships
 
-- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [AboutScreen](AboutScreen.md) (2 shared connections)
 
 ## Source Files
 
