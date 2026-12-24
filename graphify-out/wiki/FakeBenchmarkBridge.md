@@ -1,44 +1,27 @@
 # FakeBenchmarkBridge
 
-> 16 nodes · cohesion 0.25
+> 5 nodes · cohesion 0.90
 
 ## Key Concepts
 
-- **HuggingFaceAdapter** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.check()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HuggingFaceEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **.fetchJson()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.resolveUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.treeUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HuggingFaceAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.parseIsoInstant()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.revisionUrl()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HttpUrl** (4 connections)
-- **String** (4 connections)
-- **Instant** (1 connections)
-- **LfsDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **RevisionDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **TreeItemDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **T** (1 connections)
+- **DownloadNotifications.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **resolveFailureMessage()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **FailureMessage** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **Http** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **Resource** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
 
 ## Relationships
 
-- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
-- [.fetchRange](fetchRange.md) (3 shared connections)
-- [BenchmarkActivity](BenchmarkActivity.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
-- [BenchmarkRunner](BenchmarkRunner.md) (1 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
+- [PackState](PackState.md) (3 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 69 (96%)
-- INFERRED: 3 (4%)
+- EXTRACTED: 23 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

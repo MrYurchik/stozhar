@@ -1,6 +1,6 @@
 # PackState
 
-> 23 nodes · cohesion 0.15
+> 22 nodes · cohesion 0.15
 
 ## Key Concepts
 
@@ -13,28 +13,27 @@
 - **String** (6 connections)
 - **.progressNotificationId()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
 - **.progressText()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.resultContentIntent()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
 - **.resultNotificationId()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
-- **.resultContentIntent()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **Context** (3 connections)
 - **Long** (3 connections)
 - **.onState()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.canPostNotifications()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **Notification** (3 connections)
 - **Int** (2 connections)
-- **Notification** (2 connections)
+- **PendingIntent** (2 connections)
 - **.createChannel()** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
 - **Boolean** (1 connections)
-- **Context** (1 connections)
 - **ForegroundInfo** (1 connections)
 - **PackState.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
 - **NotificationManagerCompat** (1 connections)
-- **PendingIntent** (1 connections)
 
 ## Relationships
 
-- [DownloadRecord](DownloadRecord.md) (6 shared connections)
-- [resolveFailureMessage](resolveFailureMessage.md) (3 shared connections)
+- [DownloadStore](DownloadStore.md) (6 shared connections)
+- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (3 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 - [.persistOutcome](persistOutcome.md) (1 shared connections)
@@ -50,7 +49,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 98 (99%)
+- EXTRACTED: 101 (99%)
 - INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 

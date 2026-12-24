@@ -25,8 +25,8 @@
 
 ## Relationships
 
-- [HuggingFaceAdapter](HuggingFaceAdapter.md) (3 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 

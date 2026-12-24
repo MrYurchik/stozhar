@@ -1,52 +1,63 @@
 # DownloadRecord
 
-> 21 nodes · cohesion 0.15
+> 56 nodes · cohesion 0.06
 
 ## Key Concepts
 
-- **DownloadRecord** (33 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **DownloadStore** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
+- **RoomDownloadStore** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **DownloadDao** (11 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **DownloadEntity** (8 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt`
+- **DownloadResumeInstrumentedTest** (8 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
+- **.resumesAfterProcessDeathWithRealRoomStoreAndInstallsVerifiedFile()** (8 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
+- **String** (8 connections)
 - **String** (6 connections)
-- **fromSpec()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.updateAttempts()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.updateState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.find()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.updateProgress()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **Long** (3 connections)
-- **DownloadRecord.kt** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **.toSpec()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- **.delete()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **.upsert()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **Flow** (2 connections)
-- **Float** (1 connections)
-- **Long** (1 connections)
-- **DownloadStore.kt** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
-- **Int** (1 connections)
-- **List** (1 connections)
+- **decodeMirrors()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **encodeMirrors()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **RoomDownloadStore.kt** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **.observe()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **toRecord()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **.bundledEntry()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **.observe()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **.observeAll()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **.updateAttempts()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **.updateState()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **.find()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **.updateAttempts()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **.updateState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **toEntity()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **RoomDownloadStoreMappingTest** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
+- **SourceAdaptersTest** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **.find()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- *... and 31 more nodes in this community*
 
 ## Relationships
 
-- [RoomDownloadStore](RoomDownloadStore.md) (7 shared connections)
-- [PackState](PackState.md) (6 shared connections)
-- [.persistOutcome](persistOutcome.md) (4 shared connections)
-- [.runDownload](runDownload.md) (4 shared connections)
-- [InMemoryDownloadStore](InMemoryDownloadStore.md) (3 shared connections)
-- [DownloadCoordinator](DownloadCoordinator.md) (2 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (2 shared connections)
+- [DownloadStore](DownloadStore.md) (7 shared connections)
+- [PackState](PackState.md) (2 shared connections)
+- [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
+- [Community 32](Community_32.md) (2 shared connections)
+- [TransferSession](TransferSession.md) (1 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStore.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt`
+- `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 93 (98%)
-- INFERRED: 2 (2%)
+- EXTRACTED: 188 (90%)
+- INFERRED: 20 (10%)
 - AMBIGUOUS: 0 (0%)
 
 ---

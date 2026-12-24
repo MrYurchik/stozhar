@@ -1,4 +1,4 @@
-# HuggingFaceAdapter
+# PackUpdateInfo
 
 > 16 nodes · cohesion 0.25
 
@@ -23,11 +23,11 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (4 shared connections)
-- [SourceEntry](SourceEntry.md) (3 shared connections)
+- [.fetchRange](fetchRange.md) (4 shared connections)
+- [Community 32](Community_32.md) (3 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
 
 ## Source Files
 

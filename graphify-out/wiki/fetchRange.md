@@ -1,6 +1,6 @@
 # .fetchRange
 
-> 23 nodes · cohesion 0.23
+> 26 nodes · cohesion 0.19
 
 ## Key Concepts
 
@@ -14,10 +14,12 @@
 - **.notModified()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.conditionalHeaders()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **String** (8 connections)
+- **SourceAdapter** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **parseHttpDate()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **HttpFileSourceAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **contentRangeTotal()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **normalizeEtag()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **SourceAdapter.kt** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **.`normalizes etags and parses http dates`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
@@ -27,17 +29,17 @@
 - **Response** (2 connections)
 - **HttpUrl** (1 connections)
 - **Instant** (1 connections)
+- *... and 1 more nodes in this community*
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (7 shared connections)
-- [BenchmarkActivity](BenchmarkActivity.md) (6 shared connections)
-- [PackVersion](PackVersion.md) (6 shared connections)
-- [SourceCheckException](SourceCheckException.md) (6 shared connections)
-- [SourceEntry](SourceEntry.md) (3 shared connections)
-- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (3 shared connections)
-- [BenchmarkRunner](BenchmarkRunner.md) (2 shared connections)
-- [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
+- [SourceVersion](SourceVersion.md) (8 shared connections)
+- [Community 32](Community_32.md) (7 shared connections)
+- [PackVersion](PackVersion.md) (7 shared connections)
+- [SourceCheckException](SourceCheckException.md) (7 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (4 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [BenchmarkModels.kt](BenchmarkModels.kt.md) (2 shared connections)
 
 ## Source Files
 
@@ -48,8 +50,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 124 (83%)
-- INFERRED: 25 (17%)
+- EXTRACTED: 136 (84%)
+- INFERRED: 25 (16%)
 - AMBIGUOUS: 0 (0%)
 
 ---
