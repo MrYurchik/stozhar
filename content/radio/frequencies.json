@@ -1,0 +1,2105 @@
+{
+  "schema_version": 1,
+  "source": {
+    "publisher": "Суспільне Мовлення",
+    "title": "Залишаймося на зв’язку: частоти Українського Радіо та соцмережі Суспільного в регіонах",
+    "url": "https://corp.suspilne.media/novyny/54406-zalyshajmosya-na-zvyazku-chastoty-ukrayinskogo-radio-ta-sotsmerezhi-suspilnogo-v-regionakh",
+    "published_at": "2025-10-22",
+    "modified_at": "2026-02-03",
+    "retrieved_at": "2026-12-25",
+    "snapshot_file": "source-snapshot.txt",
+    "snapshot_sha256": "cff33099d8d27a045b861eea2c0721e9de4905225d4b437a0e4fe97318e652ae",
+    "omitted": [
+      {
+        "line": "Кривий Ріг — 90, FM",
+        "reason": "Incomplete frequency in the source (missing fractional digit); omitted instead of guessing."
+      }
+    ]
+  },
+  "channels": [
+    {
+      "id": "ukrainske_radio",
+      "name": "Українське Радіо"
+    },
+    {
+      "id": "promin",
+      "name": "Радіо Промінь"
+    },
+    {
+      "id": "kultura",
+      "name": "Радіо Культура"
+    }
+  ],
+  "oblasts": [
+    {
+      "id": "kyiv",
+      "name": "Київ та область",
+      "center": "Київ",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Київ (та центральна частина області)",
+          "frequency_mhz": 105.0,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Березань",
+          "frequency_mhz": 92.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Біла Церква",
+          "frequency_mhz": 106.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Богуслав (с. Дибинці)",
+          "frequency_mhz": 88.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Іванків",
+          "frequency_mhz": 95.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Кагарлик",
+          "frequency_mhz": 90.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Славутич",
+          "frequency_mhz": 106.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Тетіїв",
+          "frequency_mhz": 102.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Київ",
+          "frequency_mhz": 97.2,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Біла Церква",
+          "frequency_mhz": 91.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Київ",
+          "frequency_mhz": 97.6,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Дибинці (Богуслав)",
+          "frequency_mhz": 101.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Біла Церква",
+          "frequency_mhz": 106.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Тетіїв",
+          "frequency_mhz": 104.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Яготин",
+          "frequency_mhz": 93.5,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "vinnytska",
+      "name": "Вінницька область",
+      "center": "Вінниця",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Вінниця",
+          "frequency_mhz": 88.6,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Погребище",
+          "frequency_mhz": 105.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Ободівка",
+          "frequency_mhz": 105.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Великий Митник",
+          "frequency_mhz": 96.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Гайсин",
+          "frequency_mhz": 102.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Іллінці",
+          "frequency_mhz": 107.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Крижопіль",
+          "frequency_mhz": 106.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Могилів-Подільський",
+          "frequency_mhz": 104.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Муровані Курилівці",
+          "frequency_mhz": 106.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Немирів",
+          "frequency_mhz": 102.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Тульчин",
+          "frequency_mhz": 105.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Чернівці",
+          "frequency_mhz": 102.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Чечельник",
+          "frequency_mhz": 107.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Ямпіль",
+          "frequency_mhz": 101.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Вінниця",
+          "frequency_mhz": 100.3,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Могилів-Подільський",
+          "frequency_mhz": 99.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Вінниця",
+          "frequency_mhz": 100.9,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Піщанка",
+          "frequency_mhz": 104.1,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "volynska",
+      "name": "Волинська область",
+      "center": "Луцьк",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Луцьк",
+          "frequency_mhz": 88.3,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Горохів",
+          "frequency_mhz": 106.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Ковель",
+          "frequency_mhz": 91.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Кортеліси",
+          "frequency_mhz": 88.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Любешів",
+          "frequency_mhz": 107.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Нововолинськ",
+          "frequency_mhz": 100.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Камінь-Каширський",
+          "frequency_mhz": 105.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Олика",
+          "frequency_mhz": 89.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Цумань",
+          "frequency_mhz": 100.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Шацьк",
+          "frequency_mhz": 101.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Луцьк",
+          "frequency_mhz": 107.3,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Горохів",
+          "frequency_mhz": 105.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Ковель",
+          "frequency_mhz": 103.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Нововолинськ",
+          "frequency_mhz": 101.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Шацьк",
+          "frequency_mhz": 97.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Луцьк",
+          "frequency_mhz": 101.9,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Ковель",
+          "frequency_mhz": 88.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Любешів",
+          "frequency_mhz": 105.2,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "dnipropetrovska",
+      "name": "Дніпропетровська область",
+      "center": "Дніпро",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Дніпро",
+          "frequency_mhz": 88.1,
+          "oblast_center": true,
+          "note": "станом на кінець листопада 2025 р."
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Жовті Води",
+          "frequency_mhz": 88.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Павлоград",
+          "frequency_mhz": 104.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Нікополь",
+          "frequency_mhz": 106.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Орли",
+          "frequency_mhz": 99.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Дніпро",
+          "frequency_mhz": 104.8,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Кривий Ріг",
+          "frequency_mhz": 98.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Нікополь",
+          "frequency_mhz": 101.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Павлоград",
+          "frequency_mhz": 100.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Дніпро",
+          "frequency_mhz": 88.1,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Кривий Ріг",
+          "frequency_mhz": 90.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Павлоград",
+          "frequency_mhz": 107.1,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "donetska",
+      "name": "Донецька область",
+      "center": "Краматорськ",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Краматорськ",
+          "frequency_mhz": 90.4,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Покровськ",
+          "frequency_mhz": 98.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Краматорськ",
+          "frequency_mhz": 100.3,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Краматорськ",
+          "frequency_mhz": 91.3,
+          "oblast_center": true
+        }
+      ]
+    },
+    {
+      "id": "zhytomyrska",
+      "name": "Житомирська область",
+      "center": "Житомир",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Житомир (та центральна частина області)",
+          "frequency_mhz": 90.6,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Бердичів",
+          "frequency_mhz": 107.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Звягель",
+          "frequency_mhz": 89.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Овруч",
+          "frequency_mhz": 104.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Олевськ",
+          "frequency_mhz": 100.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Попільня",
+          "frequency_mhz": 89.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Брусилів",
+          "frequency_mhz": 92.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Баранівка",
+          "frequency_mhz": 88.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Ружин",
+          "frequency_mhz": 96.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Любар",
+          "frequency_mhz": 102.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Житомир",
+          "frequency_mhz": 105.6,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Дубовий Гай",
+          "frequency_mhz": 94.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Народичі",
+          "frequency_mhz": 98.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Житомир",
+          "frequency_mhz": 90.6,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Ємільчине",
+          "frequency_mhz": 97.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Олевськ",
+          "frequency_mhz": 101.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Звягель",
+          "frequency_mhz": 103.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Романів",
+          "frequency_mhz": 105.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Хорошів",
+          "frequency_mhz": 99.6,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "zakarpatska",
+      "name": "Закарпатська область",
+      "center": "Ужгород",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Ужгород",
+          "frequency_mhz": 107.2,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Біловарці",
+          "frequency_mhz": 105.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Великий Березний",
+          "frequency_mhz": 104.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Нижні Ворота",
+          "frequency_mhz": 105.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Нижній Студений",
+          "frequency_mhz": 107.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Добрянське",
+          "frequency_mhz": 100.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Міжгір’я",
+          "frequency_mhz": 106.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Мукачево",
+          "frequency_mhz": 97.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Рахів",
+          "frequency_mhz": 102.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Хуст",
+          "frequency_mhz": 101.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Ужгород",
+          "frequency_mhz": 103.0,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Рахів",
+          "frequency_mhz": 91.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Ужгород",
+          "frequency_mhz": 93.6,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Хуст",
+          "frequency_mhz": 106.8,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "zaporizka",
+      "name": "Запорізька область",
+      "center": "Запоріжжя",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Запоріжжя",
+          "frequency_mhz": 103.7,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Запоріжжя",
+          "frequency_mhz": 106.2,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Запоріжжя",
+          "frequency_mhz": 87.8,
+          "oblast_center": true
+        }
+      ]
+    },
+    {
+      "id": "ivano-frankivska",
+      "name": "Івано-Франківська область",
+      "center": "Івано-Франківськ",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Івано-Франківськ",
+          "frequency_mhz": 100.4,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Верховина",
+          "frequency_mhz": 103.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Калуш",
+          "frequency_mhz": 100.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Косів",
+          "frequency_mhz": 100.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Яремче",
+          "frequency_mhz": 100.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Івано-Франківськ",
+          "frequency_mhz": 88.8,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Калуш",
+          "frequency_mhz": 90.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Яремче",
+          "frequency_mhz": 104.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Івано-Франківськ",
+          "frequency_mhz": 91.0,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Верховина",
+          "frequency_mhz": 101.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Долина",
+          "frequency_mhz": 106.6,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "kirovohradska",
+      "name": "Кіровоградська область",
+      "center": "Кропивницький",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Кропивницький",
+          "frequency_mhz": 91.2,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Олександрія",
+          "frequency_mhz": 87.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Гайворон",
+          "frequency_mhz": 106.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Добровеличківка",
+          "frequency_mhz": 90.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Долинська",
+          "frequency_mhz": 104.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Новомиргород",
+          "frequency_mhz": 89.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Новоукраїнка",
+          "frequency_mhz": 104.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Петрове",
+          "frequency_mhz": 105.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Світловодськ",
+          "frequency_mhz": 99.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Смоліне",
+          "frequency_mhz": 101.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Благовіщенське",
+          "frequency_mhz": 107.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Голованівськ",
+          "frequency_mhz": 97.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Благовіщенське",
+          "frequency_mhz": 104.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Кропивницький",
+          "frequency_mhz": 88.7,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Олександрія",
+          "frequency_mhz": 101.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Благовіщенське",
+          "frequency_mhz": 90.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Гайворон",
+          "frequency_mhz": 107.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Олександрія",
+          "frequency_mhz": 105.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Кропивницький",
+          "frequency_mhz": 91.8,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Світловодськ",
+          "frequency_mhz": 94.8,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "lvivska",
+      "name": "Львівська область",
+      "center": "Львів",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Львів",
+          "frequency_mhz": 103.3,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Борислав",
+          "frequency_mhz": 93.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Бориня",
+          "frequency_mhz": 90.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Броди",
+          "frequency_mhz": 104.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Верхнє",
+          "frequency_mhz": 91.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Добромиль",
+          "frequency_mhz": 105.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Задільське",
+          "frequency_mhz": 91.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Козьова",
+          "frequency_mhz": 105.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Красне",
+          "frequency_mhz": 100.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Лімна",
+          "frequency_mhz": 104.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Новий Розділ",
+          "frequency_mhz": 92.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Підбуж",
+          "frequency_mhz": 88.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Підгородці",
+          "frequency_mhz": 105.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Сколе",
+          "frequency_mhz": 103.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Славське",
+          "frequency_mhz": 100.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Старий Самбір",
+          "frequency_mhz": 100.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Турка",
+          "frequency_mhz": 106.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Червоне",
+          "frequency_mhz": 102.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Шептицький",
+          "frequency_mhz": 98.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Ясениця",
+          "frequency_mhz": 91.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Львів",
+          "frequency_mhz": 102.5,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Львів",
+          "frequency_mhz": 103.9,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Добромиль",
+          "frequency_mhz": 92.5,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "mykolaivska",
+      "name": "Миколаївська область",
+      "center": "Миколаїв",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Миколаїв",
+          "frequency_mhz": 92.0,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Первомайськ",
+          "frequency_mhz": 105.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Вознесенськ",
+          "frequency_mhz": 92.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Баштанка",
+          "frequency_mhz": 98.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Новий Буг",
+          "frequency_mhz": 103.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Миколаїв",
+          "frequency_mhz": 88.8,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Красне",
+          "frequency_mhz": 105.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Миколаїв",
+          "frequency_mhz": 100.1,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Первомайськ",
+          "frequency_mhz": 92.2,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "odeska",
+      "name": "Одеська область",
+      "center": "Одеса",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Одеса",
+          "frequency_mhz": 91.4,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Березівка",
+          "frequency_mhz": 105.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Болград",
+          "frequency_mhz": 105.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Велика Михайлівка",
+          "frequency_mhz": 104.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Кам’янське",
+          "frequency_mhz": 103.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Кодима",
+          "frequency_mhz": 102.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Подільськ",
+          "frequency_mhz": 103.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Рені",
+          "frequency_mhz": 105.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Бессарабське",
+          "frequency_mhz": 99.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Миколаївка",
+          "frequency_mhz": 106.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Петровірівка",
+          "frequency_mhz": 100.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Сарата",
+          "frequency_mhz": 107.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Роздільна",
+          "frequency_mhz": 88.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Любашівка",
+          "frequency_mhz": 94.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Одеса",
+          "frequency_mhz": 88.5,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Білгород-Дністровський",
+          "frequency_mhz": 97.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Болград",
+          "frequency_mhz": 96.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Березівка",
+          "frequency_mhz": 104.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Ковбасова Поляна",
+          "frequency_mhz": 106.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Рені",
+          "frequency_mhz": 97.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Білгород-Дністровський",
+          "frequency_mhz": 93.9,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "poltavska",
+      "name": "Полтавська область",
+      "center": "Полтава",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Полтава",
+          "frequency_mhz": 101.8,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Гадяч",
+          "frequency_mhz": 103.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Зіньків",
+          "frequency_mhz": 102.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Гребінка",
+          "frequency_mhz": 101.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Іскрівка",
+          "frequency_mhz": 101.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Карлівка",
+          "frequency_mhz": 106.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Красногорівка",
+          "frequency_mhz": 106.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Кременчук",
+          "frequency_mhz": 100.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Лелюхівка",
+          "frequency_mhz": 107.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Лохвиця",
+          "frequency_mhz": 105.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Лубни",
+          "frequency_mhz": 100.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Полтава",
+          "frequency_mhz": 100.0,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Гадяч",
+          "frequency_mhz": 105.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Красногорівка",
+          "frequency_mhz": 105.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Кременчук",
+          "frequency_mhz": 96.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Лубни",
+          "frequency_mhz": 102.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Миргород",
+          "frequency_mhz": 92.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Полтава",
+          "frequency_mhz": 89.5,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Гадяч",
+          "frequency_mhz": 102.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Зіньків",
+          "frequency_mhz": 106.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Іскрівка",
+          "frequency_mhz": 98.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Красногорівка",
+          "frequency_mhz": 104.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Кременчук",
+          "frequency_mhz": 99.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Лубни",
+          "frequency_mhz": 98.2,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "rivnenska",
+      "name": "Рівненська область",
+      "center": "Рівне",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Рівне",
+          "frequency_mhz": 87.8,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Дубровиця",
+          "frequency_mhz": 106.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Зарічне",
+          "frequency_mhz": 103.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Копань",
+          "frequency_mhz": 102.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Корець",
+          "frequency_mhz": 107.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Кургани",
+          "frequency_mhz": 104.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Рівне",
+          "frequency_mhz": 103.0,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Вараш",
+          "frequency_mhz": 101.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Дубровиця",
+          "frequency_mhz": 99.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Зарічне",
+          "frequency_mhz": 104.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Острог",
+          "frequency_mhz": 107.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Рівне",
+          "frequency_mhz": 99.2,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Дубровиця",
+          "frequency_mhz": 105.3,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "sumska",
+      "name": "Сумська область",
+      "center": "Суми",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Суми",
+          "frequency_mhz": 97.5,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Білопілля",
+          "frequency_mhz": 91.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Конотоп",
+          "frequency_mhz": 104.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Лебедин",
+          "frequency_mhz": 104.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Миропілля",
+          "frequency_mhz": 101.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Нова Слобода",
+          "frequency_mhz": 107.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Охтирка",
+          "frequency_mhz": 88.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Тростянець",
+          "frequency_mhz": 104.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Шостка",
+          "frequency_mhz": 107.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Суми",
+          "frequency_mhz": 91.3,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Охтирка",
+          "frequency_mhz": 99.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Шостка",
+          "frequency_mhz": 106.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Суми",
+          "frequency_mhz": 88.1,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Білопілля",
+          "frequency_mhz": 91.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Шостка",
+          "frequency_mhz": 105.3,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "ternopilska",
+      "name": "Тернопільська область",
+      "center": "Тернопіль",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Тернопіль",
+          "frequency_mhz": 87.7,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Бережани",
+          "frequency_mhz": 103.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Підзамочок",
+          "frequency_mhz": 102.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Кременець",
+          "frequency_mhz": 107.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Горішня Вигнанка",
+          "frequency_mhz": 101.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Шумськ",
+          "frequency_mhz": 101.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Тернопіль",
+          "frequency_mhz": 101.5,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Тернопіль",
+          "frequency_mhz": 94.4,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Шумськ",
+          "frequency_mhz": 91.4,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "kharkivska",
+      "name": "Харківська область",
+      "center": "Харків",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Харків",
+          "frequency_mhz": 106.1,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Великий Бурлук",
+          "frequency_mhz": 105.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Зачепилівка",
+          "frequency_mhz": 103.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Кегичівка",
+          "frequency_mhz": 104.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Краснокутськ",
+          "frequency_mhz": 91.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Берестин",
+          "frequency_mhz": 107.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Лозова",
+          "frequency_mhz": 106.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Златопіль",
+          "frequency_mhz": 102.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Барвінкове",
+          "frequency_mhz": 93.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Богодухів",
+          "frequency_mhz": 96.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Ізюм",
+          "frequency_mhz": 102.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Харків",
+          "frequency_mhz": 100.5,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Зачепилівка",
+          "frequency_mhz": 91.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Кегичівка",
+          "frequency_mhz": 87.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Берестин",
+          "frequency_mhz": 100.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Ізюм",
+          "frequency_mhz": 106.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Великий Бурлук",
+          "frequency_mhz": 99.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Лозова",
+          "frequency_mhz": 99.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Харків",
+          "frequency_mhz": 91.6,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Зміїв",
+          "frequency_mhz": 103.3,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "khersonska",
+      "name": "Херсонська область",
+      "center": "Херсон",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Херсон",
+          "frequency_mhz": 100.6,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Високе",
+          "frequency_mhz": 95.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Високопілля",
+          "frequency_mhz": 103.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Херсон",
+          "frequency_mhz": 88.1,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Херсон",
+          "frequency_mhz": 105.6,
+          "oblast_center": true
+        }
+      ]
+    },
+    {
+      "id": "khmelnytska",
+      "name": "Хмельницька область",
+      "center": "Хмельницький",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Хмельницький",
+          "frequency_mhz": 104.6,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Волочиськ",
+          "frequency_mhz": 100.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Кам'янець-Подільський",
+          "frequency_mhz": 101.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Славута",
+          "frequency_mhz": 104.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Старокостянтинів",
+          "frequency_mhz": 104.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Хмельницький",
+          "frequency_mhz": 102.1,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Камʼянець-Подільський",
+          "frequency_mhz": 102.8,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "cherkaska",
+      "name": "Черкаська область",
+      "center": "Черкаси",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Черкаси",
+          "frequency_mhz": 91.4,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Буки",
+          "frequency_mhz": 106.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Канів",
+          "frequency_mhz": 88.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Умань",
+          "frequency_mhz": 100.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Чигирин",
+          "frequency_mhz": 101.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Шпола",
+          "frequency_mhz": 105.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Тальне",
+          "frequency_mhz": 105.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Черкаси",
+          "frequency_mhz": 98.6,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Жашків",
+          "frequency_mhz": 105.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Умань",
+          "frequency_mhz": 102.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Черкаси",
+          "frequency_mhz": 88.3,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Сміла",
+          "frequency_mhz": 90.3,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Умань",
+          "frequency_mhz": 91.1,
+          "oblast_center": false
+        }
+      ]
+    },
+    {
+      "id": "chernivetska",
+      "name": "Чернівецька область",
+      "center": "Чернівці",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Чернівці",
+          "frequency_mhz": 91.8,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Новодністровськ",
+          "frequency_mhz": 106.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Путила",
+          "frequency_mhz": 107.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Чернівці",
+          "frequency_mhz": 105.0,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Чернівці",
+          "frequency_mhz": 98.3,
+          "oblast_center": true
+        }
+      ]
+    },
+    {
+      "id": "chernihivska",
+      "name": "Чернігівська область",
+      "center": "Чернігів",
+      "frequencies": [
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Чернігів",
+          "frequency_mhz": 88.7,
+          "oblast_center": true
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Ніжин",
+          "frequency_mhz": 92.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Прилуки",
+          "frequency_mhz": 105.7,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Бахмач",
+          "frequency_mhz": 91.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Новгород-Сіверський",
+          "frequency_mhz": 101.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Холми",
+          "frequency_mhz": 106.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Сосниця",
+          "frequency_mhz": 103.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Короп",
+          "frequency_mhz": 101.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Варва",
+          "frequency_mhz": 104.4,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Мена",
+          "frequency_mhz": 88.1,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Сновськ",
+          "frequency_mhz": 103.8,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Козелець",
+          "frequency_mhz": 88.0,
+          "oblast_center": false
+        },
+        {
+          "channel": "ukrainske_radio",
+          "settlement": "Семенівка",
+          "frequency_mhz": 99.5,
+          "oblast_center": false
+        },
+        {
+          "channel": "promin",
+          "settlement": "Чернігів",
+          "frequency_mhz": 91.4,
+          "oblast_center": true
+        },
+        {
+          "channel": "promin",
+          "settlement": "Ніжин",
+          "frequency_mhz": 102.2,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Чернігів",
+          "frequency_mhz": 98.2,
+          "oblast_center": true
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Прилуки",
+          "frequency_mhz": 98.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Ніжин",
+          "frequency_mhz": 90.9,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Козелець",
+          "frequency_mhz": 99.6,
+          "oblast_center": false
+        },
+        {
+          "channel": "kultura",
+          "settlement": "Холми",
+          "frequency_mhz": 101.2,
+          "oblast_center": false
+        }
+      ]
+    }
+  ]
+}

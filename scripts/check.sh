@@ -59,6 +59,15 @@ PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover \
     -s "${REPO_ROOT}/content/guides/tools/tests" \
     -t "${REPO_ROOT}/content/guides/tools"
 
+echo "==> Radio directory verification"
+PYTHONDONTWRITEBYTECODE=1 python3 \
+    "${REPO_ROOT}/content/radio/tools/verify_radio.py"
+
+echo "==> Radio directory verifier unit tests"
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover \
+    -s "${REPO_ROOT}/content/radio/tools/tests" \
+    -t "${REPO_ROOT}/content/radio/tools"
+
 echo "==> deploy-local.sh activity-filter self-test"
 "${REPO_ROOT}/scripts/deploy-local.sh" --self-test
 

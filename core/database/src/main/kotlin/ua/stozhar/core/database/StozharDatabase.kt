@@ -9,9 +9,11 @@ import androidx.sqlite.driver.bundled.BundledSQLiteDriver
 import ua.stozhar.core.database.dao.DownloadDao
 import ua.stozhar.core.database.dao.GuideDao
 import ua.stozhar.core.database.dao.PoiDao
+import ua.stozhar.core.database.dao.RadioFrequencyDao
 import ua.stozhar.core.database.entity.DownloadEntity
 import ua.stozhar.core.database.entity.GuideEntity
 import ua.stozhar.core.database.entity.PoiEntity
+import ua.stozhar.core.database.entity.RadioFrequencyEntity
 import ua.stozhar.core.database.fts.GuideFts5Callback
 import ua.stozhar.core.database.fts.PoiFts5Callback
 import ua.stozhar.core.database.migration.DatabaseMigrations
@@ -24,6 +26,7 @@ import ua.stozhar.core.database.migration.DatabaseMigrations
  * - version 2: FTS5 search index (`pois_fts`) with sync triggers over `pois`.
  * - version 3: `downloads` table with the durable state of pack downloads.
  * - version 4: `guides` table and FTS5 search index (`guides_fts`) for offline guides.
+ * - version 5: `radio_frequencies` table for the offline Ukrainian Radio directory.
  *
  * Room has no FTS5 entity annotations, so the virtual tables and triggers are
  * created by [PoiFts5Callback] / [GuideFts5Callback] on a fresh install and by
@@ -34,7 +37,7 @@ import ua.stozhar.core.database.migration.DatabaseMigrations
  * same SQLite build with FTS5 enabled instead of relying on the OS version.
  */
 @Database(
-    entities = [PoiEntity::class, DownloadEntity::class, GuideEntity::class],
+    entities = [PoiEntity::class, DownloadEntity::class, GuideEntity::class, RadioFrequencyEntity::class],
     version = StozharDatabase.VERSION,
     exportSchema = true,
 )
@@ -46,12 +49,14 @@ abstract class StozharDatabase : RoomDatabase() {
 
     abstract fun guideDao(): GuideDao
 
+    abstract fun radioFrequencyDao(): RadioFrequencyDao
+
     companion object {
         /** Default database file name on the device. */
         const val NAME = "stozhar.db"
 
         /** Current schema version; see the class documentation for the history. */
-        const val VERSION = 4
+        const val VERSION = 5
 
         /**
          * Returns a builder wired with the bundled SQLite driver, every known

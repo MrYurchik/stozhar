@@ -43,11 +43,12 @@
     <string name="compass_unavailable_tips_title">Як орієнтуватися без компаса</string>
     <string name="compass_unavailable_tips_body">Використовуйте орієнтири на карті, напрямок сонця (вдень воно на півдні близько полудня) або Полярну зірку вночі. Також можуть допомогти помітні споруди, дороги та рельєф місцевості.</string>
 
-    <!-- Tools tab switcher (APP-502, APP-503, APP-504) -->
+    <!-- Tools tab switcher (APP-502, APP-503, APP-504, APP-505) -->
     <string name="tools_tab_compass">Компас</string>
     <string name="tools_tab_flashlight">Ліхтарик</string>
     <string name="tools_tab_coordinates">Координати</string>
     <string name="tools_tab_battery">Економія</string>
+    <string name="tools_tab_radio">Радіо</string>
 
     <!-- Flashlight & SOS Morse tool (APP-502) -->
     <string name="flashlight_title">Ліхтарик і SOS</string>
@@ -110,4 +111,29 @@
     <string name="battery_saver_effect_animations_body">Переходи між екранами та вкладками відбуваються миттєво, без анімації.</string>
     <string name="battery_saver_effect_ai_title">Локальний ШІ вимкнено</string>
     <string name="battery_saver_effect_ai_body">Локальний помічник не завантажує модель і не відповідає на запити, поки режим увімкнено.</string>
+
+    <!-- Regional radio frequencies directory (APP-505) -->
+    <string name="radio_directory_title">Радіодовідник</string>
+    <string name="radio_directory_subtitle">Частоти Українського Радіо по областях. Працює без інтернету.</string>
+    <string name="radio_source_publisher">Джерело: %1$s</string>
+    <string name="radio_source_dates">Опубліковано: %1$s · Оновлено: %2$s</string>
+    <string name="radio_source_retrieved">Перевірено: %1$s</string>
+    <string name="radio_offline_note">Довідник збережено в застосунку — дані доступні офлайн.</string>
+    <string name="radio_source_open">Відкрити джерело</string>
+    <string name="radio_source_open_error">Не вдалося відкрити джерело. Перевірте, чи є на пристрої браузер.</string>
+    <string name="radio_search_label">Пошук</string>
+    <string name="radio_search_placeholder">Місто, область або частота</string>
+    <string name="radio_search_clear">Очистити</string>
+    <string name="radio_channel_all">Усі</string>
+    <string name="radio_loading">Завантаження радіодовідника…</string>
+    <string name="radio_error_title">Не вдалося завантажити радіодовідник</string>
+    <string name="radio_error_body">Файл довідника пошкоджено або недоступний. Спробуйте ще раз.</string>
+    <string name="radio_retry">Спробувати ще раз</string>
+    <string name="radio_empty">Довідник порожній. Дані не знайдено.</string>
+    <string name="radio_no_matches">Нічого не знайдено</string>
+    <string name="radio_no_matches_query">Нічого не знайдено за запитом «%1$s»</string>
+    <string name="radio_no_matches_hint">Спробуйте інший запит або скиньте фільтри.</string>
+    <string name="radio_clear_filters">Скинути фільтри</string>
+    <string name="radio_oblast_count">Частот: %1$d</string>
+    <string name="radio_oblast_center_badge">обласний центр</string>
 </resources>

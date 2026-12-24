@@ -172,6 +172,52 @@ class StozharDatabaseMigrationTest {
             }
     }
 
+    @Test
+    fun migration4To5CreatesRadioFrequenciesTable() {
+        helper.createDatabase(4).apply {
+            execSQL(
+                "INSERT INTO guides (id, title, domain, critical, sourceUrl, sourceDate, retrievedAt, " +
+                    "sourceSha256, status, bodyMarkdown, assetFile) VALUES (" +
+                    "'first-aid-basic', 'МОЗ нагадує: базові правила домедичної допомоги', 'medicine', 1, " +
+                    "'https://moz.gov.ua/uk/moz-nagadue-bazovi-pravila-domedichnoi-dopomogi', '2022-10-10', " +
+                    "'2026-12-23', 'abc', 'source_verified', '1. Зупиніть кровотечу турнікетом.', " +
+                    "'guides/first-aid-basic.md')",
+            )
+            close()
+        }
+
+        val migrated =
+            helper.runMigrationsAndValidate(
+                StozharDatabase.VERSION,
+                DatabaseMigrations.ALL.toList(),
+            )
+
+        migrated.prepare("SELECT title FROM guides WHERE id = ?").use { statement ->
+            statement.bindText(1, "first-aid-basic")
+            assertTrue("Expected the guide row to survive migration", statement.step())
+            assertEquals("МОЗ нагадує: базові правила домедичної допомоги", statement.getText(0))
+        }
+
+        migrated.execSQL(
+            "INSERT INTO radio_frequencies (id, oblastId, oblastName, oblastOrder, channelId, channelName, " +
+                "settlement, frequencyMhz, isOblastCenter, note, sortOrder, sourcePublisher, sourceUrl, " +
+                "sourcePublishedAt, sourceModifiedAt, retrievedAt, sourceSnapshotSha256) VALUES (" +
+                "'kyiv|ukrainske_radio|Київ|105.0', 'kyiv', 'Київ та область', 0, 'ukrainske_radio', " +
+                "'Українське Радіо', 'Київ', 105.0, 1, NULL, 0, 'Суспільне Мовлення', " +
+                "'https://corp.suspilne.media/novyny/54406', '2025-10-22', '2026-02-03', '2026-12-25', 'abc')",
+        )
+
+        migrated
+            .prepare(
+                "SELECT oblastName, frequencyMhz FROM radio_frequencies WHERE id = ?",
+            ).use { statement ->
+                statement.bindText(1, "kyiv|ukrainske_radio|Київ|105.0")
+                assertTrue("Expected the radio frequency row to exist", statement.step())
+                assertEquals("Київ та область", statement.getText(0))
+                assertEquals(105.0, statement.getDouble(1), 0.0001)
+            }
+    }
+
     private fun androidx.sqlite.SQLiteConnection.queryFirstId(
         match: String,
         expected: (String) -> Boolean,

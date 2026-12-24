@@ -104,6 +104,7 @@ private fun StozharNavHost(
 ) {
     val context = LocalContext.current
     val guidesRepository = remember(context) { GuidesRepositoryProvider.get(context) }
+    val radioRepository = remember(context) { RadioRepositoryProvider.get(context) }
     val onOnboardingClick = { navController.navigate(ONBOARDING_ROUTE) }
     // Read through a State so transition lambdas created on an earlier
     // composition still see a battery saver toggle made afterwards.
@@ -135,6 +136,7 @@ private fun StozharNavHost(
         addPlaceholderDestinations(powerSaveEnabled = powerSaveEnabled)
         composable(StozharTopLevelDestination.TOOLS.route) {
             ToolsScreen(
+                radioRepository = radioRepository,
                 modifier = Modifier.testTag("screen_tools"),
             )
         }

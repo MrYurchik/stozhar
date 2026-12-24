@@ -1,14 +1,14 @@
 package ua.stozhar.app.navigation
 
 import android.content.Context
-import ua.stozhar.core.database.StozharDatabase
 import ua.stozhar.feature.guides.data.GuideAssetRepository
 
 /**
- * Process-wide provider for [StozharDatabase] and [GuideAssetRepository].
+ * Process-wide provider for [GuideAssetRepository].
  *
  * Avoids opening multiple SQLite handles and keeps [StozharApp] callable from
- * non-Hilt Compose tests.
+ * non-Hilt Compose tests. The database handle comes from the shared
+ * [StozharDatabaseProvider].
  */
 internal object GuidesRepositoryProvider {
     @Volatile
@@ -20,10 +20,9 @@ internal object GuidesRepositoryProvider {
         return synchronized(this) {
             repository ?: run {
                 val appContext = context.applicationContext
-                val database = StozharDatabase.create(appContext)
                 GuideAssetRepository(
                     assetManager = appContext.assets,
-                    guideDao = database.guideDao(),
+                    guideDao = StozharDatabaseProvider.get(appContext).guideDao(),
                 ).also { repository = it }
             }
         }
