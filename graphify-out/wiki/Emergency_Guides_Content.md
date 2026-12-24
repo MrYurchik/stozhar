@@ -18,7 +18,7 @@
 ## Relationships
 
 - [index.md](index.md.md) (4 shared connections)
-- [DownloadDao](DownloadDao.md) (1 shared connections)
+- [ZimItem](ZimItem.md) (1 shared connections)
 - [decisions.md](decisions.md.md) (1 shared connections)
 - [Emergency Guide Policy](Emergency_Guide_Policy.md) (1 shared connections)
 

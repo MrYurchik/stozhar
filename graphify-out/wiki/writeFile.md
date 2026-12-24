@@ -1,38 +1,39 @@
 # .writeFile
 
-> 13 nodes · cohesion 0.29
+> 17 nodes · cohesion 0.25
 
 ## Key Concepts
 
-- **OverpassAdapter** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.executeQuery()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.parseResponse()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.queryEndpoint()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.parseTimestamp()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **EndpointFailure** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **OverpassAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **String** (4 connections)
-- **OverpassResponseDto** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **IOException** (2 connections)
-- **Instant** (1 connections)
-- **Osm3sDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **.writeFile()** (13 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **FileVerifierTest** (12 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **sha256Hex()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.zipBytes()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **ByteArray** (4 connections)
+- **.`accepts file matching the expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`accepts uppercase expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`open check rejects non zip garbage only when it is unreadable`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`opens a zip archive when no checksum is published`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`rejects a missing or empty file`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`rejects a truncated zip archive detected by the open check`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`reports a checksum mismatch with both digests`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **FileVerifierTest.kt** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`opens a plain file when no checksum is published`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **.`reports a size mismatch before hashing`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- **String** (2 connections)
+- **File** (1 connections)
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (8 shared connections)
-- [OverpassAdapter](OverpassAdapter.md) (5 shared connections)
-- [FakeArchiveHandle](FakeArchiveHandle.md) (2 shared connections)
-- [PackVersion](PackVersion.md) (2 shared connections)
+- [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 60 (95%)
-- INFERRED: 3 (5%)
+- EXTRACTED: 68 (99%)
+- INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

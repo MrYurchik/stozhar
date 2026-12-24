@@ -1,40 +1,39 @@
 # OverpassAdapterTest
 
-> 13 nodes · cohesion 0.28
+> 15 nodes · cohesion 0.27
 
 ## Key Concepts
 
-- **.runDownload()** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.finish()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **DownloadWorker** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **WorkerListener** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.trySetForeground()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.onProgress()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.onState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **DownloadWorker.kt** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.doWork()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **Long** (3 connections)
-- **Result** (3 connections)
-- **ForegroundInfo** (1 connections)
-- **CoroutineWorker** (1 connections)
+- **OverpassAdapterTest** (14 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.entry()** (11 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.enqueueOk()** (7 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`posts the probe query and returns the data timestamp as version`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`rejects a data timestamp that is not an instant`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`retries when the same endpoint answers valid data after a bad payload`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`retries with backoff and fails over to the next endpoint`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.setUp()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`skips retries for a permanent client error and tries the next endpoint`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **MockWebServer** (2 connections)
+- **String** (2 connections)
+- **.`fails when every endpoint fails`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.`reports the remark of a failed query`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **OverpassAdapterTest.kt** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
+- **.tearDown()** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
 
 ## Relationships
 
-- [DownloadStore](DownloadStore.md) (4 shared connections)
-- [PauseControl](PauseControl.md) (3 shared connections)
-- [create](create.md) (2 shared connections)
-- [.persistOutcome](persistOutcome.md) (2 shared connections)
-- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
-- [PackState](PackState.md) (1 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
+- [DataSource](DataSource.md) (1 shared connections)
+- [create](create.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 55 (96%)
-- INFERRED: 2 (4%)
+- EXTRACTED: 59 (98%)
+- INFERRED: 1 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

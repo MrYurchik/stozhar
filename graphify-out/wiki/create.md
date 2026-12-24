@@ -1,32 +1,50 @@
 # create
 
-> 10 nodes · cohesion 0.40
+> 16 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **.enqueue()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **DownloadWork** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **String** (6 connections)
-- **.request()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.cancel()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.uniqueWorkName()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **Boolean** (2 connections)
-- **Context** (2 connections)
-- **ExistingWorkPolicy** (1 connections)
-- **OneTimeWorkRequest** (1 connections)
+- **SourceEntry** (18 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **OverpassEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **KiwixEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **BundledEntry** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **SourceEntry.kt** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **BundledSourceAdapter** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **.`keeps entry invariants when constructed directly`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **Long** (4 connections)
+- **String** (4 connections)
+- **SourceAdapters** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **SourceAdapters.kt** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **BundledSourceAdapter.kt** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **String** (1 connections)
 
 ## Relationships
 
-- [OverpassAdapterTest](OverpassAdapterTest.md) (2 shared connections)
+- [DataSource](DataSource.md) (13 shared connections)
+- [SourceCheckException](SourceCheckException.md) (7 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (5 shared connections)
+- [HuggingFaceAdapter](HuggingFaceAdapter.md) (3 shared connections)
+- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (3 shared connections)
+- [PackVersion](PackVersion.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
+- [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
+- [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 38 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 82 (87%)
+- INFERRED: 12 (13%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -30,8 +30,8 @@
 
 ## Relationships
 
-- [SourceEntry](SourceEntry.md) (1 shared connections)
-- [OverpassAdapter](OverpassAdapter.md) (1 shared connections)
+- [DataSource](DataSource.md) (1 shared connections)
+- [create](create.md) (1 shared connections)
 
 ## Source Files
 

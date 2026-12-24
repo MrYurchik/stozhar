@@ -1,50 +1,38 @@
 # OverpassAdapter
 
-> 16 nodes · cohesion 0.23
+> 13 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **SourceEntry** (18 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **OverpassEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **KiwixEntry** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **BundledEntry** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **SourceEntry.kt** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **BundledSourceAdapter** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- **.`keeps entry invariants when constructed directly`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **Long** (4 connections)
+- **OverpassAdapter** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **.executeQuery()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **.parseResponse()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **.queryEndpoint()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **.parseTimestamp()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **EndpointFailure** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **OverpassAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 - **String** (4 connections)
-- **SourceAdapters** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **SourceAdapters.kt** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **BundledSourceAdapter.kt** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- **String** (1 connections)
+- **OverpassResponseDto** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **IOException** (2 connections)
+- **Instant** (1 connections)
+- **Osm3sDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 
 ## Relationships
 
-- [SourceEntry](SourceEntry.md) (13 shared connections)
-- [SourceVersion](SourceVersion.md) (7 shared connections)
-- [.writeFile](writeFile.md) (5 shared connections)
-- [HuggingFaceAdapter](HuggingFaceAdapter.md) (3 shared connections)
-- [SourceCheckException](SourceCheckException.md) (3 shared connections)
+- [SourceCheckException](SourceCheckException.md) (8 shared connections)
+- [create](create.md) (5 shared connections)
+- [OverpassAdapterTest](OverpassAdapterTest.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
-- [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
-- [FakeArchiveHandle](FakeArchiveHandle.md) (1 shared connections)
-- [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 82 (87%)
-- INFERRED: 12 (13%)
+- EXTRACTED: 60 (95%)
+- INFERRED: 3 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

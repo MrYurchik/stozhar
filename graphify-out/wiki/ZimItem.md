@@ -1,39 +1,31 @@
 # ZimItem
 
-> 17 nodes · cohesion 0.25
+> 9 nodes · cohesion 0.22
 
 ## Key Concepts
 
-- **.writeFile()** (13 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifierTest** (12 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **sha256Hex()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.zipBytes()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **ByteArray** (4 connections)
-- **.`accepts file matching the expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`accepts uppercase expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`open check rejects non zip garbage only when it is unreadable`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`opens a zip archive when no checksum is published`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`rejects a missing or empty file`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`rejects a truncated zip archive detected by the open check`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`reports a checksum mismatch with both digests`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifierTest.kt** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`opens a plain file when no checksum is published`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`reports a size mismatch before hashing`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **String** (2 connections)
-- **File** (1 connections)
+- **Emergency Guide Content and Dual Verification (APP-404)** (6 connections) — `docs/guides-content.md`
+- **4. Dual verification record** (4 connections) — `docs/guides-content.md`
+- **1. Sources and metadata** (1 connections) — `docs/guides-content.md`
+- **2. How the text was captured** (1 connections) — `docs/guides-content.md`
+- **3. What each guide contains** (1 connections) — `docs/guides-content.md`
+- **5. Re-verifying** (1 connections) — `docs/guides-content.md`
+- **Findings recorded by the second pass (non-blocking)** (1 connections) — `docs/guides-content.md`
+- **Pass 1 — author check (2026-12-23)** (1 connections) — `docs/guides-content.md`
+- **Pass 2 — independent second-agent check (2026-12-23)** (1 connections) — `docs/guides-content.md`
 
 ## Relationships
 
-- [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
+- [Emergency Guides Content](Emergency_Guides_Content.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- `docs/guides-content.md`
 
 ## Audit Trail
 
-- EXTRACTED: 68 (99%)
-- INFERRED: 1 (1%)
+- EXTRACTED: 17 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

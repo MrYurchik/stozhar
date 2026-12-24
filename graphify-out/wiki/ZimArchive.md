@@ -1,27 +1,40 @@
 # ZimArchive
 
-> 5 nodes · cohesion 0.90
+> 13 nodes · cohesion 0.28
 
 ## Key Concepts
 
-- **resolveFailureMessage()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
-- **DownloadNotifications.kt** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
-- **FailureMessage** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
-- **Http** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
-- **Resource** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.runDownload()** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.finish()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **DownloadWorker** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **WorkerListener** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.trySetForeground()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.onProgress()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.onState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **DownloadWorker.kt** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.doWork()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **Long** (3 connections)
+- **Result** (3 connections)
+- **ForegroundInfo** (1 connections)
+- **CoroutineWorker** (1 connections)
 
 ## Relationships
 
-- [PackState](PackState.md) (3 shared connections)
+- [DownloadStore](DownloadStore.md) (4 shared connections)
+- [PauseControl](PauseControl.md) (3 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [FakeArchiveHandle](FakeArchiveHandle.md) (2 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
+- [DownloadNotifications](DownloadNotifications.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 21 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 55 (96%)
+- INFERRED: 2 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---
