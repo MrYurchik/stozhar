@@ -80,8 +80,9 @@ capabilities for pack and model selection (see
 [sources-module.md](sources-module.md), `:core:download` provides the
 resumable WorkManager downloader with `.part` staging, atomic replacement and
 integrity verification described in [downloads-module.md](downloads-module.md),
-and `:core:llm` adds the llama.cpp JNI engine described in
-[local-ai.md](local-ai.md). `content/guides/` defines the emergency guide
+`:core:llm` adds the llama.cpp JNI engine described in
+[local-ai.md](local-ai.md). `:feature:tools` implements the offline compass
+tool wired into the Tools tab (see [tools-compass.md](tools-compass.md)). `content/guides/` defines the emergency guide
 format and the verbatim verification gate; `:feature:guides` generates variant
 guide assets (alpha hides unverified guides, release fails on unverified or
 edited text). `:app` also provides the minified `alpha` owner build type,
