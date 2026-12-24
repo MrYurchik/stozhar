@@ -26,4 +26,10 @@ class StozharDestinationTest {
         assertEquals("about", ABOUT_ROUTE)
         assertTrue(StozharTopLevelDestination.entries.none { it.route == ABOUT_ROUTE })
     }
+
+    @Test
+    fun `packs is a secondary route outside the bottom bar`() {
+        assertEquals("packs", PACKS_ROUTE)
+        assertTrue(StozharTopLevelDestination.entries.none { it.route == PACKS_ROUTE })
+    }
 }
