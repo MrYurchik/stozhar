@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **StozharNavHost()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharNavHost()** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
 - **.setDoubleFontScaleContent()** (3 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
@@ -35,8 +35,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 23 (66%)
-- INFERRED: 12 (34%)
+- EXTRACTED: 23 (64%)
+- INFERRED: 13 (36%)
 - AMBIGUOUS: 0 (0%)
 
 ---

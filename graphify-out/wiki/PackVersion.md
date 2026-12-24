@@ -41,7 +41,7 @@
 - [DataSource](DataSource.md) (1 shared connections)
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
-- [PackState](PackState.md) (1 shared connections)
+- [DownloadNotifications](DownloadNotifications.md) (1 shared connections)
 
 ## Source Files
 

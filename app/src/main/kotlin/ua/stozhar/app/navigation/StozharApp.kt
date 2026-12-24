@@ -18,6 +18,7 @@ import ua.stozhar.app.R
 import ua.stozhar.app.ui.AboutScreen
 import ua.stozhar.app.ui.HomeScreen
 import ua.stozhar.app.ui.SectionPlaceholderScreen
+import ua.stozhar.feature.tools.compass.CompassScreen
 
 /**
  * Root composable: bottom navigation between the five top-level tabs plus the
@@ -103,9 +104,7 @@ private fun StozharNavHost(
             )
         }
         composable(StozharTopLevelDestination.TOOLS.route) {
-            SectionPlaceholderScreen(
-                titleRes = R.string.tab_tools,
-                bodyRes = R.string.tools_placeholder,
+            CompassScreen(
                 modifier = Modifier.testTag("screen_tools"),
             )
         }

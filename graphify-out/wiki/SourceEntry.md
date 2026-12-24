@@ -29,7 +29,7 @@
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (3 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
 - [OverpassAdapterTest](OverpassAdapterTest.md) (1 shared connections)
 - [SourceRegistryTest](SourceRegistryTest.md) (1 shared connections)

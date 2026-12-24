@@ -34,7 +34,7 @@
 ## Relationships
 
 - [GeoPoint](GeoPoint.md) (2 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
 
 ## Source Files
 

@@ -76,7 +76,7 @@ Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-103, APP-104, APP-202, 
 
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
-| APP-501 | Compass | APP-101 | TODO | Azimuth, accuracy, calibration |
+| APP-501 | Compass | APP-101 | REVIEW | Branch `feat/APP-501-compass`; `:feature:tools` offline compass with azimuth, accuracy, calibration prompt and missing-magnetometer explanation, PR open |
 | APP-502 | Flashlight and SOS | APP-101 | TODO | Constant light and Morse SOS |
 | APP-503 | Coordinates | APP-101, APP-102 | TODO | WGS84, MGRS, copy |
 | APP-504 | Battery saving | APP-101, APP-302 | TODO | Rarer GPS, no animations, AI off |

@@ -1,4 +1,4 @@
-# Emergency Guide Content and Dual Verification (APP-404)
+# CompassScreen.kt
 
 > 9 nodes · cohesion 0.22
 

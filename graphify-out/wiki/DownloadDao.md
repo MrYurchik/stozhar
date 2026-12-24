@@ -1,4 +1,4 @@
-# .persistOutcome
+# DownloadDao
 
 > 16 nodes · cohesion 0.27
 
@@ -24,10 +24,10 @@
 ## Relationships
 
 - [DownloadRunnerTest](DownloadRunnerTest.md) (5 shared connections)
-- [DownloadRecord](DownloadRecord.md) (4 shared connections)
-- [.runDownload](runDownload.md) (2 shared connections)
+- [DownloadStore](DownloadStore.md) (4 shared connections)
+- [.spec](spec.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
-- [PackState](PackState.md) (1 shared connections)
+- [DownloadNotifications](DownloadNotifications.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)
 
 ## Source Files

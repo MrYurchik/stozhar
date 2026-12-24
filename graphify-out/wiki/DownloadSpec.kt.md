@@ -1,4 +1,4 @@
-# resolveFailureMessage
+# DownloadSpec.kt
 
 > 5 nodes · cohesion 0.90
 
@@ -12,7 +12,7 @@
 
 ## Relationships
 
-- [PackState](PackState.md) (3 shared connections)
+- [DownloadNotifications](DownloadNotifications.md) (3 shared connections)
 
 ## Source Files
 

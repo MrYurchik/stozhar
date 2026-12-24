@@ -35,9 +35,9 @@
 
 - [DownloadEngineTest](DownloadEngineTest.md) (3 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (3 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
-- [TransferSession](TransferSession.md) (2 shared connections)
 - [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [TransferSession](TransferSession.md) (2 shared connections)
+- [DownloadStore](DownloadStore.md) (2 shared connections)
 - [FileVerifier.kt](FileVerifier.kt.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (2 shared connections)
 - [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)

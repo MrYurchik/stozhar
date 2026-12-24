@@ -1,4 +1,4 @@
-# .enqueue
+# DownloadResumeInstrumentedTest
 
 > 10 nodes · cohesion 0.40
 
@@ -17,7 +17,7 @@
 
 ## Relationships
 
-- [.runDownload](runDownload.md) (2 shared connections)
+- [.spec](spec.md) (2 shared connections)
 
 ## Source Files
 

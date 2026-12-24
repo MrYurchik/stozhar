@@ -10,7 +10,7 @@
 - .resumesAfterProcessDeathWithRealRoomStoreAndInstallsVerifiedFile() `INFERRED`
 
 ### contains
-- DownloadSpec.kt `EXTRACTED`
+- [DownloadSpec.kt](DownloadSpec.kt.md) `EXTRACTED`
 
 ### references
 - .spec() `EXTRACTED`
