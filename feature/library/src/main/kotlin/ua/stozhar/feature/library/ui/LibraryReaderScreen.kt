@@ -1,6 +1,7 @@
 package ua.stozhar.feature.library.ui
 
 import android.annotation.SuppressLint
+import android.content.Context
 import android.graphics.Color
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
@@ -48,9 +49,9 @@ import ua.stozhar.feature.library.data.LibraryResource
 import ua.stozhar.feature.library.data.LibraryUrlResolver
 import java.io.ByteArrayInputStream
 
-private const val HTTP_FORBIDDEN = 403
-private const val HTTP_NOT_FOUND = 404
 private const val UTF_8 = "UTF-8"
+private const val HTML_MIME_TYPE = "text/html"
+private const val OCTET_STREAM_MIME_TYPE = "application/octet-stream"
 
 /** Grouped display state for [LibraryReaderScreen]. */
 internal data class LibraryReaderViewState(
@@ -77,8 +78,11 @@ internal data class LibraryReaderActions(
  *
  * The embedded WebView is locked down for airplane-mode safety: network loads,
  * file/content access and JavaScript are disabled, every link tap is routed
- * through [LibraryReaderActions.onLinkClicked], and only resources under the
- * synthetic `https://stozhar.zim` origin are resolved from the local archive.
+ * through [LibraryReaderActions.onLinkClicked], and articles are loaded from
+ * the synthetic `https://stozhar.zim` origin where
+ * [OfflineReaderRequestHandler] serves the themed article document and its
+ * embedded resources from the local archive. Inline `data:` URIs are left to
+ * WebView so embedded images render without any network access.
  */
 @Composable
 internal fun LibraryReaderScreen(
@@ -350,23 +354,31 @@ private fun OfflineArticleWebView(
             LibraryUrlResolver.injectOledThemeCss(article.html)
         }
     key(article.archiveId) {
+        val documentHolder = remember { OfflineArticleDocumentHolder() }
         AndroidView(
             modifier = modifier,
             factory = { context ->
                 createOfflineWebView(
                     context = context,
-                    archiveId = article.archiveId,
+                    documentHolder = documentHolder,
                     fontScalePercent = fontScalePercent,
                     onLinkClicked = onLinkClicked,
-                    loadResourceBlocking = loadResourceBlocking,
                 )
             },
             update = { webView ->
                 webView.settings.textZoom = fontScalePercent
                 val key = "${article.archiveId}::${article.path}"
                 if (webView.tag != key) {
+                    documentHolder.update(
+                        OfflineReaderRequestHandler(
+                            archiveId = article.archiveId,
+                            articlePath = article.path,
+                            articleHtml = themedHtml,
+                            loadResourceBlocking = loadResourceBlocking,
+                        ),
+                    )
                     webView.tag = key
-                    webView.loadDataWithBaseURL(baseUrl, themedHtml, "text/html", UTF_8, null)
+                    webView.loadUrl(baseUrl)
                 }
             },
             onRelease = { webView ->
@@ -378,12 +390,32 @@ private fun OfflineArticleWebView(
     }
 }
 
+/**
+ * Holds the request handler for the article currently shown in one WebView.
+ *
+ * `shouldInterceptRequest` runs on background WebView threads, so the handler
+ * is published through a volatile field before `loadUrl` starts navigation.
+ */
+private class OfflineArticleDocumentHolder {
+    @Volatile private var handler: OfflineReaderRequestHandler? = null
+
+    fun update(handler: OfflineReaderRequestHandler) {
+        this.handler = handler
+    }
+
+    fun handle(url: String): OfflineReaderResponse =
+        handler?.handle(url)
+            ?: OfflineReaderResponse.HttpError(
+                OfflineReaderRequestHandler.STATUS_FORBIDDEN,
+                "Forbidden",
+            )
+}
+
 private fun createOfflineWebView(
-    context: android.content.Context,
-    archiveId: String,
+    context: Context,
+    documentHolder: OfflineArticleDocumentHolder,
     fontScalePercent: Int,
     onLinkClicked: (String) -> Unit,
-    loadResourceBlocking: (archiveId: String, path: String) -> LibraryResource?,
 ): WebView =
     WebView(context).apply {
         setBackgroundColor(Color.BLACK)
@@ -413,28 +445,34 @@ private fun createOfflineWebView(
                 override fun shouldInterceptRequest(
                     view: WebView?,
                     request: WebResourceRequest,
-                ): WebResourceResponse {
-                    val path = LibraryUrlResolver.extractZimPath(request.url.toString())
-                    val resource = path?.let { loadResourceBlocking(archiveId, it) }
-                    return when {
-                        path == null -> {
-                            emptyResponse(HTTP_FORBIDDEN, "Forbidden")
+                ): WebResourceResponse? =
+                    when (val response = documentHolder.handle(request.url.toString())) {
+                        is OfflineReaderResponse.Document -> {
+                            WebResourceResponse(
+                                HTML_MIME_TYPE,
+                                UTF_8,
+                                ByteArrayInputStream(response.html.toByteArray(Charsets.UTF_8)),
+                            )
                         }
 
-                        resource != null -> {
+                        is OfflineReaderResponse.Resource -> {
+                            val resource = response.resource
                             val mime = resource.mimeType.substringBefore(';').trim()
                             WebResourceResponse(
-                                mime.ifBlank { "application/octet-stream" },
+                                mime.ifBlank { OCTET_STREAM_MIME_TYPE },
                                 UTF_8,
                                 ByteArrayInputStream(resource.content),
                             )
                         }
 
-                        else -> {
-                            emptyResponse(HTTP_NOT_FOUND, "Not Found")
+                        is OfflineReaderResponse.HttpError -> {
+                            emptyResponse(response.statusCode, response.reason)
+                        }
+
+                        OfflineReaderResponse.PassThrough -> {
+                            null
                         }
                     }
-                }
             }
     }
 

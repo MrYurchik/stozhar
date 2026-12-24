@@ -1,40 +1,44 @@
 # GuideFts5Schema
 
-> 12 nodes · cohesion 0.19
+> 18 nodes · cohesion 0.20
 
 ## Key Concepts
 
-- **StozharNavHost()** (14 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **StozharTheme()** (10 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
-- **StozharApp.kt** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **NavHostController** (4 connections)
-- **.setDoubleFontScaleContent()** (3 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
-- **MainActivity** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **Modifier** (2 connections)
-- **MainActivity.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **ComponentActivity** (1 connections)
-- **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- **DownloadDao** (11 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **DownloadEntity** (8 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt`
+- **String** (6 connections)
+- **.observe()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **.observeAll()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **.updateState()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **.updateAttempts()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **.find()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **.getAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **Long** (3 connections)
+- **.updateProgress()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **.upsert()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **Flow** (2 connections)
+- **List** (2 connections)
+- **.delete()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **DownloadDao.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- **Int** (1 connections)
+- **DownloadEntity.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt`
 
 ## Relationships
 
-- [FakeArchiveHandle](FakeArchiveHandle.md) (1 shared connections)
-- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
-- [ControllerHarness](ControllerHarness.md) (1 shared connections)
-- [PositionState](PositionState.md) (1 shared connections)
+- [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
+- [PackState](PackState.md) (1 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
-- `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 35 (62%)
-- INFERRED: 21 (38%)
+- EXTRACTED: 63 (98%)
+- INFERRED: 1 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

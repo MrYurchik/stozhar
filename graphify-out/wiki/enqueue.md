@@ -1,17 +1,18 @@
 # .enqueue
 
-> 9 nodes · cohesion 0.40
+> 10 nodes · cohesion 0.40
 
 ## Key Concepts
 
 - **.enqueue()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **DownloadWork** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 - **String** (6 connections)
+- **DownloadWork** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 - **.request()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
-- **.cancel()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 - **.uniqueWorkName()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
+- **.cancel()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 - **Boolean** (2 connections)
 - **Context** (2 connections)
+- **OneTimeWorkRequest** (1 connections)
 - **ExistingWorkPolicy** (1 connections)
 
 ## Relationships
@@ -24,7 +25,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 37 (100%)
+- EXTRACTED: 38 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

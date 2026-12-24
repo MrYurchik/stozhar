@@ -26,15 +26,44 @@ sealed interface LibraryLinkAction {
  * All archive articles are served under the synthetic origin [SYNTHETIC_ORIGIN]
  * so the reader never resolves URLs against the network or device file system.
  */
+@Suppress("TooManyFunctions")
 object LibraryUrlResolver {
     const val SYNTHETIC_HOST = "stozhar.zim"
     const val SYNTHETIC_SCHEME = "https"
     const val SYNTHETIC_ORIGIN = "$SYNTHETIC_SCHEME://$SYNTHETIC_HOST"
 
     private val IGNORED_SCHEMES = setOf("javascript", "data", "about", "blob")
+    private val INLINE_LOCAL_SCHEMES = setOf("data", "about", "blob")
     private val HEAD_OPEN_REGEX = Regex("<head(\\s[^>]*)?>", RegexOption.IGNORE_CASE)
     private val HTML_TAG_REGEX = Regex("<[^>]+>")
     private val WHITESPACE_REGEX = Regex("\\s+")
+
+    /**
+     * Returns `true` when [url] uses a scheme that WebView renders locally
+     * without touching the network (`data:`, `about:`, `blob:`).
+     *
+     * Used by the reader request handler to let inline resources such as
+     * `data:image/...` URIs load natively instead of rejecting them. The check is
+     * a prefix test on purpose: `data:` URLs can be very large and may fail
+     * strict URI parsing, while their scheme prefix is always well-formed.
+     */
+    fun isInlineLocalUrl(url: String): Boolean {
+        val trimmed = url.trim().lowercase()
+        return INLINE_LOCAL_SCHEMES.any { scheme -> trimmed.startsWith("$scheme:") }
+    }
+
+    /** Returns `true` when [url] targets the synthetic offline archive origin. */
+    fun isSyntheticOriginUrl(url: String): Boolean {
+        val uri = parseUri(url.trim()) ?: return false
+        return uri.scheme.equals(SYNTHETIC_SCHEME, ignoreCase = true) &&
+            uri.host.equals(SYNTHETIC_HOST, ignoreCase = true)
+    }
+
+    /**
+     * Normalizes a ZIM entry [zimPath] the same way [extractZimPath] does, so
+     * stored article paths can be compared with paths decoded from URLs.
+     */
+    fun normalizeZimPath(zimPath: String): String = normalizePath(zimPath)
 
     /** Builds a synthetic HTTPS URL pointing to [zimPath] inside the active archive. */
     fun buildArticleUrl(zimPath: String): String {

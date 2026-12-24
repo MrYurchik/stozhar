@@ -12,8 +12,8 @@
 - **HttpFileSourceAdapter** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.versionFrom()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.notModified()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
-- **.conditionalHeaders()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **String** (8 connections)
+- **.conditionalHeaders()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **SourceAdapter** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **parseHttpDate()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
@@ -24,9 +24,9 @@
 - **SourceAdapter.kt** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **.`normalizes etags and parses http dates`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
 - **List** (2 connections)
-- **Long** (2 connections)
 - **Pair** (2 connections)
 - **Response** (2 connections)
+- **Long** (2 connections)
 - **HttpUrl** (1 connections)
 - **Instant** (1 connections)
 - *... and 1 more nodes in this community*
@@ -34,12 +34,16 @@
 ## Relationships
 
 - [OverpassAdapter](OverpassAdapter.md) (8 shared connections)
-- [PoiFts5SearchTest](PoiFts5SearchTest.md) (7 shared connections)
 - [PackVersion](PackVersion.md) (7 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (7 shared connections)
-- [PackUpdateInfo](PackUpdateInfo.md) (4 shared connections)
+- [SourceRegistry](SourceRegistry.md) (5 shared connections)
+- [HuggingFaceAdapter](HuggingFaceAdapter.md) (4 shared connections)
+- [create](create.md) (2 shared connections)
 - [DataSource](DataSource.md) (2 shared connections)
-- [GuideDomain](GuideDomain.md) (2 shared connections)
+- [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
+- [.sampleRegistry](sampleRegistry.md) (2 shared connections)
+- [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
+- [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
 
 ## Source Files
 

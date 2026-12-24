@@ -1,33 +1,50 @@
 # OnboardingBundleUiModel
 
-> 10 nodes · cohesion 0.27
+> 22 nodes · cohesion 0.18
 
 ## Key Concepts
 
-- **formatAppVersion()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
-- **readAppVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
-- **AppVersion.kt** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
-- **AppVersion** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
-- **AppVersionTest** (3 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
-- **.`formats multi digit version codes`()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
-- **.`formats version name and code`()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
-- **Context** (1 connections)
+- **OnboardingBundleUiModel** (11 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **.buildBundles()** (8 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **BundleCard()** (8 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **OnboardingBundleCard.kt** (6 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **OnboardingBundle.kt** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **OnboardingBundleId** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **.resolveSizeBytes()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **BundleCardHeader()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **OnboardingBundles** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **OnboardingBundleCalculator** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **.recommendedSelection()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **bundleBorderColor()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **bundleTitleRes()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **bundleDescriptionRes()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **List** (3 connections)
+- **Boolean** (3 connections)
+- **BundleSizeDetails()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **OnboardingBundleSpec** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **Long** (2 connections)
+- **Int** (2 connections)
+- **.selectBundle()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
 - **String** (1 connections)
-- **AppVersionTest.kt** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
 
 ## Relationships
 
-- [ControllerHarness](ControllerHarness.md) (2 shared connections)
+- [OnboardingScreenContent](OnboardingScreenContent.md) (2 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
+- [SourceRegistry](SourceRegistry.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
-- `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingViewModel.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 20 (77%)
-- INFERRED: 6 (23%)
+- EXTRACTED: 94 (99%)
+- INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

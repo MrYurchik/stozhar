@@ -5,11 +5,11 @@
 ## Key Concepts
 
 - **PULL_REQUEST_TEMPLATE.md** (5 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
-- **Checklist** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
-- **How to verify** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
-- **Related task** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
-- **Screenshots / screen recording** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
 - **What changed** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
+- **Related task** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
+- **How to verify** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
+- **Screenshots / screen recording** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
+- **Checklist** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
 
 ## Relationships
 

@@ -1,30 +1,51 @@
 # InMemorySharedPreferences
 
-> 8 nodes · cohesion 0.29
+> 35 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **StozharDatabaseMigrationTest** (7 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
-- **.queryFirstId()** (4 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
-- **.migration1To2CreatesFts5IndexAndBackfillsExistingPois()** (2 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
-- **StozharDatabaseMigrationTest.kt** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
-- **String** (1 connections)
-- **.deleteDatabaseFile()** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
-- **.migration2To3CreatesDownloadsTableAndKeepsPoiSearch()** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
-- **MigrationTestHelper** (1 connections)
+- **InMemorySharedPreferences** (15 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **String** (15 connections)
+- **InMemoryEditor** (14 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **SharedPreferences** (13 connections)
+- **.apply()** (10 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.putStringSet()** (7 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.putString()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.putInt()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.putLong()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.putBoolean()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.remove()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.putFloat()** (5 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.applyChanges()** (5 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.`persists and reloads all snapshot fields across store instances`()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.`concurrent save saveAll and delete preserve all surviving pack ids`()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.getLong()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **Boolean** (4 connections)
+- **.contains()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.clear()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **SharedPreferencesUpdateCheckStoreTest.kt** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **SharedPreferencesUpdateCheckStoreTest** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.getAll()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.getStringSet()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.getInt()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.getFloat()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- *... and 10 more nodes in this community*
 
 ## Relationships
 
-- [TransferSession](TransferSession.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (10 shared connections)
+- [BenchmarkActivity](BenchmarkActivity.md) (2 shared connections)
+- [LibraryBookmark](LibraryBookmark.md) (2 shared connections)
+- [Community 247](Community_247.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 17 (94%)
-- INFERRED: 1 (6%)
+- EXTRACTED: 166 (93%)
+- INFERRED: 13 (7%)
 - AMBIGUOUS: 0 (0%)
 
 ---

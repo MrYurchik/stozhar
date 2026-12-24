@@ -6,11 +6,11 @@
 
 - **Owner Builds and Report Export** (7 connections) — `docs/wiki/owner-build.md`
 - **Alpha build type** (1 connections) — `docs/wiki/owner-build.md`
-- **Export report** (1 connections) — `docs/wiki/owner-build.md`
-- **Owner build script** (1 connections) — `docs/wiki/owner-build.md`
 - **Persistent external signing** (1 connections) — `docs/wiki/owner-build.md`
-- **See also** (1 connections) — `docs/wiki/owner-build.md`
+- **Owner build script** (1 connections) — `docs/wiki/owner-build.md`
+- **Export report** (1 connections) — `docs/wiki/owner-build.md`
 - **Verification** (1 connections) — `docs/wiki/owner-build.md`
+- **See also** (1 connections) — `docs/wiki/owner-build.md`
 
 ## Relationships
 

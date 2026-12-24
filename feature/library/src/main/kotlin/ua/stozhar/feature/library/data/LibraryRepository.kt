@@ -11,6 +11,7 @@ import ua.stozhar.core.zim.ZimEntryNotFoundException
 import ua.stozhar.core.zim.ZimException
 import ua.stozhar.core.zim.ZimOpenException
 import ua.stozhar.core.zim.ZimSearchUnavailableException
+import ua.stozhar.core.zim.ZimSuggestion
 import java.io.Closeable
 import java.io.File
 
@@ -155,67 +156,61 @@ class ZimLibraryDataSource(
         query: String,
         archiveId: String?,
         limit: Int,
-    ): LibrarySearchOutcome {
-        if (query.isBlank()) {
-            return LibrarySearchOutcome(hits = emptyList(), unavailableArchiveTitles = emptyList())
-        }
-        val targets = targetArchives(archiveId)
-        val hits = mutableListOf<LibrarySearchHit>()
-        val unavailable = mutableListOf<String>()
-        for (entry in targets) {
-            val archive = openArchiveOrNull(entry.id) ?: continue
-            try {
-                val result = archive.search(query = query, limit = limit)
-                result.hits.forEach { hit ->
-                    hits.add(
-                        LibrarySearchHit(
-                            archiveId = entry.id,
-                            archiveTitle = entry.title,
-                            path = hit.path,
-                            title = hit.title.ifBlank { hit.path },
-                            snippet = LibraryUrlResolver.stripSnippetHtml(hit.snippet),
-                        ),
-                    )
-                }
-            } catch (_: ZimSearchUnavailableException) {
-                unavailable.add(entry.title)
+    ): LibrarySearchOutcome =
+        withContext(ioDispatcher) {
+            if (query.isBlank()) {
+                return@withContext LibrarySearchOutcome(hits = emptyList(), unavailableArchiveTitles = emptyList())
             }
+            val targets = targetArchives(archiveId)
+            val hits = mutableListOf<LibrarySearchHit>()
+            val unavailable = mutableListOf<String>()
+            for (entry in targets) {
+                val archive = openArchiveOrNull(entry.id) ?: continue
+                try {
+                    val result = archive.search(query = query, limit = limit)
+                    result.hits.forEach { hit ->
+                        hits.add(
+                            LibrarySearchHit(
+                                archiveId = entry.id,
+                                archiveTitle = entry.title,
+                                path = hit.path,
+                                title = hit.title.ifBlank { hit.path },
+                                snippet = LibraryUrlResolver.stripSnippetHtml(hit.snippet),
+                            ),
+                        )
+                    }
+                } catch (_: ZimSearchUnavailableException) {
+                    unavailable.add(entry.title)
+                }
+            }
+            LibrarySearchOutcome(hits = hits, unavailableArchiveTitles = unavailable)
         }
-        return LibrarySearchOutcome(hits = hits, unavailableArchiveTitles = unavailable)
-    }
 
     override suspend fun suggest(
         query: String,
         archiveId: String?,
         limit: Int,
-    ): List<LibrarySearchHit> {
-        if (query.isBlank()) return emptyList()
-        val targets = targetArchives(archiveId)
-        val suggestions = mutableListOf<LibrarySearchHit>()
-        for (entry in targets) {
-            val archive = openArchiveOrNull(entry.id) ?: continue
-            val results =
-                try {
-                    archive.suggest(query = query, limit = limit)
-                } catch (error: CancellationException) {
-                    throw error
-                } catch (_: ZimException) {
-                    null
+    ): List<LibrarySearchHit> =
+        withContext(ioDispatcher) {
+            if (query.isBlank()) return@withContext emptyList()
+            val targets = targetArchives(archiveId)
+            val suggestions = mutableListOf<LibrarySearchHit>()
+            for (entry in targets) {
+                val archive = openArchiveOrNull(entry.id) ?: continue
+                val results =
+                    try {
+                        archive.suggest(query = query, limit = limit)
+                    } catch (error: CancellationException) {
+                        throw error
+                    } catch (_: ZimException) {
+                        null
+                    }
+                results?.forEach { suggestion ->
+                    suggestions.add(mapSuggestionToHit(entry, suggestion))
                 }
-            results?.forEach { suggestion ->
-                suggestions.add(
-                    LibrarySearchHit(
-                        archiveId = entry.id,
-                        archiveTitle = entry.title,
-                        path = suggestion.path,
-                        title = suggestion.title.ifBlank { suggestion.path },
-                        snippet = suggestion.snippet.orEmpty(),
-                    ),
-                )
             }
+            suggestions.take(limit)
         }
-        return suggestions.take(limit)
-    }
 
     override fun close() {
         synchronized(lock) {
@@ -312,3 +307,22 @@ class ZimLibraryDataSource(
         }
     }
 }
+
+/**
+ * Maps a raw ZIM title suggestion to a UI search hit.
+ *
+ * libzim wraps matched words in suggestion snippets with `<b>` highlight tags;
+ * they are stripped here exactly like full-text search snippets so the UI
+ * never shows raw markup.
+ */
+internal fun mapSuggestionToHit(
+    archive: LibraryArchive,
+    suggestion: ZimSuggestion,
+): LibrarySearchHit =
+    LibrarySearchHit(
+        archiveId = archive.id,
+        archiveTitle = archive.title,
+        path = suggestion.path,
+        title = suggestion.title.ifBlank { suggestion.path },
+        snippet = LibraryUrlResolver.stripSnippetHtml(suggestion.snippet.orEmpty()),
+    )

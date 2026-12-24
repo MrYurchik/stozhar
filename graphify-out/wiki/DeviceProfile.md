@@ -1,33 +1,30 @@
 # DeviceProfile
 
-> 9 nodes · cohesion 0.28
+> 8 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **SectionPlaceholderScreen()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt`
-- **ScreenHeading()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
-- **StozharScreenColumn()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
-- **StozharScreenColumn.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
-- **Modifier** (2 connections)
-- **PlaceholderScreen.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt`
-- **Int** (1 connections)
-- **Modifier** (1 connections)
-- **String** (1 connections)
+- **DeviceProfileTest** (6 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **.profile()** (4 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **.`covers common ram capacities`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **.`accepts optional fields as absent`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **.`rejects inconsistent measurements`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **DeviceProfileTest.kt** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **Long** (1 connections)
+- **.`resolves android abi names`()** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
 
 ## Relationships
 
-- [ControllerHarness](ControllerHarness.md) (2 shared connections)
-- [PositionState](PositionState.md) (2 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (3 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt`
-- `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
+- `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 16 (64%)
-- INFERRED: 9 (36%)
+- EXTRACTED: 16 (84%)
+- INFERRED: 3 (16%)
 - AMBIGUOUS: 0 (0%)
 
 ---

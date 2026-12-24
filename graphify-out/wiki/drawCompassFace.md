@@ -1,27 +1,43 @@
 # drawCompassFace
 
-> 5 nodes · cohesion 0.40
+> 18 nodes · cohesion 0.28
 
 ## Key Concepts
 
-- **openExternalLink()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
-- **ExternalLink.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
-- **Boolean** (1 connections)
-- **Context** (1 connections)
-- **String** (1 connections)
+- **drawCompassFace()** (11 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDial()** (10 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDial.kt** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawCardinalLabels()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **Float** (6 connections)
+- **Offset** (6 connections)
+- **drawUprightCardinalLabel()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawNorthMarker()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **rememberCardinalDialLabels()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawDegreeTicks()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CardinalDialLabel** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDialColors** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **List** (3 connections)
+- **Color** (3 connections)
+- **TextMeasurer** (2 connections)
+- **Modifier** (1 connections)
+- **TextLayoutResult** (1 connections)
+- **Int** (1 connections)
 
 ## Relationships
 
-- [ControllerHarness](ControllerHarness.md) (1 shared connections)
+- [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (1 shared connections)
+- [CompassMath](CompassMath.md) (1 shared connections)
+- [CompassScreen.kt](CompassScreen.kt.md) (1 shared connections)
+- [ZimLibraryDataSource](ZimLibraryDataSource.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
+- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 8 (73%)
-- INFERRED: 3 (27%)
+- EXTRACTED: 87 (97%)
+- INFERRED: 3 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

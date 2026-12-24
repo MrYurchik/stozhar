@@ -5,9 +5,9 @@
 ## Key Concepts
 
 - **DatabaseMigrations** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt`
-- **Array** (1 connections)
 - **DatabaseMigrations.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt`
 - **Migration** (1 connections)
+- **Array** (1 connections)
 
 ## Relationships
 

@@ -6,9 +6,9 @@
 
 - **owner-build.sh** (6 connections) — `scripts/owner-build.sh`
 - **owner-build.sh script** (4 connections) — `scripts/owner-build.sh`
-- **ensure_parent_dir()** (2 connections) — `scripts/owner-build.sh`
-- **fail()** (2 connections) — `scripts/owner-build.sh`
 - **usage()** (2 connections) — `scripts/owner-build.sh`
+- **fail()** (2 connections) — `scripts/owner-build.sh`
+- **ensure_parent_dir()** (2 connections) — `scripts/owner-build.sh`
 - **generate_password()** (1 connections) — `scripts/owner-build.sh`
 - **STOZHAR_SIGNING_PROPERTIES** (1 connections) — `scripts/owner-build.sh`
 

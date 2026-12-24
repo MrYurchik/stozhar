@@ -10,22 +10,23 @@
 - **Architecture Decision Records** (4 connections) — `docs/adr/README.md`
 - **README.md** (3 connections) — `docs/adr/README.md`
 - **template.md** (3 connections) — `docs/adr/template.md`
-- **Index** (1 connections) — `docs/adr/README.md`
 - **Naming and format** (1 connections) — `docs/adr/README.md`
 - **Process** (1 connections) — `docs/adr/README.md`
-- **Alternatives considered** (1 connections) — `docs/adr/template.md`
-- **Consequences** (1 connections) — `docs/adr/template.md`
+- **Index** (1 connections) — `docs/adr/README.md`
 - **Context** (1 connections) — `docs/adr/template.md`
 - **Decision** (1 connections) — `docs/adr/template.md`
+- **Alternatives considered** (1 connections) — `docs/adr/template.md`
+- **Consequences** (1 connections) — `docs/adr/template.md`
 - **Links** (1 connections) — `docs/adr/template.md`
-- **ADR process** (1 connections) — `docs/wiki/decisions.md`
 - **Product and platform** (1 connections) — `docs/wiki/decisions.md`
-- **Safety and content** (1 connections) — `docs/wiki/decisions.md`
 - **Technology** (1 connections) — `docs/wiki/decisions.md`
+- **Safety and content** (1 connections) — `docs/wiki/decisions.md`
+- **ADR process** (1 connections) — `docs/wiki/decisions.md`
 
 ## Relationships
 
-- [index.md](index.md.md) (3 shared connections)
+- [index.md](index.md.md) (2 shared connections)
+- [Data Sources](Data_Sources.md) (1 shared connections)
 - [Emergency Guides Content](Emergency_Guides_Content.md) (1 shared connections)
 
 ## Source Files
