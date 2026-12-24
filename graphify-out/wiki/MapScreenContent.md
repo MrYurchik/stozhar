@@ -26,7 +26,7 @@
 
 ## Relationships
 
-- [PositionStateController](PositionStateController.md) (9 shared connections)
+- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (9 shared connections)
 - [MapReadyViewport](MapReadyViewport.md) (7 shared connections)
 - [LocationModels.kt](LocationModels.kt.md) (4 shared connections)
 - [MapEngineStateController](MapEngineStateController.md) (3 shared connections)

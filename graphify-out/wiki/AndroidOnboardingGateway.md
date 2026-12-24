@@ -20,12 +20,12 @@
 
 ## Relationships
 
-- [OnboardingPrefs](OnboardingPrefs.md) (2 shared connections)
+- [Community 247](Community_247.md) (2 shared connections)
 - [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [SourceRegistry](SourceRegistry.md) (1 shared connections)
 - [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
-- [DeviceProfile](DeviceProfile.md) (1 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
 
 ## Source Files

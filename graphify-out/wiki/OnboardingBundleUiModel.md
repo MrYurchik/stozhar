@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **OnboardingBundleUiModel** (9 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **OnboardingBundleUiModel** (11 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
 - **.buildBundles()** (8 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
 - **BundleCard()** (8 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
 - **OnboardingBundleCard.kt** (6 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
@@ -29,10 +29,10 @@
 
 ## Relationships
 
-- [OnboardingScreen.kt](OnboardingScreen.kt.md) (2 shared connections)
+- [OnboardingScreenContent](OnboardingScreenContent.md) (2 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [SourceRegistry](SourceRegistry.md) (2 shared connections)
 - [DownloadRecord](DownloadRecord.md) (1 shared connections)
 
 ## Source Files
@@ -43,7 +43,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 92 (99%)
+- EXTRACTED: 94 (99%)
 - INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 

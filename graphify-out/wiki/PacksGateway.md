@@ -34,11 +34,11 @@
 - [PacksModels.kt](PacksModels.kt.md) (4 shared connections)
 - [PackItemUiModel](PackItemUiModel.md) (2 shared connections)
 - [AndroidPacksGateway](AndroidPacksGateway.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [SourceRegistry](SourceRegistry.md) (2 shared connections)
 - [DownloadRecord](DownloadRecord.md) (2 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
 - [PacksScreenContent](PacksScreenContent.md) (1 shared connections)
-- [UpdateCheckSummary](UpdateCheckSummary.md) (1 shared connections)
+- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
 - [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
 
 ## Source Files

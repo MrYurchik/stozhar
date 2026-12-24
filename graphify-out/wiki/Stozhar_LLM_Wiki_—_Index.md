@@ -1,4 +1,4 @@
-# UpdateCheckSummary
+# Stozhar LLM Wiki — Index
 
 > 13 nodes · cohesion 0.19
 

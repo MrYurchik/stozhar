@@ -62,11 +62,19 @@ into `:app`'s `startDestination`.
 | `AndroidOnboardingGateway.kt` | Connects `:core:device` (`DeviceCapabilityProfiler`), `:core:sources`, `:core:download` and `OnboardingPrefs` |
 | `OnboardingViewModel.kt` | Auto-selects the best fitting bundle, blocks oversized bundles and handles offline/error/skip flows |
 | `OnboardingScreen.kt` | Pure-black OLED Compose wizard with storage summary, three preset bundle cards and blocked-state feedback |
+| `OnboardingFeedback.kt` | Dismissible `OnboardingMessageBanner` used for transient wizard feedback |
 
 Bundles apply `DownloadPolicy.DEFAULT_HEADROOM_BYTES` (32 MiB) when checking
 available space. Kiwix ZIM entries without a fixed size in `sources.json` are
 reported with `unknownSizeCount` rather than hardcoded bytes. AI model presets
 use Apache-2.0 Qwen3 models.
+
+Transient feedback placement follows the action that produced it
+(`OnboardingMessage.placement`): `NoStorageAvailable` from the initial snapshot
+is rendered under the header, while start-button feedback (`Offline`,
+`StartFailed`, `StartPartialFailure`) is rendered inside the footer actions item
+next to the primary CTA, and the list scrolls to that item when it appears so
+the message is visible without manual scrolling.
 
 ## Tests
 
@@ -87,6 +95,12 @@ use Apache-2.0 Qwen3 models.
   `partial start failure stays on screen without completing onboarding`,
   `mid-loop offline start reports skipped offline packs without completing`,
   and `illegal state during start reports start failed`.
+- `OnboardingMessagePlacementTest`: placement of top vs footer feedback messages
+  and footer item index calculation for the onboarding list.
+- `OnboardingFeedbackVisibilityTest` (`:feature:packs` instrumented Compose test):
+  offline and start-failure feedback stays displayed after scrolling to the
+  footer CTA, «Закрити» dismisses it, and `NoStorageAvailable` stays visible at
+  the top of the list.
 
 ## See also
 

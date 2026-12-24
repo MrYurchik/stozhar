@@ -38,8 +38,8 @@
 - [LlmConfig](LlmConfig.md) (3 shared connections)
 - [BenchmarkRunner](BenchmarkRunner.md) (2 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (1 shared connections)
-- [SourceRegistryException](SourceRegistryException.md) (1 shared connections)
-- [executeSearch](executeSearch.md) (1 shared connections)
+- [GuidesViewModel](GuidesViewModel.md) (1 shared connections)
+- [ZimSuggestion](ZimSuggestion.md) (1 shared connections)
 
 ## Source Files
 

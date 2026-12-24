@@ -29,6 +29,33 @@ sealed interface OnboardingMessage {
     data object StartFailed : OnboardingMessage
 }
 
+/** Where a transient [OnboardingMessage] is rendered on the onboarding wizard. */
+enum class OnboardingMessagePlacement {
+    /** Under the header, visible while the user is at the top of the list. */
+    TopBanner,
+
+    /** Next to the footer actions, visible right after a primary CTA tap. */
+    Footer,
+}
+
+/**
+ * Start-button feedback ([OnboardingMessage.Offline],
+ * [OnboardingMessage.StartFailed], [OnboardingMessage.StartPartialFailure])
+ * is produced while the user is scrolled to the footer CTA, so it must be
+ * rendered next to that CTA. [OnboardingMessage.NoStorageAvailable] comes from
+ * the initial snapshot when the user is at the top, so it stays at the top.
+ */
+val OnboardingMessage.placement: OnboardingMessagePlacement
+    get() =
+        when (this) {
+            OnboardingMessage.NoStorageAvailable -> OnboardingMessagePlacement.TopBanner
+
+            OnboardingMessage.Offline,
+            OnboardingMessage.StartFailed,
+            is OnboardingMessage.StartPartialFailure,
+            -> OnboardingMessagePlacement.Footer
+        }
+
 /** UI state rendered by [OnboardingScreen]. */
 data class OnboardingUiState(
     val isLoading: Boolean = true,

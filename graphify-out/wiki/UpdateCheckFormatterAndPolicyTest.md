@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [UpdateCheckSummary](UpdateCheckSummary.md) (3 shared connections)
+- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (3 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
 - [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
 

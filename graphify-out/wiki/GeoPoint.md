@@ -40,7 +40,7 @@
 - [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (2 shared connections)
 - [MapsforgeMapEngine](MapsforgeMapEngine.md) (2 shared connections)
 - [MapScreenContent](MapScreenContent.md) (1 shared connections)
-- [PositionStateController](PositionStateController.md) (1 shared connections)
+- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (1 shared connections)
 - [MapPackLocator](MapPackLocator.md) (1 shared connections)
 - [ControllerHarness](ControllerHarness.md) (1 shared connections)
 - [GuideDomain](GuideDomain.md) (1 shared connections)

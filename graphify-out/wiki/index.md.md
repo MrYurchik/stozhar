@@ -29,7 +29,7 @@
 
 ## Relationships
 
-- [data-sources.md](data-sources.md.md) (9 shared connections)
+- [Data Sources](Data_Sources.md) (9 shared connections)
 - [Emergency Guides Content](Emergency_Guides_Content.md) (4 shared connections)
 - [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (3 shared connections)
 - [decisions.md](decisions.md.md) (2 shared connections)

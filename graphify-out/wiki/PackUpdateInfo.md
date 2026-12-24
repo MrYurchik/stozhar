@@ -38,7 +38,7 @@
 - [PackUpdateChecker](PackUpdateChecker.md) (6 shared connections)
 - [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (3 shared connections)
 - [AndroidPacksGateway](AndroidPacksGateway.md) (3 shared connections)
-- [DataSource](DataSource.md) (3 shared connections)
+- [.sampleRegistry](sampleRegistry.md) (3 shared connections)
 - [.completeUpdate](completeUpdate.md) (3 shared connections)
 - [PackState](PackState.md) (2 shared connections)
 - [UpdateCheckFormatter](UpdateCheckFormatter.md) (2 shared connections)

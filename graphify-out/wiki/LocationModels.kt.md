@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [PositionStateController](PositionStateController.md) (8 shared connections)
+- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (8 shared connections)
 - [MapScreenContent](MapScreenContent.md) (4 shared connections)
 - [MapReadyViewport](MapReadyViewport.md) (3 shared connections)
 - [GeoPoint](GeoPoint.md) (2 shared connections)

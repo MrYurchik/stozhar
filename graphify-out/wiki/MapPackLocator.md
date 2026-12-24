@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [PositionStateController](PositionStateController.md) (2 shared connections)
+- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (2 shared connections)
 - [GeoPoint](GeoPoint.md) (1 shared connections)
 
 ## Source Files

@@ -36,7 +36,7 @@
 - [PackUpdateInfo](PackUpdateInfo.md) (10 shared connections)
 - [BenchmarkActivity](BenchmarkActivity.md) (2 shared connections)
 - [LibraryBookmark](LibraryBookmark.md) (2 shared connections)
-- [OnboardingPrefs](OnboardingPrefs.md) (1 shared connections)
+- [Community 247](Community_247.md) (1 shared connections)
 
 ## Source Files
 

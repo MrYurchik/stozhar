@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [executeSearch](executeSearch.md) (8 shared connections)
+- [ZimSuggestion](ZimSuggestion.md) (8 shared connections)
 - [ZimItem](ZimItem.md) (5 shared connections)
 - [ZimArchive](ZimArchive.md) (2 shared connections)
 

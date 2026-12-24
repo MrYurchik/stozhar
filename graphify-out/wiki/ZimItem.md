@@ -33,8 +33,8 @@
 
 ## Relationships
 
-- [executeSearch](executeSearch.md) (14 shared connections)
-- [ZimBackend.kt](ZimBackend.kt.md) (12 shared connections)
+- [ZimSuggestion](ZimSuggestion.md) (14 shared connections)
+- [executeSearch](executeSearch.md) (12 shared connections)
 - [ZimArchive](ZimArchive.md) (6 shared connections)
 - [FakeArchiveHandle](FakeArchiveHandle.md) (5 shared connections)
 - [ZimLibraryDataSource](ZimLibraryDataSource.md) (1 shared connections)

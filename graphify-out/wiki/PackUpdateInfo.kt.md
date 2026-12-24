@@ -15,7 +15,7 @@
 ## Relationships
 
 - [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
-- [UpdateCheckSummary](UpdateCheckSummary.md) (2 shared connections)
+- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (2 shared connections)
 - [UpdateCheckFormatter](UpdateCheckFormatter.md) (1 shared connections)
 - [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
 - [DownloadSpec](DownloadSpec.md) (1 shared connections)
