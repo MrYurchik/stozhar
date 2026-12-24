@@ -33,14 +33,14 @@
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (13 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (13 shared connections)
 - [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
-- [.fetchRange](fetchRange.md) (2 shared connections)
+- [SourceVersion](SourceVersion.md) (2 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 - [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (1 shared connections)
 - [KiwixCatalogAdapterTest](KiwixCatalogAdapterTest.md) (1 shared connections)
 - [FakeArchiveHandle](FakeArchiveHandle.md) (1 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
 - [LlmModels.kt](LlmModels.kt.md) (1 shared connections)
 

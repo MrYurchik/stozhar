@@ -13,6 +13,7 @@ android {
     defaultConfig {
         minSdk = 28
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles("consumer-rules.pro")
 
         ndk {
             // arm64-v8a is the shipping target, x86_64 is for emulators only.
@@ -39,7 +40,6 @@ kotlin {
 }
 
 dependencies {
-    implementation(project(":core:model"))
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.org.kiwix.libkiwix)
 

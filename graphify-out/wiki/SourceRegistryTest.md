@@ -30,7 +30,7 @@
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (1 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (1 shared connections)
 
 ## Source Files
 

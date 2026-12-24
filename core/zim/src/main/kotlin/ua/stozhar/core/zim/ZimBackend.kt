@@ -137,30 +137,53 @@ private class LibkiwixArchiveHandle(
 
     override fun verifyIntegrity(): Boolean = archive.check()
 
+    // Isolate each native dispose() so an earlier failure cannot leak later handles.
+    @Suppress("TooGenericExceptionCaught")
     override fun close() {
-        searcher?.dispose()
+        val activeSearcher = searcher
         searcher = null
-        suggestionSearcher?.dispose()
+        val activeSuggestionSearcher = suggestionSearcher
         suggestionSearcher = null
-        archive.dispose()
+        val closers =
+            listOf<() -> Unit>(
+                { activeSearcher?.dispose() },
+                { activeSuggestionSearcher?.dispose() },
+                { archive.dispose() },
+            )
+        var failure: Exception? = null
+        for (closer in closers) {
+            try {
+                closer()
+            } catch (e: Exception) {
+                failure?.addSuppressed(e) ?: run { failure = e }
+            }
+        }
+        if (failure != null) throw failure
     }
 }
+
+// Xapian estimatedMatches is approximate, so a short page means the iterator is exhausted.
+internal fun computeHasMore(
+    offset: Int,
+    hitCount: Int,
+    limit: Int,
+    estimatedMatches: Long,
+): Boolean = hitCount == limit && offset.toLong() + hitCount.toLong() < estimatedMatches
 
 // libkiwix 2.7.0 JNI throws plain java.lang.Exception instead of EntryNotFoundException.
 @Suppress("TooGenericExceptionCaught")
 private inline fun readEntryOrThrow(
     errorMessage: String,
     lookup: () -> Entry,
-): ZimItem {
-    val entry =
-        try {
-            lookup()
-        } catch (e: Exception) {
-            throw ZimEntryNotFoundException(errorMessage, e)
-        }
-    return readItem(entry)
-}
+): ZimItem =
+    try {
+        readItem(lookup())
+    } catch (e: Exception) {
+        throw ZimEntryNotFoundException(errorMessage, e)
+    }
 
+// libkiwix 2.7.0 JNI can throw plain java.lang.Exception during search execution.
+@Suppress("TooGenericExceptionCaught")
 private fun executeSearch(
     searcher: Searcher,
     nativeQuery: Query,
@@ -168,13 +191,18 @@ private fun executeSearch(
     offset: Int,
     limit: Int,
 ): ZimSearchResult {
-    val search = searcher.search(nativeQuery)
+    val search =
+        try {
+            searcher.search(nativeQuery)
+        } catch (e: Exception) {
+            throw ZimSearchUnavailableException("Failed to execute ZIM full-text search", e)
+        }
     try {
         val estimated = search.estimatedMatches
         val iterator = search.getResults(offset, limit)
         try {
             val hits = drainSearchHits(iterator)
-            val hasMore = offset.toLong() + hits.size.toLong() < estimated
+            val hasMore = computeHasMore(offset, hits.size, limit, estimated)
             return ZimSearchResult(
                 query = query,
                 estimatedMatches = estimated,
@@ -208,19 +236,26 @@ private fun drainSearchHits(iterator: SearchIterator): List<ZimSearchHit> {
     return hits
 }
 
+// libkiwix 2.7.0 JNI can throw plain java.lang.Exception during suggestion lookup.
+@Suppress("TooGenericExceptionCaught")
 private fun executeSuggest(
     suggestionSearcher: SuggestionSearcher,
     query: String,
     offset: Int,
     limit: Int,
 ): List<ZimSuggestion> {
-    val suggestionSearch = suggestionSearcher.suggest(query)
+    val suggestionSearch =
+        try {
+            suggestionSearcher.suggest(query)
+        } catch (e: Exception) {
+            throw ZimSearchUnavailableException("Failed to execute ZIM suggestion search", e)
+        }
     try {
         val iterator = suggestionSearch.getResults(offset, limit)
         try {
             val suggestions = mutableListOf<ZimSuggestion>()
             while (iterator.hasNext()) {
-                val item = iterator.next()
+                val item = iterator.next() ?: break
                 suggestions.add(
                     ZimSuggestion(
                         path = item.path,

@@ -30,8 +30,8 @@
 
 ## Relationships
 
-- [.fetchRange](fetchRange.md) (7 shared connections)
-- [SourceVersion](SourceVersion.md) (3 shared connections)
+- [SourceVersion](SourceVersion.md) (7 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (3 shared connections)
 - [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files

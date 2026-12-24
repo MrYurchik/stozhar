@@ -22,9 +22,9 @@
 
 ## Relationships
 
-- [Community 116](Community_116.md) (2 shared connections)
+- [.writeFile](writeFile.md) (2 shared connections)
 - [SourceEntry](SourceEntry.md) (1 shared connections)
-- [SourceVersion](SourceVersion.md) (1 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (1 shared connections)
 
 ## Source Files
 

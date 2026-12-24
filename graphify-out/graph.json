@@ -3480,10 +3480,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt",
       "source_location": "L40",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": ".downloaddao()",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_stozhardatabase_stozhardatabase_downloaddao",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": "builder()",
@@ -3612,10 +3612,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": "downloaddao.kt",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": "DownloadDao",
@@ -3623,10 +3623,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt",
       "source_location": "L19",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": "downloaddao",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_downloaddao",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": ".upsert()",
@@ -3634,10 +3634,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt",
       "source_location": "L21",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": ".upsert()",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_downloaddao_upsert",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": ".find()",
@@ -3645,10 +3645,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt",
       "source_location": "L24",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": ".find()",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_downloaddao_find",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": "String",
@@ -3656,10 +3656,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": "string",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_kt_string",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": ".observe()",
@@ -3667,10 +3667,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt",
       "source_location": "L27",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": ".observe()",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_downloaddao_observe",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": "Flow",
@@ -3678,10 +3678,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": "flow",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_kt_flow",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": ".observeAll()",
@@ -3689,10 +3689,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt",
       "source_location": "L30",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": ".observeall()",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_downloaddao_observeall",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": "List",
@@ -3700,10 +3700,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": "list",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_kt_list",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": ".getAll()",
@@ -3711,10 +3711,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt",
       "source_location": "L33",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": ".getall()",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_downloaddao_getall",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": ".updateState()",
@@ -3722,10 +3722,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt",
       "source_location": "L36",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": ".updatestate()",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_downloaddao_updatestate",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": "Long",
@@ -3733,10 +3733,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": "long",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_kt_long",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": ".updateProgress()",
@@ -3744,10 +3744,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt",
       "source_location": "L44",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": ".updateprogress()",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_downloaddao_updateprogress",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": ".updateAttempts()",
@@ -3755,10 +3755,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt",
       "source_location": "L56",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": ".updateattempts()",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_downloaddao_updateattempts",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": "Int",
@@ -3766,10 +3766,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": "int",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_kt_int",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": ".delete()",
@@ -3777,10 +3777,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/dao/DownloadDao.kt",
       "source_location": "L63",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": ".delete()",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_dao_downloaddao_downloaddao_delete",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": "PoiDao.kt",
@@ -3964,10 +3964,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": "downloadentity.kt",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_downloadentity",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": "DownloadEntity",
@@ -3975,10 +3975,10 @@
       "source_file": "core/database/src/main/kotlin/ua/stozhar/core/database/entity/DownloadEntity.kt",
       "source_location": "L23",
       "_origin": "ast",
-      "community": 131,
+      "community": 111,
       "norm_label": "downloadentity",
       "id": "core_database_src_main_kotlin_ua_stozhar_core_database_entity_downloadentity_downloadentity",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadDao"
     },
     {
       "label": "PoiEntity.kt",
@@ -5056,7 +5056,7 @@
       "community": 131,
       "norm_label": "downloadresumeinstrumentedtest.kt",
       "id": "core_download_src_androidtest_kotlin_ua_stozhar_core_download_downloadresumeinstrumentedtest",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "DownloadResumeInstrumentedTest",
@@ -5067,7 +5067,7 @@
       "community": 131,
       "norm_label": "downloadresumeinstrumentedtest",
       "id": "core_download_src_androidtest_kotlin_ua_stozhar_core_download_downloadresumeinstrumentedtest_downloadresumeinstrumentedtest",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "Context",
@@ -5078,7 +5078,7 @@
       "community": 131,
       "norm_label": "context",
       "id": "core_download_src_androidtest_kotlin_ua_stozhar_core_download_downloadresumeinstrumentedtest_kt_context",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".setUp()",
@@ -5089,7 +5089,7 @@
       "community": 131,
       "norm_label": ".setup()",
       "id": "core_download_src_androidtest_kotlin_ua_stozhar_core_download_downloadresumeinstrumentedtest_downloadresumeinstrumentedtest_setup",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".tearDown()",
@@ -5100,7 +5100,7 @@
       "community": 131,
       "norm_label": ".teardown()",
       "id": "core_download_src_androidtest_kotlin_ua_stozhar_core_download_downloadresumeinstrumentedtest_downloadresumeinstrumentedtest_teardown",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".resumesAfterProcessDeathWithRealRoomStoreAndInstallsVerifiedFile()",
@@ -5122,7 +5122,7 @@
       "community": 131,
       "norm_label": ".deletedatabasefiles()",
       "id": "core_download_src_androidtest_kotlin_ua_stozhar_core_download_downloadresumeinstrumentedtest_downloadresumeinstrumentedtest_deletedatabasefiles",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "AndroidNetworkMonitor.kt",
@@ -6516,10 +6516,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt",
       "source_location": "L73",
       "_origin": "ast",
-      "community": 141,
+      "community": 100,
       "norm_label": ".onstate()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadpolicy_downloadobserver_onstate",
-      "community_name": "PackState"
+      "community_name": "TransferSession"
     },
     {
       "label": ".onProgress()",
@@ -6604,7 +6604,7 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 146,
+      "community": 131,
       "norm_label": "downloadrecord.kt",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrecord",
       "community_name": "DownloadRecord"
@@ -6615,7 +6615,7 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 146,
+      "community": 131,
       "norm_label": "downloadrecord",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrecord_downloadrecord",
       "community_name": "DownloadRecord"
@@ -6626,7 +6626,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 146,
+      "community": 131,
       "norm_label": "float",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrecord_kt_float",
       "community_name": "DownloadRecord"
@@ -6637,10 +6637,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt",
       "source_location": "L49",
       "_origin": "ast",
-      "community": 146,
+      "community": 138,
       "norm_label": ".tospec()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrecord_downloadrecord_tospec",
-      "community_name": "DownloadRecord"
+      "community_name": "DownloadSpec"
     },
     {
       "label": "fromSpec()",
@@ -6648,7 +6648,7 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt",
       "source_location": "L64",
       "_origin": "ast",
-      "community": 146,
+      "community": 131,
       "norm_label": "fromspec()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrecord_fromspec",
       "community_name": "DownloadRecord"
@@ -6659,7 +6659,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 146,
+      "community": 131,
       "norm_label": "long",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrecord_kt_long",
       "community_name": "DownloadRecord"
@@ -6860,7 +6860,7 @@
       "community": 146,
       "norm_label": "downloadrunner.kt",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": "DownloadRunOutcome",
@@ -6871,7 +6871,7 @@
       "community": 146,
       "norm_label": "downloadrunoutcome",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_downloadrunoutcome",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": "Installed",
@@ -6882,7 +6882,7 @@
       "community": 146,
       "norm_label": "installed",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_installed",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": "Paused",
@@ -6893,7 +6893,7 @@
       "community": 146,
       "norm_label": "paused",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_paused",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": "Failed",
@@ -6904,7 +6904,7 @@
       "community": 146,
       "norm_label": "failed",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_failed",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": "DownloadRunListener",
@@ -6915,7 +6915,7 @@
       "community": 146,
       "norm_label": "downloadrunlistener",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_downloadrunlistener",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": ".onProgress()",
@@ -6926,7 +6926,7 @@
       "community": 146,
       "norm_label": ".onprogress()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_downloadrunlistener_onprogress",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": "Long",
@@ -6937,7 +6937,7 @@
       "community": 146,
       "norm_label": "long",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_kt_long",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": ".onState()",
@@ -6948,7 +6948,7 @@
       "community": 146,
       "norm_label": ".onstate()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_downloadrunlistener_onstate",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": "DownloadRunner",
@@ -6970,7 +6970,7 @@
       "community": 146,
       "norm_label": ".run()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_downloadrunner_run",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": "Boolean",
@@ -6981,7 +6981,7 @@
       "community": 146,
       "norm_label": "boolean",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_kt_boolean",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": ".persistOutcome()",
@@ -6992,7 +6992,7 @@
       "community": 146,
       "norm_label": ".persistoutcome()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_downloadrunner_persistoutcome",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": "StateUpdate",
@@ -7003,7 +7003,7 @@
       "community": 146,
       "norm_label": "stateupdate",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_stateupdate",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": ".persistState()",
@@ -7014,7 +7014,7 @@
       "community": 146,
       "norm_label": ".persiststate()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_downloadrunner_persiststate",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": ".persistProgress()",
@@ -7025,7 +7025,7 @@
       "community": 146,
       "norm_label": ".persistprogress()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_downloadrunner_persistprogress",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": "String",
@@ -7036,7 +7036,7 @@
       "community": 146,
       "norm_label": "string",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_kt_string",
-      "community_name": "DownloadRecord"
+      "community_name": ".persistOutcome"
     },
     {
       "label": "DownloadRuntime.kt",
@@ -7704,10 +7704,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": "downloadworker.kt",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": "DownloadWorker",
@@ -7715,10 +7715,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L36",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": "downloadworker",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_downloadworker",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": "CoroutineWorker",
@@ -7726,10 +7726,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": "coroutineworker",
       "id": "coroutineworker",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": ".doWork()",
@@ -7737,10 +7737,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L40",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": ".dowork()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_downloadworker_dowork",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": "Result",
@@ -7748,10 +7748,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": "result",
       "id": "result",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": ".runDownload()",
@@ -7759,10 +7759,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L51",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": ".rundownload()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_downloadworker_rundownload",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": "String",
@@ -7770,10 +7770,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 151,
+      "community": 139,
       "norm_label": "string",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_kt_string",
-      "community_name": ".enqueue"
+      "community_name": "PauseControl"
     },
     {
       "label": ".finish()",
@@ -7781,10 +7781,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L80",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": ".finish()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_downloadworker_finish",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": "Long",
@@ -7792,10 +7792,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": "long",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_kt_long",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": ".trySetForeground()",
@@ -7803,10 +7803,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L110",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": ".trysetforeground()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_downloadworker_trysetforeground",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": "ForegroundInfo",
@@ -7814,10 +7814,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": "foregroundinfo",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_kt_foregroundinfo",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": "WorkerListener",
@@ -7825,10 +7825,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L126",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": "workerlistener",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_workerlistener",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": ".onProgress()",
@@ -7836,10 +7836,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L133",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": ".onprogress()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_workerlistener_onprogress",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": ".onState()",
@@ -7847,10 +7847,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L153",
       "_origin": "ast",
-      "community": 148,
+      "community": 139,
       "norm_label": ".onstate()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_workerlistener_onstate",
-      "community_name": ".runDownload"
+      "community_name": "PauseControl"
     },
     {
       "label": "DownloadWork",
@@ -7858,10 +7858,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L194",
       "_origin": "ast",
-      "community": 151,
+      "community": 139,
       "norm_label": "downloadwork",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_downloadwork",
-      "community_name": ".enqueue"
+      "community_name": "PauseControl"
     },
     {
       "label": ".uniqueWorkName()",
@@ -7869,10 +7869,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L202",
       "_origin": "ast",
-      "community": 151,
+      "community": 139,
       "norm_label": ".uniqueworkname()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_downloadwork_uniqueworkname",
-      "community_name": ".enqueue"
+      "community_name": "PauseControl"
     },
     {
       "label": ".request()",
@@ -7880,10 +7880,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L209",
       "_origin": "ast",
-      "community": 151,
+      "community": 139,
       "norm_label": ".request()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_downloadwork_request",
-      "community_name": ".enqueue"
+      "community_name": "PauseControl"
     },
     {
       "label": "Boolean",
@@ -7891,10 +7891,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 151,
+      "community": 139,
       "norm_label": "boolean",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_kt_boolean",
-      "community_name": ".enqueue"
+      "community_name": "PauseControl"
     },
     {
       "label": "OneTimeWorkRequest",
@@ -7902,10 +7902,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 151,
+      "community": 139,
       "norm_label": "onetimeworkrequest",
       "id": "onetimeworkrequest",
-      "community_name": ".enqueue"
+      "community_name": "PauseControl"
     },
     {
       "label": ".enqueue()",
@@ -7913,10 +7913,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L225",
       "_origin": "ast",
-      "community": 151,
+      "community": 139,
       "norm_label": ".enqueue()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_downloadwork_enqueue",
-      "community_name": ".enqueue"
+      "community_name": "PauseControl"
     },
     {
       "label": "Context",
@@ -7924,10 +7924,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 151,
+      "community": 139,
       "norm_label": "context",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_kt_context",
-      "community_name": ".enqueue"
+      "community_name": "PauseControl"
     },
     {
       "label": "ExistingWorkPolicy",
@@ -7935,10 +7935,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 151,
+      "community": 139,
       "norm_label": "existingworkpolicy",
       "id": "existingworkpolicy",
-      "community_name": ".enqueue"
+      "community_name": "PauseControl"
     },
     {
       "label": ".cancel()",
@@ -7946,10 +7946,10 @@
       "source_file": "core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt",
       "source_location": "L237",
       "_origin": "ast",
-      "community": 151,
+      "community": 139,
       "norm_label": ".cancel()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadworker_downloadwork_cancel",
-      "community_name": ".enqueue"
+      "community_name": "PauseControl"
     },
     {
       "label": "FileVerifier.kt",
@@ -7960,7 +7960,7 @@
       "community": 140,
       "norm_label": "fileverifier.kt",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "IntegrityFailure",
@@ -7971,7 +7971,7 @@
       "community": 140,
       "norm_label": "integrityfailure",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_integrityfailure",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "ChecksumMismatch",
@@ -7982,7 +7982,7 @@
       "community": 140,
       "norm_label": "checksummismatch",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_checksummismatch",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "SizeMismatch",
@@ -7993,7 +7993,7 @@
       "community": 140,
       "norm_label": "sizemismatch",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_sizemismatch",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "Unreadable",
@@ -8004,7 +8004,7 @@
       "community": 140,
       "norm_label": "unreadable",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_unreadable",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "VerificationOutcome",
@@ -8015,7 +8015,7 @@
       "community": 140,
       "norm_label": "verificationoutcome",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_verificationoutcome",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "Valid",
@@ -8026,7 +8026,7 @@
       "community": 140,
       "norm_label": "valid",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_valid",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "Invalid",
@@ -8037,7 +8037,7 @@
       "community": 140,
       "norm_label": "invalid",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_invalid",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "FileVerifier",
@@ -8048,7 +8048,7 @@
       "community": 140,
       "norm_label": "fileverifier",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_fileverifier",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": ".verify()",
@@ -8059,7 +8059,7 @@
       "community": 140,
       "norm_label": ".verify()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_fileverifier_verify",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "File",
@@ -8070,7 +8070,7 @@
       "community": 140,
       "norm_label": "file",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_kt_file",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "Sha256Digest",
@@ -8081,7 +8081,7 @@
       "community": 140,
       "norm_label": "sha256digest",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_sha256digest",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": ".of()",
@@ -8092,7 +8092,7 @@
       "community": 140,
       "norm_label": ".of()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_sha256digest_of",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "String",
@@ -8103,7 +8103,7 @@
       "community": 140,
       "norm_label": "string",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_kt_string",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": ".toHex()",
@@ -8114,7 +8114,7 @@
       "community": 140,
       "norm_label": ".tohex()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_sha256digest_tohex",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "ByteArray",
@@ -8125,7 +8125,7 @@
       "community": 140,
       "norm_label": "bytearray",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_kt_bytearray",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "FileOpenCheck",
@@ -8136,7 +8136,7 @@
       "community": 140,
       "norm_label": "fileopencheck",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_fileopencheck",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": ".canOpen()",
@@ -8147,7 +8147,7 @@
       "community": 140,
       "norm_label": ".canopen()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_fileopencheck_canopen",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "Boolean",
@@ -8158,7 +8158,7 @@
       "community": 140,
       "norm_label": "boolean",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_kt_boolean",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": ".openAndProbe()",
@@ -8169,7 +8169,7 @@
       "community": 140,
       "norm_label": ".openandprobe()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_fileopencheck_openandprobe",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": ".readFully()",
@@ -8180,7 +8180,7 @@
       "community": 140,
       "norm_label": ".readfully()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_fileopencheck_readfully",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "FileInputStream",
@@ -8191,7 +8191,7 @@
       "community": 140,
       "norm_label": "fileinputstream",
       "id": "fileinputstream",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": ".hasZipHeader()",
@@ -8202,7 +8202,7 @@
       "community": 140,
       "norm_label": ".haszipheader()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_fileopencheck_haszipheader",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "DefaultFileVerifier",
@@ -8213,7 +8213,7 @@
       "community": 140,
       "norm_label": "defaultfileverifier",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_defaultfileverifier",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": ".verify()",
@@ -8224,7 +8224,7 @@
       "community": 140,
       "norm_label": ".verify()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_defaultfileverifier_verify",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": ".verifyChecksum()",
@@ -8235,7 +8235,7 @@
       "community": 140,
       "norm_label": ".verifychecksum()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_fileverifier_defaultfileverifier_verifychecksum",
-      "community_name": ".writeFile"
+      "community_name": "FileVerifier.kt"
     },
     {
       "label": "FreeSpace.kt",
@@ -8378,7 +8378,7 @@
       "community": 131,
       "norm_label": "roomdownloadstore.kt",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "RoomDownloadStore",
@@ -8389,7 +8389,7 @@
       "community": 131,
       "norm_label": "roomdownloadstore",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_roomdownloadstore",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".find()",
@@ -8400,7 +8400,7 @@
       "community": 131,
       "norm_label": ".find()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_roomdownloadstore_find",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "String",
@@ -8411,7 +8411,7 @@
       "community": 131,
       "norm_label": "string",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_kt_string",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".upsert()",
@@ -8422,7 +8422,7 @@
       "community": 131,
       "norm_label": ".upsert()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_roomdownloadstore_upsert",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".updateState()",
@@ -8433,7 +8433,7 @@
       "community": 131,
       "norm_label": ".updatestate()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_roomdownloadstore_updatestate",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "Long",
@@ -8444,7 +8444,7 @@
       "community": 131,
       "norm_label": "long",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_kt_long",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".updateProgress()",
@@ -8455,7 +8455,7 @@
       "community": 131,
       "norm_label": ".updateprogress()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_roomdownloadstore_updateprogress",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".updateAttempts()",
@@ -8466,7 +8466,7 @@
       "community": 131,
       "norm_label": ".updateattempts()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_roomdownloadstore_updateattempts",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "Int",
@@ -8477,7 +8477,7 @@
       "community": 131,
       "norm_label": "int",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_kt_int",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".delete()",
@@ -8488,7 +8488,7 @@
       "community": 131,
       "norm_label": ".delete()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_roomdownloadstore_delete",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".observe()",
@@ -8499,7 +8499,7 @@
       "community": 131,
       "norm_label": ".observe()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_roomdownloadstore_observe",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "Flow",
@@ -8510,7 +8510,7 @@
       "community": 131,
       "norm_label": "flow",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_kt_flow",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".observeAll()",
@@ -8521,7 +8521,7 @@
       "community": 131,
       "norm_label": ".observeall()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_roomdownloadstore_observeall",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "List",
@@ -8532,7 +8532,7 @@
       "community": 131,
       "norm_label": "list",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_kt_list",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "toRecord()",
@@ -8543,7 +8543,7 @@
       "community": 131,
       "norm_label": "torecord()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_torecord",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "toEntity()",
@@ -8554,7 +8554,7 @@
       "community": 131,
       "norm_label": "toentity()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_toentity",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "encodeMirrors()",
@@ -8565,7 +8565,7 @@
       "community": 131,
       "norm_label": "encodemirrors()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_encodemirrors",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "decodeMirrors()",
@@ -8576,7 +8576,7 @@
       "community": 131,
       "norm_label": "decodemirrors()",
       "id": "core_download_src_main_kotlin_ua_stozhar_core_download_roomdownloadstore_decodemirrors",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "AtomicReplaceTest.kt",
@@ -9805,7 +9805,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": "fileverifiertest.kt",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest",
       "community_name": ".writeFile"
@@ -9816,7 +9816,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L15",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": "fileverifiertest",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest",
       "community_name": ".writeFile"
@@ -9827,7 +9827,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L21",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": ".`accepts file matching the expected sha256`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest_accepts_file_matching_the_expected_sha256",
       "community_name": ".writeFile"
@@ -9838,7 +9838,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L37",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": ".`accepts uppercase expected sha256`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest_accepts_uppercase_expected_sha256",
       "community_name": ".writeFile"
@@ -9849,7 +9849,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L53",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": ".`reports a checksum mismatch with both digests`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest_reports_a_checksum_mismatch_with_both_digests",
       "community_name": ".writeFile"
@@ -9860,7 +9860,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L69",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": ".`reports a size mismatch before hashing`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest_reports_a_size_mismatch_before_hashing",
       "community_name": ".writeFile"
@@ -9871,7 +9871,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L83",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": ".`opens a plain file when no checksum is published`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest_opens_a_plain_file_when_no_checksum_is_published",
       "community_name": ".writeFile"
@@ -9882,7 +9882,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L95",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": ".`opens a zip archive when no checksum is published`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest_opens_a_zip_archive_when_no_checksum_is_published",
       "community_name": ".writeFile"
@@ -9893,7 +9893,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L106",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": ".`rejects a truncated zip archive detected by the open check`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest_rejects_a_truncated_zip_archive_detected_by_the_open_check",
       "community_name": ".writeFile"
@@ -9904,7 +9904,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L120",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": ".`rejects a missing or empty file`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest_rejects_a_missing_or_empty_file",
       "community_name": ".writeFile"
@@ -9915,7 +9915,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L131",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": ".`open check rejects non zip garbage only when it is unreadable`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest_open_check_rejects_non_zip_garbage_only_when_it_is_unreadable",
       "community_name": ".writeFile"
@@ -9926,7 +9926,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L139",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": ".writefile()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest_writefile",
       "community_name": ".writeFile"
@@ -9937,7 +9937,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": "string",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_kt_string",
       "community_name": ".writeFile"
@@ -9948,7 +9948,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": "bytearray",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_kt_bytearray",
       "community_name": ".writeFile"
@@ -9959,7 +9959,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": "file",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_kt_file",
       "community_name": ".writeFile"
@@ -9970,7 +9970,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L148",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": ".zipbytes()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_fileverifiertest_zipbytes",
       "community_name": ".writeFile"
@@ -9981,7 +9981,7 @@
       "source_file": "core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt",
       "source_location": "L159",
       "_origin": "ast",
-      "community": 140,
+      "community": 116,
       "norm_label": "sha256hex()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_fileverifiertest_sha256hex",
       "community_name": ".writeFile"
@@ -10083,7 +10083,7 @@
       "community": 131,
       "norm_label": "roomdownloadstoremappingtest.kt",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_roomdownloadstoremappingtest",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "RoomDownloadStoreMappingTest",
@@ -10094,7 +10094,7 @@
       "community": 131,
       "norm_label": "roomdownloadstoremappingtest",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_roomdownloadstoremappingtest_roomdownloadstoremappingtest",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".`record survives a round trip through the room entity`()",
@@ -10105,7 +10105,7 @@
       "community": 131,
       "norm_label": ".`record survives a round trip through the room entity`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_roomdownloadstoremappingtest_roomdownloadstoremappingtest_record_survives_a_round_trip_through_the_room_entity",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".`entity from an older schema without total bytes falls back to expected size`()",
@@ -10116,7 +10116,7 @@
       "community": 131,
       "norm_label": ".`entity from an older schema without total bytes falls back to expected size`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_roomdownloadstoremappingtest_roomdownloadstoremappingtest_entity_from_an_older_schema_without_total_bytes_falls_back_to_expected_size",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": ".`mirror list encoding round trips and ignores blank lines`()",
@@ -10127,7 +10127,7 @@
       "community": 131,
       "norm_label": ".`mirror list encoding round trips and ignores blank lines`()",
       "id": "core_download_src_test_kotlin_ua_stozhar_core_download_roomdownloadstoremappingtest_roomdownloadstoremappingtest_mirror_list_encoding_round_trips_and_ignores_blank_lines",
-      "community_name": "RoomDownloadStore"
+      "community_name": "DownloadRecord"
     },
     {
       "label": "build.gradle.kts",
@@ -13072,10 +13072,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 32,
+      "community": 71,
       "norm_label": "bundledsourceadapter.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_bundledsourceadapter",
-      "community_name": "SourceVersion"
+      "community_name": "SourceEntry"
     },
     {
       "label": "BundledSourceAdapter",
@@ -13083,10 +13083,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt",
       "source_location": "L11",
       "_origin": "ast",
-      "community": 32,
+      "community": 71,
       "norm_label": "bundledsourceadapter",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_bundledsourceadapter_bundledsourceadapter",
-      "community_name": "SourceVersion"
+      "community_name": "SourceEntry"
     },
     {
       "label": ".check()",
@@ -13094,10 +13094,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 32,
+      "community": 71,
       "norm_label": ".check()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_bundledsourceadapter_bundledsourceadapter_check",
-      "community_name": "SourceVersion"
+      "community_name": "SourceEntry"
     },
     {
       "label": "HttpFileSourceAdapter.kt",
@@ -13108,7 +13108,7 @@
       "community": 117,
       "norm_label": "httpfilesourceadapter.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "HttpFileSourceAdapter",
@@ -13119,7 +13119,7 @@
       "community": 117,
       "norm_label": "httpfilesourceadapter",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": ".check()",
@@ -13130,7 +13130,7 @@
       "community": 117,
       "norm_label": ".check()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_check",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": ".fetch()",
@@ -13141,7 +13141,7 @@
       "community": 117,
       "norm_label": ".fetch()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_fetch",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "String",
@@ -13152,7 +13152,7 @@
       "community": 117,
       "norm_label": "string",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_string",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": ".fetchRange()",
@@ -13163,7 +13163,7 @@
       "community": 117,
       "norm_label": ".fetchrange()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_fetchrange",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "HttpUrl",
@@ -13174,7 +13174,7 @@
       "community": 117,
       "norm_label": "httpurl",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_httpurl",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "List",
@@ -13185,7 +13185,7 @@
       "community": 117,
       "norm_label": "list",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_list",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "Pair",
@@ -13196,7 +13196,7 @@
       "community": 117,
       "norm_label": "pair",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_pair",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": ".notModified()",
@@ -13207,7 +13207,7 @@
       "community": 117,
       "norm_label": ".notmodified()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_notmodified",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "Response",
@@ -13218,7 +13218,7 @@
       "community": 117,
       "norm_label": "response",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_response",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": ".versionFrom()",
@@ -13229,7 +13229,7 @@
       "community": 117,
       "norm_label": ".versionfrom()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_versionfrom",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "Long",
@@ -13240,7 +13240,7 @@
       "community": 117,
       "norm_label": "long",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_long",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": ".conditionalHeaders()",
@@ -13251,7 +13251,7 @@
       "community": 117,
       "norm_label": ".conditionalheaders()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_httpfilesourceadapter_conditionalheaders",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "normalizeEtag()",
@@ -13262,7 +13262,7 @@
       "community": 117,
       "norm_label": "normalizeetag()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_normalizeetag",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "parseHttpDate()",
@@ -13273,7 +13273,7 @@
       "community": 117,
       "norm_label": "parsehttpdate()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_parsehttpdate",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "Instant",
@@ -13284,7 +13284,7 @@
       "community": 117,
       "norm_label": "instant",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_kt_instant",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "contentRangeTotal()",
@@ -13295,7 +13295,7 @@
       "community": 117,
       "norm_label": "contentrangetotal()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_httpfilesourceadapter_contentrangetotal",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "HuggingFaceAdapter.kt",
@@ -13724,7 +13724,7 @@
       "community": 32,
       "norm_label": "overpassadapter.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": "OverpassAdapter",
@@ -13735,7 +13735,7 @@
       "community": 32,
       "norm_label": "overpassadapter",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": ".check()",
@@ -13746,7 +13746,7 @@
       "community": 32,
       "norm_label": ".check()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_check",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": ".queryEndpoint()",
@@ -13757,7 +13757,7 @@
       "community": 32,
       "norm_label": ".queryendpoint()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_queryendpoint",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": "String",
@@ -13768,7 +13768,7 @@
       "community": 32,
       "norm_label": "string",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_kt_string",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": ".executeQuery()",
@@ -13779,7 +13779,7 @@
       "community": 32,
       "norm_label": ".executequery()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_executequery",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": ".parseResponse()",
@@ -13790,7 +13790,7 @@
       "community": 32,
       "norm_label": ".parseresponse()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_parseresponse",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": ".parseTimestamp()",
@@ -13801,7 +13801,7 @@
       "community": 32,
       "norm_label": ".parsetimestamp()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassadapter_parsetimestamp",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": "Instant",
@@ -13812,7 +13812,7 @@
       "community": 32,
       "norm_label": "instant",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_kt_instant",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": "EndpointFailure",
@@ -13823,7 +13823,7 @@
       "community": 32,
       "norm_label": "endpointfailure",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_endpointfailure",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": "IOException",
@@ -13845,7 +13845,7 @@
       "community": 32,
       "norm_label": "overpassresponsedto",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_overpassresponsedto",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": "Osm3sDto",
@@ -13856,7 +13856,7 @@
       "community": 32,
       "norm_label": "osm3sdto",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_overpassadapter_osm3sdto",
-      "community_name": "SourceVersion"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": "SourceAdapter.kt",
@@ -13864,7 +13864,7 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 32,
+      "community": 117,
       "norm_label": "sourceadapter.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter",
       "community_name": "SourceVersion"
@@ -13875,7 +13875,7 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 32,
+      "community": 117,
       "norm_label": "sourceversion",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_sourceversion",
       "community_name": "SourceVersion"
@@ -13897,7 +13897,7 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt",
       "source_location": "L42",
       "_origin": "ast",
-      "community": 32,
+      "community": 117,
       "norm_label": "sourceadapter",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_sourceadapter",
       "community_name": "SourceVersion"
@@ -13908,7 +13908,7 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt",
       "source_location": "L44",
       "_origin": "ast",
-      "community": 32,
+      "community": 117,
       "norm_label": ".check()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_sourceadapter_check",
       "community_name": "SourceVersion"
@@ -13919,7 +13919,7 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 32,
+      "community": 117,
       "norm_label": "e",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapter_kt_e",
       "community_name": "SourceVersion"
@@ -13930,10 +13930,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 32,
+      "community": 151,
       "norm_label": "sourceadapters.kt",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters",
-      "community_name": "SourceVersion"
+      "community_name": "create"
     },
     {
       "label": "SourceAdapters",
@@ -13941,10 +13941,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 32,
+      "community": 151,
       "norm_label": "sourceadapters",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_sourceadapters",
-      "community_name": "SourceVersion"
+      "community_name": "create"
     },
     {
       "label": ".check()",
@@ -13952,10 +13952,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt",
       "source_location": "L22",
       "_origin": "ast",
-      "community": 32,
+      "community": 151,
       "norm_label": ".check()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_sourceadapters_check",
-      "community_name": "SourceVersion"
+      "community_name": "create"
     },
     {
       "label": "create()",
@@ -13963,10 +13963,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt",
       "source_location": "L36",
       "_origin": "ast",
-      "community": 32,
+      "community": 151,
       "norm_label": "create()",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_create",
-      "community_name": "SourceVersion"
+      "community_name": "create"
     },
     {
       "label": "OkHttpClient",
@@ -13985,10 +13985,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 32,
+      "community": 151,
       "norm_label": "string",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceadapters_kt_string",
-      "community_name": "SourceVersion"
+      "community_name": "create"
     },
     {
       "label": "SourceEntry.kt",
@@ -14043,7 +14043,7 @@
       "community": 117,
       "norm_label": "httpfileentry",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_httpfileentry",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "KiwixEntry",
@@ -14073,10 +14073,10 @@
       "source_file": "core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt",
       "source_location": "L116",
       "_origin": "ast",
-      "community": 71,
+      "community": 32,
       "norm_label": "overpassentry",
       "id": "core_sources_src_main_kotlin_ua_stozhar_core_sources_sourceentry_overpassentry",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapter"
     },
     {
       "label": "BundledEntry",
@@ -14747,7 +14747,7 @@
       "community": 117,
       "norm_label": ".`normalizes etags and parses http dates`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_httpfilesourceadaptertest_httpfilesourceadaptertest_normalizes_etags_and_parses_http_dates",
-      "community_name": ".fetchRange"
+      "community_name": "SourceVersion"
     },
     {
       "label": "HuggingFaceAdapterTest.kt",
@@ -15206,10 +15206,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": "overpassadaptertest.kt",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": "OverpassAdapterTest",
@@ -15217,10 +15217,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L19",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": "overpassadaptertest",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": "MockWebServer",
@@ -15228,10 +15228,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": "mockwebserver",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_kt_mockwebserver",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": ".setUp()",
@@ -15239,10 +15239,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L28",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": ".setup()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_setup",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": ".tearDown()",
@@ -15250,10 +15250,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L43",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": ".teardown()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_teardown",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": ".entry()",
@@ -15261,10 +15261,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L48",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": ".entry()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_entry",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": "String",
@@ -15272,10 +15272,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": "string",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_kt_string",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": ".enqueueOk()",
@@ -15283,10 +15283,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L68",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": ".enqueueok()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_enqueueok",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": ".`posts the probe query and returns the data timestamp as version`()",
@@ -15294,10 +15294,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L90",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": ".`posts the probe query and returns the data timestamp as version`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_posts_the_probe_query_and_returns_the_data_timestamp_as_version",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": ".`retries with backoff and fails over to the next endpoint`()",
@@ -15305,10 +15305,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L113",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": ".`retries with backoff and fails over to the next endpoint`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_retries_with_backoff_and_fails_over_to_the_next_endpoint",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": ".`retries when the same endpoint answers valid data after a bad payload`()",
@@ -15316,10 +15316,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L130",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": ".`retries when the same endpoint answers valid data after a bad payload`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_retries_when_the_same_endpoint_answers_valid_data_after_a_bad_payload",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": ".`skips retries for a permanent client error and tries the next endpoint`()",
@@ -15327,10 +15327,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L148",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": ".`skips retries for a permanent client error and tries the next endpoint`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_skips_retries_for_a_permanent_client_error_and_tries_the_next_endpoint",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": ".`fails when every endpoint fails`()",
@@ -15338,10 +15338,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L166",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": ".`fails when every endpoint fails`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_fails_when_every_endpoint_fails",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": ".`reports the remark of a failed query`()",
@@ -15349,10 +15349,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L184",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": ".`reports the remark of a failed query`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_reports_the_remark_of_a_failed_query",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": ".`rejects a data timestamp that is not an instant`()",
@@ -15360,10 +15360,10 @@
       "source_file": "core/sources/src/test/kotlin/ua/stozhar/core/sources/OverpassAdapterTest.kt",
       "source_location": "L209",
       "_origin": "ast",
-      "community": 71,
+      "community": 148,
       "norm_label": ".`rejects a data timestamp that is not an instant`()",
       "id": "core_sources_src_test_kotlin_ua_stozhar_core_sources_overpassadaptertest_overpassadaptertest_rejects_a_data_timestamp_that_is_not_an_instant",
-      "community_name": "SourceEntry"
+      "community_name": "OverpassAdapterTest"
     },
     {
       "label": "SourceAdaptersTest.kt",
@@ -15932,10 +15932,10 @@
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 159,
+      "community": 144,
       "norm_label": "zimbackend.kt",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend",
-      "community_name": "ZimBackend.kt"
+      "community_name": "ZimItem"
     },
     {
       "label": "ZimArchiveHandle",
@@ -16042,10 +16042,10 @@
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
       "source_location": "L27",
       "_origin": "ast",
-      "community": 158,
+      "community": 144,
       "norm_label": ".search()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_zimarchivehandle_search",
-      "community_name": "ZimModels.kt"
+      "community_name": "ZimItem"
     },
     {
       "label": "Int",
@@ -16056,7 +16056,7 @@
       "community": 158,
       "norm_label": "int",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_kt_int",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": ".suggest()",
@@ -16067,7 +16067,7 @@
       "community": 158,
       "norm_label": ".suggest()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_zimarchivehandle_suggest",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "List",
@@ -16078,7 +16078,7 @@
       "community": 158,
       "norm_label": "list",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_kt_list",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": ".verifyIntegrity()",
@@ -16097,10 +16097,10 @@
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
       "source_location": "L43",
       "_origin": "ast",
-      "community": 159,
+      "community": 144,
       "norm_label": "zimruntime",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_zimruntime",
-      "community_name": "ZimBackend.kt"
+      "community_name": "ZimItem"
     },
     {
       "label": ".open()",
@@ -16108,10 +16108,10 @@
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
       "source_location": "L44",
       "_origin": "ast",
-      "community": 159,
+      "community": 144,
       "norm_label": ".open()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_zimruntime_open",
-      "community_name": "ZimBackend.kt"
+      "community_name": "ZimItem"
     },
     {
       "label": "LibkiwixRuntime",
@@ -16119,10 +16119,10 @@
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
       "source_location": "L52",
       "_origin": "ast",
-      "community": 159,
+      "community": 144,
       "norm_label": "libkiwixruntime",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_libkiwixruntime",
-      "community_name": "ZimBackend.kt"
+      "community_name": "ZimItem"
     },
     {
       "label": "Context",
@@ -16130,10 +16130,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 159,
+      "community": 144,
       "norm_label": "context",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_kt_context",
-      "community_name": "ZimBackend.kt"
+      "community_name": "ZimItem"
     },
     {
       "label": ".open()",
@@ -16141,10 +16141,10 @@
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
       "source_location": "L59",
       "_origin": "ast",
-      "community": 159,
+      "community": 144,
       "norm_label": ".open()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_libkiwixruntime_open",
-      "community_name": "ZimBackend.kt"
+      "community_name": "ZimItem"
     },
     {
       "label": "ensureNativeLoaded()",
@@ -16152,10 +16152,10 @@
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
       "source_location": "L78",
       "_origin": "ast",
-      "community": 159,
+      "community": 144,
       "norm_label": "ensurenativeloaded()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_ensurenativeloaded",
-      "community_name": "ZimBackend.kt"
+      "community_name": "ZimItem"
     },
     {
       "label": "LibkiwixArchiveHandle",
@@ -16177,7 +16177,7 @@
       "community": 158,
       "norm_label": "searcher",
       "id": "searcher",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "SuggestionSearcher",
@@ -16185,10 +16185,10 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 159,
+      "community": 158,
       "norm_label": "suggestionsearcher",
       "id": "suggestionsearcher",
-      "community_name": "ZimBackend.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": ".readMainEntry()",
@@ -16254,7 +16254,7 @@
       "community": 158,
       "norm_label": ".search()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_libkiwixarchivehandle_search",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": ".suggest()",
@@ -16265,7 +16265,7 @@
       "community": 158,
       "norm_label": ".suggest()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_libkiwixarchivehandle_suggest",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": ".verifyIntegrity()",
@@ -16282,7 +16282,7 @@
       "label": ".close()",
       "file_type": "code",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L140",
+      "source_location": "L141",
       "_origin": "ast",
       "community": 144,
       "norm_label": ".close()",
@@ -16290,10 +16290,32 @@
       "community_name": "ZimItem"
     },
     {
+      "label": "computeHasMore()",
+      "file_type": "code",
+      "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
+      "source_location": "L166",
+      "_origin": "ast",
+      "community": 158,
+      "norm_label": "computehasmore()",
+      "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_computehasmore",
+      "community_name": "executeSearch"
+    },
+    {
+      "label": "Long",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 158,
+      "norm_label": "long",
+      "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_kt_long",
+      "community_name": "executeSearch"
+    },
+    {
       "label": "readEntryOrThrow()",
       "file_type": "code",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L151",
+      "source_location": "L175",
       "_origin": "ast",
       "community": 144,
       "norm_label": "readentryorthrow()",
@@ -16304,12 +16326,12 @@
       "label": "executeSearch()",
       "file_type": "code",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L164",
+      "source_location": "L187",
       "_origin": "ast",
       "community": 158,
       "norm_label": "executesearch()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_executesearch",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "Query",
@@ -16320,18 +16342,18 @@
       "community": 158,
       "norm_label": "query",
       "id": "query",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "drainSearchHits()",
       "file_type": "code",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L192",
+      "source_location": "L220",
       "_origin": "ast",
       "community": 158,
       "norm_label": "drainsearchhits()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_drainsearchhits",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "SearchIterator",
@@ -16342,29 +16364,29 @@
       "community": 158,
       "norm_label": "searchiterator",
       "id": "searchiterator",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "executeSuggest()",
       "file_type": "code",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L211",
+      "source_location": "L241",
       "_origin": "ast",
       "community": 158,
       "norm_label": "executesuggest()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_executesuggest",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "createSearcher()",
       "file_type": "code",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L243",
+      "source_location": "L278",
       "_origin": "ast",
       "community": 158,
       "norm_label": "createsearcher()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_createsearcher",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "Archive",
@@ -16372,49 +16394,49 @@
       "source_file": "",
       "source_location": "",
       "_origin": "ast",
-      "community": 159,
+      "community": 158,
       "norm_label": "archive",
       "id": "archive",
-      "community_name": "ZimBackend.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "createSuggestionSearcher()",
       "file_type": "code",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L252",
+      "source_location": "L287",
       "_origin": "ast",
-      "community": 159,
+      "community": 158,
       "norm_label": "createsuggestionsearcher()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_createsuggestionsearcher",
-      "community_name": "ZimBackend.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "readArchiveInfo()",
       "file_type": "code",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L261",
+      "source_location": "L296",
       "_origin": "ast",
-      "community": 159,
+      "community": 144,
       "norm_label": "readarchiveinfo()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_readarchiveinfo",
-      "community_name": "ZimBackend.kt"
+      "community_name": "ZimItem"
     },
     {
       "label": "metadataOrNull()",
       "file_type": "code",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L303",
+      "source_location": "L338",
       "_origin": "ast",
-      "community": 159,
+      "community": 144,
       "norm_label": "metadataornull()",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_metadataornull",
-      "community_name": "ZimBackend.kt"
+      "community_name": "ZimItem"
     },
     {
       "label": "readItem()",
       "file_type": "code",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L310",
+      "source_location": "L345",
       "_origin": "ast",
       "community": 144,
       "norm_label": "readitem()",
@@ -16683,7 +16705,7 @@
       "community": 158,
       "norm_label": "zimmodels.kt",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "ZimArchiveInfo",
@@ -16793,7 +16815,7 @@
       "community": 158,
       "norm_label": "zimsearchhit",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimsearchhit",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "ZimSearchResult",
@@ -16804,7 +16826,7 @@
       "community": 158,
       "norm_label": "zimsearchresult",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimsearchresult",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "ZimSuggestion",
@@ -16815,7 +16837,7 @@
       "community": 158,
       "norm_label": "zimsuggestion",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimsuggestion",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "ZimException",
@@ -16826,7 +16848,7 @@
       "community": 158,
       "norm_label": "zimexception",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimexception",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "ZimOpenException",
@@ -16837,7 +16859,7 @@
       "community": 158,
       "norm_label": "zimopenexception",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimopenexception",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "ZimEntryNotFoundException",
@@ -16848,7 +16870,7 @@
       "community": 158,
       "norm_label": "zimentrynotfoundexception",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimentrynotfoundexception",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "ZimSearchUnavailableException",
@@ -16859,7 +16881,7 @@
       "community": 158,
       "norm_label": "zimsearchunavailableexception",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimsearchunavailableexception",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "ZimClosedException",
@@ -16870,7 +16892,7 @@
       "community": 158,
       "norm_label": "zimclosedexception",
       "id": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimclosedexception",
-      "community_name": "ZimModels.kt"
+      "community_name": "executeSearch"
     },
     {
       "label": "ZimEngineTest.kt",
@@ -17225,10 +17247,21 @@
       "community_name": "FakeArchiveHandle"
     },
     {
-      "label": ".`zimItem equals hashCode and html detection`()",
+      "label": ".`computeHasMore requires a full page below estimated matches`()",
       "file_type": "code",
       "source_file": "core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt",
       "source_location": "L281",
+      "_origin": "ast",
+      "community": 158,
+      "norm_label": ".`computehasmore requires a full page below estimated matches`()",
+      "id": "core_zim_src_test_kotlin_ua_stozhar_core_zim_zimenginetest_zimenginetest_computehasmore_requires_a_full_page_below_estimated_matches",
+      "community_name": "executeSearch"
+    },
+    {
+      "label": ".`zimItem equals hashCode and html detection`()",
+      "file_type": "code",
+      "source_file": "core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt",
+      "source_location": "L290",
       "_origin": "ast",
       "community": 144,
       "norm_label": ".`zimitem equals hashcode and html detection`()",
@@ -20229,10 +20262,10 @@
       "source_file": "docs/guides-content.md",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 111,
+      "community": 86,
       "norm_label": "emergency guide content and dual verification (app-404)",
       "id": "docs_guides_content_emergency_guide_content_and_dual_verification_app_404",
-      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "1. Sources and metadata",
@@ -20240,10 +20273,10 @@
       "source_file": "docs/guides-content.md",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 111,
+      "community": 86,
       "norm_label": "1. sources and metadata",
       "id": "docs_guides_content_1_sources_and_metadata",
-      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "2. How the text was captured",
@@ -20251,10 +20284,10 @@
       "source_file": "docs/guides-content.md",
       "source_location": "L37",
       "_origin": "ast",
-      "community": 111,
+      "community": 86,
       "norm_label": "2. how the text was captured",
       "id": "docs_guides_content_2_how_the_text_was_captured",
-      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "3. What each guide contains",
@@ -20262,10 +20295,10 @@
       "source_file": "docs/guides-content.md",
       "source_location": "L63",
       "_origin": "ast",
-      "community": 111,
+      "community": 86,
       "norm_label": "3. what each guide contains",
       "id": "docs_guides_content_3_what_each_guide_contains",
-      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "4. Dual verification record",
@@ -20273,10 +20306,10 @@
       "source_file": "docs/guides-content.md",
       "source_location": "L81",
       "_origin": "ast",
-      "community": 111,
+      "community": 86,
       "norm_label": "4. dual verification record",
       "id": "docs_guides_content_4_dual_verification_record",
-      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "Pass 1 \u2014 author check (2026-12-23)",
@@ -20284,10 +20317,10 @@
       "source_file": "docs/guides-content.md",
       "source_location": "L83",
       "_origin": "ast",
-      "community": 111,
+      "community": 86,
       "norm_label": "pass 1 \u2014 author check (2026-12-23)",
       "id": "docs_guides_content_pass_1_author_check_2026_12_23",
-      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "Pass 2 \u2014 independent second-agent check (2026-12-23)",
@@ -20295,10 +20328,10 @@
       "source_file": "docs/guides-content.md",
       "source_location": "L97",
       "_origin": "ast",
-      "community": 111,
+      "community": 86,
       "norm_label": "pass 2 \u2014 independent second-agent check (2026-12-23)",
       "id": "docs_guides_content_pass_2_independent_second_agent_check_2026_12_23",
-      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "Findings recorded by the second pass (non-blocking)",
@@ -20306,10 +20339,10 @@
       "source_file": "docs/guides-content.md",
       "source_location": "L121",
       "_origin": "ast",
-      "community": 111,
+      "community": 86,
       "norm_label": "findings recorded by the second pass (non-blocking)",
       "id": "docs_guides_content_findings_recorded_by_the_second_pass_non_blocking",
-      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "5. Re-verifying",
@@ -20317,10 +20350,10 @@
       "source_file": "docs/guides-content.md",
       "source_location": "L139",
       "_origin": "ast",
-      "community": 111,
+      "community": 86,
       "norm_label": "5. re-verifying",
       "id": "docs_guides_content_5_re_verifying",
-      "community_name": "Emergency Guide Content and Dual Verification (APP-404)"
+      "community_name": "Emergency Guides Content"
     },
     {
       "label": "architecture.md",
@@ -36145,6 +36178,17 @@
       "confidence_score": 1.0,
       "source": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_downloadrunner_run",
       "target": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_stateupdate"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
+      "source_location": "L158",
+      "weight": 1.0,
+      "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_libkiwixarchivehandle_close",
+      "target": "core_download_src_main_kotlin_ua_stozhar_core_download_downloadrunner_downloadrunner_run"
     },
     {
       "relation": "references",
@@ -55889,7 +55933,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L243",
+      "source_location": "L166",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend",
+      "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_computehasmore"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
+      "source_location": "L278",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend",
@@ -55899,7 +55953,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L252",
+      "source_location": "L287",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend",
@@ -55909,7 +55963,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L192",
+      "source_location": "L220",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend",
@@ -55929,7 +55983,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L164",
+      "source_location": "L187",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend",
@@ -55939,7 +55993,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L211",
+      "source_location": "L241",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend",
@@ -55969,7 +56023,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L303",
+      "source_location": "L338",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend",
@@ -55979,7 +56033,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L261",
+      "source_location": "L296",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend",
@@ -55989,7 +56043,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L151",
+      "source_location": "L175",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend",
@@ -55999,7 +56053,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L310",
+      "source_location": "L345",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend",
@@ -56215,7 +56269,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L164",
+      "source_location": "L187",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -56226,7 +56280,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L211",
+      "source_location": "L241",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -56314,7 +56368,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L303",
+      "source_location": "L338",
       "weight": 1.0,
       "context": "return_type",
       "confidence_score": 1.0,
@@ -56325,7 +56379,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L261",
+      "source_location": "L296",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -56336,7 +56390,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L151",
+      "source_location": "L175",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -56435,6 +56489,17 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
+      "source_location": "L166",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_computehasmore",
+      "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_kt_boolean"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
       "source_location": "L107",
       "weight": 1.0,
       "context": "return_type",
@@ -56512,7 +56577,18 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L164",
+      "source_location": "L166",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_computehasmore",
+      "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_kt_int"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
+      "source_location": "L187",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -56523,7 +56599,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L211",
+      "source_location": "L241",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -56589,7 +56665,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L192",
+      "source_location": "L220",
       "weight": 1.0,
       "context": "return_type",
       "confidence_score": 1.0,
@@ -56600,7 +56676,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L211",
+      "source_location": "L241",
       "weight": 1.0,
       "context": "return_type",
       "confidence_score": 1.0,
@@ -56718,7 +56794,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L140",
+      "source_location": "L141",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_libkiwixarchivehandle",
@@ -56842,7 +56918,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L243",
+      "source_location": "L278",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_createsearcher",
@@ -56852,7 +56928,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L164",
+      "source_location": "L187",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -56864,7 +56940,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L252",
+      "source_location": "L287",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_createsuggestionsearcher",
@@ -56874,7 +56950,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L211",
+      "source_location": "L241",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -56952,7 +57028,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L171",
+      "source_location": "L196",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_executesearch",
@@ -57007,7 +57083,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L217",
+      "source_location": "L249",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_executesuggest",
@@ -57036,11 +57112,44 @@
       "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimsuggestion"
     },
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
+      "source_location": "L166",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_computehasmore",
+      "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_kt_long"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L161",
+      "source_location": "L205",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_executesearch",
+      "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_computehasmore"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt",
+      "source_location": "L283",
+      "weight": 1.0,
+      "source": "core_zim_src_test_kotlin_ua_stozhar_core_zim_zimenginetest_zimenginetest_computehasmore_requires_a_full_page_below_estimated_matches",
+      "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_computehasmore"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
+      "source_location": "L180",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_readentryorthrow",
@@ -57052,7 +57161,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L159",
+      "source_location": "L182",
       "weight": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_readentryorthrow",
       "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimentrynotfoundexception"
@@ -57061,7 +57170,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L151",
+      "source_location": "L175",
       "weight": 1.0,
       "context": "return_type",
       "confidence_score": 1.0,
@@ -57073,7 +57182,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L176",
+      "source_location": "L204",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_executesearch",
@@ -57084,17 +57193,28 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L164",
+      "source_location": "L187",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_executesearch",
       "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimsearchresult"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
+      "source_location": "L198",
+      "weight": 1.0,
+      "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_executesearch",
+      "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimsearchunavailableexception"
+    },
+    {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L164",
+      "source_location": "L187",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -57106,7 +57226,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L192",
+      "source_location": "L220",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_drainsearchhits",
@@ -57116,7 +57236,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L192",
+      "source_location": "L220",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -57124,11 +57244,22 @@
       "target": "searchiterator"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
+      "source_location": "L251",
+      "weight": 1.0,
+      "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_executesuggest",
+      "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimsearchunavailableexception"
+    },
+    {
       "relation": "references",
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L211",
+      "source_location": "L241",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_executesuggest",
@@ -57138,7 +57269,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L243",
+      "source_location": "L278",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -57151,7 +57282,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L247",
+      "source_location": "L282",
       "weight": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_createsearcher",
       "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimsearchunavailableexception"
@@ -57160,7 +57291,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L252",
+      "source_location": "L287",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -57171,7 +57302,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L261",
+      "source_location": "L296",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -57184,7 +57315,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L256",
+      "source_location": "L291",
       "weight": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_createsuggestionsearcher",
       "target": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimmodels_zimsearchunavailableexception"
@@ -57194,7 +57325,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L279",
+      "source_location": "L314",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_readarchiveinfo",
@@ -57205,7 +57336,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L261",
+      "source_location": "L296",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_readarchiveinfo",
@@ -57216,7 +57347,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L310",
+      "source_location": "L345",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_main_kotlin_ua_stozhar_core_zim_zimbackend_readitem",
@@ -57226,7 +57357,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt",
-      "source_location": "L310",
+      "source_location": "L345",
       "weight": 1.0,
       "context": "parameter_type",
       "confidence_score": 1.0,
@@ -58002,7 +58133,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt",
-      "source_location": "L283",
+      "source_location": "L292",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_test_kotlin_ua_stozhar_core_zim_zimenginetest_zimenginetest_zimitem_equals_hashcode_and_html_detection",
@@ -58203,6 +58334,16 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt",
+      "source_location": "L281",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "core_zim_src_test_kotlin_ua_stozhar_core_zim_zimenginetest_zimenginetest",
+      "target": "core_zim_src_test_kotlin_ua_stozhar_core_zim_zimenginetest_zimenginetest_computehasmore_requires_a_full_page_below_estimated_matches"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt",
       "source_location": "L15",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -58343,7 +58484,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt",
-      "source_location": "L281",
+      "source_location": "L290",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "core_zim_src_test_kotlin_ua_stozhar_core_zim_zimenginetest_zimenginetest",
@@ -64239,5 +64380,5 @@
       "source_file": "docs/wiki/decisions.md"
     }
   ],
-  "built_at_commit": "e9404f92c17abd5aa31cc274770fc8fe9b17a5cd"
+  "built_at_commit": "0e4939286a1c9f50d94604a2443c8de30f93f2bb"
 }

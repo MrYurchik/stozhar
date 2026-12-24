@@ -279,6 +279,15 @@ class ZimEngineTest {
     }
 
     @Test
+    fun `computeHasMore requires a full page below estimated matches`() {
+        assertTrue(computeHasMore(offset = 0, hitCount = 10, limit = 10, estimatedMatches = 25L))
+        assertFalse(computeHasMore(offset = 0, hitCount = 9, limit = 10, estimatedMatches = 25L))
+        assertFalse(computeHasMore(offset = 10, hitCount = 10, limit = 10, estimatedMatches = 20L))
+        assertTrue(computeHasMore(offset = 10, hitCount = 10, limit = 10, estimatedMatches = 21L))
+        assertFalse(computeHasMore(offset = 10, hitCount = 3, limit = 10, estimatedMatches = 50L))
+    }
+
+    @Test
     fun `zimItem equals hashCode and html detection`() {
         val a = ZimItem("A/1", "Title", "text/html; charset=utf-8", byteArrayOf(1, 2), 2L)
         val b = ZimItem("A/1", "Title", "text/html; charset=utf-8", byteArrayOf(1, 2), 2L)

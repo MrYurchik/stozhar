@@ -65,11 +65,11 @@ stay uncompressed and 16 KB aligned.
 
 ## Testing
 
-- Unit tests (`core/zim/src/test/`): 13 JVM tests using a fake
+- Unit tests (`core/zim/src/test/`): 14 JVM tests using a fake
   `ZimArchiveHandle` covering open validation, metadata, entry reads, missing
   entry handling, full-text search, missing full-text index, suggestions,
-  `probe`/`isValidZim`, idempotent `close()`, pagination validation and
-  `ZimItem` helpers.
+  `probe`/`isValidZim`, idempotent `close()`, pagination validation,
+  `computeHasMore` exhaustion handling and `ZimItem` helpers.
 - Instrumented tests (`core/zim/src/androidTest/`):
   `ZimEngineInstrumentedTest` exercises the real `libkiwix` native libraries on
   Android. Pass `-e zimPath <device-path>` (and optional `-e searchQuery <term>`)
@@ -79,6 +79,14 @@ stay uncompressed and 16 KB aligned.
 
 ## Future integration notes
 
+- `libkiwix-2.7.0.aar` declares `android:allowBackup="true"` in its manifest,
+  while `app/src/main/AndroidManifest.xml` sets `android:allowBackup="false"`.
+  When `:app` integrates `:core:zim`, add `tools:replace="android:allowBackup"`
+  on the `<application>` tag so manifest merging preserves `false`.
+- `core/zim/consumer-rules.pro` ships R8/ProGuard keep rules for
+  `org.kiwix.libkiwix.**` and `org.kiwix.libzim.**` because
+  `org.kiwix:libkiwix:2.7.0` does not include a `proguard.txt` and alpha builds
+  enable minification.
 - `:core:llm` and `:core:zim` both ship `libc++_shared.so`; when `:app`
   eventually depends on both, verify `packaging.jniLibs` deduplication if the
   AGP merger reports a duplicate shared library.
