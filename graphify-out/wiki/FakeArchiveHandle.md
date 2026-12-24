@@ -11,7 +11,7 @@
 
 ## Relationships
 
-- [SourceRegistryException](SourceRegistryException.md) (1 shared connections)
+- [.runsPromptsRecordsMetricsAndUnloadsModel](runsPromptsRecordsMetricsAndUnloadsModel.md) (1 shared connections)
 
 ## Source Files
 

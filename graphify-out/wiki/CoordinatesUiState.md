@@ -21,7 +21,7 @@
 
 - [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (2 shared connections)
 - [ReportExporter](ReportExporter.md) (1 shared connections)
-- [SourceRegistryException](SourceRegistryException.md) (1 shared connections)
+- [.runsPromptsRecordsMetricsAndUnloadsModel](runsPromptsRecordsMetricsAndUnloadsModel.md) (1 shared connections)
 
 ## Source Files
 
