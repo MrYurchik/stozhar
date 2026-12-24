@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **GenerationParams** (14 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **GenerationParams** (19 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **LlmEngineInstrumentedTest** (12 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **.requireModel()** (8 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
 - **.twentyLoadUnloadCyclesDoNotLeak()** (6 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
@@ -26,7 +26,7 @@
 
 - [LlmEngine](LlmEngine.md) (6 shared connections)
 - [LlmEngineTest](LlmEngineTest.md) (5 shared connections)
-- [LlmModels.kt](LlmModels.kt.md) (2 shared connections)
+- [LlmConfig](LlmConfig.md) (2 shared connections)
 - [JniLlmBridge](JniLlmBridge.md) (2 shared connections)
 
 ## Source Files
@@ -37,8 +37,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 69 (81%)
-- INFERRED: 16 (19%)
+- EXTRACTED: 73 (81%)
+- INFERRED: 17 (19%)
 - AMBIGUOUS: 0 (0%)
 
 ---

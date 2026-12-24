@@ -6,9 +6,9 @@
 
 - **JniLlmBridge** (16 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **Long** (15 connections)
-- **LlmNativeBridge** (10 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
+- **LlmNativeBridge** (11 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **String** (9 connections)
-- **LlmTokenSink** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
+- **LlmTokenSink** (9 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **.generate()** (7 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **.nativeGenerate()** (7 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
 - **.generate()** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
@@ -35,7 +35,7 @@
 
 - [LlmEngineTest](LlmEngineTest.md) (6 shared connections)
 - [GenerationParams](GenerationParams.md) (2 shared connections)
-- [LlmModels.kt](LlmModels.kt.md) (2 shared connections)
+- [LlmConfig](LlmConfig.md) (2 shared connections)
 - [LlmEngine](LlmEngine.md) (1 shared connections)
 
 ## Source Files
@@ -44,7 +44,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 138 (99%)
+- EXTRACTED: 140 (99%)
 - INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 

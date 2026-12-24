@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **Downloads Module (`:core:download`)** (9 connections) — `docs/wiki/downloads-module.md`
+- **Downloads Module (`:core:download`)** (10 connections) — `docs/wiki/downloads-module.md`
 - **Notifications** (1 connections) — `docs/wiki/downloads-module.md`
 - **See also** (1 connections) — `docs/wiki/downloads-module.md`
 - **State machine** (1 connections) — `docs/wiki/downloads-module.md`
@@ -24,7 +24,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 17 (100%)
+- EXTRACTED: 18 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

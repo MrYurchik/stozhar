@@ -33,10 +33,15 @@ intact.
 | `AndroidNetworkMonitor.kt` | `ConnectivityManager`-backed `NetworkMonitor` |
 | `DownloadNotifications.kt` | Channel, ongoing foreground progress and result notifications (Ukrainian strings from `res/values/strings.xml`) |
 | `DownloadWorker.kt` | `CoroutineWorker` + `DownloadWork` request builder (unique work per pack, network constraint, backoff) |
-| `DownloadRuntime.kt` | Process-wide dependencies (engine, store, settings, notifications, running pause controls) |
+| `DownloadRuntime.kt` | Process-wide dependencies (engine, store, settings, notifications, update checker, running pause controls) |
 | `DownloadCoordinator.kt` | Public API for the packs screen: `enqueue`, `pause`, `resume`, `retry`, `cancel`, `observe`, `setWifiOnly` |
+| `PackUpdateInfo.kt` | Update check models: `PackUpdateStatus`, `PackUpdateInfo` (with `toDownloadSpec()`), `UpdateCheckSummary`, `UpdateCheckPolicy` (no auto-download by default) |
+| `UpdateCheckStore.kt` | `UpdateCheckStore` interface + `SharedPreferencesUpdateCheckStore` for persisting snapshots without a Room migration |
+| `PackUpdateChecker.kt` | Delegates metadata checks to `:core:sources` (`HEAD` / conditional ETag / Last-Modified), compares with installed versions, never auto-downloads |
+| `UpdateCheckFormatter.kt` | Formats Ukrainian status labels (`update_status_available`, `update_status_up_to_date`, `update_status_failed`), dates (`dd.MM.yyyy`) and byte sizes (binary JVM helper vs decimal `Formatter.formatShortFileSize`) |
+| `UpdateCheckWorker.kt` | `UpdateCheckWorker` + `UpdateCheckWork` for periodic (daily, unmetered by default) and manual one-time WorkManager update checks |
 
-Dependencies: `:core:model`, `:core:database`, OkHttp, WorkManager
+Dependencies: `:core:model`, `:core:database`, `:core:sources`, OkHttp, WorkManager
 (`work-runtime-ktx`), `androidx.core-ktx`, coroutines. All are GPLv3-compatible
 (Apache-2.0 / MIT). MockWebServer is test-only.
 
@@ -112,6 +117,51 @@ QUEUED -> DOWNLOADING -> VERIFYING -> INSTALLED
   both the WorkManager `NetworkType.UNMETERED`/`CONNECTED` constraint and the
   in-engine `NetworkGate` check (`wifi_required` / `no_network`). An unmetered
   non-cellular connection counts as Wi-Fi so free hotspots are never blocked.
+
+## Update checker (APP-204)
+
+`PackUpdateChecker` checks installed packs for upstream updates using
+lightweight metadata requests via `:core:sources` (`HEAD`, conditional
+`ETag` / `Last-Modified`, Kiwix OPDS feed, Hugging Face API, Overpass probe).
+It never downloads large pack payloads or enqueues `DownloadWork` on its own.
+
+- **Storage**: `SharedPreferencesUpdateCheckStore` persists snapshots under
+  flat `pack:<packId>:<field>` keys in `stozhar_pack_updates` so arbitrary
+  ETags, URLs and version tokens need no custom escaping. All read-modify-write
+  updates and `MutableStateFlow` emissions in `saveAll()` and `delete()` are
+  serialized behind an internal lock so concurrent periodic, manual and direct
+  checks cannot drop `pack_ids` or clobber newer snapshots.
+- **WorkManager scheduling**: `UpdateCheckWork` defines two unique work names
+  (`stozhar-update-check-periodic` and `stozhar-update-check-manual`) sharing
+  tag `stozhar_update_check`. Periodic checks run daily with
+  `NetworkType.UNMETERED` by default (`UpdateCheckPolicy.wifiOnlyForPeriodic`).
+  Both periodic and manual requests configure exponential backoff (30 s);
+  `UpdateCheckWorker.doWork()` retries transient online failures up to
+  `MAX_RETRY_ATTEMPTS` (3) and returns summary output data once succeeded,
+  offline-skipped, or exhausted. When updates are found, it posts a single
+  notification referencing `R.string.update_notification_title`.
+- **Failure preservation (UI contract for APP-205)**: when a transient error
+  (`SourceCheckException` or `IOException`) occurs for a pack that already has
+  a previously discovered `availableVersionValue` different from the installed
+  version, `PackUpdateChecker` keeps `status = UPDATE_AVAILABLE` (so
+  `updateAvailable` stays `true` and `R.string.update_status_available` stays
+  visible with the preserved date/size metadata) while setting `errorCode` to
+  the failure code. `UpdateCheckSummary.failures` includes every snapshot with
+  a non-null `errorCode`. When offline with no prior snapshot, the checker
+  records `status = FAILED`, `installedVersionValue`, and `errorCode = no_network`.
+- **Handoff to `DownloadCoordinator` (APP-205)**: call
+  `PackUpdateInfo.toDownloadSpec(validator = ...)` when the user explicitly
+  starts an update. `validator` is sent verbatim as HTTP `If-Range` on resume,
+  so `sanitizeHttpIfRangeValidator()` accepts only a quoted strong `ETag`
+  (RFC 9110 §13.1.5) or a valid RFC 1123 HTTP date. Unquoted ETags, weak
+  ETags (`W/"..."`), Kiwix ZIM filenames, Hugging Face commit SHAs and
+  Overpass ISO timestamps yield `validator = null` so resume safely omits
+  `If-Range`.
+- **Policy & lookups**: `UpdateCheckPolicy.autoDownloadEnabled` defaults to
+  `false` and is reserved for future settings/UI gating; neither
+  `PackUpdateChecker` nor `UpdateCheckWorker` auto-enqueues downloads.
+  `findInstalledPackIds()` currently checks each registry entry with
+  `downloadStore.find()` because `DownloadStore` has no bulk read API.
 
 ## WorkManager integration
 

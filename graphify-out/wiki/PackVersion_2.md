@@ -1,6 +1,6 @@
 # PackVersion
 
-> God node · 31 connections · `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
+> God node · 34 connections · `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 
 **Community:** [PackVersion](PackVersion.md)
 
@@ -35,8 +35,11 @@
 - .notModified() `EXTRACTED`
 - .conditionalHeaders() `EXTRACTED`
 - .check() `EXTRACTED`
+- .failureSnapshot() `EXTRACTED`
+- .offlineSnapshot() `EXTRACTED`
 - .check() `EXTRACTED`
 - .check() `EXTRACTED`
+- .installedVersion() `EXTRACTED`
 - fromVersion() `EXTRACTED`
 - .check() `EXTRACTED`
 - .check() `EXTRACTED`

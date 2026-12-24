@@ -3,7 +3,8 @@ package ua.stozhar.feature.map
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
@@ -20,6 +21,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import org.mapsforge.map.android.view.MapView
 import ua.stozhar.core.ui.theme.StozharDimens
@@ -37,6 +39,7 @@ internal data class MapScreenActions(
     val detachMapView: () -> Unit = {},
 )
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 internal fun MapTopStatusBar(
     zoomLevel: Int,
@@ -44,18 +47,22 @@ internal fun MapTopStatusBar(
     onToggleTheme: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    Row(
+    FlowRow(
         modifier =
             modifier
                 .fillMaxWidth()
                 .padding(12.dp),
         horizontalArrangement = Arrangement.SpaceBetween,
-        verticalAlignment = Alignment.CenterVertically,
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+        itemVerticalAlignment = Alignment.CenterVertically,
     ) {
         MapInfoPill(
             text =
-                "${stringResource(R.string.map_offline_badge)} · " +
+                stringResource(
+                    R.string.map_status_badge,
+                    stringResource(R.string.map_offline_badge),
                     stringResource(R.string.map_zoom_level, zoomLevel),
+                ),
         )
         val themeActionLabel =
             if (theme == MapTheme.DARK) {
@@ -81,12 +88,14 @@ internal fun MapTopStatusBar(
                     .testTag("map_theme_toggle"),
         ) {
             Box(
-                modifier = Modifier.padding(horizontal = 16.dp),
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
                 contentAlignment = Alignment.Center,
             ) {
                 Text(
                     text = themeLabel,
                     style = MaterialTheme.typography.labelLarge,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
         }
@@ -132,6 +141,8 @@ private fun MapInfoPill(
         Text(
             text = text,
             style = MaterialTheme.typography.labelLarge,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
             modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
         )
     }

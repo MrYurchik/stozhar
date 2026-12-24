@@ -1,6 +1,6 @@
 # .runDownload
 
-> 13 nodes · cohesion 0.28
+> 12 nodes · cohesion 0.28
 
 ## Key Concepts
 
@@ -14,9 +14,8 @@
 - **DownloadWorker.kt** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 - **.doWork()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadWorker.kt`
 - **Long** (3 connections)
-- **Result** (3 connections)
+- **CoroutineWorker** (2 connections)
 - **ForegroundInfo** (1 connections)
-- **CoroutineWorker** (1 connections)
 
 ## Relationships
 
@@ -33,7 +32,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 55 (96%)
+- EXTRACTED: 53 (96%)
 - INFERRED: 2 (4%)
 - AMBIGUOUS: 0 (0%)
 

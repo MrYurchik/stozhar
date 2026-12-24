@@ -1,9 +1,10 @@
 package ua.stozhar.feature.map
 
 import android.content.Context
-import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.asStateFlow
+import org.mapsforge.core.graphics.GraphicFactory
 import org.mapsforge.core.model.LatLong
 import org.mapsforge.map.android.graphics.AndroidGraphicFactory
 import org.mapsforge.map.android.util.AndroidUtil
@@ -11,6 +12,8 @@ import org.mapsforge.map.android.view.MapView
 import org.mapsforge.map.datastore.MapDataStore
 import org.mapsforge.map.layer.cache.TileCache
 import org.mapsforge.map.layer.renderer.TileRendererLayer
+import org.mapsforge.map.model.DisplayModel
+import org.mapsforge.map.model.MapViewPosition
 import org.mapsforge.map.reader.MapFile
 import org.mapsforge.map.reader.header.MapFileException
 import org.mapsforge.map.rendertheme.XmlRenderTheme
@@ -23,8 +26,8 @@ import java.io.IOException
  * Offline-only Mapsforge implementation of [MapEngine].
  *
  * Reads tiles strictly from a local `.map` file on disk via [MapFile] and
- * [TileRendererLayer], so rendering works in airplane mode with zero network
- * access. [attachMapView] binds the live [MapView] created by Compose;
+ * [ManagedTileRendererLayer], so rendering works in airplane mode with zero
+ * network access. [attachMapView] binds the live [MapView] created by Compose;
  * [release] tears down caches, layers and open file handles.
  */
 class MapsforgeMapEngine(
@@ -32,16 +35,46 @@ class MapsforgeMapEngine(
     override val minZoomLevel: Int = MapDefaults.MIN_ZOOM,
     override val maxZoomLevel: Int = MapDefaults.MAX_ZOOM,
     initialTheme: MapTheme = MapTheme.DARK,
+    ioDispatcher: CoroutineDispatcher = Dispatchers.IO,
+    mainDispatcher: CoroutineDispatcher = Dispatchers.Main.immediate,
 ) : MapEngine {
     private val appContext: Context = context.applicationContext
-    private val _state = MutableStateFlow<MapEngineState>(MapEngineState.Idle)
-    override val state: StateFlow<MapEngineState> = _state.asStateFlow()
-
-    private var currentTheme: MapTheme = initialTheme
-    private var currentPosition: MapCameraPosition =
-        MapCameraPosition(center = MapDefaults.UkraineCenter, zoomLevel = MapDefaults.DEFAULT_ZOOM)
-    private var activeMapFile: File? = null
     private val layerHolder = MapsforgeLayerHolder()
+    private val controller =
+        MapEngineStateController<MapDataStore>(
+            minZoomLevel = minZoomLevel,
+            maxZoomLevel = maxZoomLevel,
+            initialTheme = initialTheme,
+            ioDispatcher = ioDispatcher,
+            mainDispatcher = mainDispatcher,
+            backend =
+                object : MapEngineBackend<MapDataStore> {
+                    override fun openMap(mapFile: File) = openMapFile(mapFile)
+
+                    override fun closeHandle(handle: MapDataStore) = handle.close()
+
+                    override fun hasAttachedView(): Boolean = layerHolder.mapView != null
+
+                    override fun attachHandle(
+                        handle: MapDataStore,
+                        theme: MapTheme,
+                    ): MapEngineState.Error? {
+                        val view = layerHolder.mapView ?: return null
+                        return layerHolder.attachOfflineLayer(appContext, view, handle, theme)
+                    }
+
+                    override fun destroyLayer() = layerHolder.destroyLayerAndCache()
+
+                    override fun setCameraCenter(point: GeoPoint) = layerHolder.setCameraCenter(point)
+
+                    override fun setCameraZoom(zoomLevel: Int) = layerHolder.setCameraZoom(zoomLevel)
+
+                    override fun applyTheme(theme: MapTheme) =
+                        layerHolder.applyTheme(resolveRenderTheme(appContext, theme))
+                },
+        )
+
+    override val state: StateFlow<MapEngineState> = controller.state
 
     init {
         AndroidGraphicFactory.createInstance(appContext)
@@ -56,96 +89,43 @@ class MapsforgeMapEngine(
             view = view,
             minZoomLevel = minZoomLevel,
             maxZoomLevel = maxZoomLevel,
-            initialPosition = currentPosition,
-            onPositionChanged = { safePoint, clampedZoom ->
-                if (safePoint != currentPosition.center || clampedZoom != currentPosition.zoomLevel) {
-                    currentPosition = MapCameraPosition(center = safePoint, zoomLevel = clampedZoom)
-                    activeMapFile?.let { file -> _state.value = readyState(file, currentPosition, currentTheme) }
-                }
-            },
+            initialPosition = controller.cameraPosition,
+            onPositionChanged = controller::onViewPositionChanged,
         )
-        activeMapFile?.let { file ->
-            val error = layerHolder.attachOfflineLayer(appContext, view, file, currentTheme)
-            if (error != null) _state.value = error
-        }
+        controller.attachActiveMapIfPresent()
     }
 
     /** Detaches the current [MapView] without closing the selected map file path. */
     fun detachMapView() {
+        controller.cancelPendingLoad()
         layerHolder.destroyLayerAndCache()
         layerHolder.mapView?.destroyAll()
         layerHolder.mapView = null
     }
 
-    override fun loadMap(mapFile: File) {
-        _state.value = MapEngineState.Loading
-        if (!mapFile.isFile || mapFile.length() <= 0L) {
-            activeMapFile = null
-            layerHolder.destroyLayerAndCache()
-            _state.value = MapEngineState.MissingMap(expectedPath = mapFile.absolutePath)
-            return
-        }
+    override fun loadMap(mapFile: File) = controller.loadMap(mapFile)
 
-        val validationError = validateMapFileHeader(mapFile)
-        if (validationError != null) {
-            activeMapFile = null
-            layerHolder.destroyLayerAndCache()
-            _state.value = validationError
-            return
-        }
+    override fun setCenter(point: GeoPoint) = controller.setCenter(point)
 
-        activeMapFile = mapFile
-        currentPosition =
-            currentPosition.copy(
-                zoomLevel = MapDefaults.clampZoom(currentPosition.zoomLevel, minZoomLevel, maxZoomLevel),
-            )
-        _state.value = readyState(mapFile, currentPosition, currentTheme)
-        layerHolder.mapView?.let { view ->
-            val error = layerHolder.attachOfflineLayer(appContext, view, mapFile, currentTheme)
-            if (error != null) _state.value = error
-        }
-    }
+    override fun setZoom(zoomLevel: Int) = controller.setZoom(zoomLevel)
 
-    override fun setCenter(point: GeoPoint) {
-        currentPosition = currentPosition.copy(center = point)
-        layerHolder.setCameraCenter(point)
-        activeMapFile?.let { file -> _state.value = readyState(file, currentPosition, currentTheme) }
-    }
+    override fun zoomIn() = controller.setZoom(controller.cameraPosition.zoomLevel + 1)
 
-    override fun setZoom(zoomLevel: Int) {
-        val clamped = MapDefaults.clampZoom(zoomLevel, minZoomLevel, maxZoomLevel)
-        currentPosition = currentPosition.copy(zoomLevel = clamped)
-        layerHolder.setCameraZoom(clamped)
-        activeMapFile?.let { file -> _state.value = readyState(file, currentPosition, currentTheme) }
-    }
-
-    override fun zoomIn() {
-        setZoom(currentPosition.zoomLevel + 1)
-    }
-
-    override fun zoomOut() {
-        setZoom(currentPosition.zoomLevel - 1)
-    }
+    override fun zoomOut() = controller.setZoom(controller.cameraPosition.zoomLevel - 1)
 
     override fun panBy(
         deltaLat: Double,
         deltaLon: Double,
     ) {
-        val next = MapDefaults.panClamped(currentPosition.center, deltaLat, deltaLon)
-        setCenter(next)
+        val next = MapDefaults.panClamped(controller.cameraPosition.center, deltaLat, deltaLon)
+        controller.setCenter(next)
     }
 
-    override fun setTheme(theme: MapTheme) {
-        if (currentTheme == theme) return
-        currentTheme = theme
-        layerHolder.applyTheme(resolveRenderTheme(appContext, theme))
-        activeMapFile?.let { file -> _state.value = readyState(file, currentPosition, currentTheme) }
-    }
+    override fun setTheme(theme: MapTheme) = controller.setTheme(theme)
 
     override fun release() {
         detachMapView()
-        activeMapFile = null
-        _state.value = MapEngineState.Idle
+        controller.release()
     }
 }
 
@@ -153,35 +133,35 @@ class MapsforgeMapEngine(
 private class MapsforgeLayerHolder {
     var mapView: MapView? = null
     private var tileCache: TileCache? = null
-    private var tileLayer: TileRendererLayer? = null
+    private var tileLayer: ManagedTileRendererLayer? = null
     private var mapDataStore: MapDataStore? = null
 
     fun attachOfflineLayer(
         context: Context,
         view: MapView,
-        mapFile: File,
+        store: MapDataStore,
         theme: MapTheme,
     ): MapEngineState.Error? {
         destroyLayerAndCache()
         return try {
-            val store = MapFile(mapFile)
             val cache =
                 AndroidUtil.createTileCache(
                     context,
+                    context.cacheDir,
                     TILE_CACHE_ID,
                     view.model.displayModel.tileSize,
                     TILE_CACHE_OVERDRAW_FACTOR,
                     view.model.frameBufferModel.overdrawFactor,
+                    true,
                 )
             val layer =
-                TileRendererLayer(
-                    cache,
-                    store,
-                    view.model.mapViewPosition,
-                    AndroidGraphicFactory.INSTANCE,
-                ).apply {
-                    setXmlRenderTheme(resolveRenderTheme(context, theme))
-                }
+                ManagedTileRendererLayer(
+                    tileCache = cache,
+                    mapDataStore = store,
+                    mapViewPosition = view.model.mapViewPosition,
+                    graphicFactory = AndroidGraphicFactory.INSTANCE,
+                    initialRenderTheme = resolveRenderTheme(context, theme),
+                )
             mapDataStore = store
             tileCache = cache
             tileLayer = layer
@@ -189,16 +169,16 @@ private class MapsforgeLayerHolder {
             view.layerManager.redrawLayers()
             null
         } catch (error: IOException) {
-            destroyLayerAndCache()
+            cleanupFailedAttach(store)
             error.toEngineError()
         } catch (error: MapFileException) {
-            destroyLayerAndCache()
+            cleanupFailedAttach(store)
             error.toEngineError()
         } catch (error: IllegalArgumentException) {
-            destroyLayerAndCache()
+            cleanupFailedAttach(store)
             error.toEngineError()
         } catch (error: IllegalStateException) {
-            destroyLayerAndCache()
+            cleanupFailedAttach(store)
             error.toEngineError()
         }
     }
@@ -225,18 +205,61 @@ private class MapsforgeLayerHolder {
         val currentLayer = tileLayer
         if (currentLayer != null) {
             mapView?.layerManager?.layers?.remove(currentLayer)
+            // TileRendererLayer.onDestroy() decrements RenderThemeFuture and closes mapDataStore.
             currentLayer.onDestroy()
             tileLayer = null
+            mapDataStore = null
+        } else {
+            mapDataStore?.close()
+            mapDataStore = null
         }
         tileCache?.destroy()
         tileCache = null
-        mapDataStore?.close()
-        mapDataStore = null
+    }
+
+    private fun cleanupFailedAttach(store: MapDataStore) {
+        if (tileLayer == null && mapDataStore == null) {
+            store.close()
+        }
+        destroyLayerAndCache()
     }
 
     private companion object {
         const val TILE_CACHE_ID = "stozhar_map_cache"
         const val TILE_CACHE_OVERDRAW_FACTOR = 1.0f
+    }
+}
+
+/**
+ * [TileRendererLayer] subclass that avoids Mapsforge 0.25.0's wasted initial
+ * `RenderThemeFuture` compilation (when `displayModel == null`) and releases
+ * the previous `RenderThemeFuture` via `decrementRefCount()` before compiling
+ * a replacement theme.
+ */
+private class ManagedTileRendererLayer(
+    tileCache: TileCache,
+    mapDataStore: MapDataStore,
+    mapViewPosition: MapViewPosition,
+    graphicFactory: GraphicFactory,
+    private val initialRenderTheme: XmlRenderTheme,
+) : TileRendererLayer(tileCache, mapDataStore, mapViewPosition, graphicFactory) {
+    private var isDisplayModelAttached = false
+    private var hasThemeSet = false
+
+    override fun setDisplayModel(displayModel: DisplayModel?) {
+        isDisplayModelAttached = displayModel != null
+        super.setDisplayModel(displayModel)
+    }
+
+    override fun compileRenderTheme() {
+        if (!isDisplayModelAttached) return
+        if (!hasThemeSet) {
+            hasThemeSet = true
+            setXmlRenderTheme(initialRenderTheme)
+            return
+        }
+        renderThemeFuture?.decrementRefCount()
+        super.compileRenderTheme()
     }
 }
 
@@ -264,20 +287,22 @@ private fun configureMapView(
     }
 }
 
-private fun validateMapFileHeader(mapFile: File): MapEngineState.Error? =
-    try {
-        val probeStore = MapFile(mapFile)
-        probeStore.close()
-        null
-    } catch (error: IOException) {
-        error.toEngineError()
-    } catch (error: MapFileException) {
-        error.toEngineError()
-    } catch (error: IllegalArgumentException) {
-        error.toEngineError()
-    } catch (error: IllegalStateException) {
-        error.toEngineError()
+private fun openMapFile(mapFile: File): MapOpenResult<MapDataStore> {
+    if (!mapFile.isFile || mapFile.length() <= 0L) {
+        return MapOpenResult.Missing(expectedPath = mapFile.absolutePath)
     }
+    return try {
+        MapOpenResult.Opened(file = mapFile, handle = MapFile(mapFile))
+    } catch (error: IOException) {
+        MapOpenResult.Failed(error.toEngineError())
+    } catch (error: MapFileException) {
+        MapOpenResult.Failed(error.toEngineError())
+    } catch (error: IllegalArgumentException) {
+        MapOpenResult.Failed(error.toEngineError())
+    } catch (error: IllegalStateException) {
+        MapOpenResult.Failed(error.toEngineError())
+    }
+}
 
 private fun resolveRenderTheme(
     context: Context,
@@ -287,17 +312,6 @@ private fun resolveRenderTheme(
         MapTheme.DARK -> StozharDarkRenderTheme(context)
         MapTheme.LIGHT -> MapsforgeThemes.DEFAULT
     }
-
-private fun readyState(
-    mapFile: File,
-    position: MapCameraPosition,
-    theme: MapTheme,
-): MapEngineState.Ready =
-    MapEngineState.Ready(
-        position = position,
-        mapFilePath = mapFile.absolutePath,
-        theme = theme,
-    )
 
 private fun Throwable.toEngineError(): MapEngineState.Error =
     MapEngineState.Error(

@@ -11,9 +11,9 @@
 - **.resumesAfterProcessDeathWithRealRoomStoreAndInstallsVerifiedFile()** (8 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
 - **String** (8 connections)
 - **String** (6 connections)
+- **decodeMirrors()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
+- **encodeMirrors()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
 - **RoomDownloadStore.kt** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **decodeMirrors()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **encodeMirrors()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
 - **.observe()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
 - **toRecord()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
 - **.bundledEntry()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
@@ -37,7 +37,7 @@
 - [PackState](PackState.md) (2 shared connections)
 - [PoiFts5SearchTest](PoiFts5SearchTest.md) (2 shared connections)
 - [DownloadSpec](DownloadSpec.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [MapEngineStateController](MapEngineStateController.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
@@ -56,8 +56,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 188 (91%)
-- INFERRED: 18 (9%)
+- EXTRACTED: 188 (90%)
+- INFERRED: 20 (10%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,15 +1,15 @@
-# LlmModels.kt
+# LlmConfig
 
 > 12 nodes · cohesion 0.23
 
 ## Key Concepts
 
+- **LlmConfig** (12 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **LlmModels.kt** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **LlmConfig** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **.stopReasonFor()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 - **LlmException** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **LlmNativeException** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **GenerationEvent** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **LlmNativeException** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **Completed** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **StopReason** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **Token** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
@@ -33,8 +33,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 39 (87%)
-- INFERRED: 6 (13%)
+- EXTRACTED: 42 (84%)
+- INFERRED: 8 (16%)
 - AMBIGUOUS: 0 (0%)
 
 ---

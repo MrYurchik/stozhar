@@ -1,6 +1,6 @@
 # DownloadSpec
 
-> God node · 22 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
+> God node · 23 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
 
 **Community:** [DownloadSpec](DownloadSpec.md)
 
@@ -29,10 +29,10 @@
 - .partSize() `EXTRACTED`
 - .targetFile() `EXTRACTED`
 - .verify() `EXTRACTED`
+- .toDownloadSpec() `EXTRACTED`
 - .enqueue() `EXTRACTED`
 - Boolean `EXTRACTED`
 - .toSpec() `EXTRACTED`
-- List `EXTRACTED`
 
 ---
 

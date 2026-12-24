@@ -164,7 +164,35 @@ Q4_K_M): all 5 instrumented tests passed, 0 skipped, with 0 cycle failures.
 The leak check measured +736 kB PSS and +760 kB RSS growth from warm-up to
 cycle 20, and cancellation completed in 4 ms.
 
+## On-device benchmark (`APP-602` / `CP-1`)
+
+`ua.stozhar.core.llm.benchmark` provides the offline benchmark harness used at
+CP-1 to compare Qwen and Gemma candidates (~1B, ~2B, ~4B):
+
+- `BenchmarkPrompts` — fixed suite of 50 Ukrainian prompts across 6 categories
+  (`first_aid`, `survival`, `safety`, `navigation`, `radio_comms`,
+  `psychology_general`), plus a 5-prompt smoke subset.
+- `BenchmarkCandidates` — pinned Hugging Face GGUF metadata, SHA-256 digests,
+  and license/gating flags copied from `docs/SOURCES.md`.
+- `BenchmarkRunner` — loads a GGUF file via `LlmEngine`, records verbatim
+  answers, TTFT, tok/s, PSS/RSS RAM, Android thermal status, and battery
+  temperature, captures per-prompt errors without aborting, and always unloads
+  and trims heap in `finally`.
+- `BenchmarkReportFormatter` — pure-Kotlin JSON (schema v1) and Markdown
+  serializers with full UTF-8/Ukrainian escaping.
+- `BenchmarkReportExporter` — writes both `.json` and `.md` reports offline to
+  `Download/Stozhar/benchmark/` via MediaStore (or app-specific files on
+  Android 9).
+
+The standalone `:benchmark-llm` application module
+(`ua.stozhar.benchmark.llm`, no `INTERNET` permission) packages this harness as
+an installable APK with Ukrainian UI (`strings.xml`) so the owner can pick a
+GGUF file, run the 5- or 50-prompt suite, cancel, and export reports directly
+on a phone. See [`docs/MODELS.md`](../MODELS.md) for the candidate matrix,
+license analysis, and CP-1 instructions.
+
 ## See also
 
 - [architecture.md](architecture.md) — module layout and stack
 - [data-sources.md](data-sources.md) — model download source and checksums
+- [MODELS.md](../MODELS.md) — CP-1 benchmark candidates, protocol and results

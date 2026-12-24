@@ -40,7 +40,7 @@
 - [.persistOutcome](persistOutcome.md) (2 shared connections)
 - [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
-- [StozharDatabaseMigrationTest](StozharDatabaseMigrationTest.md) (1 shared connections)
+- [InMemorySharedPreferences](InMemorySharedPreferences.md) (1 shared connections)
 
 ## Source Files
 

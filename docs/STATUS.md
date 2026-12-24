@@ -15,7 +15,7 @@ same PR whenever a task or checkpoint changes stage. Keep it in English.
 
 ## Task statuses
 
-Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-103, APP-104, APP-202, APP-203, APP-304, APP-403, APP-404, APP-601).
+Last updated: 2026-12-24 (APP-203 merged, APP-602 merged, APP-204 in review, APP-301 in review).
 
 ### E0. Infrastructure
 
@@ -44,8 +44,8 @@ Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-103, APP-104, APP-202, 
 |---|---|---|---|---|
 | APP-201 | Source research | APP-001 | REVIEW | Report `docs/SOURCES.md`; live verification done, PR open |
 | APP-202 | Source registry | APP-102, APP-201 | REVIEW | Branch `feat/APP-202-sources-registry`; `sources.json` registry and HTTP file, Kiwix, Hugging Face, Overpass adapters, PR open |
-| APP-203 | Downloader | APP-103, APP-202 | REVIEW | Branch `feat/APP-203-downloader`; `:core:download` resumable WorkManager downloader (pause, resume, retry, free space, Wi-Fi-only, notifications, `.part`, atomic replace, SHA-256 or size+open check) plus `downloads` table (schema v3), unit and migration tests, PR open |
-| APP-204 | Update check | APP-203 | TODO | Periodic and manual, ETag comparison |
+| APP-203 | Downloader | APP-103, APP-202 | DONE | Resumable WorkManager downloader, `.part`, atomic replace, schema v3; PR #21 merged (`e9404f9`) |
+| APP-204 | Update check | APP-203 | REVIEW | Branch `feat/APP-204-update-checker`; periodic and manual update checks via `:core:sources`, date/size formatting, `update_status_available` label/notification, no auto-download, PR #23 open |
 | APP-205 | Packs screen | APP-101, APP-203, APP-204 | TODO | Download, pause, update, delete |
 | APP-206 | First-run wizard | APP-104, APP-205 | TODO | Minimal, Recommended, Full sets |
 
@@ -87,7 +87,7 @@ Last updated: 2026-12-23 (APP-007, APP-101, APP-102, APP-103, APP-104, APP-202, 
 | Task | Title | Depends on | Status | Notes |
 |---|---|---|---|---|
 | APP-601 | llama.cpp integration | APP-003 | REVIEW | Pinned commit `b13666`, JNI bridge, streaming, cancellation, unload, 16 KB pages; branch `feat/APP-601-llamacpp-jni` |
-| APP-602 | Model benchmark | APP-007, APP-601 | TODO | 50 Ukrainian questions, `docs/MODELS.md` |
+| APP-602 | Model benchmark | APP-007, APP-601 | MERGED | PR #22 merged (`125f16a`); 50 Ukrainian prompts, `:benchmark-llm` APK, JSON/MD exporter, `docs/MODELS.md` (CP-1 report pending) |
 | APP-603 | Model recommendation | APP-104, APP-202, APP-601 | TODO | RAM thresholds, post-download test |
 | APP-604 | RAG index | APP-103, APP-403, APP-601 | TODO | Chunks, `domain`, FTS5 + embeddings |
 | APP-605 | Topic routing | APP-401, APP-604 | TODO | medicine, survival, safety, general |

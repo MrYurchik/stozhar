@@ -1,26 +1,25 @@
 # StozharNavHost
 
-> 13 nodes · cohesion 0.19
+> 12 nodes · cohesion 0.19
 
 ## Key Concepts
 
 - **StozharNavHost()** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharTheme()** (7 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 - **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
-- **StozharTheme()** (6 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 - **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
 - **.setDoubleFontScaleContent()** (3 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
 - **MainActivity** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
 - **StozharApp.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **Modifier** (2 connections)
 - **MainActivity.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **Bundle** (1 connections)
 - **ComponentActivity** (1 connections)
 - **StozharTheme.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 - **NavHostController** (1 connections)
 
 ## Relationships
 
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (1 shared connections)
+- [MapScreenContent](MapScreenContent.md) (1 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
 - [AboutScreen](AboutScreen.md) (1 shared connections)
 - [HomeScreen.kt](HomeScreen.kt.md) (1 shared connections)
@@ -35,8 +34,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 23 (59%)
-- INFERRED: 16 (41%)
+- EXTRACTED: 22 (56%)
+- INFERRED: 17 (44%)
 - AMBIGUOUS: 0 (0%)
 
 ---

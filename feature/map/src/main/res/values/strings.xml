@@ -14,5 +14,6 @@
     <string name="map_theme_switch_to_dark">Увімкнути темну тему карти</string>
     <string name="map_zoom_level">Масштаб %1$d</string>
     <string name="map_offline_badge">Офлайн</string>
+    <string name="map_status_badge">%1$s · %2$s</string>
     <string name="map_osm_attribution">© OpenStreetMap contributors · ODbL</string>
 </resources>

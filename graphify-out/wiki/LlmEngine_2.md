@@ -1,6 +1,6 @@
 # LlmEngine
 
-> God node · 22 connections · `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
+> God node · 24 connections · `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 
 **Community:** [LlmEngine](LlmEngine.md)
 
@@ -8,6 +8,8 @@
 
 ### calls
 - .cancelBeforeNativeGenerateStartsIsNotLost() `EXTRACTED`
+- .runsPromptsRecordsMetricsAndUnloadsModel() `INFERRED`
+- .capturesPromptErrorAndStillUnloadsModel() `INFERRED`
 - .twentyLoadUnloadCyclesDoNotLeak() `INFERRED`
 - .chunkedPromptAndContextLimit() `INFERRED`
 - .generatesTextFromPrompt() `INFERRED`

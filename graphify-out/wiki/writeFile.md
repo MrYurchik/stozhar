@@ -1,39 +1,52 @@
 # .writeFile
 
-> 17 nodes · cohesion 0.25
+> 26 nodes · cohesion 0.19
 
 ## Key Concepts
 
-- **.writeFile()** (13 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifierTest** (12 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **sha256Hex()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.zipBytes()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **ByteArray** (4 connections)
-- **.`accepts file matching the expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`accepts uppercase expected sha256`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`open check rejects non zip garbage only when it is unreadable`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`opens a zip archive when no checksum is published`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`rejects a missing or empty file`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`rejects a truncated zip archive detected by the open check`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`reports a checksum mismatch with both digests`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **FileVerifierTest.kt** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`opens a plain file when no checksum is published`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **.`reports a size mismatch before hashing`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
-- **String** (2 connections)
-- **File** (1 connections)
+- **FileVerifier.kt** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.verify()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.verifyChecksum()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.openAndProbe()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **DefaultFileVerifier** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **FileOpenCheck** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **File** (6 connections)
+- **.of()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **VerificationOutcome** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.canOpen()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **ByteArray** (5 connections)
+- **.hasZipHeader()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.readFully()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **FileVerifier** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.verify()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **IntegrityFailure** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **Invalid** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **.toHex()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **Unreadable** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **Valid** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **ChecksumMismatch** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **Boolean** (3 connections)
+- **String** (3 connections)
+- **Sha256Digest** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- **SizeMismatch** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
+- *... and 1 more nodes in this community*
 
 ## Relationships
 
-- [FileVerifier.kt](FileVerifier.kt.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (2 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [DownloadEngineTest](DownloadEngineTest.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 68 (99%)
-- INFERRED: 1 (1%)
+- EXTRACTED: 129 (98%)
+- INFERRED: 3 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

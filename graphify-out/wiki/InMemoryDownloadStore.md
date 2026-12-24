@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **InMemoryDownloadStore** (12 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadRunnerTest.kt`
+- **InMemoryDownloadStore** (14 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadRunnerTest.kt`
 - **String** (6 connections)
 - **Long** (5 connections)
 - **.observe()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadRunnerTest.kt`
@@ -30,7 +30,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 50 (100%)
+- EXTRACTED: 52 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

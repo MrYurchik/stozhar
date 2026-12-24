@@ -1,11 +1,11 @@
-# APP-201 Data Sources Verification
+# Stozhar Data Sources — Verification Report (APP-201)
 
 > 14 nodes · cohesion 0.14
 
 ## Key Concepts
 
 - **Stozhar Data Sources — Verification Report (APP-201)** (13 connections) — `docs/SOURCES.md`
-- **SOURCES.md** (2 connections) — `docs/SOURCES.md`
+- **SOURCES.md** (3 connections) — `docs/SOURCES.md`
 - **1. Map — Mapsforge `ukraine.map`** (1 connections) — `docs/SOURCES.md`
 - **2. POI — Mapsforge `ukraine.poi`** (1 connections) — `docs/SOURCES.md`
 - **3. Additional POI — Overpass API (per oblast)** (1 connections) — `docs/SOURCES.md`
@@ -29,7 +29,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 27 (100%)
+- EXTRACTED: 28 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

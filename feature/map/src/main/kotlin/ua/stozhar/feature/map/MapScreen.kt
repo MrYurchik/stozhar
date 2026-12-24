@@ -10,6 +10,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
@@ -156,6 +158,7 @@ private fun MapMissingState(
         modifier =
             Modifier
                 .fillMaxSize()
+                .verticalScroll(rememberScrollState())
                 .padding(StozharDimens.ScreenPadding)
                 .testTag("map_missing"),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -203,6 +206,7 @@ private fun MapErrorState(
         modifier =
             Modifier
                 .fillMaxSize()
+                .verticalScroll(rememberScrollState())
                 .padding(StozharDimens.ScreenPadding)
                 .testTag("map_error"),
         horizontalAlignment = Alignment.CenterHorizontally,
