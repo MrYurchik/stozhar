@@ -57,8 +57,10 @@ Package: `ua.stozhar.core.model`.
   input, e.g. `50.45010, 30.52340` or `50°27′00.4″N 30°31′24.2″E`).
   Supports latitude bands `C..X` (`[-80, 84)`), precision `0..5`, and zero
   external dependencies. Decoding wraps cell-centre longitudes into
-  `[-180, 180)` for zone 1/60 antimeridian cells and rejects row cycles that
-  fall outside the encoded latitude band.
+  `[-180, 180)` for zone 1/60 antimeridian cells, bounds row-cycle candidates
+  to the encoded hemisphere's valid UTM northing range (rejecting diverged
+  near-pole footprints), and rejects cycles that fall outside the encoded
+  latitude band.
 - **`Poi`** — a point of interest.
   Fields: `id`, `name`, `category`, `location`, optional `sourceId`,
   `address`, `phone`, `openingHours`.

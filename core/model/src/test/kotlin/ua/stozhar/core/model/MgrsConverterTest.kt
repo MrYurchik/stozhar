@@ -291,6 +291,158 @@ class MgrsConverterTest {
         assertNull(MgrsConverter.fromMgrsOrNull("36JWE00"))
     }
 
+    @Test
+    fun decodesLatitudeBandEdgeReferences() {
+        // GEOTRANS (Python `mgrs` 1.7.1) toLatLon references for cells whose
+        // centres overhang a latitude-band edge. Regression for the diverged
+        // near-pole row cycle that used to beat the true cycle.
+        val references =
+            listOf(
+                Triple("32CNF31", -71.962107, 10.012757),
+                Triple("32CNF3410", -72.002519, 10.000454),
+                Triple("32CNF344106", -72.001182, 9.998932),
+                Triple("32CNF34481066", -72.001043, 9.999939),
+                Triple("32CNF3448710669", -72.001002, 10.000010),
+                Triple("37XDV68", 71.962107, 37.987243),
+                Triple("37XDV6589", 72.002519, 37.999546),
+                Triple("37XDV655892", 72.000286, 38.001116),
+                Triple("37XDV65518921", 71.999967, 38.000118),
+                Triple("37XDV6551089218", 71.999998, 37.999986),
+                Triple("39XVV68", 71.962107, 49.987243),
+                Triple("39XVV6589", 72.002519, 49.999546),
+                Triple("39XVV655892", 72.000286, 50.001116),
+                Triple("39XVV65518921", 71.999967, 50.000118),
+                Triple("39XVV6551089218", 71.999998, 49.999986),
+                Triple("32WNE34", 71.603543, 9.993691),
+                Triple("32WNE3489", 72.002519, 10.000454),
+                Triple("32WNE344891", 71.999389, 9.998836),
+                Triple("32WNE34498910", 71.998979, 10.000119),
+                Triple("32WNE3449089107", 71.999003, 9.999989),
+                Triple("37XDV6551189229", 72.000096, 38.000010),
+                Triple("39XVV6551189229", 72.000096, 50.000010),
+                Triple("32DNF3410", -72.002519, 10.000454),
+                Triple("32CNF3448810770", -72.000096, 9.999990),
+                Triple("32CNF344107", -72.000286, 9.998884),
+                Triple("39XVV65518922", 72.000057, 50.000113),
+            )
+        references.forEach { (mgrs, expectedLat, expectedLon) ->
+            val decoded = MgrsConverter.fromMgrsOrNull(mgrs)
+            assertNotNull("Failed to decode $mgrs", decoded)
+            assertTrue(
+                "Longitude out of WGS84 range for $mgrs: ${decoded!!.longitude}",
+                decoded.longitude in -180.0..180.0,
+            )
+            assertTrue(
+                "Decoded latitude outside encoded band for $mgrs: ${decoded.latitude}",
+                latitudeInsideEncodedBand(mgrs, decoded.latitude),
+            )
+            val errorMetres = distanceMetres(decoded.latitude, decoded.longitude, expectedLat, expectedLon)
+            assertTrue(
+                "Decode mismatch for $mgrs: got (${decoded.latitude}, ${decoded.longitude}), " +
+                    "expected ($expectedLat, $expectedLon), error ${formatMetres(errorMetres)} m",
+                errorMetres <= 3.0,
+            )
+        }
+    }
+
+    @Test
+    fun decodesBandEdgeSweepWithinThreeMetresOfGeotrans() {
+        // GEOTRANS (mgrs 1.7.1) encode -> decode vectors near northern and
+        // southern latitude-band boundaries across zones, columns and
+        // precisions 1-5.
+        val vectors = loadBandEdgeVectors()
+        assertTrue("Expected a broad band-edge sweep, got ${vectors.size}", vectors.size >= 5000)
+        assertBandEdgeCoverage(vectors)
+        vectors.forEach { vector ->
+            val source = GeoPoint(vector.sourceLat, vector.sourceLon)
+            val encoded = MgrsConverter.formatMgrs(source, precision = vector.precision, spaced = false)
+            assertEquals(
+                "Encode mismatch for $source at precision ${vector.precision}",
+                vector.mgrs,
+                encoded,
+            )
+            val decoded = MgrsConverter.fromMgrsOrNull(encoded)
+            assertNotNull("Failed to decode ${vector.mgrs}", decoded)
+            assertTrue(
+                "Longitude out of WGS84 range for ${vector.mgrs}: ${decoded!!.longitude}",
+                decoded.longitude in -180.0..180.0,
+            )
+            assertTrue(
+                "Decoded latitude outside encoded band for ${vector.mgrs}: ${decoded.latitude}",
+                latitudeInsideEncodedBand(vector.mgrs, decoded.latitude),
+            )
+            val errorMetres =
+                distanceMetres(
+                    decoded.latitude,
+                    decoded.longitude,
+                    vector.expectedLat,
+                    vector.expectedLon,
+                )
+            assertTrue(
+                "Decode mismatch for ${vector.mgrs}: got (${decoded.latitude}, ${decoded.longitude}), " +
+                    "expected (${vector.expectedLat}, ${vector.expectedLon}), error ${formatMetres(errorMetres)} m",
+                errorMetres <= 3.0,
+            )
+        }
+    }
+
+    private data class BandEdgeVector(
+        val sourceLat: Double,
+        val sourceLon: Double,
+        val precision: Int,
+        val mgrs: String,
+        val expectedLat: Double,
+        val expectedLon: Double,
+    )
+
+    private fun loadBandEdgeVectors(): List<BandEdgeVector> {
+        val stream = MgrsConverterTest::class.java.getResourceAsStream(BAND_EDGE_VECTORS_RESOURCE)
+        assertNotNull("Missing test resource $BAND_EDGE_VECTORS_RESOURCE", stream)
+        return stream!!.bufferedReader().useLines { lines ->
+            lines
+                .map { it.trim() }
+                .filter { it.isNotEmpty() && !it.startsWith("#") }
+                .map { parseBandEdgeVector(it) }
+                .toList()
+        }
+    }
+
+    private fun parseBandEdgeVector(line: String): BandEdgeVector {
+        val parts = line.split(',')
+        assertEquals("Malformed vector row: $line", 6, parts.size)
+        return BandEdgeVector(
+            sourceLat = parts[0].toDouble(),
+            sourceLon = parts[1].toDouble(),
+            precision = parts[2].toInt(),
+            mgrs = parts[3],
+            expectedLat = parts[4].toDouble(),
+            expectedLon = parts[5].toDouble(),
+        )
+    }
+
+    private fun assertBandEdgeCoverage(vectors: List<BandEdgeVector>) {
+        val zones = mutableSetOf<Int>()
+        val bands = mutableSetOf<Char>()
+        val precisions = mutableSetOf<Int>()
+        vectors.forEach { vector ->
+            val match = MGRS_VECTOR_REGEX.matchEntire(vector.mgrs)
+            assertNotNull("Malformed MGRS vector ${vector.mgrs}", match)
+            zones += match!!.groupValues[1].toInt()
+            bands += match.groupValues[2][0]
+            precisions += vector.precision
+        }
+        assertEquals(
+            "Expected zones 1, 10, 31, 32, 33, 37, 39 and 56",
+            setOf(1, 10, 31, 32, 33, 37, 39, 56),
+            zones,
+        )
+        assertTrue(
+            "Expected northern and southern band coverage, got $bands",
+            bands.any { it >= 'N' } && bands.any { it < 'N' && it in MgrsCoordinate.LATITUDE_BANDS },
+        )
+        assertEquals("Expected precisions 1-5", setOf(1, 2, 3, 4, 5), precisions)
+    }
+
     private fun loadAntimeridianVectors(): List<Triple<String, Double, Double>> {
         val stream = MgrsConverterTest::class.java.getResourceAsStream(ANTIMERIDIAN_VECTORS_RESOURCE)
         assertNotNull("Missing test resource $ANTIMERIDIAN_VECTORS_RESOURCE", stream)
@@ -427,6 +579,7 @@ class MgrsConverterTest {
 
     private companion object {
         const val ANTIMERIDIAN_VECTORS_RESOURCE = "/mgrs_antimeridian_vectors.csv"
+        const val BAND_EDGE_VECTORS_RESOURCE = "/mgrs_band_edge_vectors.csv"
         const val BAND_HEIGHT_DEG = 8.0
         const val METRES_PER_DEGREE = 111_320.0
         const val HALF_TURN_DEG = 180.0

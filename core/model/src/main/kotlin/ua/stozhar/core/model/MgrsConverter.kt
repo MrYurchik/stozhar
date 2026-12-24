@@ -372,6 +372,18 @@ private object UtmProjection {
     private const val BAND_X_SOUTH_DEG = 72.0
     private const val BAND_EDGE_TOLERANCE_DEG = 0.6
     private const val ROW_CYCLE_M = 2_000_000.0
+    private const val MAX_ABS_FOOTPRINT_LATITUDE_DEG = 86.0
+
+    // UTM/MGRS latitude coverage is [-80, 84]. Candidate row cycles outside the
+    // encoded hemisphere's northing range lie beyond the poles, where Snyder's
+    // inverse series diverges and can produce a bogus latitude inside the band.
+    // The ranges include the 0.6 deg band-edge overhang and the 6 deg Svalbard
+    // zone offset: northing(84.6 deg) is about 9,398,000 m and
+    // northing(-80.6 deg) is about 1,050,000 m.
+    private const val NORTHERN_MIN_NORTHING_M = 0.0
+    private const val NORTHERN_MAX_NORTHING_M = 9_500_000.0
+    private const val SOUTHERN_MIN_NORTHING_M = 900_000.0
+    private const val SOUTHERN_MAX_NORTHING_M = FALSE_NORTHING_SOUTH
     private const val NORWAY_SOUTH_DEG = 56.0
     private const val NORWAY_NORTH_DEG = 64.0
     private const val NORWAY_WEST_DEG = 3.0
@@ -456,8 +468,8 @@ private object UtmProjection {
         val bandMinLat = MgrsConverter.MIN_UTM_LATITUDE + bandIndex * BAND_HEIGHT_DEG
         val bandMaxLat = if (band == 'X') MgrsConverter.MAX_UTM_LATITUDE else bandMinLat + BAND_HEIGHT_DEG
         val isNorthern = band >= 'N'
-        val minNorthing = -ROW_CYCLE_M
-        val maxNorthing = FALSE_NORTHING_SOUTH + ROW_CYCLE_M
+        val minNorthing = if (isNorthern) NORTHERN_MIN_NORTHING_M else SOUTHERN_MIN_NORTHING_M
+        val maxNorthing = if (isNorthern) NORTHERN_MAX_NORTHING_M else SOUTHERN_MAX_NORTHING_M
         val firstK = ceil((minNorthing - northingRemainder) / ROW_CYCLE_M).toInt()
         val lastK = floor((maxNorthing - northingRemainder) / ROW_CYCLE_M).toInt()
         val bandCenterLat = (bandMinLat + bandMaxLat) / 2.0
@@ -560,6 +572,9 @@ private object UtmProjection {
                 (151.0 * e1Cube / 96.0) * sin(6.0 * mu) +
                 (1097.0 * e1Quad / 512.0) * sin(8.0 * mu)
 
+        if (!phi1.isFinite() || abs(Math.toDegrees(phi1)) > MAX_ABS_FOOTPRINT_LATITUDE_DEG) {
+            return null
+        }
         val sinPhi1 = sin(phi1)
         val cosPhi1 = cos(phi1)
         val tanPhi1 = tan(phi1)
