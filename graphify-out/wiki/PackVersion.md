@@ -1,60 +1,50 @@
 # PackVersion
 
-> 27 nodes · cohesion 0.14
+> God node · 34 connections · `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
 
-## Key Concepts
+**Community:** [Community 77](Community_77.md)
 
-- **PackVersion** (31 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
-- **DataPackTest** (11 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.pack()** (10 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **DataPack** (6 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
-- **.installedPack()** (6 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.failedPack()** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.`rejects invalid invariants`()** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **PackVersionTest** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-- **.`download over an installed version keeps old version and reports update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.`installed pack with different available version exposes update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.`installed pack with same version is up to date`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.`not installed pack has no installed version and no update`()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **DataPack.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
-- **.differsFrom()** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
-- **.`failed update keeps installed version and requires error message`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **.`stores a valid local path`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- **String** (2 connections)
-- **.`accepts a full version descriptor`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-- **.`accepts optional fields and uppercase checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-- **.`differsFrom compares version identity`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-- **.`rejects blank value negative size and malformed checksum`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-- **Boolean** (1 connections)
-- **PackVersion.kt** (1 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
-- **Boolean** (1 connections)
-- **DataPackTest.kt** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- *... and 2 more nodes in this community*
+## Connections by Relation
 
-## Relationships
+### calls
+- .versionFrom() `EXTRACTED`
+- .parseResponse() `EXTRACTED`
+- .installedPack() `EXTRACTED`
+- .failedPack() `EXTRACTED`
+- .`rejects invalid invariants`() `EXTRACTED`
+- .`download over an installed version keeps old version and reports update`() `EXTRACTED`
+- .`installed pack with different available version exposes update`() `EXTRACTED`
+- .`installed pack with same version is up to date`() `EXTRACTED`
+- .`not installed pack has no installed version and no update`() `EXTRACTED`
+- .`sends if-modified-since for the last-modified signal`() `INFERRED`
+- .`sends if-none-match and returns the installed version on 304`() `INFERRED`
+- .`builds spec from a source version`() `INFERRED`
+- .`accepts a full version descriptor`() `INFERRED`
+- .`accepts optional fields and uppercase checksum`() `INFERRED`
+- .`differsFrom compares version identity`() `INFERRED`
+- .`rejects blank value negative size and malformed checksum`() `INFERRED`
 
-- [SourceCheckException](SourceCheckException.md) (7 shared connections)
-- [DownloadSpec](DownloadSpec.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
-- [OverpassAdapter](OverpassAdapter.md) (2 shared connections)
-- [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
-- [HuggingFaceAdapter](HuggingFaceAdapter.md) (1 shared connections)
-- [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (1 shared connections)
-- [DownloadNotifications](DownloadNotifications.md) (1 shared connections)
+### contains
+- PackVersion.kt `EXTRACTED`
 
-## Source Files
-
-- `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
-- `core/model/src/main/kotlin/ua/stozhar/core/model/PackVersion.kt`
-- `core/model/src/test/kotlin/ua/stozhar/core/model/DataPackTest.kt`
-- `core/model/src/test/kotlin/ua/stozhar/core/model/PackVersionTest.kt`
-
-## Audit Trail
-
-- EXTRACTED: 104 (90%)
-- INFERRED: 11 (10%)
-- AMBIGUOUS: 0 (0%)
+### references
+- .fetchRange() `EXTRACTED`
+- .fetch() `EXTRACTED`
+- .pack() `EXTRACTED`
+- .check() `EXTRACTED`
+- .notModified() `EXTRACTED`
+- .conditionalHeaders() `EXTRACTED`
+- .check() `EXTRACTED`
+- .failureSnapshot() `EXTRACTED`
+- .offlineSnapshot() `EXTRACTED`
+- .check() `EXTRACTED`
+- .check() `EXTRACTED`
+- .installedVersion() `EXTRACTED`
+- fromVersion() `EXTRACTED`
+- .check() `EXTRACTED`
+- .check() `EXTRACTED`
+- .check() `EXTRACTED`
+- .differsFrom() `EXTRACTED`
 
 ---
 

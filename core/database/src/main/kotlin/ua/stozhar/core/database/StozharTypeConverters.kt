@@ -1,6 +1,7 @@
 package ua.stozhar.core.database
 
 import androidx.room.TypeConverter
+import ua.stozhar.core.model.GuideDomain
 import ua.stozhar.core.model.PackState
 import ua.stozhar.core.model.PoiCategory
 
@@ -24,4 +25,10 @@ internal class StozharTypeConverters {
 
     @TypeConverter
     fun toPackState(value: String): PackState = PackState.entries.firstOrNull { it.name == value } ?: PackState.FAILED
+
+    @TypeConverter
+    fun fromGuideDomain(domain: GuideDomain): String = domain.key
+
+    @TypeConverter
+    fun toGuideDomain(value: String): GuideDomain = GuideDomain.fromKey(value) ?: GuideDomain.GENERAL
 }

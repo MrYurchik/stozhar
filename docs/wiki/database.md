@@ -33,6 +33,9 @@ exposes the same configuration for callers that need a custom file name.
 | `pois_fts` | FTS5 virtual table | External content index over `pois.name` and `pois.address` |
 | `pois_fts_after_insert`, `pois_fts_after_delete`, `pois_fts_after_update` | SQLite triggers | Keep `pois_fts` in sync with `pois` |
 | `downloads` | Room entity (`DownloadEntity`) | Durable state of pack downloads: `packId` (PK), `sourceId`, `url`, `mirrors` (newline-separated), `fileName`, `versionValue`, `validator`, `expectedSha256`, `expectedSizeBytes`, `totalBytes`, `downloadedBytes`, `state` (`PackState`), `errorCode`, `attempts`, `updatedAt` |
+| `guides` | Room entity (`GuideEntity`) | Offline emergency guides synced from `assets/guides/`: `id` (PK), `title`, `domain` (`GuideDomain`), `critical`, `sourceUrl`, `sourceDate`, `retrievedAt`, `sourceSha256`, `status`, `bodyMarkdown`, `assetFile` |
+| `guides_fts` | FTS5 virtual table | External content index over `guides.title` and `guides.bodyMarkdown` |
+| `guides_fts_after_insert`, `guides_fts_after_delete`, `guides_fts_after_update` | SQLite triggers | Keep `guides_fts` in sync with `guides` |
 
 `PoiEntity` mirrors the shared `Poi` contract from `:core:model`; `toEntity()`
 and `toModel()` convert between the two. `PoiCategory` is stored by enum name
@@ -107,6 +110,7 @@ Schema history:
 | 1 | `pois` table |
 | 2 | `pois_fts` FTS5 virtual table, sync triggers, index rebuild |
 | 3 | `downloads` table for the resumable downloader (`DownloadEntity`, `DownloadDao`) |
+| 4 | `guides` table and `guides_fts` FTS5 virtual table with sync triggers (`GuideEntity`, `GuideDao`, `GuideSearch`, `GuideFts5Schema`) |
 
 Migrations are defined in `DatabaseMigrations` and passed to Room through
 `DatabaseMigrations.ALL`. Exported versions are committed under

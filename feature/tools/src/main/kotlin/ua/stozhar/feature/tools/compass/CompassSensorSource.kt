@@ -125,6 +125,7 @@ private class SensorComputationState(
     ): Float? =
         when (event.sensor.type) {
             Sensor.TYPE_MAGNETIC_FIELD -> {
+                if (event.values.size < VECTOR_SIZE) return null
                 System.arraycopy(event.values, 0, geomagnetic, 0, VECTOR_SIZE)
                 hasGeomagnetic = true
                 fieldStrengthMicroTesla = magnitude(geomagnetic)
@@ -133,12 +134,14 @@ private class SensorComputationState(
             }
 
             Sensor.TYPE_ACCELEROMETER -> {
+                if (event.values.size < VECTOR_SIZE) return null
                 System.arraycopy(event.values, 0, gravity, 0, VECTOR_SIZE)
                 hasGravity = true
                 if (hasGeomagnetic) computeAzimuthFromAccelAndMag(displayRotation) else null
             }
 
             Sensor.TYPE_ROTATION_VECTOR -> {
+                if (event.values.size < VECTOR_SIZE) return null
                 SensorManager.getRotationMatrixFromVector(rotationMatrix, event.values)
                 computeAzimuthFromRotationMatrix(displayRotation)
             }

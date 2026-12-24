@@ -18,4 +18,13 @@
     <string name="download_error_io">помилка вводу-виводу</string>
     <string name="download_error_storage">помилка сховища</string>
     <string name="download_error_unknown">невідома помилка</string>
+
+    <!-- Update checker statuses and notifications. -->
+    <string name="update_status_available">Доступне оновлення</string>
+    <string name="update_status_up_to_date">Актуальна версія</string>
+    <string name="update_status_failed">Не вдалося перевірити оновлення</string>
+    <string name="update_notification_title">Доступне оновлення</string>
+    <string name="update_notification_single">%1$s (%2$s)</string>
+    <string name="update_notification_multiple">Доступно оновлень: %1$d</string>
+    <string name="update_meta_date_and_size">%1$s · %2$s</string>
 </resources>
