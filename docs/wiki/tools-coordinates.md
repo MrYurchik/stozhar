@@ -16,7 +16,7 @@ the third tab (**Координати**) inside `ToolsScreen` in `:feature:tools
 | `feature/tools/.../coordinates/CoordinatesState.kt` | `CoordinateInputMode`, `CopiedCoordinate`, `CoordinatesUiState`, and pure transition helpers (`withConvertedInput`, `withInputMode`, `withPrecision`, `restoreCoordinatesUiState`) |
 | `feature/tools/.../coordinates/CoordinatesScreen.kt` | Stateful `CoordinatesScreen` (Android `ClipboardManager`, `rememberSaveable` + `CoordinatesUiStateSaver`) and stateless OLED `CoordinatesContent` UI with a viewport-pinned copy confirmation banner |
 | `feature/tools/src/test/.../coordinates/CoordinatesStateTest.kt` | Unit tests for default state, mode switching, error states, polar handling, precision changes, restored state across Activity recreation, and the `Saver` round trip |
-| `feature/tools/.../ToolsScreen.kt` | Hosts `COMPASS`, `FLASHLIGHT`, and `COORDINATES` tabs |
+| `feature/tools/.../ToolsScreen.kt` | Hosts `COMPASS`, `FLASHLIGHT`, `COORDINATES` and `BATTERY` tabs |
 
 ## Conversion details
 

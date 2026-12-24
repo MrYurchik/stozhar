@@ -1,6 +1,7 @@
 package ua.stozhar.feature.map
 
 import ua.stozhar.core.model.GeoPoint
+import ua.stozhar.core.model.PowerSavePolicy
 import java.util.Locale
 
 /**
@@ -74,13 +75,35 @@ data class PositionState(
         get() = classifyAccuracy(currentAccuracyMeters)
 }
 
+/** GPS update cadence requested from Android's platform location provider. */
+data class GpsUpdateInterval(
+    val minTimeMillis: Long,
+    val minDistanceMeters: Float,
+)
+
 /** Threshold constants for classifying GPS accuracy and formatting coordinates. */
 object PositionDefaults {
     const val HIGH_ACCURACY_METERS: Float = 20f
     const val MEDIUM_ACCURACY_METERS: Float = 100f
-    const val MIN_UPDATE_TIME_MS: Long = 2_000L
-    const val MIN_UPDATE_DISTANCE_METERS: Float = 5f
+    const val MIN_UPDATE_TIME_MS: Long = PowerSavePolicy.NORMAL_GPS_INTERVAL_MS
+    const val MIN_UPDATE_DISTANCE_METERS: Float = PowerSavePolicy.NORMAL_GPS_MIN_DISTANCE_METERS
+    const val POWER_SAVE_MIN_UPDATE_TIME_MS: Long = PowerSavePolicy.POWER_SAVE_GPS_INTERVAL_MS
+    const val POWER_SAVE_MIN_UPDATE_DISTANCE_METERS: Float = PowerSavePolicy.POWER_SAVE_GPS_MIN_DISTANCE_METERS
     const val FOCUS_ZOOM_LEVEL: Int = 15
+
+    /**
+     * GPS update cadence for the current power mode.
+     *
+     * Battery saver mode (APP-504) requests noticeably rarer fixes (every
+     * 10 s / 20 m instead of 2 s / 5 m) so a long day in the field drains the
+     * battery slower.
+     */
+    fun updateInterval(powerSaveEnabled: Boolean): GpsUpdateInterval =
+        if (powerSaveEnabled) {
+            GpsUpdateInterval(POWER_SAVE_MIN_UPDATE_TIME_MS, POWER_SAVE_MIN_UPDATE_DISTANCE_METERS)
+        } else {
+            GpsUpdateInterval(MIN_UPDATE_TIME_MS, MIN_UPDATE_DISTANCE_METERS)
+        }
 }
 
 /** Maps a horizontal accuracy value in meters to an [AccuracyLevel]. */

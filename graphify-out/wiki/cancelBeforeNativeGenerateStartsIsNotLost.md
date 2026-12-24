@@ -1,4 +1,4 @@
-# QueueDispatcher
+# .cancelBeforeNativeGenerateStartsIsNotLost
 
 > 29 nodes · cohesion 0.18
 
@@ -40,7 +40,7 @@
 - [OnboardingModels.kt](OnboardingModels.kt.md) (3 shared connections)
 - [Shelter Data Sources](Shelter_Data_Sources.md) (2 shared connections)
 - [AtomicReplaceTest](AtomicReplaceTest.md) (1 shared connections)
-- [String](String.md) (1 shared connections)
+- [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (1 shared connections)
 - [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (1 shared connections)
 
 ## Source Files

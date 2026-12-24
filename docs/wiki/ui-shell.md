@@ -49,8 +49,14 @@ and appear in this order:
   guide to open in two taps or fewer.
 - Map, Library and Assistant render `SectionPlaceholderScreen` until
   their feature modules land; Tools renders the offline compass (`CompassScreen`
-  in `:feature:tools`, APP-501); Home carries the APP-007 diagnostic report
-  export and the About entry point.
+  in `:feature:tools`, APP-501) plus Flashlight, Coordinates and the
+  battery saver tab (`BatterySaverScreen`, APP-504); Home carries the APP-007
+  diagnostic report export and the About entry point.
+- **Animation policy**: `StozharApp` collects `PowerSaveSettings.enabled`,
+  provides `LocalAnimationsEnabled` (`:core:ui`) and configures the `NavHost`
+  enter/exit/pop transitions as 700 ms cross-fades, or `None` while battery
+  saver mode is on. While the mode is on, the Assistant tab shows
+  `LocalAiDisabledScreen` instead of the development placeholder.
 - Screens use `StozharScreenColumn`, a vertically scrollable container with
   20 dp horizontal padding, so content never clips at large font scales.
 - Screen titles expose the Compose `heading()` semantics property; report

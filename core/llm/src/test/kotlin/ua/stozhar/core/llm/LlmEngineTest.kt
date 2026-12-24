@@ -13,6 +13,7 @@ import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import ua.stozhar.core.model.PowerSavePolicy
 import java.io.File
 import java.nio.file.Files
 import java.util.concurrent.ConcurrentHashMap
@@ -60,6 +61,9 @@ class LlmEngineTest {
         var loadFailure: Throwable? = null
 
         @Volatile
+        var loadBlock: (() -> Unit)? = null
+
+        @Volatile
         var generateBlock: ((Long, String, GenerationParams, LlmTokenSink) -> NativeGenerationResult)? = null
 
         @Volatile
@@ -73,6 +77,7 @@ class LlmEngineTest {
             loadCalls += modelPath to config
             val handle = nextHandle.getAndIncrement()
             cancelled[handle] = AtomicBoolean(false)
+            loadBlock?.invoke()
             return handle
         }
 
@@ -522,6 +527,111 @@ class LlmEngineTest {
         assertEquals(1, bridge.trimCalls.get())
         assertEquals("test-version", engine.nativeVersion)
     }
+
+    @Test
+    fun loadIsRejectedWhileBatterySaverIsOn() =
+        withModelFile { path ->
+            val bridge = FakeNativeBridge()
+            val engine = LlmEngine(bridge, isPowerSaveEnabled = { true })
+
+            val failure = assertFailsWith(LlmException::class.java) { engine.load(path) }
+
+            assertEquals(PowerSavePolicy.LOCAL_AI_DISABLED_MESSAGE, failure.message)
+            assertFalse(engine.isLoaded)
+            assertTrue(bridge.loadCalls.isEmpty())
+        }
+
+    @Test
+    fun generateIsRejectedWhileBatterySaverIsOn() =
+        withModelFile { path ->
+            val bridge = FakeNativeBridge()
+            var powerSave = false
+            val engine = LlmEngine(bridge, isPowerSaveEnabled = { powerSave })
+            engine.load(path)
+            powerSave = true
+
+            val failure = assertFailsWith(LlmException::class.java) { engine.generate("hello").toList() }
+
+            assertEquals(PowerSavePolicy.LOCAL_AI_DISABLED_MESSAGE, failure.message)
+            assertEquals(0, bridge.generateCalls.get())
+            engine.unload()
+        }
+
+    @Test
+    fun applyPowerSaveUnloadsResidentModelImmediately() =
+        withModelFile { path ->
+            val bridge = FakeNativeBridge()
+            var powerSave = false
+            val engine = LlmEngine(bridge, isPowerSaveEnabled = { powerSave })
+            engine.load(path)
+            powerSave = true
+
+            LlmPowerSaveController(engine) { powerSave }.apply()
+
+            assertFalse(engine.isLoaded)
+            assertEquals(listOf(1L), bridge.unloadedHandles)
+            assertFailsWith(LlmException::class.java) { engine.load(path) }
+        }
+
+    @Test
+    fun applyPowerSaveCancelsActiveGenerationAndUnloads() =
+        withModelFile { path ->
+            val bridge = FakeNativeBridge()
+            var powerSave = false
+            val engine = LlmEngine(bridge, isPowerSaveEnabled = { powerSave })
+            val started = CountDownLatch(1)
+            bridge.generateBlock = { handle, _, _, _ ->
+                bridge.registerHandle(handle)
+                started.countDown()
+                val deadline = System.nanoTime() + TimeUnit.SECONDS.toNanos(5)
+                while (!bridge.isCancelled(handle) && System.nanoTime() < deadline) {
+                    Thread.sleep(5)
+                }
+                NativeGenerationResult(STOP_CANCELLED, 0)
+            }
+            engine.load(path)
+            val generation = async(Dispatchers.Default) { engine.generate("slow").toList() }
+            assertTrue(started.await(5, TimeUnit.SECONDS))
+
+            powerSave = true
+            LlmPowerSaveController(engine) { powerSave }.apply()
+            val events = generation.await()
+
+            assertEquals(StopReason.CANCELLED, (events.last() as GenerationEvent.Completed).stopReason)
+            assertFalse(engine.isLoaded)
+            assertEquals(listOf(1L), bridge.unloadedHandles)
+        }
+
+    @Test
+    fun applyPowerSaveIsNoOpWhenBatterySaverIsOff() =
+        withModelFile { path ->
+            val (engine, bridge) = engineWithFake()
+            var powerSave = false
+            engine.load(path)
+
+            LlmPowerSaveController(engine) { powerSave }.apply()
+
+            assertTrue(engine.isLoaded)
+            assertTrue(bridge.unloadedHandles.isEmpty())
+            powerSave = true
+            LlmPowerSaveController(engine) { powerSave }.apply()
+            assertFalse(engine.isLoaded)
+        }
+
+    @Test
+    fun loadReleasesModelWhenBatterySaverTurnsOnMidLoad() =
+        withModelFile { path ->
+            val bridge = FakeNativeBridge()
+            var powerSave = false
+            val engine = LlmEngine(bridge, isPowerSaveEnabled = { powerSave })
+            bridge.loadBlock = { powerSave = true }
+
+            val failure = assertFailsWith(LlmException::class.java) { engine.load(path) }
+
+            assertEquals(PowerSavePolicy.LOCAL_AI_DISABLED_MESSAGE, failure.message)
+            assertFalse(engine.isLoaded)
+            assertEquals(listOf(1L), bridge.unloadedHandles)
+        }
 
     private companion object {
         const val STOP_END_OF_GENERATION = 0

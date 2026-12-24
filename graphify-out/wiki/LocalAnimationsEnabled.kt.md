@@ -1,4 +1,4 @@
-# Community 260
+# LocalAnimationsEnabled.kt
 
 > 9 nodes · cohesion 0.22
 
@@ -16,7 +16,7 @@
 
 ## Relationships
 
-- [Community 255](Community_255.md) (1 shared connections)
+- [Emergency Guides Content](Emergency_Guides_Content.md) (1 shared connections)
 
 ## Source Files
 

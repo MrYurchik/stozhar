@@ -32,7 +32,7 @@
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
 - [PoiTagMapperTest](PoiTagMapperTest.md) (1 shared connections)
 - [AtomicReplaceTest](AtomicReplaceTest.md) (1 shared connections)
-- [QueueDispatcher](QueueDispatcher.md) (1 shared connections)
+- [.cancelBeforeNativeGenerateStartsIsNotLost](cancelBeforeNativeGenerateStartsIsNotLost.md) (1 shared connections)
 
 ## Source Files
 

@@ -11,6 +11,7 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.callbackFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import ua.stozhar.core.model.PowerSavePolicy
 import java.io.File
 
 /**
@@ -21,10 +22,17 @@ import java.io.File
  * [GenerationEvent.Completed]. Cancelling the collecting coroutine or calling
  * [cancel] aborts native decoding promptly; [unload] waits for an active
  * generation to stop before releasing the model memory.
+ *
+ * While [isPowerSaveEnabled] reports `true` (battery saver mode, APP-504) the
+ * engine refuses to load a model or start a generation with [LlmException]
+ * carrying [PowerSavePolicy.LOCAL_AI_DISABLED_MESSAGE]; pair it with
+ * [LlmPowerSaveController] to release a resident model as soon as the mode is
+ * switched on.
  */
 class LlmEngine internal constructor(
     private val bridge: LlmNativeBridge,
     private val workerDispatcher: CoroutineDispatcher = Dispatchers.IO,
+    private val isPowerSaveEnabled: () -> Boolean = { false },
 ) {
     constructor() : this(JniLlmBridge)
 
@@ -50,7 +58,8 @@ class LlmEngine internal constructor(
     /**
      * Loads [modelPath] into memory.
      *
-     * @throws LlmException when the model file is missing or native loading fails.
+     * @throws LlmException when the model file is missing, native loading fails
+     *   or battery saver mode disables local AI.
      * @throws IllegalStateException when a model is already loaded or the engine is busy.
      */
     suspend fun load(
@@ -58,8 +67,14 @@ class LlmEngine internal constructor(
         config: LlmConfig = LlmConfig(),
     ) {
         require(modelPath.isNotBlank()) { "modelPath must not be blank" }
-        if (!File(modelPath).isFile) {
-            throw LlmException("Model file not found: $modelPath")
+        val preflightFailure =
+            when {
+                isPowerSaveEnabled() -> LlmException(PowerSavePolicy.LOCAL_AI_DISABLED_MESSAGE)
+                !File(modelPath).isFile -> LlmException("Model file not found: $modelPath")
+                else -> null
+            }
+        if (preflightFailure != null) {
+            throw preflightFailure
         }
         synchronized(lock) {
             check(handle == 0L) { "Model is already loaded" }
@@ -68,13 +83,26 @@ class LlmEngine internal constructor(
         }
 
         var loadedHandle = 0L
+        var published = false
         try {
             withContext(Dispatchers.IO) {
                 loadedHandle = bridge.load(modelPath, config)
             }
-            synchronized(lock) {
-                handle = loadedHandle
-                loadedHandle = 0L
+            published =
+                synchronized(lock) {
+                    // Battery saver may have been switched on while the native
+                    // load was running: keep the local handle so the finally
+                    // block releases it instead of publishing it as loaded.
+                    if (isPowerSaveEnabled()) {
+                        false
+                    } else {
+                        handle = loadedHandle
+                        loadedHandle = 0L
+                        true
+                    }
+                }
+            if (!published) {
+                throw LlmException(PowerSavePolicy.LOCAL_AI_DISABLED_MESSAGE)
             }
         } finally {
             synchronized(lock) { busy = false }
@@ -96,6 +124,10 @@ class LlmEngine internal constructor(
         params: GenerationParams = GenerationParams(),
     ): Flow<GenerationEvent> =
         callbackFlow {
+            if (isPowerSaveEnabled()) {
+                close(LlmException(PowerSavePolicy.LOCAL_AI_DISABLED_MESSAGE))
+                return@callbackFlow
+            }
             val generation = beginGeneration()
             val startedAtNanos = System.nanoTime()
             val sink =

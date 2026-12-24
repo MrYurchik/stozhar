@@ -6,8 +6,8 @@
 
 - **data-sources.md** (11 connections) — `docs/wiki/data-sources.md`
 - **Data Sources** (7 connections) — `docs/wiki/data-sources.md`
+- **local-ai.md** (6 connections) — `docs/wiki/local-ai.md`
 - **Shelter Data Sources** (6 connections) — `docs/wiki/shelters.md`
-- **local-ai.md** (5 connections) — `docs/wiki/local-ai.md`
 - **shelters.md** (5 connections) — `docs/wiki/shelters.md`
 - **MODELS.md** (3 connections) — `docs/MODELS.md`
 - **SHELTERS.md** (3 connections) — `docs/SHELTERS.md`
@@ -44,7 +44,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 54 (100%)
+- EXTRACTED: 55 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -4,14 +4,14 @@
 
 ## Key Concepts
 
-- **PositionStateController** (24 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
-- **AndroidGpsLocationSource** (14 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **MapScreen()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **PositionStateController** (25 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
+- **AndroidGpsLocationSource** (17 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
+- **MapScreen()** (12 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **MapScreen.kt** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
 - **buildMapScreenActions()** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
-- **MapScreen.kt** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **.startListening()** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **MapScreenEffects()** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
 - **GpsLocationCallbacks** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **.startListening()** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **.start()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **createLocationSource()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
 - **handleRequestGps()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
@@ -19,13 +19,13 @@
 - **MapPositionBindings.kt** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
 - **handleLocationResume()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
 - **.onPermissionDenied()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
+- **.hasLocationPermission()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **Modifier** (3 connections)
 - **AndroidGpsLocationSource.kt** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **.onSearching()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **.onProviderDisabled()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **LocationManager** (2 connections)
 - **Boolean** (2 connections)
-- **.hasLocationPermission()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **.stop()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **MapLoadingState()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
 - **.onUnavailable()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
@@ -35,7 +35,7 @@
 
 - [build.gradle.kts](build.gradle.kts.md) (10 shared connections)
 - [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (9 shared connections)
-- [ZimSuggestion](ZimSuggestion.md) (5 shared connections)
+- [navAnimationsEnabled](navAnimationsEnabled.md) (5 shared connections)
 - [ExternalLinkConfirmationDialog](ExternalLinkConfirmationDialog.md) (2 shared connections)
 - [owner-build.sh](owner-build.sh.md) (1 shared connections)
 
@@ -48,8 +48,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 146 (91%)
-- INFERRED: 14 (9%)
+- EXTRACTED: 155 (92%)
+- INFERRED: 13 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -89,6 +89,12 @@ This matches `DownloadRuntime` (`filesDir/packs`) and the
   Android's `LocationManager` (`GPS_PROVIDER`) directly and declares
   `ACCESS_FINE_LOCATION` and `ACCESS_COARSE_LOCATION` in `:feature:map`'s
   manifest (`android.hardware.location.gps` marked `required="false"`).
+- **Battery saver GPS cadence (APP-504)**: `PositionDefaults.updateInterval()`
+  selects 2 s / 5 m normally and 10 s / 20 m in battery saver. `MapScreen`
+  observes `PowerSaveSettings.enabled` and calls
+  `AndroidGpsLocationSource.refreshCadence()`, which drops and re-creates the
+  `requestLocationUpdates` registration at the new cadence without stopping
+  tracking (see [tools-battery-saver.md](tools-battery-saver.md)).
 - **Accuracy indicator**: `classifyAccuracy()` maps horizontal accuracy into
   `HIGH` (≤ 20 m), `MEDIUM` (≤ 100 m), `LOW` (> 100 m), and `UNKNOWN`. Both a
   Ukrainian status banner (`GPS ±N м · <quality>`) and a translucent Mapsforge

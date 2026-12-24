@@ -29,6 +29,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import ua.stozhar.core.ui.theme.StozharDimens
+import ua.stozhar.feature.tools.battery.BatterySaverScreen
 import ua.stozhar.feature.tools.compass.CompassScreen
 import ua.stozhar.feature.tools.coordinates.CoordinatesScreen
 import ua.stozhar.feature.tools.flashlight.FlashlightScreen
@@ -43,11 +44,12 @@ private enum class ToolsTab(
     COMPASS(R.string.tools_tab_compass, "tools_tab_compass"),
     FLASHLIGHT(R.string.tools_tab_flashlight, "tools_tab_flashlight"),
     COORDINATES(R.string.tools_tab_coordinates, "tools_tab_coordinates"),
+    BATTERY(R.string.tools_tab_battery, "tools_tab_battery"),
 }
 
 /**
  * Host screen for the Tools tab, switching between Compass, Flashlight & SOS,
- * and the Coordinates converter.
+ * the Coordinates converter and battery saver mode.
  *
  * Switching away from the Flashlight tab removes [FlashlightScreen] from the
  * composition, which disposes its lifecycle observer and turns the torch off.
@@ -70,6 +72,7 @@ fun ToolsScreen(modifier: Modifier = Modifier) {
             ToolsTab.COMPASS -> CompassScreen()
             ToolsTab.FLASHLIGHT -> FlashlightScreen()
             ToolsTab.COORDINATES -> CoordinatesScreen()
+            ToolsTab.BATTERY -> BatterySaverScreen()
         }
     }
 }
@@ -85,7 +88,7 @@ private fun ToolsTabBar(
             modifier
                 .fillMaxWidth()
                 .padding(horizontal = StozharDimens.ScreenPadding, vertical = 8.dp),
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
     ) {
         ToolsTab.entries.forEach { tab ->
             val isSelected = tab == selectedTab
@@ -138,14 +141,16 @@ private fun BoxContent(
         modifier =
             Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 6.dp, vertical = 12.dp)
+                .padding(horizontal = 4.dp, vertical = 12.dp)
                 .semantics { selected = isSelected },
         horizontalArrangement = Arrangement.Center,
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(
             text = text,
-            style = MaterialTheme.typography.labelLarge,
+            // Four tool tabs share the row; labelMedium keeps every Ukrainian
+            // label (including «Координати») readable without an ellipsis.
+            style = MaterialTheme.typography.labelMedium,
             fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,

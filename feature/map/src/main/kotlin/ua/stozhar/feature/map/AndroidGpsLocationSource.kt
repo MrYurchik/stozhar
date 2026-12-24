@@ -34,15 +34,21 @@ interface GpsLocationCallbacks {
  * Platform-only GPS source backed directly by Android's [LocationManager]
  * with zero Google Play Services dependency, so positioning works fully
  * offline in airplane mode.
+ *
+ * The requested update cadence follows [powerSaveEnabled]: battery saver mode
+ * (APP-504) asks the platform for rarer fixes. Toggling the mode while
+ * listening re-registers the listener immediately (see [refreshCadence]).
  */
 class AndroidGpsLocationSource(
     context: Context,
     private val callbacks: GpsLocationCallbacks,
+    private val powerSaveEnabled: () -> Boolean = { false },
 ) {
     private val appContext: Context = context.applicationContext
     private val locationManager: LocationManager? =
         appContext.getSystemService(Context.LOCATION_SERVICE) as? LocationManager
     private var isListening: Boolean = false
+    private var registeredInterval: GpsUpdateInterval? = null
 
     private val locationListener =
         object : LocationListener {
@@ -118,23 +124,51 @@ class AndroidGpsLocationSource(
         } else {
             callbacks.onSearching()
         }
-        if (isListening) return
+        val interval = PositionDefaults.updateInterval(powerSaveEnabled())
+        if (isListening && registeredInterval == interval) return
+        val wasListening = isListening
         try {
-            manager.getLastKnownLocation(LocationManager.GPS_PROVIDER)?.let(::dispatchLocation)
+            if (!wasListening) {
+                manager.getLastKnownLocation(LocationManager.GPS_PROVIDER)?.let(::dispatchLocation)
+            } else {
+                // Re-registering with a new cadence requires dropping the old
+                // request first; the callback keeps running without a gap.
+                manager.removeUpdates(locationListener)
+            }
             manager.requestLocationUpdates(
                 LocationManager.GPS_PROVIDER,
-                PositionDefaults.MIN_UPDATE_TIME_MS,
-                PositionDefaults.MIN_UPDATE_DISTANCE_METERS,
+                interval.minTimeMillis,
+                interval.minDistanceMeters,
                 locationListener,
                 Looper.getMainLooper(),
             )
             isListening = true
+            registeredInterval = interval
         } catch (_: SecurityException) {
             isListening = false
+            registeredInterval = null
             callbacks.onPermissionDenied()
         } catch (error: IllegalArgumentException) {
             isListening = false
+            registeredInterval = null
             callbacks.onUnavailable(error.message ?: "GPS provider error")
+        }
+    }
+
+    /**
+     * Applies a changed GPS cadence to the running listener immediately.
+     *
+     * Called when battery saver mode is toggled (APP-504): a battery saver
+     * switch on lowers the fix rate to the power-save interval and switching
+     * it off restores the normal interval without restarting location
+     * tracking or losing the last known fix. Does nothing when tracking is not
+     * active or the cadence already matches.
+     */
+    fun refreshCadence() {
+        val manager = locationManager ?: return
+        val interval = PositionDefaults.updateInterval(powerSaveEnabled())
+        if (isListening && registeredInterval != interval && hasLocationPermission()) {
+            startListening(manager)
         }
     }
 
@@ -142,6 +176,7 @@ class AndroidGpsLocationSource(
     fun stop() {
         if (!isListening) return
         isListening = false
+        registeredInterval = null
         try {
             locationManager?.removeUpdates(locationListener)
         } catch (_: SecurityException) {

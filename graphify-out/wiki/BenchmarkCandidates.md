@@ -35,9 +35,9 @@
 
 - [AtomicReplaceTest](AtomicReplaceTest.md) (6 shared connections)
 - [OnboardingModels.kt](OnboardingModels.kt.md) (5 shared connections)
-- [QueueDispatcher](QueueDispatcher.md) (4 shared connections)
-- [DownloadPolicy.kt](DownloadPolicy.kt.md) (2 shared connections)
-- [GeoBounds](GeoBounds.md) (1 shared connections)
+- [.cancelBeforeNativeGenerateStartsIsNotLost](cancelBeforeNativeGenerateStartsIsNotLost.md) (4 shared connections)
+- [LocationModels.kt](LocationModels.kt.md) (2 shared connections)
+- [PowerSavePolicy](PowerSavePolicy.md) (1 shared connections)
 
 ## Source Files
 

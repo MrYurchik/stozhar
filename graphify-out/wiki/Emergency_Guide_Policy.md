@@ -36,11 +36,11 @@
 - [Development Workflow](Development_Workflow.md) (7 shared connections)
 - [SensitiveDataFilter](SensitiveDataFilter.md) (5 shared connections)
 - [FtsQueryTest](FtsQueryTest.md) (5 shared connections)
-- [PoiFts5Schema](PoiFts5Schema.md) (3 shared connections)
+- [Double](Double.md) (3 shared connections)
 - [MapScreenContent](MapScreenContent.md) (3 shared connections)
 - [Алгоритм дій під час обстрілів](%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%B4%D1%96%D0%B9_%D0%BF%D1%96%D0%B4_%D1%87%D0%B0%D1%81_%D0%BE%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D1%96%D0%B2.md) (2 shared connections)
 - [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (2 shared connections)
-- [create](create.md) (2 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
 
 ## Source Files
 

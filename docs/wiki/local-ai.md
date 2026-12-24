@@ -84,6 +84,14 @@ zipalign -c -P 16 -v 4 core/llm/build/outputs/apk/androidTest/debug/llm-debug-an
 - `LlmEngine.trimHeap()` — asks the native allocator to release unused pages.
 - `LlmEngine.isLoaded`, `LlmEngine.nativeVersion` — state and llama.cpp
   version diagnostics.
+- Battery saver (APP-504): the constructor accepts
+  `isPowerSaveEnabled: () -> Boolean` (default `{ false }`). While it reports
+  `true`, `load` and `generate` fail with
+  `LlmException(PowerSavePolicy.LOCAL_AI_DISABLED_MESSAGE)` and a load that
+  finishes after the toggle is released immediately.
+  `LlmPowerSaveController(engine, isPowerSaveEnabled).apply()` cancels an
+  active generation and unloads a resident model so switching the mode on
+  stops local AI at once (see [tools-battery-saver.md](tools-battery-saver.md)).
 
 Failures from llama.cpp surface as `LlmNativeException` (a subclass of
 `LlmException`).

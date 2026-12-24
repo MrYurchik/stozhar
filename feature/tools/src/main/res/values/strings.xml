@@ -43,10 +43,11 @@
     <string name="compass_unavailable_tips_title">Як орієнтуватися без компаса</string>
     <string name="compass_unavailable_tips_body">Використовуйте орієнтири на карті, напрямок сонця (вдень воно на півдні близько полудня) або Полярну зірку вночі. Також можуть допомогти помітні споруди, дороги та рельєф місцевості.</string>
 
-    <!-- Tools tab switcher (APP-502, APP-503) -->
+    <!-- Tools tab switcher (APP-502, APP-503, APP-504) -->
     <string name="tools_tab_compass">Компас</string>
     <string name="tools_tab_flashlight">Ліхтарик</string>
     <string name="tools_tab_coordinates">Координати</string>
+    <string name="tools_tab_battery">Економія</string>
 
     <!-- Flashlight & SOS Morse tool (APP-502) -->
     <string name="flashlight_title">Ліхтарик і SOS</string>
@@ -91,4 +92,22 @@
     <string name="coordinates_error_polar_unsupported">MGRS у цьому конвертері підтримує широту від -80° до 84° (без полярних зон UPS).</string>
     <string name="coordinates_note_title">Про конвертер</string>
     <string name="coordinates_note_body">Конвертація працює повністю офлайн на еліпсоїді WGS84 (UTM/MGRS). За замовчуванням показано координати центру Києва як приклад.</string>
+
+    <!-- Battery saver mode (APP-504) -->
+    <string name="battery_saver_title">Економія заряду</string>
+    <string name="battery_saver_toggle_label">Ощадний режим</string>
+    <string name="battery_saver_toggle_hint">Рідший GPS, без анімацій, локальний ШІ вимкнено. Зміни діють одразу.</string>
+    <string name="battery_saver_summary_on">Ощадний режим увімкнено — зміни вже діють.</string>
+    <string name="battery_saver_summary_off">Звичайний режим — усі можливості працюють повністю.</string>
+    <string name="battery_saver_gps_status">GPS: оновлення раз на %1$d с</string>
+    <string name="battery_saver_animations_enabled">Анімації: увімкнено</string>
+    <string name="battery_saver_animations_disabled">Анімації: вимкнено</string>
+    <string name="battery_saver_ai_available">Локальний ШІ: доступний</string>
+    <string name="battery_saver_ai_disabled">Локальний ШІ: вимкнено</string>
+    <string name="battery_saver_effect_gps_title">Рідший GPS</string>
+    <string name="battery_saver_effect_gps_body">Карта оновлює позицію раз на %1$d с замість %2$d с і лише після зміщення щонайменше на %3$d м.</string>
+    <string name="battery_saver_effect_animations_title">Без анімацій</string>
+    <string name="battery_saver_effect_animations_body">Переходи між екранами та вкладками відбуваються миттєво, без анімації.</string>
+    <string name="battery_saver_effect_ai_title">Локальний ШІ вимкнено</string>
+    <string name="battery_saver_effect_ai_body">Локальний помічник не завантажує модель і не відповідає на запити, поки режим увімкнено.</string>
 </resources>

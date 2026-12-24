@@ -1,5 +1,6 @@
 package ua.stozhar.feature.map
 
+import android.content.Context
 import android.view.ViewGroup
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -27,6 +28,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -47,6 +49,7 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import org.mapsforge.map.android.view.MapView
+import ua.stozhar.core.ui.power.PowerSaveSettings
 import ua.stozhar.core.ui.theme.StozharDimens
 
 /** Share of the map viewport the expanded POI panel may occupy before it scrolls. */
@@ -56,16 +59,25 @@ private const val PANEL_MAX_HEIGHT_FRACTION = 0.7f
  * Top-level Map tab screen hosting the offline Mapsforge engine behind
  * [MapEngine], platform-only GPS positioning (no Google Play Services), and
  * manual position pinning for GPS jamming scenarios.
+ *
+ * Battery saver mode (APP-504) lowers the GPS update cadence as soon as it is
+ * toggled: the live listener is re-registered with the power-save interval
+ * without stopping tracking.
  */
 @Composable
-fun MapScreen(modifier: Modifier = Modifier) {
+fun MapScreen(
+    modifier: Modifier = Modifier,
+    powerSaveSettings: PowerSaveSettings? = null,
+) {
     val context = LocalContext.current
     val locator = remember(context) { MapPackLocator.from(context) }
     val engine = remember(context) { MapsforgeMapEngine(context) }
     val positionController = remember { PositionStateController() }
     val poiController = remember { PoiLayerController() }
     val poiRepository = remember(context) { PoiRepositoryProvider.get(context) }
-    val locationSource = remember(context, positionController) { createLocationSource(context, positionController) }
+    val resolvedPowerSave = powerSaveSettings ?: remember(context) { PowerSaveSettings.create(context) }
+    val powerSaveEnabled by resolvedPowerSave.enabled.collectAsStateWithLifecycle()
+    val locationSource = rememberLocationSource(context, positionController, powerSaveEnabled)
     val state by engine.state.collectAsStateWithLifecycle()
     val positionState by positionController.state.collectAsStateWithLifecycle()
     val poiState by poiController.state.collectAsStateWithLifecycle()
@@ -82,6 +94,9 @@ fun MapScreen(modifier: Modifier = Modifier) {
             }
         }
 
+    LaunchedEffect(powerSaveEnabled, locationSource) {
+        locationSource.refreshCadence()
+    }
     MapScreenEffects(engine, locator, positionController, locationSource, positionState)
     PoiLayerEffects(
         engine = engine,
@@ -113,6 +128,20 @@ fun MapScreen(modifier: Modifier = Modifier) {
         poiState = poiState,
         modifier = modifier,
     )
+}
+
+@Composable
+private fun rememberLocationSource(
+    context: Context,
+    positionController: PositionStateController,
+    powerSaveEnabled: Boolean,
+): AndroidGpsLocationSource {
+    // The location source outlives recompositions, so its cadence predicate
+    // reads the latest mode through a State instead of a captured boolean.
+    val latestPowerSave = rememberUpdatedState(powerSaveEnabled)
+    return remember(context, positionController) {
+        createLocationSource(context, positionController) { latestPowerSave.value }
+    }
 }
 
 @Composable
