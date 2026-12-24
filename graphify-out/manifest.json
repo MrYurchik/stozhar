@@ -720,8 +720,8 @@
     "semantic_hash": "fe3a3f5b2c4a3024b2c842470ed9d343"
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt": {
-    "mtime": 1798131723.6913888,
-    "ast_hash": "179d568b635bec59191f51ef61c14ba7",
+    "mtime": 1798132029.4713993,
+    "ast_hash": "478224e2afa372c88a6e8645f499f9e0",
     "semantic_hash": ""
   },
   "app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt": {
@@ -1260,8 +1260,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/packs-screen.md": {
-    "mtime": 1798131720.8744047,
-    "ast_hash": "b90fe3ea8f964f158a0c4f3afd344e49",
+    "mtime": 1798131762.9801145,
+    "ast_hash": "3b4d9f2e262ab96c46573d011d1bca8c",
     "semantic_hash": ""
   },
   "feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt": {

@@ -1,17 +1,17 @@
-# SourceRegistryException
+# SourceRegistry
 
 > 12 nodes · cohesion 0.19
 
 ## Key Concepts
 
 - **StozharNavHost()** (14 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **StozharApp.kt** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **StozharTheme()** (7 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
-- **StozharApp.kt** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **StozharApp()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
 - **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- **NavHostController** (4 connections)
 - **.setDoubleFontScaleContent()** (3 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
 - **MainActivity** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **NavHostController** (3 connections)
 - **Modifier** (2 connections)
 - **MainActivity.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
 - **ComponentActivity** (1 connections)
@@ -33,8 +33,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 32 (63%)
-- INFERRED: 19 (37%)
+- EXTRACTED: 35 (66%)
+- INFERRED: 18 (34%)
 - AMBIGUOUS: 0 (0%)
 
 ---

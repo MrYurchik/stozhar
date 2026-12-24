@@ -40,7 +40,7 @@
 - [DownloadRunnerTest](DownloadRunnerTest.md) (1 shared connections)
 - [.writeFile](writeFile.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [DownloadStore](DownloadStore.md) (1 shared connections)
 
 ## Source Files
 

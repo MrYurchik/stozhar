@@ -36,7 +36,7 @@
 - [TransferSession](TransferSession.md) (5 shared connections)
 - [DownloadEngineTest](DownloadEngineTest.md) (3 shared connections)
 - [DownloadRunnerTest](DownloadRunnerTest.md) (3 shared connections)
-- [.runDownload](runDownload.md) (3 shared connections)
+- [DownloadRecord](DownloadRecord.md) (3 shared connections)
 - [.run](run.md) (1 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 - [DownloadSpec](DownloadSpec.md) (1 shared connections)
