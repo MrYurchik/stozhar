@@ -31,8 +31,8 @@
 ## Relationships
 
 - [SourceCheckException](SourceCheckException.md) (7 shared connections)
-- [Community 32](Community_32.md) (3 shared connections)
-- [Community 77](Community_77.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (3 shared connections)
+- [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files
 

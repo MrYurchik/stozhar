@@ -1,12 +1,14 @@
 package ua.stozhar.feature.library.data
 
 import android.content.Context
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import ua.stozhar.core.zim.ZimArchive
 import ua.stozhar.core.zim.ZimEngine
 import ua.stozhar.core.zim.ZimEntryNotFoundException
+import ua.stozhar.core.zim.ZimException
 import ua.stozhar.core.zim.ZimOpenException
 import ua.stozhar.core.zim.ZimSearchUnavailableException
 import java.io.Closeable
@@ -71,26 +73,26 @@ class ZimLibraryDataSource(
             files.forEach { file ->
                 val canonical = runCatching { file.canonicalPath }.getOrDefault(file.absolutePath)
                 validPaths.add(canonical)
-                runCatching { getOrOpenArchive(canonical) }
-                    .onSuccess { archive ->
-                        val info = archive.info
-                        val model =
-                            LibraryArchive(
-                                id = canonical,
-                                filePath = canonical,
-                                fileName = file.name,
-                                title = info.title?.takeIf { it.isNotBlank() } ?: file.nameWithoutExtension,
-                                description = info.description?.takeIf { it.isNotBlank() },
-                                language = info.mainLanguage?.takeIf { it.isNotBlank() },
-                                articleCount = info.articleCount,
-                                fileSizeBytes = info.fileSizeBytes,
-                                hasFulltextIndex = info.hasFulltextIndex,
-                                date = info.date?.takeIf { it.isNotBlank() },
-                                mainEntryPath = info.mainEntryPath,
-                            )
-                        discovered.add(model)
-                        nextIndex[canonical] = model
-                    }
+                val archive = openArchiveOrNull(canonical)
+                if (archive != null) {
+                    val info = archive.info
+                    val model =
+                        LibraryArchive(
+                            id = canonical,
+                            filePath = canonical,
+                            fileName = file.name,
+                            title = info.title?.takeIf { it.isNotBlank() } ?: file.nameWithoutExtension,
+                            description = info.description?.takeIf { it.isNotBlank() },
+                            language = info.mainLanguage?.takeIf { it.isNotBlank() },
+                            articleCount = info.articleCount,
+                            fileSizeBytes = info.fileSizeBytes,
+                            hasFulltextIndex = info.hasFulltextIndex,
+                            date = info.date?.takeIf { it.isNotBlank() },
+                            mainEntryPath = info.mainEntryPath,
+                        )
+                    discovered.add(model)
+                    nextIndex[canonical] = model
+                }
             }
 
             synchronized(lock) {
@@ -161,7 +163,7 @@ class ZimLibraryDataSource(
         val hits = mutableListOf<LibrarySearchHit>()
         val unavailable = mutableListOf<String>()
         for (entry in targets) {
-            val archive = runCatching { getOrOpenArchive(entry.id) }.getOrNull() ?: continue
+            val archive = openArchiveOrNull(entry.id) ?: continue
             try {
                 val result = archive.search(query = query, limit = limit)
                 result.hits.forEach { hit ->
@@ -191,20 +193,26 @@ class ZimLibraryDataSource(
         val targets = targetArchives(archiveId)
         val suggestions = mutableListOf<LibrarySearchHit>()
         for (entry in targets) {
-            val archive = runCatching { getOrOpenArchive(entry.id) }.getOrNull() ?: continue
-            runCatching { archive.suggest(query = query, limit = limit) }
-                .getOrNull()
-                ?.forEach { suggestion ->
-                    suggestions.add(
-                        LibrarySearchHit(
-                            archiveId = entry.id,
-                            archiveTitle = entry.title,
-                            path = suggestion.path,
-                            title = suggestion.title.ifBlank { suggestion.path },
-                            snippet = suggestion.snippet.orEmpty(),
-                        ),
-                    )
+            val archive = openArchiveOrNull(entry.id) ?: continue
+            val results =
+                try {
+                    archive.suggest(query = query, limit = limit)
+                } catch (error: CancellationException) {
+                    throw error
+                } catch (_: ZimException) {
+                    null
                 }
+            results?.forEach { suggestion ->
+                suggestions.add(
+                    LibrarySearchHit(
+                        archiveId = entry.id,
+                        archiveTitle = entry.title,
+                        path = suggestion.path,
+                        title = suggestion.title.ifBlank { suggestion.path },
+                        snippet = suggestion.snippet.orEmpty(),
+                    ),
+                )
+            }
         }
         return suggestions.take(limit)
     }
@@ -216,6 +224,15 @@ class ZimLibraryDataSource(
             archiveIndex = emptyMap()
         }
     }
+
+    private suspend fun openArchiveOrNull(archiveId: String): ZimArchive? =
+        try {
+            getOrOpenArchive(archiveId)
+        } catch (error: CancellationException) {
+            throw error
+        } catch (_: ZimException) {
+            null
+        }
 
     private suspend fun getOrOpenArchive(archiveId: String): ZimArchive {
         val cached =
@@ -252,10 +269,10 @@ class ZimLibraryDataSource(
         return if (archiveId == null) entries else entries.filter { it.id == archiveId }
     }
 
-    private fun resolveArchiveTitle(archive: ZimArchive): String =
-        archive.info.title?.takeIf { it.isNotBlank() } ?: File(archive.info.path).nameWithoutExtension
-
     companion object {
+        private fun resolveArchiveTitle(archive: ZimArchive): String =
+            archive.info.title?.takeIf { it.isNotBlank() } ?: File(archive.info.path).nameWithoutExtension
+
         private const val PACKS_DIRECTORY = "packs"
         private const val ZIM_EXTENSION = "zim"
         private const val MAX_SCAN_DEPTH = 2

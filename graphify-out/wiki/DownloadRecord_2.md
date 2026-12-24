@@ -1,13 +1,16 @@
 # DownloadRecord
 
-> God node · 34 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
+> God node · 41 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
 
-**Community:** [Community 142](Community_142.md)
+**Community:** [DownloadRecord](DownloadRecord.md)
 
 ## Connections by Relation
 
 ### calls
 - .installPack() `INFERRED`
+- .`loads entries storage and reacts to download updates`() `EXTRACTED`
+- .`merges installed pack with available update and disk size`() `INFERRED`
+- .`downloading and paused actions match lifecycle state`() `INFERRED`
 - .`record progress fraction tolerates unknown and zero totals`() `INFERRED`
 - .`record survives a round trip through the room entity`() `INFERRED`
 
@@ -23,6 +26,7 @@
 - .runDownload() `EXTRACTED`
 - .find() `EXTRACTED`
 - .upsert() `EXTRACTED`
+- .mapItems() `EXTRACTED`
 - .resultNotification() `EXTRACTED`
 - .foregroundInfo() `EXTRACTED`
 - .progressNotification() `EXTRACTED`
@@ -37,7 +41,6 @@
 - .observe() `EXTRACTED`
 - .observeAll() `EXTRACTED`
 - .onProgress() `EXTRACTED`
-- .onState() `EXTRACTED`
 
 ---
 

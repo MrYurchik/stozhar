@@ -23,10 +23,10 @@
 ## Relationships
 
 - [SourceCheckException](SourceCheckException.md) (4 shared connections)
-- [Community 32](Community_32.md) (3 shared connections)
-- [Community 91](Community_91.md) (3 shared connections)
-- [Community 77](Community_77.md) (1 shared connections)
-- [Community 71](Community_71.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (3 shared connections)
+- [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md) (3 shared connections)
+- [PackVersion](PackVersion.md) (1 shared connections)
+- [DataSource](DataSource.md) (1 shared connections)
 
 ## Source Files
 

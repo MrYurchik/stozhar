@@ -27,6 +27,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.key
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -328,7 +329,7 @@ private fun ReaderErrorContent(
             ReaderErrorKind.GENERIC -> R.string.library_reader_error_generic
         }
     LibraryEmptyCard(
-        title = stringResource(R.string.library_reader_error_generic),
+        title = stringResource(R.string.library_reader_error_title),
         body = stringResource(messageRes),
         modifier = modifier,
     )
@@ -348,31 +349,33 @@ private fun OfflineArticleWebView(
         remember(article.archiveId, article.path, article.html) {
             LibraryUrlResolver.injectOledThemeCss(article.html)
         }
-    AndroidView(
-        modifier = modifier,
-        factory = { context ->
-            createOfflineWebView(
-                context = context,
-                archiveId = article.archiveId,
-                fontScalePercent = fontScalePercent,
-                onLinkClicked = onLinkClicked,
-                loadResourceBlocking = loadResourceBlocking,
-            )
-        },
-        update = { webView ->
-            webView.settings.textZoom = fontScalePercent
-            val key = "${article.archiveId}::${article.path}"
-            if (webView.tag != key) {
-                webView.tag = key
-                webView.loadDataWithBaseURL(baseUrl, themedHtml, "text/html", UTF_8, null)
-            }
-        },
-        onRelease = { webView ->
-            webView.stopLoading()
-            webView.tag = null
-            webView.destroy()
-        },
-    )
+    key(article.archiveId) {
+        AndroidView(
+            modifier = modifier,
+            factory = { context ->
+                createOfflineWebView(
+                    context = context,
+                    archiveId = article.archiveId,
+                    fontScalePercent = fontScalePercent,
+                    onLinkClicked = onLinkClicked,
+                    loadResourceBlocking = loadResourceBlocking,
+                )
+            },
+            update = { webView ->
+                webView.settings.textZoom = fontScalePercent
+                val key = "${article.archiveId}::${article.path}"
+                if (webView.tag != key) {
+                    webView.tag = key
+                    webView.loadDataWithBaseURL(baseUrl, themedHtml, "text/html", UTF_8, null)
+                }
+            },
+            onRelease = { webView ->
+                webView.stopLoading()
+                webView.tag = null
+                webView.destroy()
+            },
+        )
+    }
 }
 
 private fun createOfflineWebView(

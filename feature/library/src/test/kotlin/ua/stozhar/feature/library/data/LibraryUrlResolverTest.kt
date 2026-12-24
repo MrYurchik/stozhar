@@ -66,6 +66,30 @@ class LibraryUrlResolverTest {
     }
 
     @Test
+    fun `classifyLink treats protocol-relative URLs as external https links`() {
+        assertEquals(
+            LibraryLinkAction.ExternalLink("https://uk.wikipedia.org/wiki/Kyiv"),
+            LibraryUrlResolver.classifyLink("//uk.wikipedia.org/wiki/Kyiv", "A/Main.html"),
+        )
+    }
+
+    @Test
+    fun `classifyLink ignores same-page fragment anchors and keeps cross-page anchors`() {
+        assertEquals(
+            LibraryLinkAction.Ignored,
+            LibraryUrlResolver.classifyLink("Main.html#section-2", "A/Main.html"),
+        )
+        assertEquals(
+            LibraryLinkAction.Ignored,
+            LibraryUrlResolver.classifyLink("https://stozhar.zim/A/Main.html#section-2", "A/Main.html"),
+        )
+        assertEquals(
+            LibraryLinkAction.InternalArticle("A/Other.html"),
+            LibraryUrlResolver.classifyLink("Other.html#section-1", "A/Main.html"),
+        )
+    }
+
+    @Test
     fun `injectOledThemeCss inserts style inside head when present`() {
         val html = "<html><head><title>T</title></head><body><p>Hello</p></body></html>"
         val result = LibraryUrlResolver.injectOledThemeCss(html)

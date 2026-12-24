@@ -23,6 +23,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 | [domain-model.md](domain-model.md) | Shared `:core:model` contracts: packs, versions, sources, POI, device and guide domain | Working on models, storage, downloads, maps, guides or AI routing |
 | [database.md](database.md) | Room, BundledSQLiteDriver, FTS5 tables, search queries and migrations | Working on `:core:database` or any stored data |
 | [downloads-module.md](downloads-module.md) | `:core:download`: resumable WorkManager downloader, `.part` files, atomic replace, verification, Wi-Fi-only toggle and notifications | Working on downloads, pause/resume, integrity checks or the packs screen |
+| [packs-screen.md](packs-screen.md) | `:feature:packs`: packs management UI, used storage, download/pause/update/delete actions and offline/empty/error states | Working on the packs screen or `:app` packs navigation |
 | [zim-engine.md](zim-engine.md) | `:core:zim`: offline ZIM archive reader, full-text index search and suggestions backed by `org.kiwix:libkiwix:2.7.0` | Working on Wikipedia/ZIM reading, search, `:feature:library` or `:core:rag` |
 | [library-screen.md](library-screen.md) | `:feature:library`: offline ZIM list, search, OLED reader, bookmarks, font size control and external-link confirmation | Working on the Library tab or ZIM reader UX |
 | [device-profile.md](device-profile.md) | `:core:device` capability profiler: RAM, ABI, CPU features, storage and Android version detection | Working on device profiling, pack selection or model recommendations |

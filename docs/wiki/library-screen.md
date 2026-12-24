@@ -31,7 +31,7 @@ APP-402 implements the offline Wikipedia / ZIM library screen inside
   user confirmation. Failures (for example no browser installed) show a polite
   live-region error banner.
 - **Bookmarks**: toggle bookmark directly from the reader top bar, browse and
-  delete saved bookmarks in the `Закладки` tab.
+  delete saved bookmarks in the Bookmarks (`library_tab_bookmarks`) tab.
 - **Font size control**: reader toolbar controls (`A−`, current `%` reset to
   100%, `A+`) adjusting `WebSettings.textZoom` between 75% and 200% in 25%
   steps.
@@ -55,6 +55,9 @@ Bookmarks and reader font scale are stored in app-private
   link classification, ignored schemes, OLED CSS injection and snippet cleanup.
 - `BookmarkManagerAndFontScaleTest` (JVM): bookmark toggle/remove and font
   scale clamping/stepping.
+- `LibraryViewModelTest` (JVM): external-link confirm/dismiss/error flow,
+  clearing stale article state on reader errors and non-HTML entries, back
+  history restoration, and search debounce/cancellation.
 
 ## See also
 

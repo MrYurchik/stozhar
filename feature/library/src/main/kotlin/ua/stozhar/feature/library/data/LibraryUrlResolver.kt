@@ -75,11 +75,20 @@ object LibraryUrlResolver {
 
         val uri = parseUri(trimmed)
         val scheme = uri?.scheme?.lowercase()
-        return when {
-            scheme != null && scheme in IGNORED_SCHEMES -> LibraryLinkAction.Ignored
-            scheme != null -> classifyAbsoluteLink(trimmed, uri)
-            else -> LibraryLinkAction.InternalArticle(resolveRelativePath(currentPath, trimmed))
-        }
+        val rawAction =
+            when {
+                scheme != null && scheme in IGNORED_SCHEMES -> LibraryLinkAction.Ignored
+                scheme != null -> classifyAbsoluteLink(trimmed, uri)
+                uri != null && !uri.host.isNullOrBlank() -> LibraryLinkAction.ExternalLink("$SYNTHETIC_SCHEME:$trimmed")
+                trimmed.startsWith("//") -> LibraryLinkAction.ExternalLink("$SYNTHETIC_SCHEME:$trimmed")
+                else -> LibraryLinkAction.InternalArticle(resolveRelativePath(currentPath, trimmed))
+            }
+        val hasFragment = uri?.rawFragment != null || trimmed.contains('#')
+        val isSamePageAnchor =
+            rawAction is LibraryLinkAction.InternalArticle &&
+                hasFragment &&
+                rawAction.path == normalizePath(currentPath)
+        return if (isSamePageAnchor) LibraryLinkAction.Ignored else rawAction
     }
 
     /** Resolves a relative href against [currentPath] inside the same ZIM archive. */

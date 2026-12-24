@@ -405,7 +405,7 @@ private fun LazyListScope.addSearchContent(
             item {
                 LibraryEmptyCard(
                     title = stringResource(R.string.library_search_empty, state.searchQuery),
-                    body = stringResource(R.string.library_empty_archives_body),
+                    body = stringResource(R.string.library_search_empty_body),
                 )
             }
         }

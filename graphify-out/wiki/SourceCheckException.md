@@ -7,8 +7,8 @@
 - **SourceCheckException** (16 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **SourceVersion** (15 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
 - **.fetchRange()** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **HttpFileEntry** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **.fetch()** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
-- **HttpFileEntry** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 - **HttpFileSourceAdapter** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.versionFrom()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
 - **.notModified()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
@@ -33,13 +33,13 @@
 
 ## Relationships
 
-- [OverpassAdapter](OverpassAdapter.md) (8 shared connections)
-- [Community 32](Community_32.md) (7 shared connections)
-- [Community 77](Community_77.md) (7 shared connections)
+- [OverpassEntry](OverpassEntry.md) (8 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (7 shared connections)
+- [PackVersion](PackVersion.md) (7 shared connections)
 - [KiwixCatalogAdapter](KiwixCatalogAdapter.md) (7 shared connections)
 - [PackUpdateInfo](PackUpdateInfo.md) (4 shared connections)
-- [Community 71](Community_71.md) (2 shared connections)
-- [.runsPromptsRecordsMetricsAndUnloadsModel](runsPromptsRecordsMetricsAndUnloadsModel.md) (2 shared connections)
+- [DataSource](DataSource.md) (2 shared connections)
+- [StozharTypeConverters](StozharTypeConverters.md) (2 shared connections)
 
 ## Source Files
 
@@ -50,8 +50,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 136 (84%)
-- INFERRED: 25 (16%)
+- EXTRACTED: 138 (85%)
+- INFERRED: 25 (15%)
 - AMBIGUOUS: 0 (0%)
 
 ---

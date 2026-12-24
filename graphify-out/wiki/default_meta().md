@@ -2,7 +2,7 @@
 
 > God node · 29 connections · `content/guides/tools/tests/test_verify_guides.py`
 
-**Community:** [Community 84](Community_84.md)
+**Community:** [write_guide](write_guide.md)
 
 ## Connections by Relation
 

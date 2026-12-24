@@ -4,16 +4,16 @@
 
 ## Key Concepts
 
-- **index.md** (21 connections) — `docs/wiki/index.md`
+- **index.md** (22 connections) — `docs/wiki/index.md`
 - **architecture.md** (17 connections) — `docs/wiki/architecture.md`
 - **data-sources.md** (10 connections) — `docs/wiki/data-sources.md`
 - **workflow.md** (10 connections) — `docs/wiki/workflow.md`
 - **AGENTS.md** (8 connections) — `AGENTS.md`
+- **ui-shell.md** (8 connections) — `docs/wiki/ui-shell.md`
 - **domain-model.md** (7 connections) — `docs/wiki/domain-model.md`
-- **ui-shell.md** (7 connections) — `docs/wiki/ui-shell.md`
+- **sources-module.md** (7 connections) — `docs/wiki/sources-module.md`
+- **downloads-module.md** (6 connections) — `docs/wiki/downloads-module.md`
 - **owner-build.md** (6 connections) — `docs/wiki/owner-build.md`
-- **sources-module.md** (6 connections) — `docs/wiki/sources-module.md`
-- **downloads-module.md** (5 connections) — `docs/wiki/downloads-module.md`
 - **local-ai.md** (5 connections) — `docs/wiki/local-ai.md`
 - **shelters.md** (5 connections) — `docs/wiki/shelters.md`
 - **STATUS.md** (4 connections) — `docs/STATUS.md`
@@ -24,18 +24,18 @@
 
 ## Relationships
 
-- [Community 86](Community_86.md) (4 shared connections)
-- [Community 87](Community_87.md) (3 shared connections)
-- [Community 14](Community_14.md) (1 shared connections)
-- [Community 74](Community_74.md) (1 shared connections)
-- [Community 1](Community_1.md) (1 shared connections)
-- [Community 18](Community_18.md) (1 shared connections)
+- [Emergency Guides Content](Emergency_Guides_Content.md) (4 shared connections)
+- [decisions.md](decisions.md.md) (3 shared connections)
+- [Agent Manual: Roles and Process](Agent_Manual-_Roles_and_Process.md) (1 shared connections)
+- [Stozhar Shelter Data Sources — Verification Report (APP-304)](Stozhar_Shelter_Data_Sources_%E2%80%94_Verification_Report_%28APP-304%29.md) (1 shared connections)
+- [Status Board and Task Tracking](Status_Board_and_Task_Tracking.md) (1 shared connections)
+- [Architecture Overview](Architecture_Overview.md) (1 shared connections)
 - [Stozhar Data Sources — Verification Report (APP-201)](Stozhar_Data_Sources_%E2%80%94_Verification_Report_%28APP-201%29.md) (1 shared connections)
 - [Data Sources](Data_Sources.md) (1 shared connections)
-- [Community 102](Community_102.md) (1 shared connections)
-- [Community 79](Community_79.md) (1 shared connections)
-- [Community 75](Community_75.md) (1 shared connections)
-- [Community 152](Community_152.md) (1 shared connections)
+- [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (1 shared connections)
+- [Device Capability Profiler](Device_Capability_Profiler.md) (1 shared connections)
+- [Shared Domain Contracts](Shared_Domain_Contracts.md) (1 shared connections)
+- [Downloads Module (`:core:download`)](Downloads_Module_%28%60-core-download%60%29.md) (1 shared connections)
 
 ## Source Files
 
@@ -59,7 +59,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 126 (100%)
+- EXTRACTED: 130 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

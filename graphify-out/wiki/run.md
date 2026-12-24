@@ -23,9 +23,9 @@
 
 ## Relationships
 
-- [Community 143](Community_143.md) (5 shared connections)
-- [Community 142](Community_142.md) (4 shared connections)
-- [Community 148](Community_148.md) (2 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (5 shared connections)
+- [DownloadRecord](DownloadRecord.md) (4 shared connections)
+- [.runDownload](runDownload.md) (2 shared connections)
 - [TransferSession](TransferSession.md) (2 shared connections)
 - [PackState](PackState.md) (1 shared connections)
 - [PauseControl](PauseControl.md) (1 shared connections)

@@ -23,6 +23,7 @@
     <string name="library_search_filter_all">Усі архіви</string>
     <string name="library_searching">Пошук…</string>
     <string name="library_search_empty">За запитом «%1$s» нічого не знайдено.</string>
+    <string name="library_search_empty_body">Спробуйте інше ключове слово, коротший запит або виберіть інший архів.</string>
     <string name="library_search_error">Не вдалося виконати пошук у локальних архівах.</string>
     <string name="library_search_unavailable">У частині архівів немає пошукового індексу: %1$s</string>
     <string name="library_suggestions_heading">Підказки</string>
@@ -38,6 +39,7 @@
     <!-- Reader -->
     <string name="library_reader_back">Назад</string>
     <string name="library_reader_loading">Відкриття статті…</string>
+    <string name="library_reader_error_title">Помилка читання</string>
     <string name="library_reader_error_not_found">Статтю не знайдено в цьому архіві.</string>
     <string name="library_reader_error_open">Не вдалося відкрити ZIM-архів.</string>
     <string name="library_reader_error_generic">Не вдалося прочитати статтю.</string>

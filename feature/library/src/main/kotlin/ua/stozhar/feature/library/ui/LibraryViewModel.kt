@@ -27,6 +27,8 @@ import ua.stozhar.feature.library.data.LibraryResource
 import ua.stozhar.feature.library.data.LibrarySearchHit
 import ua.stozhar.feature.library.data.LibraryTab
 import ua.stozhar.feature.library.data.LibraryUrlResolver
+import kotlin.coroutines.CoroutineContext
+import kotlin.coroutines.EmptyCoroutineContext
 
 /** Error kinds surfaced by the offline article reader. */
 enum class ReaderErrorKind {
@@ -83,6 +85,7 @@ class LibraryViewModel(
     private val preferencesStore: LibraryPreferencesStore,
     private val clock: () -> Long = System::currentTimeMillis,
     private val searchDebounceMs: Long = SEARCH_DEBOUNCE_MS,
+    private val coroutineContext: CoroutineContext = EmptyCoroutineContext,
 ) : ViewModel() {
     private val mutableUiState =
         MutableStateFlow(
@@ -102,7 +105,7 @@ class LibraryViewModel(
 
     fun refreshArchives() {
         mutableUiState.update { it.copy(isLoadingArchives = true, archiveLoadError = false) }
-        viewModelScope.launch {
+        viewModelScope.launch(coroutineContext) {
             runCatching { dataSource.listArchives() }
                 .onSuccess { archives ->
                     mutableUiState.update { state ->
@@ -183,7 +186,7 @@ class LibraryViewModel(
             )
         }
         readerJob =
-            viewModelScope.launch {
+            viewModelScope.launch(coroutineContext) {
                 try {
                     val article = dataSource.openMainEntry(archive.id)
                     applyLoadedArticle(article)
@@ -238,7 +241,7 @@ class LibraryViewModel(
             )
         }
         readerJob =
-            viewModelScope.launch {
+            viewModelScope.launch(coroutineContext) {
                 try {
                     val article = dataSource.readArticle(archiveId, path)
                     applyLoadedArticle(article)
@@ -389,7 +392,7 @@ class LibraryViewModel(
     ) {
         searchJob?.cancel()
         searchJob =
-            viewModelScope.launch {
+            viewModelScope.launch(coroutineContext) {
                 if (debounce && searchDebounceMs > 0L) {
                     delay(searchDebounceMs)
                 }
@@ -448,6 +451,7 @@ class LibraryViewModel(
                             archiveId = article.archiveId,
                             archiveTitle = article.archiveTitle,
                             isLoading = false,
+                            article = null,
                             errorKind = ReaderErrorKind.UNSUPPORTED_CONTENT,
                         ),
                 )
@@ -465,7 +469,7 @@ class LibraryViewModel(
         mutableUiState.update { state ->
             val reader = state.readerState ?: return@update state
             state.copy(
-                readerState = reader.copy(isLoading = false, errorKind = kind),
+                readerState = reader.copy(isLoading = false, article = null, errorKind = kind),
             )
         }
     }

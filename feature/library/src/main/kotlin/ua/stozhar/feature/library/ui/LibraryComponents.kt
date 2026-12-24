@@ -270,15 +270,17 @@ internal fun LibraryErrorCard(
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 internal fun ArchiveFilterChips(
     archives: List<LibraryArchive>,
     selectedArchiveId: String?,
     onSelect: (String?) -> Unit,
 ) {
-    Row(
+    FlowRow(
         modifier = Modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         val chipColors =
             FilterChipDefaults.filterChipColors(
