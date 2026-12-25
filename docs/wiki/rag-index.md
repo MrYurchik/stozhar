@@ -1,0 +1,68 @@
+# Hybrid RAG Index (`:core:rag`)
+
+`:core:rag` implements the offline hybrid retrieval layer (APP-604) combining
+SQLite FTS5 lexical search with precomputed `intfloat/multilingual-e5-small`
+(384-dim) dense embeddings using Reciprocal Rank Fusion (RRF). When the
+optional downloadable embeddings pack is not installed on the device, retrieval
+falls back automatically to `FTS5_ONLY` mode.
+
+## Architecture
+
+- **Chunking (`MarkdownHeadingChunker`)**: splits verbatim Markdown bodies by
+  ATX headings (`#`..`######`), maintaining a hierarchical breadcrumb stack
+  (`headingPath`, joined with `" > "`). Oversized sections are split on
+  blank-line paragraph boundaries (`maxChunkChars = 1200`). Content is never
+  paraphrased or rewritten.
+- **Storage (`:core:database`, schema v6)**: `rag_chunks` stores each chunk
+  with `id` (`"<sourceId>#<ordinal>"`), `sourceId`, `sourceTitle`, `domain`
+  (`GuideDomain`), `critical`, `heading`, `headingPath`, verbatim `content`,
+  `ordinal`, provenance (`sourceUrl`, `sourceDate`, `sourceSha256`), and
+  optional `embeddingModel` + little-endian IEEE 754 float32 `embedding` BLOB.
+  `rag_chunks_fts` is an external-content FTS5 virtual table over
+  `sourceTitle`, `heading`, `headingPath` and `content` kept in sync by
+  triggers (`RagChunkFts5Schema`).
+- **Precomputed vectors (`content/rag/`)**:
+  - `guide_embeddings.bin`: `SRAG` v1 compact binary table (`130,844` bytes for
+    all 84 chunks across the 7 verified guides).
+  - `guide_embeddings.json`: manifest with `modelId`, `dimension`,
+    `binarySha256`, and per-chunk `contentSha256` hashes.
+  - `GuideEmbeddingsBundle.vectorFor(chunk)` verifies the chunk's canonical
+    passage text SHA-256 before attaching a vector, preventing stale vectors
+    after guide edits.
+- **Query embedding & fallback (`QueryEmbedder`, `EmbeddingsPackLocator`)**:
+  - The embeddings model pack (`model.onnx` + `tokenizer.json`) is downloaded
+    separately alongside the local AI model and is never committed to Git.
+  - When `QueryEmbedder.isAvailable` is `false`, `embedQuery()` returns `null`,
+    or no stored vectors match `modelId`, `HybridRagRetriever` returns
+    `RetrievalMode.FTS5_ONLY`.
+- **Fusion (`ReciprocalRankFusion`)**: combines FTS5 BM25 rankings (weighted
+  towards headings) and cosine similarity rankings with `k = 60` and
+  deterministic tie-breaking (`score DESC`, `critical DESC`, `id ASC`).
+
+## Build-time generation & CI verification
+
+```bash
+# Pure-stdlib verification (runs in ./scripts/check.sh, no ML deps)
+python3 content/rag/tools/build_guide_embeddings.py --verify
+python3 -m unittest discover -s content/rag/tools/tests -t content/rag/tools
+```
+
+See `content/rag/README.md` for instructions on regenerating the binary bundle
+after guide updates.
+
+## Recall evaluation (APP-604)
+
+Evaluated on `content/rag/eval_questions.json` (20 Ukrainian questions across
+all 7 verified guides, top-5 recall, `intfloat/multilingual-e5-small` ONNX):
+
+| Mode | Top-5 Recall |
+|---|---|
+| Lexical fallback (FTS5-style BM25) | 17/20 (85.0%) |
+| Dense E5 (`multilingual-e5-small`) | 20/20 (100.0%) |
+| Hybrid RRF (FTS5 + E5, equal weights) | 18/20 (90.0%) |
+
+## See also
+
+- [database.md](database.md) — Room schema v6 and FTS5 triggers
+- [local-ai.md](local-ai.md) — llama.cpp engine (`:core:llm`)
+- [guides-policy.md](guides-policy.md) — verbatim emergency guide rules

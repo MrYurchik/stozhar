@@ -21,10 +21,10 @@
 - **.runAttempts()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.transferFrom()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **DownloadResult** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt`
+- **StozharDatabaseMigrationTest** (9 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
 - **.retryOrFail()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.handleResponse()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.pumpBody()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
-- **StozharDatabaseMigrationTest** (8 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
 - **.install()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **AttemptOutcome** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.prepare()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
@@ -51,7 +51,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 553 (99%)
+- EXTRACTED: 554 (99%)
 - INFERRED: 7 (1%)
 - AMBIGUOUS: 0 (0%)
 

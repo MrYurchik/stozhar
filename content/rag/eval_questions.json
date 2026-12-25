@@ -1,0 +1,127 @@
+{
+  "description": "Ukrainian emergency retrieval evaluation set for APP-604 (top-5 recall across all 7 verified guides).",
+  "modelId": "intfloat/multilingual-e5-small",
+  "topK": 5,
+  "questions": [
+    {
+      "id": "q01",
+      "query": "Як зупинити критичну кровотечу турнікетом або джгутом?",
+      "expectedSourceId": "first-aid-basic",
+      "domain": "medicine"
+    },
+    {
+      "id": "q02",
+      "query": "Яка глибина та частота натискань при серцево-легеневій реанімації СЛР?",
+      "expectedSourceId": "first-aid-basic",
+      "domain": "medicine"
+    },
+    {
+      "id": "q03",
+      "query": "Як перевірити дихання та свідомість у постраждалого?",
+      "expectedSourceId": "first-aid-basic",
+      "domain": "medicine"
+    },
+    {
+      "id": "q04",
+      "query": "Скільки хвилин кип'ятити воду щоб знезаразити її?",
+      "expectedSourceId": "water-disinfection",
+      "domain": "survival"
+    },
+    {
+      "id": "q05",
+      "query": "Скільки крапель йоду додати на літр води?",
+      "expectedSourceId": "water-disinfection",
+      "domain": "survival"
+    },
+    {
+      "id": "q06",
+      "query": "Як очистити воду активованим вугіллям або марганцівкою?",
+      "expectedSourceId": "water-disinfection",
+      "domain": "survival"
+    },
+    {
+      "id": "q07",
+      "query": "Які симптоми гіпотермії та ознаки переохолодження?",
+      "expectedSourceId": "warmth-hypothermia",
+      "domain": "survival"
+    },
+    {
+      "id": "q08",
+      "query": "Яка перша допомога при обмороженні кінцівок?",
+      "expectedSourceId": "warmth-hypothermia",
+      "domain": "survival"
+    },
+    {
+      "id": "q09",
+      "query": "Як уберегти дитину від переохолодження взимку?",
+      "expectedSourceId": "warmth-hypothermia",
+      "domain": "survival"
+    },
+    {
+      "id": "q10",
+      "query": "Що робити під час обстрілу якщо ти опинився на вулиці?",
+      "expectedSourceId": "shelling-safety",
+      "domain": "safety"
+    },
+    {
+      "id": "q11",
+      "query": "Як діяти під час артилерійського обстрілу в приміщенні?",
+      "expectedSourceId": "shelling-safety",
+      "domain": "safety"
+    },
+    {
+      "id": "q12",
+      "query": "Чого не можна робити під час обстрілу та бомбардування?",
+      "expectedSourceId": "shelling-safety",
+      "domain": "safety"
+    },
+    {
+      "id": "q13",
+      "query": "Що робити якщо знайшов міну або вибухонебезпечний предмет?",
+      "expectedSourceId": "mine-safety",
+      "domain": "safety"
+    },
+    {
+      "id": "q14",
+      "query": "Які бувають протипіхотні та протитанкові міни?",
+      "expectedSourceId": "mine-safety",
+      "domain": "safety"
+    },
+    {
+      "id": "q15",
+      "query": "Як пояснити дітям правила мінної безпеки?",
+      "expectedSourceId": "mine-safety",
+      "domain": "safety"
+    },
+    {
+      "id": "q16",
+      "query": "Що робити при радіаційній небезпеці та як евакуюватися?",
+      "expectedSourceId": "cbrn-radiation-chemical",
+      "domain": "safety"
+    },
+    {
+      "id": "q17",
+      "query": "Як діяти вдома під час хімічної атаки або зараження?",
+      "expectedSourceId": "cbrn-radiation-chemical",
+      "domain": "safety"
+    },
+    {
+      "id": "q18",
+      "query": "Де безпечно ставити бензиновий або дизельний генератор під час блекауту?",
+      "expectedSourceId": "blackout-safety",
+      "domain": "safety"
+    },
+    {
+      "id": "q19",
+      "query": "Правила безпеки для туристичного газового пальника в квартирі?",
+      "expectedSourceId": "blackout-safety",
+      "domain": "safety"
+    },
+    {
+      "id": "q20",
+      "query": "Як зберігати продукти харчування коли немає світла?",
+      "expectedSourceId": "blackout-safety",
+      "domain": "safety"
+    }
+  ]
+}

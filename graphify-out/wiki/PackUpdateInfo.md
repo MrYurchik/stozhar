@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **index.md** (27 connections) — `docs/wiki/index.md`
+- **index.md** (28 connections) — `docs/wiki/index.md`
 - **architecture.md** (22 connections) — `docs/wiki/architecture.md`
 - **ui-shell.md** (11 connections) — `docs/wiki/ui-shell.md`
 - **workflow.md** (11 connections) — `docs/wiki/workflow.md`
@@ -65,7 +65,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 166 (100%)
+- EXTRACTED: 167 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

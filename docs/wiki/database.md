@@ -136,6 +136,7 @@ Schema history:
 | 3 | `downloads` table for the resumable downloader (`DownloadEntity`, `DownloadDao`) |
 | 4 | `guides` table and `guides_fts` FTS5 virtual table with sync triggers (`GuideEntity`, `GuideDao`, `GuideSearch`, `GuideFts5Schema`) |
 | 5 | `radio_frequencies` table for the offline regional radio directory (`RadioFrequencyEntity`, `RadioFrequencyDao`) |
+| 6 | `rag_chunks` table, secondary indexes (`sourceId`, `domain`) and `rag_chunks_fts` FTS5 virtual table with sync triggers (`RagChunkEntity`, `RagChunkDao`, `RagChunkSearch`, `RagChunkFts5Schema`) |
 
 Migrations are defined in `DatabaseMigrations` and passed to Room through
 `DatabaseMigrations.ALL`. Exported versions are committed under
