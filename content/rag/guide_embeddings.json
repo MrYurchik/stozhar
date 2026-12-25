@@ -1,0 +1,516 @@
+{
+  "formatVersion": 1,
+  "modelId": "intfloat/multilingual-e5-small",
+  "dimension": 384,
+  "queryPrefix": "query: ",
+  "passagePrefix": "passage: ",
+  "binaryFile": "guide_embeddings.bin",
+  "binarySha256": "10260f9548dfc8ad08370a2bf8897199bbc2714eb275d3e0bb922bcaa718a7f6",
+  "chunkCount": 84,
+  "chunks": [
+    {
+      "id": "blackout-safety#0",
+      "sourceId": "blackout-safety",
+      "ordinal": 0,
+      "contentSha256": "94b96c33091db1667bc04abc41cf9e48b4449d66c6156b96a91f1c6fcd918bdf"
+    },
+    {
+      "id": "blackout-safety#1",
+      "sourceId": "blackout-safety",
+      "ordinal": 1,
+      "contentSha256": "35e52f38a9ba5221c9aaa05eef4dae08870bb70381985cfab330838e1edae3db"
+    },
+    {
+      "id": "blackout-safety#2",
+      "sourceId": "blackout-safety",
+      "ordinal": 2,
+      "contentSha256": "1e5e8c761d94a99cd6ed565c55a289ad651bfc7d6ccdf4f77acd6477914bf8a1"
+    },
+    {
+      "id": "blackout-safety#3",
+      "sourceId": "blackout-safety",
+      "ordinal": 3,
+      "contentSha256": "a60c4e8af19104e009f3cfdcdf3d0ef410d19f05a295933036d6b478730cf232"
+    },
+    {
+      "id": "blackout-safety#4",
+      "sourceId": "blackout-safety",
+      "ordinal": 4,
+      "contentSha256": "7cd538a5d8c8981aa605fda736343fcc76a728ca315b010cb89cb5157f5d163f"
+    },
+    {
+      "id": "blackout-safety#5",
+      "sourceId": "blackout-safety",
+      "ordinal": 5,
+      "contentSha256": "7c51c6df6345160196ee656754ebd2d24c2e3ffb9e60071964931bb1c48885ff"
+    },
+    {
+      "id": "blackout-safety#6",
+      "sourceId": "blackout-safety",
+      "ordinal": 6,
+      "contentSha256": "2e23b90e1943e8c372d4de4bd27bd14e3121e63e8bc51d1cfa7db52af1fa544f"
+    },
+    {
+      "id": "blackout-safety#7",
+      "sourceId": "blackout-safety",
+      "ordinal": 7,
+      "contentSha256": "e4b9bb9cc1d1849f28a403e41b3b694fdfad90ec77dc402f988754d7bd0b2563"
+    },
+    {
+      "id": "blackout-safety#8",
+      "sourceId": "blackout-safety",
+      "ordinal": 8,
+      "contentSha256": "557cf3e2a6aea2d42f8eb8f8115ba9adfa56bfe0ae067e8a9d673a901773e847"
+    },
+    {
+      "id": "blackout-safety#9",
+      "sourceId": "blackout-safety",
+      "ordinal": 9,
+      "contentSha256": "7386e07f32783952b1b28a65f7429bddbb858216ad077c8fe430086092c81618"
+    },
+    {
+      "id": "blackout-safety#10",
+      "sourceId": "blackout-safety",
+      "ordinal": 10,
+      "contentSha256": "dbc6cd3e49096f777f933e2adab25290a6be9561b89c64da4dfb420d4f512b49"
+    },
+    {
+      "id": "blackout-safety#11",
+      "sourceId": "blackout-safety",
+      "ordinal": 11,
+      "contentSha256": "fa9d8484acf0c559c3986eacf62cb0f33342f0cbc1c408e2c48438043b322860"
+    },
+    {
+      "id": "blackout-safety#12",
+      "sourceId": "blackout-safety",
+      "ordinal": 12,
+      "contentSha256": "7a5a29bacd01d1995f7bcf44f60f76cfe666ae0b960ae31d70a23892877caaec"
+    },
+    {
+      "id": "blackout-safety#13",
+      "sourceId": "blackout-safety",
+      "ordinal": 13,
+      "contentSha256": "2f490630643c3a713cf697cd27158dc21b345bbbc597f1e82fdadb88aa1af95f"
+    },
+    {
+      "id": "blackout-safety#14",
+      "sourceId": "blackout-safety",
+      "ordinal": 14,
+      "contentSha256": "3520528830a5b1417a89cec41bd8096ce904634ace3bee184dd857e3138c4cc8"
+    },
+    {
+      "id": "cbrn-radiation-chemical#0",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 0,
+      "contentSha256": "394f45242c68e87e8a1d0a45527fe04d33717c8cd18a2ef3cb746f95a9fa05d3"
+    },
+    {
+      "id": "cbrn-radiation-chemical#1",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 1,
+      "contentSha256": "947f9e466c1dca85525463111737113518f9d7acd917f3b3216a7f3efa9fa779"
+    },
+    {
+      "id": "cbrn-radiation-chemical#2",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 2,
+      "contentSha256": "8c1f6b8e4f2a17fe7861850ab9a34afc2bd88ad0a92eeefd5f28ae0f03658730"
+    },
+    {
+      "id": "cbrn-radiation-chemical#3",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 3,
+      "contentSha256": "86935b006ef4d001cb432e135801873c52b7689a8114fc5bca08fa4300c906e7"
+    },
+    {
+      "id": "cbrn-radiation-chemical#4",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 4,
+      "contentSha256": "dec42ebc6e1fde127f119c58eb06443943389c55ef078e176e13a1aceac3ff70"
+    },
+    {
+      "id": "cbrn-radiation-chemical#5",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 5,
+      "contentSha256": "c4ebdda0423118793970ccf0d05cbfc2b18cceddedfe49ee635ae6c408b52cbf"
+    },
+    {
+      "id": "cbrn-radiation-chemical#6",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 6,
+      "contentSha256": "9972215139978d85e670c6c1a00241735ce1091740ec288adbe4ba90df0c786c"
+    },
+    {
+      "id": "cbrn-radiation-chemical#7",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 7,
+      "contentSha256": "40b049aa960fef0e7953566da028075038e54f06d322d5a30102ab31b5ca11e0"
+    },
+    {
+      "id": "cbrn-radiation-chemical#8",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 8,
+      "contentSha256": "c5c276dbe079cb6742d54e71ed7a703dfaec58ccc8a7ba5db2544f2c7751611b"
+    },
+    {
+      "id": "cbrn-radiation-chemical#9",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 9,
+      "contentSha256": "5206cf0ac54314dc90588f2a6012201f0797e57add67bc7122b77fa1bf16b843"
+    },
+    {
+      "id": "cbrn-radiation-chemical#10",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 10,
+      "contentSha256": "0cfe6e7054399ad1d284cdd44c8e5ed4d12313fc990e773b3a17b17811142ca7"
+    },
+    {
+      "id": "cbrn-radiation-chemical#11",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 11,
+      "contentSha256": "3a54a8c2756e70d6c1f8f513f772467b57975fac65d6bda28cc7c230c2d29fdb"
+    },
+    {
+      "id": "cbrn-radiation-chemical#12",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 12,
+      "contentSha256": "bc81e7038091c0ececfaa93d794cc8d07a928ddbaed8e22c338399ff4a96d366"
+    },
+    {
+      "id": "cbrn-radiation-chemical#13",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 13,
+      "contentSha256": "36ca56b504676965b28eb1a40cd5d002c210b187e289de17632e62ee5492ae63"
+    },
+    {
+      "id": "cbrn-radiation-chemical#14",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 14,
+      "contentSha256": "12731242e568168582f4eea13302fb57377d49e6ecc06978076f48d46e571cb3"
+    },
+    {
+      "id": "cbrn-radiation-chemical#15",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 15,
+      "contentSha256": "7d857c599f3b1aee89de2b00e5c5a83a5dec2ba493ec8e948a05a37c4caeba1f"
+    },
+    {
+      "id": "cbrn-radiation-chemical#16",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 16,
+      "contentSha256": "6f60b179907acb811463bf2690191173020b54a67a281fde0c165a0870ec6678"
+    },
+    {
+      "id": "cbrn-radiation-chemical#17",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 17,
+      "contentSha256": "7b25579005325c9513d34e92a6adc2d6be32070c0b7b2534c2ed8cd888268326"
+    },
+    {
+      "id": "cbrn-radiation-chemical#18",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 18,
+      "contentSha256": "0351e3aa9608379632cd715576781bc0a8548e766926e37134af2701ecf9135a"
+    },
+    {
+      "id": "cbrn-radiation-chemical#19",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 19,
+      "contentSha256": "e0cdfeeaa241dbcbd72db4b76b07744e163af8347d61e35430545c02341ffae4"
+    },
+    {
+      "id": "cbrn-radiation-chemical#20",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 20,
+      "contentSha256": "dca37e2d140e186b42015148b05cc4331bcda058163d55aee4fdaeee62a7799f"
+    },
+    {
+      "id": "cbrn-radiation-chemical#21",
+      "sourceId": "cbrn-radiation-chemical",
+      "ordinal": 21,
+      "contentSha256": "d717867be517d8023e3e46f1bc49269e43ce62b51c5713b11f8c357f5438e716"
+    },
+    {
+      "id": "first-aid-basic#0",
+      "sourceId": "first-aid-basic",
+      "ordinal": 0,
+      "contentSha256": "060a5b6e8014c581cb37fb4a904fd38bd59b68b47c7092af0e696d00b1652742"
+    },
+    {
+      "id": "first-aid-basic#1",
+      "sourceId": "first-aid-basic",
+      "ordinal": 1,
+      "contentSha256": "1db43d17609651d2330986be607d0d032ae65cd31c53ecef9fccf8dd17fc65fd"
+    },
+    {
+      "id": "first-aid-basic#2",
+      "sourceId": "first-aid-basic",
+      "ordinal": 2,
+      "contentSha256": "a8c711c5ca5e187ab24be1b1c83836ab021e1c0bba3dfa50f2323ae7e5c9bc5a"
+    },
+    {
+      "id": "mine-safety#0",
+      "sourceId": "mine-safety",
+      "ordinal": 0,
+      "contentSha256": "2a121da119271bc41b4f679cf2f34421f1f916c82f5ae57e322f54765674383e"
+    },
+    {
+      "id": "mine-safety#1",
+      "sourceId": "mine-safety",
+      "ordinal": 1,
+      "contentSha256": "0d674a331b3813a044fedb0c689002f3278c2fedb86bbaf0fa69e843d5291995"
+    },
+    {
+      "id": "mine-safety#2",
+      "sourceId": "mine-safety",
+      "ordinal": 2,
+      "contentSha256": "a0238d026e37f5b468149c572afe1dfc4996824819865d5ac2eb54173f8afcc6"
+    },
+    {
+      "id": "mine-safety#3",
+      "sourceId": "mine-safety",
+      "ordinal": 3,
+      "contentSha256": "c98b7ba1c5d8ada0f1464100e17ea0f4bc64dff577dacb711c72f704a8269e80"
+    },
+    {
+      "id": "mine-safety#4",
+      "sourceId": "mine-safety",
+      "ordinal": 4,
+      "contentSha256": "4da085cea3628e896b549e5521d30baa3c8425cc0e2e73cd754863442abf3bb3"
+    },
+    {
+      "id": "mine-safety#5",
+      "sourceId": "mine-safety",
+      "ordinal": 5,
+      "contentSha256": "730fd3626e07b0deb3e984f237abcd8a4ecc57cdaa3a428cab3b91aab8f03aa2"
+    },
+    {
+      "id": "mine-safety#6",
+      "sourceId": "mine-safety",
+      "ordinal": 6,
+      "contentSha256": "0e262197713cfe67007eb448fbe282da20845dec0368c9c58e15d664f6a19d84"
+    },
+    {
+      "id": "mine-safety#7",
+      "sourceId": "mine-safety",
+      "ordinal": 7,
+      "contentSha256": "0ed1129ed53a3ecf1e46110549d2cc2beb1365d54d050b4d8db8f4343310c2ec"
+    },
+    {
+      "id": "mine-safety#8",
+      "sourceId": "mine-safety",
+      "ordinal": 8,
+      "contentSha256": "1651b04e05148cd79c7e018a5dd5cadfda8e00b088f7b6323657d9872e27e867"
+    },
+    {
+      "id": "mine-safety#9",
+      "sourceId": "mine-safety",
+      "ordinal": 9,
+      "contentSha256": "008892c6abf2f56666b8aa0d73670c6513c1bff91f68baf6ddd5b3316e043a14"
+    },
+    {
+      "id": "mine-safety#10",
+      "sourceId": "mine-safety",
+      "ordinal": 10,
+      "contentSha256": "8993dc9b413bd06381720f85367165882d2d5ba75dd012a977cbf16457362633"
+    },
+    {
+      "id": "mine-safety#11",
+      "sourceId": "mine-safety",
+      "ordinal": 11,
+      "contentSha256": "3294796357ea88423bccad90722d985b7b9b0536e9698f6b43cee90b5ad4f155"
+    },
+    {
+      "id": "mine-safety#12",
+      "sourceId": "mine-safety",
+      "ordinal": 12,
+      "contentSha256": "b5b03672594561c217e3fc41572d7cac74c18954f1e4adcc21bfd0f465ce4534"
+    },
+    {
+      "id": "shelling-safety#0",
+      "sourceId": "shelling-safety",
+      "ordinal": 0,
+      "contentSha256": "c779c5435eed139d313e3d2f6f3c64290a3eeeba575112106a61451b253fcba3"
+    },
+    {
+      "id": "shelling-safety#1",
+      "sourceId": "shelling-safety",
+      "ordinal": 1,
+      "contentSha256": "d1842981f4309ec610904e51edd4579e43d168010b9b9e757a94e48b151825b6"
+    },
+    {
+      "id": "shelling-safety#2",
+      "sourceId": "shelling-safety",
+      "ordinal": 2,
+      "contentSha256": "61f86235024a11769fb2c0e38e629e7d2bae4185ba9fe42a384c96135a7d5372"
+    },
+    {
+      "id": "shelling-safety#3",
+      "sourceId": "shelling-safety",
+      "ordinal": 3,
+      "contentSha256": "5e74e9f3912e7bb5d2b05570b41d84c734a1ba0e19ad1a9adf08c2cc76b40a17"
+    },
+    {
+      "id": "shelling-safety#4",
+      "sourceId": "shelling-safety",
+      "ordinal": 4,
+      "contentSha256": "cd83262d4e4bd7e5fedb3fff14e58effa45fcbb2706ae947b8dea051d6102394"
+    },
+    {
+      "id": "shelling-safety#5",
+      "sourceId": "shelling-safety",
+      "ordinal": 5,
+      "contentSha256": "7bccadc4294cb2d10ebe5a3d78b5c890b81feda98d3f51565c3c08131a343788"
+    },
+    {
+      "id": "shelling-safety#6",
+      "sourceId": "shelling-safety",
+      "ordinal": 6,
+      "contentSha256": "b077235c7c229c9a72e5017722d31672b665feda820dfbeac4586ff2bb6bfced"
+    },
+    {
+      "id": "shelling-safety#7",
+      "sourceId": "shelling-safety",
+      "ordinal": 7,
+      "contentSha256": "b7b49ea195a3a75f23f835d946389964987adfeb10ab5dcbf75a46070aea1097"
+    },
+    {
+      "id": "shelling-safety#8",
+      "sourceId": "shelling-safety",
+      "ordinal": 8,
+      "contentSha256": "fd3509c002f2483ecae34fbede57f0548d94f61677583a373cbab0ea25898d7a"
+    },
+    {
+      "id": "shelling-safety#9",
+      "sourceId": "shelling-safety",
+      "ordinal": 9,
+      "contentSha256": "05c011fce58549c76bc264c9f10ddc1fd1c4d1e6f31f5ee0c7678cdd21c7edf7"
+    },
+    {
+      "id": "shelling-safety#10",
+      "sourceId": "shelling-safety",
+      "ordinal": 10,
+      "contentSha256": "eaabe4bd653e481fe72ead95ba8765f99b4a3646f4e72ca3109f529d533f1fb5"
+    },
+    {
+      "id": "warmth-hypothermia#0",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 0,
+      "contentSha256": "5b3e04c4654d0fc26376da82f1850213d4c1724a445cdc9597fa5d3480dfeaae"
+    },
+    {
+      "id": "warmth-hypothermia#1",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 1,
+      "contentSha256": "a8b3f2c9f8cda9ef7fc8e11bb2f46c3e1f520bb030850ec9205dd6f81c84d48a"
+    },
+    {
+      "id": "warmth-hypothermia#2",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 2,
+      "contentSha256": "dfad6355b29e998fbf19a8abb177425658ba58c605e19968f718030035facab8"
+    },
+    {
+      "id": "warmth-hypothermia#3",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 3,
+      "contentSha256": "10656344d910c02c87931cdd36080752073ebc4c7b1e435ac69ea253bbcc3670"
+    },
+    {
+      "id": "warmth-hypothermia#4",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 4,
+      "contentSha256": "d28480ee51f9402bb8161f3c14981708b6ff970cb6bd9ea0a34703b36305cdff"
+    },
+    {
+      "id": "warmth-hypothermia#5",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 5,
+      "contentSha256": "ebdde0d7b9e6a6879b15e5f1cc9e5f2d2aec7d91e06d4d25298f13195762d897"
+    },
+    {
+      "id": "warmth-hypothermia#6",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 6,
+      "contentSha256": "48aad7b5b4f4452ba50ca4b64949610305c29aea25087087d0e5635ec02bfed2"
+    },
+    {
+      "id": "warmth-hypothermia#7",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 7,
+      "contentSha256": "a0817b93ef7df5be08375d7e731c4ef3d45da07c57624594bca8adb1ce079666"
+    },
+    {
+      "id": "warmth-hypothermia#8",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 8,
+      "contentSha256": "e8214440e97d17867ce600871b83ec4b59d6c6c5c109d80bf93211073b0a17a0"
+    },
+    {
+      "id": "warmth-hypothermia#9",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 9,
+      "contentSha256": "5c6a8c8a974c9f782e1da8a5df2c7cae2eee3dc2ae5198c3825392a5303daa47"
+    },
+    {
+      "id": "warmth-hypothermia#10",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 10,
+      "contentSha256": "fd65170ff3d7633e815fea9cc642a267fdfb2a7b454fe488c8eaab21a6e5016b"
+    },
+    {
+      "id": "warmth-hypothermia#11",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 11,
+      "contentSha256": "9c0583389a1e2bd683a9bd422f36ab5c9466e620533b0dd4d8dd0580df4c32c5"
+    },
+    {
+      "id": "warmth-hypothermia#12",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 12,
+      "contentSha256": "f73dbb43dc8ec88bbc2e8ae27a895812444e46c918440cd07ed6bed1b06f75da"
+    },
+    {
+      "id": "warmth-hypothermia#13",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 13,
+      "contentSha256": "4c9f9581fc82adfdadd107fb78136281d4fd741d01c52ed38ca3689a4e8aa6e4"
+    },
+    {
+      "id": "warmth-hypothermia#14",
+      "sourceId": "warmth-hypothermia",
+      "ordinal": 14,
+      "contentSha256": "3666e9879141d6cda652ea62d569fd5c11ca742c9bfaa7cf812e2248af593d79"
+    },
+    {
+      "id": "water-disinfection#0",
+      "sourceId": "water-disinfection",
+      "ordinal": 0,
+      "contentSha256": "16fa1c8f047e3523a6159b5c13473f2831ba08b4e1d2f8c032481e0fcc6f50da"
+    },
+    {
+      "id": "water-disinfection#1",
+      "sourceId": "water-disinfection",
+      "ordinal": 1,
+      "contentSha256": "1926069525ec7fd9283ee777a0e78e1fbc69f2ceb86f8ca0e0d95859bd200455"
+    },
+    {
+      "id": "water-disinfection#2",
+      "sourceId": "water-disinfection",
+      "ordinal": 2,
+      "contentSha256": "5befd6b60c43196c392b2d057f80bacee04259769a1e92d578469b7f53033a48"
+    },
+    {
+      "id": "water-disinfection#3",
+      "sourceId": "water-disinfection",
+      "ordinal": 3,
+      "contentSha256": "d7e11180428d79375b09510b528faac7230afdee737652ca8094d05f21dd17db"
+    },
+    {
+      "id": "water-disinfection#4",
+      "sourceId": "water-disinfection",
+      "ordinal": 4,
+      "contentSha256": "316e2988a78da4cadbc765faa2e186048b4aae875b5b73d40e2d788bc0408226"
+    }
+  ]
+}

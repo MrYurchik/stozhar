@@ -1,6 +1,6 @@
 # PoiFts5Schema
 
-> 11 nodes · cohesion 0.44
+> 10 nodes · cohesion 0.44
 
 ## Key Concepts
 
@@ -13,7 +13,6 @@
 - **.remapForDisplay()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
 - **.magnitude()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
 - **.updateSmoothedAzimuth()** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **FloatArray** (2 connections)
 - **SensorEvent** (1 connections)
 
 ## Relationships
@@ -26,7 +25,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 51 (100%)
+- EXTRACTED: 49 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

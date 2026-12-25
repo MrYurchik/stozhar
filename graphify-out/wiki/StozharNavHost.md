@@ -5,7 +5,7 @@
 ## Key Concepts
 
 - **PoiCategory** (26 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Poi.kt`
-- **GuideDomain** (9 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
+- **GuideDomain** (21 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GuideDomain.kt`
 - **StozharTypeConverters** (7 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
 - **String** (6 connections)
 - **.fromPoiCategory()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt`
@@ -38,7 +38,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 72 (99%)
+- EXTRACTED: 84 (99%)
 - INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 

@@ -5,7 +5,7 @@
 ## Key Concepts
 
 - **Database (`:core:database`)** (8 connections) — `docs/wiki/database.md`
-- **database.md** (5 connections) — `docs/wiki/database.md`
+- **database.md** (6 connections) — `docs/wiki/database.md`
 - **Schema** (3 connections) — `docs/wiki/database.md`
 - **Stack** (2 connections) — `docs/wiki/database.md`
 - **Why the bundled driver is mandatory** (1 connections) — `docs/wiki/database.md`
@@ -26,7 +26,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 25 (100%)
+- EXTRACTED: 26 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
