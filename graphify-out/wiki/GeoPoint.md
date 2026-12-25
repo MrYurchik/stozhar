@@ -1,28 +1,61 @@
 # GeoPoint
 
-> 6 nodes · cohesion 0.33
+> 49 nodes · cohesion 0.09
 
 ## Key Concepts
 
-- **StozharDestinationTest** (5 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
-- **StozharDestinationTest.kt** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
-- **.`bottom tabs follow the required order`()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
-- **.`routes labels and icons are distinct`()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
-- **.`about is a secondary route outside the bottom bar`()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
-- **.`packs is a secondary route outside the bottom bar`()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
+- **GeoPoint** (81 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
+- **MgrsConverterTest** (32 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.boundaryZonePoints()** (9 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **Double** (8 connections)
+- **String** (7 connections)
+- **.decodesBandEdgeSweepWithinThreeMetresOfGeotrans()** (7 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.loadAntimeridianVectors()** (7 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **Triple** (7 connections)
+- **.latitudeInsideEncodedBand()** (7 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.distanceMetres()** (7 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.formatMetres()** (7 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.decodesAntimeridianSweepWithinThreeMetresOfGeotrans()** (6 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.assertAntimeridianCoverage()** (6 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.decodesLatitudeBandEdgeReferences()** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.loadBandEdgeVectors()** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **List** (5 connections)
+- **.parseAntimeridianVector()** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.assertBandBoundaryRoundTrip()** (5 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **ShelterDeduplicatorTest** (5 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/ShelterDeduplicatorTest.kt`
+- **.decodesAntimeridianZoneEdgeReferences()** (4 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **BandEdgeVector** (4 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.parseBandEdgeVector()** (4 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.assertBandEdgeCoverage()** (4 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.matchesReferenceMgrsVectors()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- **.spacedReference()** (3 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- *... and 24 more nodes in this community*
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [MgrsConverter](MgrsConverter.md) (9 shared connections)
+- [Poi](Poi.md) (7 shared connections)
+- [PoiCategory](PoiCategory.md) (6 shared connections)
+- [.nearest](nearest.md) (5 shared connections)
+- [Double](Double.md) (4 shared connections)
+- [NearestPoiSearchTest](NearestPoiSearchTest.md) (3 shared connections)
+- [GeoPointTest](GeoPointTest.md) (3 shared connections)
+- [MapEngineStateController](MapEngineStateController.md) (3 shared connections)
+- [CoordinatesUiState](CoordinatesUiState.md) (3 shared connections)
+- [ofOrNull](ofOrNull.md) (2 shared connections)
+- [MapScreenContent](MapScreenContent.md) (2 shared connections)
+- [LocationModels.kt](LocationModels.kt.md) (2 shared connections)
 
 ## Source Files
 
-- `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/GeoPoint.kt`
+- `core/model/src/test/kotlin/ua/stozhar/core/model/MgrsConverterTest.kt`
+- `feature/map/src/test/kotlin/ua/stozhar/feature/map/ShelterDeduplicatorTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 250 (86%)
+- INFERRED: 41 (14%)
 - AMBIGUOUS: 0 (0%)
 
 ---

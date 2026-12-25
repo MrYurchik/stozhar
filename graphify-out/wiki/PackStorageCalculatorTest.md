@@ -1,29 +1,26 @@
 # PackStorageCalculatorTest
 
-> 8 nodes · cohesion 0.25
+> 5 nodes · cohesion 0.40
 
 ## Key Concepts
 
-- **Offline Map Module (`:feature:map`)** (10 connections) — `docs/wiki/map-module.md`
-- **What ships in the module** (1 connections) — `docs/wiki/map-module.md`
-- **Architecture** (1 connections) — `docs/wiki/map-module.md`
-- **UI and controls** (1 connections) — `docs/wiki/map-module.md`
-- **Map file location** (1 connections) — `docs/wiki/map-module.md`
-- **Geolocation and manual position (APP-302)** (1 connections) — `docs/wiki/map-module.md`
-- **Verification** (1 connections) — `docs/wiki/map-module.md`
-- **See also** (1 connections) — `docs/wiki/map-module.md`
+- **PackStorageCalculatorTest** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
+- **PackStorageCalculatorTest.kt** (1 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
+- **.`missing directory reports zero bytes`()** (1 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
+- **.`nested files are summed accurately`()** (1 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
+- **.`free space walks up to existing ancestor`()** (1 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docs/wiki/map-module.md`
+- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 17 (100%)
+- EXTRACTED: 8 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,28 +1,33 @@
 # OnboardingFeedbackVisibilityTest
 
-> 6 nodes · cohesion 0.33
+> 9 nodes · cohesion 0.42
 
 ## Key Concepts
 
-- **BenchmarkPromptsTest** (5 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
-- **BenchmarkPromptsTest.kt** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
-- **.suiteHasExactly50UniqueUkrainianPrompts()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
-- **.suiteCoversEveryCategoryAndCriticalPrompts()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
-- **.quickSubsetContainsFivePromptsFromSuite()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
-- **.candidateCatalogFlagsGatedAndLicenseCompatibility()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
+- **OnboardingFeedbackVisibilityTest** (7 connections) — `feature/packs/src/androidTest/kotlin/ua/stozhar/feature/packs/OnboardingFeedbackVisibilityTest.kt`
+- **.loadedState()** (7 connections) — `feature/packs/src/androidTest/kotlin/ua/stozhar/feature/packs/OnboardingFeedbackVisibilityTest.kt`
+- **.defaultActions()** (5 connections) — `feature/packs/src/androidTest/kotlin/ua/stozhar/feature/packs/OnboardingFeedbackVisibilityTest.kt`
+- **.offlineFeedbackAfterStartTapIsVisibleWithoutScrollingBackToTop()** (4 connections) — `feature/packs/src/androidTest/kotlin/ua/stozhar/feature/packs/OnboardingFeedbackVisibilityTest.kt`
+- **.startFailureFeedbackIsVisibleAfterTappingStartAtTheFooter()** (4 connections) — `feature/packs/src/androidTest/kotlin/ua/stozhar/feature/packs/OnboardingFeedbackVisibilityTest.kt`
+- **.noStorageFeedbackStaysVisibleAtTheTopOfTheList()** (4 connections) — `feature/packs/src/androidTest/kotlin/ua/stozhar/feature/packs/OnboardingFeedbackVisibilityTest.kt`
+- **.sampleBundles()** (4 connections) — `feature/packs/src/androidTest/kotlin/ua/stozhar/feature/packs/OnboardingFeedbackVisibilityTest.kt`
+- **OnboardingFeedbackVisibilityTest.kt** (1 connections) — `feature/packs/src/androidTest/kotlin/ua/stozhar/feature/packs/OnboardingFeedbackVisibilityTest.kt`
+- **List** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [OnboardingScreenContent](OnboardingScreenContent.md) (5 shared connections)
+- [OnboardingModels.kt](OnboardingModels.kt.md) (1 shared connections)
+- [String](String.md) (1 shared connections)
 
 ## Source Files
 
-- `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
+- `feature/packs/src/androidTest/kotlin/ua/stozhar/feature/packs/OnboardingFeedbackVisibilityTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 34 (92%)
+- INFERRED: 3 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

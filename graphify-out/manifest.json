@@ -1570,8 +1570,8 @@
     "semantic_hash": ""
   },
   "docs/STATUS.md": {
-    "mtime": 1798166330.302149,
-    "ast_hash": "187710fb8f9e887a03d26671d4c60ad8",
+    "mtime": 1798167555.6789477,
+    "ast_hash": "70146154eb5408233926054f9d184742",
     "semantic_hash": ""
   },
   "docs/adr/README.md": {
@@ -2000,8 +2000,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/rag-index.md": {
-    "mtime": 1798166330.302149,
-    "ast_hash": "691eb25e5e4a108d3ef701d6500727fa",
+    "mtime": 1798167555.6789477,
+    "ast_hash": "b6839743b1896712099c800f2ff9055f",
     "semantic_hash": ""
   },
   "core/rag/src/main/kotlin/ua/stozhar/core/rag/DomainEmbeddingCentroids.kt": {
@@ -2047,6 +2047,41 @@
   "core/rag/src/test/resources/topic_routing_eval.json": {
     "mtime": 1798166330.302149,
     "ast_hash": "1133dfe9ffcb68e94982291d30b2e833",
+    "semantic_hash": ""
+  },
+  "core/rag/src/main/kotlin/ua/stozhar/core/rag/CriticalTopicPolicy.kt": {
+    "mtime": 1798167555.6779475,
+    "ast_hash": "849fc98ca9f9a1c2fdaa6323f7b0e23c",
+    "semantic_hash": ""
+  },
+  "core/rag/src/main/kotlin/ua/stozhar/core/rag/GroundingVerifier.kt": {
+    "mtime": 1798167555.6779475,
+    "ast_hash": "0b20e1075a29afc8724960d5ecff3d82",
+    "semantic_hash": ""
+  },
+  "core/rag/src/main/kotlin/ua/stozhar/core/rag/RoomVerifiedGuideLookup.kt": {
+    "mtime": 1798167555.6779475,
+    "ast_hash": "57676ce9baf2b87dbe66cd85d9af115a",
+    "semantic_hash": ""
+  },
+  "core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt": {
+    "mtime": 1798167555.6779475,
+    "ast_hash": "fe141eb3d9602304c306352903032709",
+    "semantic_hash": ""
+  },
+  "core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeResponseModels.kt": {
+    "mtime": 1798167555.6779475,
+    "ast_hash": "cb68799f2745c7be3e0008080d438ae5",
+    "semantic_hash": ""
+  },
+  "core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt": {
+    "mtime": 1798167555.6779475,
+    "ast_hash": "8cb83a4e9f07a776eb28bf5dd52d8ef7",
+    "semantic_hash": ""
+  },
+  "core/rag/src/test/resources/adversarial_prompts.json": {
+    "mtime": 1798167555.6779475,
+    "ast_hash": "46a2a8d6e80d16d22b84be245dd9fd40",
     "semantic_hash": ""
   },
   "core/database/schemas/ua.stozhar.core.database.StozharDatabase/7.json": {

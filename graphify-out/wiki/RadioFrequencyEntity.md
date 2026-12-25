@@ -1,49 +1,45 @@
 # RadioFrequencyEntity
 
-> 22 nodes · cohesion 0.24
+> 15 nodes · cohesion 0.18
 
 ## Key Concepts
 
-- **BenchmarkReportFormatter** (11 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **.appendField()** (11 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **String** (8 connections)
-- **.formatMarkdown()** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **BenchmarkReport** (7 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkModels.kt`
-- **.formatJson()** (7 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **.appendModelJson()** (7 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **.appendResultJson()** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **formatOne()** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **BenchmarkReportFormatter.kt** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **.appendPromptMarkdown()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **.appendDeviceJson()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **formatTwo()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **formatMiB()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **.appendConfigJson()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **.quote()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **.roundTwo()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **Double** (4 connections)
-- **Boolean** (3 connections)
-- **escapeMarkdownCell()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
-- **Any** (1 connections)
+- **RadioFrequencyEntity** (16 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/RadioFrequencyEntity.kt`
+- **RadioFrequencyDao** (8 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RadioFrequencyDao.kt`
+- **List** (4 connections)
+- **.observeAll()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RadioFrequencyDao.kt`
+- **.upsertAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RadioFrequencyDao.kt`
+- **.getAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RadioFrequencyDao.kt`
+- **.deleteNotIn()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RadioFrequencyDao.kt`
+- **.radioFrequencyDao()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **.count()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RadioFrequencyDao.kt`
+- **RadioFrequencyDao.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RadioFrequencyDao.kt`
+- **Flow** (1 connections)
 - **Int** (1 connections)
+- **String** (1 connections)
+- **.deleteAll()** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RadioFrequencyDao.kt`
+- **RadioFrequencyEntity.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/RadioFrequencyEntity.kt`
 
 ## Relationships
 
-- [Emergency Guide Policy](Emergency_Guide_Policy.md) (3 shared connections)
-- [Development Workflow](Development_Workflow.md) (2 shared connections)
-- [MapScreenContent](MapScreenContent.md) (1 shared connections)
-- [BookmarkManagerAndFontScaleTest](BookmarkManagerAndFontScaleTest.md) (1 shared connections)
-- [SensitiveDataFilter](SensitiveDataFilter.md) (1 shared connections)
+- [buildRadioDirectoryUiState](buildRadioDirectoryUiState.md) (4 shared connections)
+- [RadioDirectoryModels.kt](RadioDirectoryModels.kt.md) (2 shared connections)
+- [RadioDirectoryRepository](RadioDirectoryRepository.md) (2 shared connections)
+- [radioListItems](radioListItems.md) (2 shared connections)
+- [StozharDatabase](StozharDatabase.md) (1 shared connections)
+- [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)
+- [.entry](entry.md) (1 shared connections)
 
 ## Source Files
 
-- `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkModels.kt`
-- `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportFormatter.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RadioFrequencyDao.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/RadioFrequencyEntity.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 119 (99%)
-- INFERRED: 1 (1%)
+- EXTRACTED: 51 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

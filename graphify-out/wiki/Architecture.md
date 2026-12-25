@@ -1,27 +1,28 @@
 # Architecture
 
-> 6 nodes · cohesion 0.33
+> 7 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **GuideSearchTest** (5 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
-- **GuideSearchTest.kt** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
-- **.blankQueryReturnsNull()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
-- **.queryWithoutDomainOrdersCriticalFirstAndUsesFts5()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
-- **.queryWithDomainFiltersByDomainKey()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
-- **.nonPositiveLimitThrows()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
+- **Architecture** (6 connections) — `docs/wiki/architecture.md`
+- **Module layout** (2 connections) — `docs/wiki/architecture.md`
+- **Dependency rules** (1 connections) — `docs/wiki/architecture.md`
+- **Technology stack** (1 connections) — `docs/wiki/architecture.md`
+- **Offline and data model** (1 connections) — `docs/wiki/architecture.md`
+- **Repository state** (1 connections) — `docs/wiki/architecture.md`
+- **See also** (1 connections) — `docs/wiki/architecture.md`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
+- `docs/wiki/architecture.md`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (100%)
+- EXTRACTED: 13 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,40 +1,28 @@
 # Tools: Compass (`:feature:tools`)
 
-> 15 nodes · cohesion 0.32
+> 6 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **PackItemUiModel** (12 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **PackCard.kt** (11 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **PackCard()** (10 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **PackActionsRow()** (6 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **PackItemActions** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **PackUpdateMetaText()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **resolveStatusText()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **formatUpdateMeta()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **PackSizeInfo()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **PackProgressSection()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **PrimaryActionButton()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **SecondaryActionButton()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **packAccentColor()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- **Int** (2 connections)
-- **String** (2 connections)
+- **Tools: Compass (`:feature:tools`)** (6 connections) — `docs/wiki/tools-compass.md`
+- **Components** (1 connections) — `docs/wiki/tools-compass.md`
+- **Sensor behavior** (1 connections) — `docs/wiki/tools-compass.md`
+- **Accessibility & UI** (1 connections) — `docs/wiki/tools-compass.md`
+- **Tests** (1 connections) — `docs/wiki/tools-compass.md`
+- **See also** (1 connections) — `docs/wiki/tools-compass.md`
 
 ## Relationships
 
-- [CpuInfoParserTest](CpuInfoParserTest.md) (3 shared connections)
-- [StozharThemeTest](StozharThemeTest.md) (2 shared connections)
-- [GuideSearchTest](GuideSearchTest.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackCard.kt`
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
+- `docs/wiki/tools-compass.md`
 
 ## Audit Trail
 
-- EXTRACTED: 72 (97%)
-- INFERRED: 2 (3%)
+- EXTRACTED: 11 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

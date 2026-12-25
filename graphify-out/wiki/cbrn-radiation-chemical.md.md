@@ -1,52 +1,42 @@
 # cbrn-radiation-chemical.md
 
-> 57 nodes · cohesion 0.07
+> 20 nodes · cohesion 0.10
 
 ## Key Concepts
 
-- **FlashlightScreen.kt** (10 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightScreen.kt`
-- **AndroidTorchController** (10 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/TorchController.kt`
-- **MorseSignalTest** (9 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/flashlight/MorseSignalTest.kt`
-- **FlashlightReadySection()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightScreen.kt`
-- **MorsePulse** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/MorseSignal.kt`
-- **MorseSignal** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/MorseSignal.kt`
-- **FlashlightScreen()** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightScreen.kt`
-- **Modifier** (7 connections)
-- **FlashlightStatusCard()** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightScreen.kt`
-- **FlashlightState.kt** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightState.kt`
-- **.buildSequence()** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/MorseSignal.kt`
-- **FlashlightContent()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightScreen.kt`
-- **runSosLoop()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightState.kt`
-- **TorchController** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/TorchController.kt`
-- **Boolean** (6 connections)
-- **statusIndicatorColor()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightScreen.kt`
-- **FlashlightUiState** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightState.kt`
-- **applyFlashlightMode()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightState.kt`
-- **.sosSequence()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/MorseSignal.kt`
-- **.findTorchCameraId()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/TorchController.kt`
-- **.hasFlash()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/TorchController.kt`
-- **.isBackFacing()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/TorchController.kt`
-- **FlashlightModeButton()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightScreen.kt`
-- **FlashlightMode** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightState.kt`
-- **emitPulseSequence()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightState.kt`
-- *... and 32 more nodes in this community*
+- **cbrn-radiation-chemical.md** (10 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Хімічна загроза: що робити та як евакуюватися** (6 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Алгоритм евакуації** (5 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Радіаційна небезпека: що робити** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Шляхи евакуації при радіаційній небезпеці** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Правила евакуації під час радіаційної небезпеки** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Як відбувається евакуація** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Як безпечно дістатися пункту евакуації** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Якщо евакуація неможлива** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Якщо ви опинилися безпосередньо в зоні зараження** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Вдома** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **На вулиці** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **У транспорті** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **У громадському місці** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Якщо ви перебуваєте в зоні можливого забруднення** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **1. Оповіщення населення** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **2. Пункти збору та транспорт** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **3. Етапність евакуації** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **4. Розміщення на місці** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Як діяти після хімічної загрози** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
 
 ## Relationships
 
-- [signingValue](signingValue.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightScreen.kt`
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/FlashlightState.kt`
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/MorseSignal.kt`
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/flashlight/TorchController.kt`
-- `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/flashlight/MorseSignalTest.kt`
+- `content/guides/guides/cbrn-radiation-chemical.md`
 
 ## Audit Trail
 
-- EXTRACTED: 216 (94%)
-- INFERRED: 13 (6%)
+- EXTRACTED: 38 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

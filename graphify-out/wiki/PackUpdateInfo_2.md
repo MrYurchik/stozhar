@@ -2,7 +2,7 @@
 
 > God node · 63 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
 
-**Community:** [SourceVersion](SourceVersion.md)
+**Community:** [PackUpdateInfo](PackUpdateInfo.md)
 
 ## Connections by Relation
 

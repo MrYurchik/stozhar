@@ -1,54 +1,35 @@
 # navAnimationsEnabled
 
-> 36 nodes · cohesion 0.10
+> 12 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **MapsforgeMapEngine** (22 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **MapsforgeLayerHolder** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.attachOfflineLayer()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **MapsforgeMapEngine.kt** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **ManagedTileRendererLayer** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **resolveRenderTheme()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.attachMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.detachMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **configureMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **openMapFile()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **MapViewHost()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **MapView** (4 connections)
-- **.setZoom()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **MapDataStore** (4 connections)
-- **.destroyLayerAndCache()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.cleanupFailedAttach()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **toEngineError()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **Context** (3 connections)
-- **.setCenter()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **Int** (3 connections)
-- **.panBy()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.loadMap()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **File** (2 connections)
-- **.zoomIn()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.zoomOut()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- *... and 11 more nodes in this community*
+- **navAnimationsEnabled()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/NavTransitions.kt`
+- **navEnterTransition()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/NavTransitions.kt`
+- **navExitTransition()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/NavTransitions.kt`
+- **NavTransitionsTest** (4 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/NavTransitionsTest.kt`
+- **.`disabled animations use no transitions`()** (4 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/NavTransitionsTest.kt`
+- **.`enabled animations use cross fades`()** (4 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/NavTransitionsTest.kt`
+- **NavTransitions.kt** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/NavTransitions.kt`
+- **Boolean** (3 connections)
+- **.`battery saver disables navigation animations`()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/NavTransitionsTest.kt`
+- **EnterTransition** (1 connections)
+- **ExitTransition** (1 connections)
+- **NavTransitionsTest.kt** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/NavTransitionsTest.kt`
 
 ## Relationships
 
-- [build.gradle.kts](build.gradle.kts.md) (6 shared connections)
-- [StozharNavigationTest](StozharNavigationTest.md) (4 shared connections)
-- [GuidesScreen.kt](GuidesScreen.kt.md) (4 shared connections)
-- [owner-build.sh](owner-build.sh.md) (2 shared connections)
-- [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (1 shared connections)
-- [PoiCategory](PoiCategory.md) (1 shared connections)
+- [StozharNavHost](StozharNavHost.md) (4 shared connections)
 
 ## Source Files
 
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- `app/src/main/kotlin/ua/stozhar/app/navigation/NavTransitions.kt`
+- `app/src/test/kotlin/ua/stozhar/app/navigation/NavTransitionsTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 142 (97%)
-- INFERRED: 5 (3%)
+- EXTRACTED: 24 (57%)
+- INFERRED: 18 (43%)
 - AMBIGUOUS: 0 (0%)
 
 ---

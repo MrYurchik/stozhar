@@ -1,35 +1,41 @@
 # PoiPackLocator
 
-> 13 nodes · cohesion 0.15
+> 14 nodes · cohesion 0.21
 
 ## Key Concepts
 
-- **Гіпотермія: ознаки переохолодження** (8 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **warmth-hypothermia.md** (5 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **Що таке гіпотермія** (1 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **Легкий.** (1 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **Середній.** (1 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **Важкий.** (1 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **І ступінь.** (1 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **II ступінь.** (1 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **III ступінь.** (1 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **IV ступінь.** (1 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **Перша допомога при обмороженні та переохолодженні** (1 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **Профілактика обмороження** (1 connections) — `content/guides/guides/warmth-hypothermia.md`
-- **Загроза гіпотермії для дітей** (1 connections) — `content/guides/guides/warmth-hypothermia.md`
+- **PoiPackLocator** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PoiPackLocator.kt`
+- **PoiPackLocatorTest** (5 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiPackLocatorTest.kt`
+- **.missingPackReportsPackMissingAndKeepsLayerEmpty()** (4 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
+- **.ukrainePoiFile()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PoiPackLocator.kt`
+- **File** (3 connections)
+- **.findInstalledPoiPack()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PoiPackLocator.kt`
+- **from()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PoiPackLocator.kt`
+- **PoiPackLocator.kt** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PoiPackLocator.kt`
+- **.importMarkerFile()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PoiPackLocator.kt`
+- **.resolvesPackAndMarkerPathsFromSourcesRegistry()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiPackLocatorTest.kt`
+- **.returnsNullWhenPackIsMissingOrEmpty()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiPackLocatorTest.kt`
+- **.returnsPackWhenPresentAndNonEmpty()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiPackLocatorTest.kt`
+- **Context** (1 connections)
+- **PoiPackLocatorTest.kt** (1 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiPackLocatorTest.kt`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [PoiRepositoryTest](PoiRepositoryTest.md) (2 shared connections)
+- [MapsforgePoiPackReader](MapsforgePoiPackReader.md) (1 shared connections)
+- [PoiCategory](PoiCategory.md) (1 shared connections)
+- [PoiDetailCard](PoiDetailCard.md) (1 shared connections)
 
 ## Source Files
 
-- `content/guides/guides/warmth-hypothermia.md`
+- `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/PoiPackLocator.kt`
+- `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiPackLocatorTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 24 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 33 (77%)
+- INFERRED: 10 (23%)
 - AMBIGUOUS: 0 (0%)
 
 ---

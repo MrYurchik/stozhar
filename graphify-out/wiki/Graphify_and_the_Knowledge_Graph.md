@@ -1,25 +1,28 @@
 # Graphify and the Knowledge Graph
 
-> 4 nodes · cohesion 0.50
+> 7 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **GuideIndexParserTest** (3 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideIndexParserTest.kt`
-- **GuideIndexParserTest.kt** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideIndexParserTest.kt`
-- **.parsesIndexAndMapsEntity()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideIndexParserTest.kt`
-- **.stripFrontmatterPreservesBodyWithoutHeader()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideIndexParserTest.kt`
+- **Graphify and the Knowledge Graph** (7 connections) — `docs/wiki/graphify.md`
+- **Artifacts** (1 connections) — `docs/wiki/graphify.md`
+- **Before coding** (1 connections) — `docs/wiki/graphify.md`
+- **After changing code or docs** (1 connections) — `docs/wiki/graphify.md`
+- **How the wiki export works** (1 connections) — `docs/wiki/graphify.md`
+- **Troubleshooting** (1 connections) — `docs/wiki/graphify.md`
+- **See also** (1 connections) — `docs/wiki/graphify.md`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideIndexParserTest.kt`
+- `docs/wiki/graphify.md`
 
 ## Audit Trail
 
-- EXTRACTED: 6 (100%)
+- EXTRACTED: 13 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

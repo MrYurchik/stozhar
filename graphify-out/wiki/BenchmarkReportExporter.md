@@ -1,22 +1,36 @@
 # BenchmarkReportExporter
 
-> 1 nodes · cohesion 1.00
+> 14 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **first-aid-basic.md** (0 connections) — `content/guides/guides/first-aid-basic.md`
+- **BenchmarkReportExporter** (9 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **.writeFile()** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **String** (5 connections)
+- **.writeToAppExternalFiles()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **.writeToDownloads()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **.writePendingDownload()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **.export()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **.nextAvailableFile()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **SavedFile** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **BenchmarkReportExporter.kt** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **ExportedBenchmarkReport** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
+- **File** (1 connections)
+- **android** (1 connections)
+- **Uri** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [BenchmarkActivity](BenchmarkActivity.md) (2 shared connections)
+- [BenchmarkReportFormatter](BenchmarkReportFormatter.md) (1 shared connections)
 
 ## Source Files
 
-- `content/guides/guides/first-aid-basic.md`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
+- EXTRACTED: 55 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

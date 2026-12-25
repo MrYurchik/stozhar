@@ -1,56 +1,42 @@
 # OnboardingGateway
 
-> 63 nodes · cohesion 0.12
+> 12 nodes · cohesion 0.24
 
 ## Key Concepts
 
-- **DownloadEngineTest** (39 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.engine()** (29 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **RecordingObserver** (28 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.spec()** (27 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.policy()** (26 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.targetFile()** (20 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.partFile()** (16 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.ok()** (14 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **RetryPolicy** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RetryPolicy.kt`
-- **.partial()** (10 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`pauses mid-transfer keeps the part file and resumes in a new engine instance`()** (10 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.retryPolicy()** (9 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`cancellation keeps the part file so the next run resumes`()** (9 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`rejects a corrupt zip when no checksum is available`()** (9 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`downloads verifies and atomically installs a fresh file`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`installs a zip payload with size and open check when no checksum is published`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`resumes from an existing part file after a process kill`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`restarts cleanly when the server ignores the range and answers 200`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`restarts from zero when the server rejects the range with 416`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`oversized part file is discarded before downloading`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`counts existing part bytes against the free space requirement`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`retries with a fresh download after a checksum mismatch`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`checksum mismatch keeps the old version intact when attempts are exhausted`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`truncated response keeps the old version intact and keeps the partial part for resume`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- **.`rejects a response whose announced size differs from the expected version size`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- *... and 38 more nodes in this community*
+- **OnboardingGateway** (11 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **List** (4 connections)
+- **.observeDownloads()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **.observeUpdates()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **.startBundleDownload()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **Boolean** (3 connections)
+- **.loadEntries()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **Flow** (2 connections)
+- **.isOffline()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **.isCompleted()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **String** (1 connections)
+- **.markCompleted()** (1 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
 
 ## Relationships
 
-- [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (4 shared connections)
-- [PoiRepositoryTest](PoiRepositoryTest.md) (4 shared connections)
-- [StozharBottomBar](StozharBottomBar.md) (2 shared connections)
-- [BenchmarkMetrics](BenchmarkMetrics.md) (1 shared connections)
-- [GuideDomainTest](GuideDomainTest.md) (1 shared connections)
-- [__init__.py](__init__.py.md) (1 shared connections)
-- [build_guide_embeddings.py](build_guide_embeddings.py.md) (1 shared connections)
+- [OnboardingScreenContent](OnboardingScreenContent.md) (1 shared connections)
+- [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (1 shared connections)
+- [OnboardingModels.kt](OnboardingModels.kt.md) (1 shared connections)
+- [DeviceProfile](DeviceProfile.md) (1 shared connections)
+- [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/RetryPolicy.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/PolicyTest.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 457 (98%)
-- INFERRED: 9 (2%)
+- EXTRACTED: 41 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

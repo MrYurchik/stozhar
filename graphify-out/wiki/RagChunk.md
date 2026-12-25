@@ -1,45 +1,46 @@
 # RagChunk
 
-> 16 nodes · cohesion 0.25
+> 18 nodes · cohesion 0.19
 
 ## Key Concepts
 
-- **HuggingFaceAdapter** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.check()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HuggingFaceEntry** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **.fetchJson()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.treeUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.resolveUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HuggingFaceAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **HttpUrl** (4 connections)
-- **String** (4 connections)
-- **.revisionUrl()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **.parseIsoInstant()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **T** (1 connections)
-- **Instant** (1 connections)
-- **RevisionDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **TreeItemDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- **LfsDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **RagSourceDocument** (7 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/RagModels.kt`
+- **RoomRagIndexRepository** (7 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/RoomRagIndexRepository.kt`
+- **.searchFts()** (7 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/RoomRagIndexRepository.kt`
+- **.syncDocuments()** (6 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/RoomRagIndexRepository.kt`
+- **.getEmbeddedChunks()** (6 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/RoomRagIndexRepository.kt`
+- **Int** (4 connections)
+- **toModel()** (4 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/RoomRagIndexRepository.kt`
+- **MarkdownHeadingChunkerTest** (4 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/MarkdownHeadingChunkerTest.kt`
+- **RoomRagIndexRepository.kt** (3 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/RoomRagIndexRepository.kt`
+- **List** (3 connections)
+- **String** (3 connections)
+- **.embeddedChunkCount()** (3 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/RoomRagIndexRepository.kt`
+- **toEntity()** (3 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/RoomRagIndexRepository.kt`
+- **.chunkCount()** (2 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/RoomRagIndexRepository.kt`
+- **.splitsByNestedHeadingsAndTracksBreadcrumbPath()** (2 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/MarkdownHeadingChunkerTest.kt`
+- **.splitsOversizedSectionOnParagraphBoundaries()** (2 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/MarkdownHeadingChunkerTest.kt`
+- **.preservesVerbatimContentWithoutHeadings()** (2 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/MarkdownHeadingChunkerTest.kt`
+- **MarkdownHeadingChunkerTest.kt** (1 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/MarkdownHeadingChunkerTest.kt`
 
 ## Relationships
 
-- [Task statuses](Task_statuses.md) (4 shared connections)
-- [RollingLogFile](RollingLogFile.md) (3 shared connections)
-- [ReportFormatterTest](ReportFormatterTest.md) (2 shared connections)
-- [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (1 shared connections)
-- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
-- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
-- [create](create.md) (1 shared connections)
+- [GuideDomain](GuideDomain.md) (7 shared connections)
+- [.chunk](chunk.md) (1 shared connections)
+- [Fixed Decisions and ADR Process](Fixed_Decisions_and_ADR_Process.md) (1 shared connections)
+- [GuideEmbeddingsBundle.kt](GuideEmbeddingsBundle.kt.md) (1 shared connections)
+- [RagChunkDao](RagChunkDao.md) (1 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/RagModels.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/RoomRagIndexRepository.kt`
+- `core/rag/src/test/kotlin/ua/stozhar/core/rag/MarkdownHeadingChunkerTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 70 (96%)
-- INFERRED: 3 (4%)
+- EXTRACTED: 62 (90%)
+- INFERRED: 7 (10%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,28 +1,28 @@
 # Data Sources
 
-> 7 nodes · cohesion 0.43
+> 7 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **GuidesNavigationTest** (5 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/GuidesNavigationTest.kt`
-- **.waitForAnyGuideCard()** (4 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/GuidesNavigationTest.kt`
-- **.hasAnyGuideCard()** (3 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/GuidesNavigationTest.kt`
-- **.criticalGuideOpensInTwoTapsAndShowsSourceDateAndSteps()** (2 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/GuidesNavigationTest.kt`
-- **.ftsSearchFiltersGuidesInUkrainian()** (2 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/GuidesNavigationTest.kt`
-- **GuidesNavigationTest.kt** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/GuidesNavigationTest.kt`
-- **SemanticsMatcher** (1 connections)
+- **Data Sources** (7 connections) — `docs/wiki/data-sources.md`
+- **Verified sources** (1 connections) — `docs/wiki/data-sources.md`
+- **Corrections and caveats found by APP-201** (1 connections) — `docs/wiki/data-sources.md`
+- **Rules** (1 connections) — `docs/wiki/data-sources.md`
+- **Device and packs** (1 connections) — `docs/wiki/data-sources.md`
+- **Registry and adapters** (1 connections) — `docs/wiki/data-sources.md`
+- **See also** (1 connections) — `docs/wiki/data-sources.md`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/androidTest/kotlin/ua/stozhar/app/GuidesNavigationTest.kt`
+- `docs/wiki/data-sources.md`
 
 ## Audit Trail
 
-- EXTRACTED: 18 (100%)
+- EXTRACTED: 13 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

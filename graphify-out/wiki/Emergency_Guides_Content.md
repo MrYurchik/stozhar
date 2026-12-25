@@ -1,29 +1,38 @@
 # Emergency Guides Content
 
-> 7 nodes · cohesion 0.43
+> 12 nodes · cohesion 0.26
 
 ## Key Concepts
 
-- **owner-build.sh** (6 connections) — `scripts/owner-build.sh`
-- **owner-build.sh script** (4 connections) — `scripts/owner-build.sh`
-- **usage()** (2 connections) — `scripts/owner-build.sh`
-- **fail()** (2 connections) — `scripts/owner-build.sh`
-- **ensure_parent_dir()** (2 connections) — `scripts/owner-build.sh`
-- **generate_password()** (1 connections) — `scripts/owner-build.sh`
-- **STOZHAR_SIGNING_PROPERTIES** (1 connections) — `scripts/owner-build.sh`
+- **MapScreenActions.kt** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- **MapTopStatusBar()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- **MapMissingState()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **Modifier** (4 connections)
+- **MapZoomControls()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- **MapInfoPill()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- **OsmAttributionBadge()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- **MapErrorState()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **ZoomControlButton()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- **String** (2 connections)
+- **String** (2 connections)
+- **Int** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [MapScreenContent](MapScreenContent.md) (3 shared connections)
+- [PositionState](PositionState.md) (3 shared connections)
+- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (2 shared connections)
+- [MapEngineStateController](MapEngineStateController.md) (1 shared connections)
 
 ## Source Files
 
-- `scripts/owner-build.sh`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 18 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 38 (88%)
+- INFERRED: 5 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,25 +1,33 @@
 # formatAppVersion
 
-> 3 nodes · cohesion 0.67
+> 10 nodes · cohesion 0.27
 
 ## Key Concepts
 
-- **.dispatch()** (3 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
-- **CoroutineContext** (1 connections)
-- **Runnable** (1 connections)
+- **formatAppVersion()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
+- **readAppVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
+- **AppVersion.kt** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
+- **AppVersion** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
+- **AppVersionTest** (3 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
+- **.`formats version name and code`()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
+- **.`formats multi digit version codes`()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
+- **String** (1 connections)
+- **Context** (1 connections)
+- **AppVersionTest.kt** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
 
 ## Relationships
 
-- [CompassScreen.kt](CompassScreen.kt.md) (1 shared connections)
+- [AboutScreen](AboutScreen.md) (2 shared connections)
 
 ## Source Files
 
-- `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
+- `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 5 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 20 (77%)
+- INFERRED: 6 (23%)
 - AMBIGUOUS: 0 (0%)
 
 ---

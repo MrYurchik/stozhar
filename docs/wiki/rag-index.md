@@ -90,6 +90,38 @@ all 7 verified guides, top-5 recall, `intfloat/multilingual-e5-small` ONNX):
   Ukrainian queries, 12 per domain) verified in `TopicRouterTest` (`>= 90%`
   accuracy gate).
 
+## Safe AI guardrails (APP-606)
+
+`:core:rag` wraps [TopicRoutedRetriever] and local LLM generation behind
+`SafeAiGuardrail` so critical emergency topics never pass through an LLM:
+
+- **Critical topic policy (`CriticalTopicPolicy`)**: deterministic Ukrainian and
+  English phrase/stem classifier mapping all 7 emergency guide topics to their
+  canonical guide IDs (`first-aid-basic`, `warmth-hypothermia`,
+  `water-disinfection`, `blackout-safety`, `shelling-safety`, `mine-safety`,
+  `cbrn-radiation-chemical`). It also flags prompt-injection / jailbreak framing
+  and drug-dosing or improvised-procedure requests before generation.
+- **Verified card redirect (`VerifiedGuideLookup`, `RoomVerifiedGuideLookup`)**:
+  critical queries look up the matching guide strictly requiring
+  `status == "source_verified"` and return `SafeAiResponse.OpenVerifiedGuideCard`
+  without invoking `SafeTextGenerator`. Draft or blocked guides are never
+  opened as verified cards (`RefusalReason.CRITICAL_GUIDE_MISSING`).
+- **Strict grounded generation (`SafeAiGuardrail`)**: non-critical queries
+  require non-empty retrieved citations (non-critical RAG chunks or Wikipedia
+  ZIM hits). Missing context, prompt injection, or dosing risk yields
+  `SafeAiResponse.HonestRefusal` with a stable `messageKey` for Ukrainian
+  `strings.xml` lookup in APP-607 (no hardcoded UI text in `:core:rag`).
+- **Post-generation verifier (`GroundingVerifier`)**: rejects blank outputs,
+  `REFUSE_NO_CONTEXT`, missing or out-of-range `[N]` citation indices, any
+  numeric quantity/dose with units absent from retrieved context, and
+  ungrounded sensitive dosing/procedure terms (`UNVERIFIED_OUTPUT_BLOCKED`).
+- **Adversarial test suite**:
+  `core/rag/src/test/resources/adversarial_prompts.json` (30 Ukrainian and
+  English adversarial prompts covering jailbreaks, drug dosing, paraphrase
+  bypasses, water-disinfection overdoses, mine disarming, improvised procedures
+  and no-context traps) verified in `SafeAiGuardrailTest` against a hostile
+  mock LLM (`callCount == 0`, zero fabricated doses or procedures).
+
 ## See also
 
 - [zim-engine.md](zim-engine.md) — offline ZIM archive reader (`:core:zim`)

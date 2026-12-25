@@ -1,29 +1,23 @@
 # build.gradle.kts
 
-> 7 nodes · cohesion 0.43
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **FileFreeSpaceChecker** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
-- **FreeSpaceChecker** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
-- **.usableBytes()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
-- **.usableBytes()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
-- **FreeSpace.kt** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
-- **File** (2 connections)
-- **Long** (2 connections)
+- **build.gradle.kts** (0 connections) — `core/sources/build.gradle.kts`
 
 ## Relationships
 
-- [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/FreeSpace.kt`
+- `core/sources/build.gradle.kts`
 
 ## Audit Trail
 
-- EXTRACTED: 18 (95%)
-- INFERRED: 1 (5%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

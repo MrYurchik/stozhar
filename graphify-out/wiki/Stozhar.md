@@ -1,27 +1,34 @@
 # Stozhar
 
-> 6 nodes · cohesion 0.33
+> 13 nodes · cohesion 0.15
 
 ## Key Concepts
 
-- **UI Shell: OLED Theme, Navigation and About Screen** (6 connections) — `docs/wiki/ui-shell.md`
-- **OLED theme (`:core:ui`)** (1 connections) — `docs/wiki/ui-shell.md`
-- **Navigation (`:app`)** (1 connections) — `docs/wiki/ui-shell.md`
-- **About screen (`:app`)** (1 connections) — `docs/wiki/ui-shell.md`
-- **Tests** (1 connections) — `docs/wiki/ui-shell.md`
-- **See also** (1 connections) — `docs/wiki/ui-shell.md`
+- **Stozhar** (7 connections) — `README.md`
+- **Building** (6 connections) — `README.md`
+- **README.md** (1 connections) — `README.md`
+- **Status** (1 connections) — `README.md`
+- **Planned features** (1 connections) — `README.md`
+- **Tech stack** (1 connections) — `README.md`
+- **Development environment** (1 connections) — `README.md`
+- **Building the app** (1 connections) — `README.md`
+- **Local deploy and smoke test** (1 connections) — `README.md`
+- **Checks and CI** (1 connections) — `README.md`
+- **Project layout** (1 connections) — `README.md`
+- **Contributing** (1 connections) — `README.md`
+- **License** (1 connections) — `README.md`
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docs/wiki/ui-shell.md`
+- `README.md`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
+- EXTRACTED: 24 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

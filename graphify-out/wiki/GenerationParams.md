@@ -1,30 +1,47 @@
 # GenerationParams
 
-> 8 nodes · cohesion 0.25
+> 17 nodes · cohesion 0.26
 
 ## Key Concepts
 
-- **On-Device LLM Candidates and Benchmark (`APP-602` / `CP-1`)** (7 connections) — `docs/MODELS.md`
-- **1. Candidate matrix (verified 2026-12-23 in `docs/SOURCES.md`)** (2 connections) — `docs/MODELS.md`
-- **Licensing notes** (1 connections) — `docs/MODELS.md`
-- **2. Benchmark suite (50 Ukrainian prompts)** (1 connections) — `docs/MODELS.md`
-- **3. Metrics collected per prompt and model** (1 connections) — `docs/MODELS.md`
-- **4. Running CP-1 on a physical phone** (1 connections) — `docs/MODELS.md`
-- **5. CP-1 device results (pending)** (1 connections) — `docs/MODELS.md`
-- **6. Final selection and RAM thresholds (pending CP-1)** (1 connections) — `docs/MODELS.md`
+- **GenerationParams** (19 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **LlmEngineInstrumentedTest** (12 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **.requireModel()** (8 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **.twentyLoadUnloadCyclesDoNotLeak()** (6 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **.chunkedPromptAndContextLimit()** (5 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **.readProcValueKb()** (5 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **String** (4 connections)
+- **.copyModelThroughShell()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **.generatesTextFromPrompt()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **.ukrainianPromptStreamsValidUtf8()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **.cancelStopsActiveGeneration()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **.readPssKb()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **.readRssKb()** (4 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **Long** (3 connections)
+- **.generationParamsRejectInvalidValues()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **LlmEngineInstrumentedTest.kt** (1 connections) — `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- **File** (1 connections)
 
 ## Relationships
 
-- [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
+- [LlmEngine](LlmEngine.md) (7 shared connections)
+- [LlmEngineTest](LlmEngineTest.md) (5 shared connections)
+- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (3 shared connections)
+- [JniLlmBridge](JniLlmBridge.md) (2 shared connections)
+- [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
+- [BenchmarkModels.kt](BenchmarkModels.kt.md) (1 shared connections)
+- [.sampleReport](sampleReport.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/MODELS.md`
+- `core/llm/src/androidTest/kotlin/ua/stozhar/core/llm/LlmEngineInstrumentedTest.kt`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 15 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 73 (81%)
+- INFERRED: 17 (19%)
 - AMBIGUOUS: 0 (0%)
 
 ---

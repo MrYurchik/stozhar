@@ -1,55 +1,60 @@
 # SourceEntry
 
-> 27 nodes · cohesion 0.14
+> 24 nodes · cohesion 0.17
 
 ## Key Concepts
 
-- **LlmEngine** (29 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.generate()** (13 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **LlmModels.kt** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **Generation** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **LlmException** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **.load()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.cancelGeneration()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.stopReasonFor()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **LlmNativeException** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **.releaseLoadedHandle()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **GenerationEvent** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **Boolean** (3 connections)
-- **String** (3 connections)
-- **.unload()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.beginGeneration()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.isCancelled()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **RuntimeException** (3 connections)
-- **LlmEngine.kt** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **Long** (2 connections)
-- **.cancel()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.endGeneration()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **Token** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **Completed** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **StopReason** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **Flow** (1 connections)
-- *... and 2 more nodes in this community*
+- **SourceEntry** (34 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **SourceRegistry** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **OverpassEntry** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **KiwixEntry** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **BundledEntry** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **load()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **SourceEntry.kt** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **BundledSourceAdapter** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **String** (5 connections)
+- **.`keeps entry invariants when constructed directly`()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **String** (4 connections)
+- **Long** (4 connections)
+- **SourceRegistry.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.byType()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.byPackType()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **parse()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.byId()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.byPackId()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **List** (2 connections)
+- **BundledSourceAdapter.kt** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- **Map** (1 connections)
+- **InputStream** (1 connections)
+- **AssetManager** (1 connections)
 
 ## Relationships
 
-- [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (7 shared connections)
-- [CompassScreen.kt](CompassScreen.kt.md) (5 shared connections)
-- [FtsQueryTest](FtsQueryTest.md) (3 shared connections)
-- [Emergency Guide Policy](Emergency_Guide_Policy.md) (2 shared connections)
-- [ZimArchive](ZimArchive.md) (1 shared connections)
-- [HybridRagRetriever](HybridRagRetriever.md) (1 shared connections)
-- [OnboardingModels.kt](OnboardingModels.kt.md) (1 shared connections)
+- [DataSource](DataSource.md) (8 shared connections)
+- [PackType](PackType.md) (6 shared connections)
+- [SourceVersion](SourceVersion.md) (5 shared connections)
+- [PackUpdateChecker](PackUpdateChecker.md) (4 shared connections)
+- [SourceRegistryException](SourceRegistryException.md) (4 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (4 shared connections)
+- [create](create.md) (2 shared connections)
+- [HuggingFaceAdapter](HuggingFaceAdapter.md) (2 shared connections)
+- [String](String.md) (2 shared connections)
+- [PacksGateway](PacksGateway.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (2 shared connections)
 
 ## Source Files
 
-- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/BundledSourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 107 (86%)
-- INFERRED: 18 (14%)
+- EXTRACTED: 137 (93%)
+- INFERRED: 10 (7%)
 - AMBIGUOUS: 0 (0%)
 
 ---

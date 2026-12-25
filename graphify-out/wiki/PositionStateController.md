@@ -1,55 +1,52 @@
 # PositionStateController
 
-> 67 nodes · cohesion 0.05
+> 32 nodes · cohesion 0.12
 
 ## Key Concepts
 
-- **PoiFts5SearchTest** (19 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **PoiDao** (16 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- **StozharDatabase** (15 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **PoiEntity** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
-- **.search()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.samplePois()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.requireQuery()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.pharmacy()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **builder()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **create()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **List** (5 connections)
-- **String** (5 connections)
-- **.observeSearch()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- **GuideFts5Schema** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
-- **PoiFts5Schema** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **.keepsFts5IndexInSyncOnUpdateAndDelete()** (4 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **RoomDatabase** (4 connections)
-- **.search()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- **.create()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
-- **.onCreate()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
-- **.create()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **.onCreate()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **.findsUkrainianPoiByNameWithCaseInsensitivePrefix()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.findsUkrainianPoiByAddress()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.requiresAllTermsAndSearchesAcrossNameAndAddress()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- *... and 42 more nodes in this community*
+- **ShelterOverlayLayer** (17 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **ShelterCluster** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterModels.kt`
+- **MapShelterOverlayHolder** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **.draw()** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **.findHitCluster()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **.attach()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **.update()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **.update()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **.onTap()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **.isOffScreen()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **.colorFor()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **Int** (4 connections)
+- **.drawDiamond()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **MapShelterOverlayHolder.kt** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **MapView** (3 connections)
+- **List** (3 connections)
+- **String** (3 connections)
+- **.detach()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **Canvas** (3 connections)
+- **Point** (3 connections)
+- **ShelterKindColors** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- **Float** (2 connections)
+- **LatLong** (2 connections)
+- **Boolean** (2 connections)
+- **Unit** (1 connections)
+- *... and 7 more nodes in this community*
 
 ## Relationships
 
-- [owner-build.sh](owner-build.sh.md) (2 shared connections)
-- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (1 shared connections)
-- [.nearest](nearest.md) (1 shared connections)
-- [PackLabels](PackLabels.md) (1 shared connections)
+- [.enqueue](enqueue.md) (3 shared connections)
+- [ExternalLinkConfirmationDialog](ExternalLinkConfirmationDialog.md) (2 shared connections)
+- [PoiCategory](PoiCategory.md) (1 shared connections)
+- [PoiOverlayLayer](PoiOverlayLayer.md) (1 shared connections)
+- [Double](Double.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterModels.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 263 (100%)
+- EXTRACTED: 126 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

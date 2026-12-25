@@ -1,23 +1,29 @@
 # openExternalLink
 
-> 1 nodes · cohesion 1.00
+> 5 nodes · cohesion 0.40
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `core/ui/build.gradle.kts`
+- **openExternalLink()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
+- **ExternalLink.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
+- **Context** (1 connections)
+- **String** (1 connections)
+- **Boolean** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
+- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- [AboutScreen](AboutScreen.md) (1 shared connections)
 
 ## Source Files
 
-- `core/ui/build.gradle.kts`
+- `app/src/main/kotlin/ua/stozhar/app/links/ExternalLink.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 8 (73%)
+- INFERRED: 3 (27%)
 - AMBIGUOUS: 0 (0%)
 
 ---

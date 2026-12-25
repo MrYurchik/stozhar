@@ -1,39 +1,54 @@
 # String
 
-> 15 nodes · cohesion 0.18
+> 41 nodes · cohesion 0.10
 
 ## Key Concepts
 
-- **MapPackLocator** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- **MapEngineContractTest** (7 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.ukraineMapFile()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- **.findInstalledUkraineMap()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- **from()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- **MapPackLocator.kt** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- **File** (2 connections)
-- **.panClampedStaysWithinWgs84Bounds()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.locatorReturnsNullWhenMapFileIsMissingOrEmpty()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.locatorReturnsFileWhenMapExistsAndIsNonEmpty()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.locatorRejectsDirectoryAtMapPath()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **Context** (1 connections)
-- **MapEngineContractTest.kt** (1 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.ukraineCenterIsValidAndInsideUkraineBounds()** (1 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.clampZoomRespectsBounds()** (1 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
+- **ZimItem** (20 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
+- **String** (19 connections)
+- **ZimBackend.kt** (15 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **ZimArchiveHandle** (15 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **LibkiwixArchiveHandle** (15 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **readEntryOrThrow()** (8 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **Boolean** (7 connections)
+- **.open()** (7 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **ZimArchiveInfo** (7 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
+- **readArchiveInfo()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **.search()** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **LibkiwixRuntime** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **.readByPath()** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **.readByTitle()** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **readItem()** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **Closeable** (3 connections)
+- **.readByPath()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **.readByTitle()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **.hasPath()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **.hasTitle()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **ZimRuntime** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **.open()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **ensureNativeLoaded()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **.readMainEntry()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- **.hasPath()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- *... and 16 more nodes in this community*
 
 ## Relationships
 
-- [build.gradle.kts](build.gradle.kts.md) (2 shared connections)
-- [owner-build.sh](owner-build.sh.md) (1 shared connections)
+- [ZimModels.kt](ZimModels.kt.md) (25 shared connections)
+- [FakeArchiveHandle](FakeArchiveHandle.md) (6 shared connections)
+- [ZimArchive](ZimArchive.md) (6 shared connections)
+- [ZimLibraryDataSource](ZimLibraryDataSource.md) (1 shared connections)
+- [.run](run.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
+- `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
+- `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
+- `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 34 (83%)
-- INFERRED: 7 (17%)
+- EXTRACTED: 196 (98%)
+- INFERRED: 3 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

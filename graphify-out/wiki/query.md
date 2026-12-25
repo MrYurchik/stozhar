@@ -1,39 +1,27 @@
 # .query
 
-> 15 nodes · cohesion 0.24
+> 6 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **UpdateCheckFormatter** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckFormatter.kt`
-- **.formatMeta()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckFormatter.kt`
-- **.formatMetaParts()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckFormatter.kt`
-- **.statusText()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckFormatter.kt`
-- **String** (5 connections)
-- **.formatDate()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckFormatter.kt`
-- **PackUpdateStatus** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **.statusStringResId()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckFormatter.kt`
-- **ZoneId** (3 connections)
-- **.formatSizeBytes()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckFormatter.kt`
-- **Context** (2 connections)
-- **UpdateCheckFormatter.kt** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckFormatter.kt`
+- **.query()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
+- **GuideSearch** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
+- **GuideSearch.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
+- **String** (1 connections)
 - **Int** (1 connections)
-- **Instant** (1 connections)
-- **Long** (1 connections)
+- **SupportSQLiteQuery** (1 connections)
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (2 shared connections)
-- [StozharDestinationTest](StozharDestinationTest.md) (1 shared connections)
-- [CompassUiState](CompassUiState.md) (1 shared connections)
+- [GuideDomain](GuideDomain.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckFormatter.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 54 (100%)
+- EXTRACTED: 11 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

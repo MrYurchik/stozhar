@@ -2,17 +2,16 @@
 
 > God node · 52 connections · `content/guides/tools/tests/test_verify_guides.py`
 
-**Community:** [HuggingFaceAdapterTest](HuggingFaceAdapterTest.md)
+**Community:** [write_guide](write_guide.md)
 
 ## Connections by Relation
 
 ### calls
-- [default_meta()](default_meta%28%29.md) `EXTRACTED`
+- default_meta() `EXTRACTED`
 - ._add_two_guides() `EXTRACTED`
 - .test_duplicate_frontmatter_field() `EXTRACTED`
 - .test_invalid_field_values() `EXTRACTED`
 - .test_malformed_frontmatter_line() `EXTRACTED`
-- render_guide() `EXTRACTED`
 - .test_id_must_match_file_name() `EXTRACTED`
 - .test_missing_required_field() `EXTRACTED`
 - .test_unknown_field() `EXTRACTED`
@@ -27,6 +26,7 @@
 - .test_quoted_frontmatter_values_and_utf8() `EXTRACTED`
 - .test_bare_code_fence_passes() `EXTRACTED`
 - .test_bullet_style_may_change() `EXTRACTED`
+- .test_changed_step_number_fails() `EXTRACTED`
 
 ### contains
 - test_verify_guides.py `EXTRACTED`

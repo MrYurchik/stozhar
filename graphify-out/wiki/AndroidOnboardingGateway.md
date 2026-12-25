@@ -1,44 +1,45 @@
 # AndroidOnboardingGateway
 
-> 18 nodes · cohesion 0.12
+> 17 nodes · cohesion 0.18
 
 ## Key Concepts
 
-- **decisions.md** (7 connections) — `docs/wiki/decisions.md`
-- **NNNN. Short decision title** (6 connections) — `docs/adr/template.md`
-- **Fixed Decisions and ADR Process** (5 connections) — `docs/wiki/decisions.md`
-- **Architecture Decision Records** (4 connections) — `docs/adr/README.md`
-- **README.md** (3 connections) — `docs/adr/README.md`
-- **template.md** (3 connections) — `docs/adr/template.md`
-- **Naming and format** (1 connections) — `docs/adr/README.md`
-- **Process** (1 connections) — `docs/adr/README.md`
-- **Index** (1 connections) — `docs/adr/README.md`
-- **Context** (1 connections) — `docs/adr/template.md`
-- **Decision** (1 connections) — `docs/adr/template.md`
-- **Alternatives considered** (1 connections) — `docs/adr/template.md`
-- **Consequences** (1 connections) — `docs/adr/template.md`
-- **Links** (1 connections) — `docs/adr/template.md`
-- **Product and platform** (1 connections) — `docs/wiki/decisions.md`
-- **Technology** (1 connections) — `docs/wiki/decisions.md`
-- **Safety and content** (1 connections) — `docs/wiki/decisions.md`
-- **ADR process** (1 connections) — `docs/wiki/decisions.md`
+- **AndroidOnboardingGateway** (10 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.startBundleDownload()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **List** (4 connections)
+- **.observeDownloads()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.observeUpdates()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **OnboardingPrefs** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.isCompleted()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **Boolean** (3 connections)
+- **.markCompleted()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.loadEntries()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.isOffline()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **AndroidOnboardingGateway.kt** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **Context** (2 connections)
+- **Flow** (2 connections)
+- **.isCompleted()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **String** (1 connections)
+- **.markCompleted()** (1 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
-- [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
-- [PositionState](PositionState.md) (1 shared connections)
+- [InMemorySharedPreferences](InMemorySharedPreferences.md) (1 shared connections)
+- [DeviceProfile](DeviceProfile.md) (1 shared connections)
+- [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
+- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/adr/README.md`
-- `docs/adr/template.md`
-- `docs/wiki/decisions.md`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 40 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 54 (98%)
+- INFERRED: 1 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

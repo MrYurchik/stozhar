@@ -1,39 +1,27 @@
 # GuideDomainTest
 
-> 12 nodes · cohesion 0.23
+> 5 nodes · cohesion 0.40
 
 ## Key Concepts
 
-- **DownloadPolicy.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
-- **NetworkStatus** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
-- **AndroidNetworkMonitor** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt`
-- **.blockReason()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
-- **NetworkMonitor** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
-- **.current()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt`
-- **NetworkBlockReason** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
-- **.current()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
-- **NetworkGate** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
-- **Boolean** (2 connections)
-- **AndroidNetworkMonitor.kt** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt`
-- **ConnectivityManager** (1 connections)
+- **GuideDomainTest** (4 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/GuideDomainTest.kt`
+- **GuideDomainTest.kt** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/GuideDomainTest.kt`
+- **.`exposes stable metadata keys`()** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/GuideDomainTest.kt`
+- **.`resolves keys case-insensitively and trims input`()** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/GuideDomainTest.kt`
+- **.`returns null for unknown domain keys`()** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/GuideDomainTest.kt`
 
 ## Relationships
 
-- [StozharBottomBar](StozharBottomBar.md) (3 shared connections)
-- [PoiRepositoryTest](PoiRepositoryTest.md) (2 shared connections)
-- [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
-- [BenchmarkMetrics](BenchmarkMetrics.md) (1 shared connections)
-- [PackItemUiModel](PackItemUiModel.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/AndroidNetworkMonitor.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- `core/model/src/test/kotlin/ua/stozhar/core/model/GuideDomainTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 37 (97%)
-- INFERRED: 1 (3%)
+- EXTRACTED: 8 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

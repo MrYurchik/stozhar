@@ -1,53 +1,54 @@
 # TopicRouter
 
-> 32 nodes · cohesion 0.10
+> 27 nodes · cohesion 0.11
 
 ## Key Concepts
 
-- **LocationModels.kt** (15 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **LocationFix** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **PositionStateControllerTest** (9 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
-- **GpsStatus** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **.dispatchLocation()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **PositionDefaults** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **classifyAccuracy()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **normalizeAccuracyMeters()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **formatCoordinates()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **Float** (4 connections)
-- **.manualPinOverridesGpsAndDisablesFollowDuringJamming()** (4 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
-- **.onLocationFix()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **AccuracyLevel** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **.onLocationFix()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
-- **.locationFixUpdatesTrackingAndSanitizesAccuracy()** (3 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
-- **.onSearchingDoesNotDowngradeActiveTracking()** (3 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
-- **Idle** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **PermissionDenied** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **ProviderDisabled** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **Searching** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **Tracking** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **Unavailable** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- **.classifyAccuracyMapsThresholdsAndInvalidValues()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
-- **.normalizeAccuracyMetersDropsNegativeAndNonFiniteValues()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
-- **.formatCoordinatesUsesFiveDecimalPlaces()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
-- *... and 7 more nodes in this community*
+- **TopicRouter** (19 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRouter.kt`
+- **.buildDomainScores()** (8 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRouter.kt`
+- **TopicRouterTest** (8 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
+- **.route()** (7 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRouter.kt`
+- **.computeSimilarityScores()** (6 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRouter.kt`
+- **.chunkWithVector()** (6 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
+- **.resolveSignalMode()** (4 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRouter.kt`
+- **DomainScore** (4 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRoutingModels.kt`
+- **TopicSignalMode** (3 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRoutingModels.kt`
+- **TopicRouterTest.kt** (3 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
+- **TopicRouter.kt** (2 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRouter.kt`
+- **String** (2 connections)
+- **Map** (2 connections)
+- **Double** (2 connections)
+- **.achievesAtLeastNinetyPercentAccuracyOnUkrainianEvalSet()** (2 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
+- **.blankAndVagueQueriesFallBackToAllDomains()** (2 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
+- **.ambiguousCrossDomainQueryFallsBackToAllDomains()** (2 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
+- **.combinesRuleAndEmbeddingSimilarityWhenEmbedderAvailable()** (2 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
+- **.generalDomainEnablesZimSearchFlag()** (2 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
+- **.buildsNormalizedDomainCentroidsFromChunks()** (2 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
+- **Config** (1 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRouter.kt`
+- **Boolean** (1 connections)
+- **List** (1 connections)
+- **EvalSuite** (1 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
+- **EvalCase** (1 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
+- *... and 2 more nodes in this community*
 
 ## Relationships
 
-- [build.gradle.kts](build.gradle.kts.md) (11 shared connections)
-- [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (4 shared connections)
-- [owner-build.sh](owner-build.sh.md) (2 shared connections)
+- [HybridRagRetriever](HybridRagRetriever.md) (5 shared connections)
+- [TopicRoutedRetriever](TopicRoutedRetriever.md) (4 shared connections)
+- [GuideDomain](GuideDomain.md) (4 shared connections)
+- [SafeAiGuardrail](SafeAiGuardrail.md) (2 shared connections)
+- [TopicRoutingModels.kt](TopicRoutingModels.kt.md) (2 shared connections)
 
 ## Source Files
 
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
-- `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRouter.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRoutingModels.kt`
+- `core/rag/src/test/kotlin/ua/stozhar/core/rag/TopicRouterTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 90 (78%)
-- INFERRED: 26 (22%)
+- EXTRACTED: 75 (79%)
+- INFERRED: 20 (21%)
 - AMBIGUOUS: 0 (0%)
 
 ---

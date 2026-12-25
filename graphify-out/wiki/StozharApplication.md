@@ -1,15 +1,13 @@
 # StozharApplication
 
-> 6 nodes · cohesion 0.33
+> 4 nodes · cohesion 0.50
 
 ## Key Concepts
 
-- **GuideAssetRepositoryTest** (5 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
-- **GuideAssetRepositoryTest.kt** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
-- **.resolveAssetPathDoesNotDoublePrefixGuidesDir()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
-- **.resolveAssetPathPrependsGuidesDirWhenMissing()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
-- **.resolveAssetPathNormalizesLeadingSlashWithGuidesPrefix()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
-- **.resolveAssetPathMatchesRealIndexJsonContract()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
+- **StozharApplication** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt`
+- **StozharApplication.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt`
+- **Application** (1 connections)
+- **.onCreate()** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt`
 
 ## Relationships
 
@@ -17,11 +15,11 @@
 
 ## Source Files
 
-- `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
+- `app/src/main/kotlin/ua/stozhar/app/StozharApplication.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (100%)
+- EXTRACTED: 6 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
