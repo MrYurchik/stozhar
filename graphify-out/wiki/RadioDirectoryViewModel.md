@@ -33,8 +33,8 @@
 
 ## Relationships
 
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (6 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [build_guide_embeddings.py](build_guide_embeddings.py.md) (6 shared connections)
+- [SourceVersion](SourceVersion.md) (2 shared connections)
 - [StozharNavHost](StozharNavHost.md) (2 shared connections)
 - [PoiRepositoryTest](PoiRepositoryTest.md) (2 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)

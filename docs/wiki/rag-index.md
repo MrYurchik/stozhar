@@ -61,8 +61,38 @@ all 7 verified guides, top-5 recall, `intfloat/multilingual-e5-small` ONNX):
 | Dense E5 (`multilingual-e5-small`) | 20/20 (100.0%) |
 | Hybrid RRF (FTS5 + E5, equal weights) | 18/20 (90.0%) |
 
+## Topic routing (APP-605)
+
+`:core:rag` routes Ukrainian queries across `GuideDomain` (`medicine`, `survival`,
+`safety`, `general`) before retrieval:
+
+- **Rule scorer (`TopicKeywordRules`)**: normalized lowercase + apostrophe-unified
+  Ukrainian stem/phrase matching (short stems `<= 3` chars match whole tokens to
+  avoid false positives).
+- **Similarity scorer (`DomainEmbeddingCentroids`)**: averages and L2-normalizes
+  chunk embeddings per domain for a given `modelId` and scores query vectors via
+  cosine similarity (clamped to `[0.0, 1.0]`).
+- **Hybrid router (`TopicRouter`)**: fuses rule and embedding similarity scores
+  (`ruleWeight = 0.65`, `similarityWeight = 0.35`). When the optional embeddings
+  pack or domain centroids are absent, it falls back cleanly to `RULES_ONLY`.
+  When `top.combinedScore < minConfidence` (`0.45`) or the margin over the
+  runner-up is below `minMargin` (`0.12`), `fallbackToAllDomains = true` and
+  `searchDomain = null` so retrieval searches every domain.
+- **ZIM search for `general` (`ZimGeneralSearchSource`, `ZimArchiveGeneralSearchSource`, `TopicRoutedRetriever`)**:
+  `:core:rag` now depends on `:core:zim`. High-confidence `general` queries run
+  offline full-text Wikipedia ZIM search when a searchable archive is installed
+  (`isInstalled == true` and `hasFulltextIndex == true`), gracefully skipping or
+  returning empty hits when absent/closed/unindexed.
+- **Domain alignment note**: `content/guides/guides/warmth-hypothermia.md` declares
+  `domain: medicine` in frontmatter, so hypothermia/frostbite queries route to
+  `medicine` to match the verified guide index.
+- **Evaluation set**: `core/rag/src/test/resources/topic_routing_eval.json` (48
+  Ukrainian queries, 12 per domain) verified in `TopicRouterTest` (`>= 90%`
+  accuracy gate).
+
 ## See also
 
+- [zim-engine.md](zim-engine.md) — offline ZIM archive reader (`:core:zim`)
 - [database.md](database.md) — Room schema v6 and FTS5 triggers
 - [local-ai.md](local-ai.md) — llama.cpp engine (`:core:llm`)
 - [guides-policy.md](guides-policy.md) — verbatim emergency guide rules

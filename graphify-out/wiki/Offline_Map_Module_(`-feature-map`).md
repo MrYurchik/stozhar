@@ -27,7 +27,7 @@
 ## Relationships
 
 - [build.gradle.kts](build.gradle.kts.md) (18 shared connections)
-- [AppLog](AppLog.md) (4 shared connections)
+- [TopicRouter](TopicRouter.md) (4 shared connections)
 - [GuidesScreen.kt](GuidesScreen.kt.md) (3 shared connections)
 - [.onCreate](onCreate.md) (2 shared connections)
 - [StozharNavigationTest](StozharNavigationTest.md) (2 shared connections)

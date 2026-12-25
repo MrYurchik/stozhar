@@ -26,7 +26,7 @@
 - [signingValue](signingValue.md) (1 shared connections)
 - [GuidesNavigationTest](GuidesNavigationTest.md) (1 shared connections)
 - [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (1 shared connections)
-- [DeviceProfile](DeviceProfile.md) (1 shared connections)
+- [RagChunkDao](RagChunkDao.md) (1 shared connections)
 - [RadioDirectoryRepository](RadioDirectoryRepository.md) (1 shared connections)
 - [BenchmarkPromptsTest](BenchmarkPromptsTest.md) (1 shared connections)
 - [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)

@@ -35,13 +35,13 @@
 
 - [GuidesScreen.kt](GuidesScreen.kt.md) (3 shared connections)
 - [PositionStateController](PositionStateController.md) (2 shared connections)
-- [AppLog](AppLog.md) (2 shared connections)
+- [TopicRouter](TopicRouter.md) (2 shared connections)
 - [StozharNavigationTest](StozharNavigationTest.md) (2 shared connections)
 - [navAnimationsEnabled](navAnimationsEnabled.md) (2 shared connections)
 - [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (1 shared connections)
 - [.onCreate](onCreate.md) (1 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
-- [ExternalLinkConfirmationDialog](ExternalLinkConfirmationDialog.md) (1 shared connections)
+- [String](String.md) (1 shared connections)
 - [Загальні правила мінної безпеки](%D0%97%D0%B0%D0%B3%D0%B0%D0%BB%D1%8C%D0%BD%D1%96_%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BC%D1%96%D0%BD%D0%BD%D0%BE%D1%97_%D0%B1%D0%B5%D0%B7%D0%BF%D0%B5%D0%BA%D0%B8.md) (1 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)
 

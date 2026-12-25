@@ -19,7 +19,7 @@
 
 ## Relationships
 
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (4 shared connections)
+- [build_guide_embeddings.py](build_guide_embeddings.py.md) (4 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (3 shared connections)
 - [.sizesByPackId](sizesByPackId.md) (2 shared connections)
 - [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (2 shared connections)
