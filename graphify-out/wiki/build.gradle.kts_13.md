@@ -1,22 +1,27 @@
 # build.gradle.kts
 
-> 1 nodes · cohesion 1.00
+> 6 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `feature/packs/build.gradle.kts`
+- **Offline Library Screen (`:feature:library`)** (6 connections) — `docs/wiki/library-screen.md`
+- **Features** (1 connections) — `docs/wiki/library-screen.md`
+- **Persistence** (1 connections) — `docs/wiki/library-screen.md`
+- **Manifest integration** (1 connections) — `docs/wiki/library-screen.md`
+- **Tests** (1 connections) — `docs/wiki/library-screen.md`
+- **See also** (1 connections) — `docs/wiki/library-screen.md`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/packs/build.gradle.kts`
+- `docs/wiki/library-screen.md`
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
+- EXTRACTED: 11 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

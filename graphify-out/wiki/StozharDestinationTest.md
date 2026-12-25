@@ -1,27 +1,32 @@
 # StozharDestinationTest
 
-> 6 nodes · cohesion 0.33
+> 7 nodes · cohesion 0.57
 
 ## Key Concepts
 
-- **StozharDestinationTest** (5 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
-- **StozharDestinationTest.kt** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
-- **.`bottom tabs follow the required order`()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
-- **.`routes labels and icons are distinct`()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
-- **.`about is a secondary route outside the bottom bar`()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
-- **.`packs is a secondary route outside the bottom bar`()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
+- **PackUpdateInfo.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- **sanitizeHttpIfRangeValidator()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- **Boolean** (4 connections)
+- **.toDownloadSpec()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- **String** (4 connections)
+- **isStrongQuotedEtag()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- **isRfc1123HttpDate()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [SourceCheckException](SourceCheckException.md) (3 shared connections)
+- [build.gradle.kts](build.gradle.kts.md) (2 shared connections)
+- [.query](query.md) (1 shared connections)
+- [AboutScreen](AboutScreen.md) (1 shared connections)
+- [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/test/kotlin/ua/stozhar/app/navigation/StozharDestinationTest.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (100%)
+- EXTRACTED: 32 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

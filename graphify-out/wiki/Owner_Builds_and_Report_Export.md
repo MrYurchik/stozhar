@@ -1,28 +1,24 @@
 # Owner Builds and Report Export
 
-> 7 nodes · cohesion 0.29
+> 3 nodes · cohesion 0.67
 
 ## Key Concepts
 
-- **Owner Builds and Report Export** (7 connections) — `docs/wiki/owner-build.md`
-- **Alpha build type** (1 connections) — `docs/wiki/owner-build.md`
-- **Persistent external signing** (1 connections) — `docs/wiki/owner-build.md`
-- **Owner build script** (1 connections) — `docs/wiki/owner-build.md`
-- **Export report** (1 connections) — `docs/wiki/owner-build.md`
-- **Verification** (1 connections) — `docs/wiki/owner-build.md`
-- **See also** (1 connections) — `docs/wiki/owner-build.md`
+- **GuideMarkdownParserTest** (2 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParserTest.kt`
+- **GuideMarkdownParserTest.kt** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParserTest.kt`
+- **.parsesHeadingsStepsBulletsAndParagraphsVerbatim()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParserTest.kt`
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docs/wiki/owner-build.md`
+- `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParserTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 13 (100%)
+- EXTRACTED: 4 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

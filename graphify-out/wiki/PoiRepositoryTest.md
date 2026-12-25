@@ -1,43 +1,58 @@
 # PoiRepositoryTest
 
-> 16 nodes · cohesion 0.17
+> 91 nodes · cohesion 0.06
 
 ## Key Concepts
 
-- **PoiRepositoryTest** (17 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
-- **.insertPoi()** (6 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
-- **.setUp()** (5 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
-- **.writeFixturePack()** (5 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
-- **.insertCategory()** (5 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
-- **File** (2 connections)
-- **Int** (2 connections)
-- **String** (2 connections)
-- **PoiRepositoryTest.kt** (1 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
-- **Context** (1 connections)
-- **.tearDown()** (1 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
-- **.importsSupportedCategoriesIntoRoomAndIsIdempotent()** (1 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
-- **.reimportsWhenPackVersionChangesWithoutDuplicatingRows()** (1 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
-- **.nearestPoiRankingMatchesTestCoordinates()** (1 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
-- **.viewportQueryReportsTruncationOnlyWhenMorePoisExistThanLimit()** (1 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
-- **Double** (1 connections)
+- **TransferSession** (38 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **Long** (19 connections)
+- **TransferOutcome** (19 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **Failed** (17 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **DownloadFailure** (15 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt`
+- **DownloadEngine.kt** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **DownloadEngine** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.execute()** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **DownloadResult.kt** (13 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt`
+- **.attemptOnce()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.executeRequest()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.copyBody()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.runSingleAttempt()** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.streamBody()** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **StozharDatabaseMigrationTest** (10 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
+- **.runAttempts()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.transferFrom()** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **DownloadResult** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt`
+- **.retryOrFail()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.handleResponse()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.pumpBody()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.install()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **AttemptOutcome** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.prepare()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **.partSize()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- *... and 66 more nodes in this community*
 
 ## Relationships
 
-- [PoiCategory](PoiCategory.md) (3 shared connections)
-- [PoiPackLocator](PoiPackLocator.md) (2 shared connections)
-- [TransferSession](TransferSession.md) (2 shared connections)
-- [PoiDao](PoiDao.md) (1 shared connections)
-- [StozharDatabase](StozharDatabase.md) (1 shared connections)
-- [MapsforgePoiPackReader](MapsforgePoiPackReader.md) (1 shared connections)
+- [OnboardingGateway](OnboardingGateway.md) (4 shared connections)
+- [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (3 shared connections)
+- [StozharBottomBar](StozharBottomBar.md) (3 shared connections)
+- [GuideDomainTest](GuideDomainTest.md) (2 shared connections)
+- [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (2 shared connections)
+- [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (2 shared connections)
+- [BenchmarkMetrics](BenchmarkMetrics.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/PoiRepositoryTest.kt`
+- `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadPolicy.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadResult.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 48 (92%)
-- INFERRED: 4 (8%)
+- EXTRACTED: 554 (99%)
+- INFERRED: 7 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

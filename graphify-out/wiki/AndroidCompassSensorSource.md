@@ -1,41 +1,62 @@
 # AndroidCompassSensorSource
 
-> 12 nodes · cohesion 0.24
+> 61 nodes · cohesion 0.05
 
 ## Key Concepts
 
-- **AndroidCompassSensorSource** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **CompassSensorSource** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **.readings()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **CompassSensorSource.kt** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **CompassReading** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassState.kt`
-- **CompassAccuracy** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
-- **.readings()** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **accuracyOrUnknown()** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **Boolean** (2 connections)
-- **Flow** (2 connections)
-- **.currentDisplayRotation()** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **.readingToUiStateNormalizesAzimuthAndFiltersNonFiniteFieldStrength()** (2 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **DownloadSpec** (23 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
+- **DownloadStorage** (13 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **DownloadCoordinator** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.spec()** (11 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **DownloadSpecTest** (9 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **.resumesAfterProcessDeathWithRealRoomStoreAndInstallsVerifiedFile()** (7 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
+- **.partFile()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.packDir()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **String** (5 connections)
+- **.backupFile()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.spec()** (5 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadStorageTest.kt`
+- **.resume()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **DownloadSpec.kt** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
+- **String** (4 connections)
+- **fromVersion()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
+- **File** (4 connections)
+- **.targetFile()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.partSize()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.deletePart()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.enqueue()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.pause()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.retry()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.cancel()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- *... and 36 more nodes in this community*
 
 ## Relationships
 
-- [CompassScreen.kt](CompassScreen.kt.md) (3 shared connections)
-- [SensorComputationState](SensorComputationState.md) (3 shared connections)
-- [CompassMath](CompassMath.md) (1 shared connections)
-- [CompassUiState](CompassUiState.md) (1 shared connections)
-- [CompassMathTest](CompassMathTest.md) (1 shared connections)
+- [BenchmarkMetrics](BenchmarkMetrics.md) (4 shared connections)
+- [OnboardingGateway](OnboardingGateway.md) (4 shared connections)
+- [build_guide_embeddings.py](build_guide_embeddings.py.md) (4 shared connections)
+- [PoiRepositoryTest](PoiRepositoryTest.md) (3 shared connections)
+- [ShelterSource](ShelterSource.md) (2 shared connections)
+- [__init__.py](__init__.py.md) (2 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
+- [StozharDestinationTest](StozharDestinationTest.md) (1 shared connections)
+- [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassState.kt`
-- `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadStorageTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 38 (93%)
-- INFERRED: 3 (7%)
+- EXTRACTED: 210 (96%)
+- INFERRED: 9 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

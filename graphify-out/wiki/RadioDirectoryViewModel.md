@@ -1,47 +1,59 @@
 # RadioDirectoryViewModel
 
-> 19 nodes · cohesion 0.17
+> 30 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **RadioDirectoryViewModel** (19 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
-- **.publish()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
-- **.onQueryChange()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
-- **.load()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
-- **.onSelectChannel()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
-- **.handleError()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
-- **.create()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
-- **String** (3 connections)
-- **Factory** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
-- **RadioDirectoryViewModel.kt** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
-- **Boolean** (2 connections)
-- **.onClearFilters()** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
-- **.onRetry()** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
-- **StateFlow** (1 connections)
-- **List** (1 connections)
-- **Job** (1 connections)
-- **Throwable** (1 connections)
-- **Class** (1 connections)
-- **T** (1 connections)
+- **PackState** (17 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
+- **DownloadNotifications** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.resultNotification()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **DownloadNotifications.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.foregroundInfo()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.progressNotification()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **buildUpdatesAvailableNotification()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.notifyFinished()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **String** (6 connections)
+- **resolveFailureMessage()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.notifyUpdatesAvailable()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.resultContentIntent()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.progressText()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.progressNotificationId()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **.resultNotificationId()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **FailureMessage** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **Context** (3 connections)
+- **Long** (3 connections)
+- **Notification** (3 connections)
+- **Resource** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **Http** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **canPostNotifications()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- **List** (2 connections)
+- **PendingIntent** (2 connections)
+- **Int** (2 connections)
+- *... and 5 more nodes in this community*
 
 ## Relationships
 
-- [RadioDirectoryContent](RadioDirectoryContent.md) (3 shared connections)
-- [buildRadioDirectoryUiState](buildRadioDirectoryUiState.md) (3 shared connections)
-- [RadioFrequencyEntity](RadioFrequencyEntity.md) (1 shared connections)
-- [RadioDirectoryRepository](RadioDirectoryRepository.md) (1 shared connections)
-- [GuidesViewModel](GuidesViewModel.md) (1 shared connections)
-- [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)
-- [LibraryViewModel](LibraryViewModel.md) (1 shared connections)
+- [build_guide_embeddings.py](build_guide_embeddings.py.md) (6 shared connections)
+- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [StozharNavHost](StozharNavHost.md) (2 shared connections)
+- [PoiRepositoryTest](PoiRepositoryTest.md) (2 shared connections)
+- [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
+- [PackLabels](PackLabels.md) (1 shared connections)
+- [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (1 shared connections)
+- [GuideContentBlock](GuideContentBlock.md) (1 shared connections)
+- [ShelterSource](ShelterSource.md) (1 shared connections)
+- [BenchmarkMetrics](BenchmarkMetrics.md) (1 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/radio/RadioDirectoryViewModel.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadNotifications.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/PackState.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 64 (93%)
-- INFERRED: 5 (7%)
+- EXTRACTED: 138 (99%)
+- INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

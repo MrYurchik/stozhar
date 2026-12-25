@@ -1,36 +1,23 @@
 # .sampleReport
 
-> 10 nodes · cohesion 0.27
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **.sampleReport()** (12 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt`
-- **BenchmarkMetricsTest** (9 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt`
-- **.escapesPipeInMarkdownTableCells()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt`
-- **.formatsJsonWithEscapedUkrainianText()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt`
-- **.formatsMarkdownSummaryAndPromptDetails()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt`
-- **BenchmarkMetricsTest.kt** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt`
-- **.parsesProcRssFromSmapsRollupWithStatusFallback()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt`
-- **.computesTokensPerSecondAndHandlesEdgeCases()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt`
-- **.computesAverageAndMedian()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt`
-- **.mapsThermalStatusCodes()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt`
+- **build.gradle.kts** (0 connections) — `feature/packs/build.gradle.kts`
 
 ## Relationships
 
-- [AndroidBenchmarkMetricsSampler](AndroidBenchmarkMetricsSampler.md) (3 shared connections)
-- [BenchmarkModels.kt](BenchmarkModels.kt.md) (2 shared connections)
-- [BenchmarkReportFormatter](BenchmarkReportFormatter.md) (1 shared connections)
-- [GenerationParams](GenerationParams.md) (1 shared connections)
-- [FakeBenchmarkBridge](FakeBenchmarkBridge.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetricsTest.kt`
+- `feature/packs/build.gradle.kts`
 
 ## Audit Trail
 
-- EXTRACTED: 25 (78%)
-- INFERRED: 7 (22%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

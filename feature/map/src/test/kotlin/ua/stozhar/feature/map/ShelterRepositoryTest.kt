@@ -193,6 +193,67 @@ class ShelterRepositoryTest {
         }
 
     @Test
+    fun notModifiedClearsStaleErrorStatusAfterRecovery() =
+        runBlocking {
+            val dao = FakeShelterDao()
+            var mode = "download"
+            val repo =
+                ShelterRepository(
+                    shelterDao = dao,
+                    locator = newLocator(),
+                    ioDispatcher = Dispatchers.Unconfined,
+                    fetcher = { source, previous ->
+                        if (source.id != ShelterSourceRegistry.ID_KYIV_SHELTERS) {
+                            ShelterFetchResult.Error("skip")
+                        } else {
+                            when (mode) {
+                                "download" -> {
+                                    val body = kyivFeatureJson("k1", "Cached", 50.4501, 30.5234, "вул. Хрещатик, 1")
+                                    ShelterFetchResult.Downloaded(
+                                        body = wrapFeatures(body),
+                                        etag = "\"v1\"",
+                                        lastModified = "Wed, 24 Dec 2025 13:12:58 GMT",
+                                        contentType = "application/json",
+                                    )
+                                }
+
+                                "error" -> {
+                                    ShelterFetchResult.Error("HTTP 403")
+                                }
+
+                                else -> {
+                                    assertEquals("\"v1\"", previous?.etag)
+                                    ShelterFetchResult.NotModified
+                                }
+                            }
+                        }
+                    },
+                )
+
+            repo.refreshFromAllowlist()
+
+            mode = "error"
+            val failedOutcome = repo.refreshFromAllowlist() as ShelterLoadOutcome.Ready
+            val failedKyiv = failedOutcome.sources.first { it.sourceId == ShelterSourceRegistry.ID_KYIV_SHELTERS }
+            assertTrue(failedKyiv.isError)
+            assertEquals("HTTP 403", failedKyiv.errorReason)
+            assertEquals("error:HTTP 403", dao.syncStates[ShelterSourceRegistry.ID_KYIV_SHELTERS]?.lastStatus)
+
+            mode = "not-modified"
+            val recoveredOutcome = repo.refreshFromAllowlist() as ShelterLoadOutcome.Ready
+            val recoveredKyiv = recoveredOutcome.sources.first { it.sourceId == ShelterSourceRegistry.ID_KYIV_SHELTERS }
+            assertFalse(recoveredKyiv.isError)
+            assertNull(recoveredKyiv.errorReason)
+            assertEquals("2025-12-24", recoveredKyiv.datasetDate)
+            assertEquals(
+                ShelterRepository.STATUS_OK,
+                dao.syncStates[ShelterSourceRegistry.ID_KYIV_SHELTERS]?.lastStatus,
+            )
+            assertEquals("\"v1\"", dao.syncStates[ShelterSourceRegistry.ID_KYIV_SHELTERS]?.etag)
+            assertEquals(1, dao.rows.size)
+        }
+
+    @Test
     fun normalizeDatasetDateHandlesRfc7231AndIsoAndFallback() {
         assertEquals(
             "2025-12-24",

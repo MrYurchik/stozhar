@@ -1,30 +1,39 @@
 # Regional Radio Frequencies Content
 
-> 8 nodes · cohesion 0.25
+> 10 nodes · cohesion 0.24
 
 ## Key Concepts
 
-- **Regional Radio Frequencies Content** (7 connections) — `content/radio/README.md`
-- **README.md** (2 connections) — `content/radio/README.md`
-- **Layout** (1 connections) — `content/radio/README.md`
-- **Source** (1 connections) — `content/radio/README.md`
-- **Dataset format** (1 connections) — `content/radio/README.md`
-- **Build and CI behavior** (1 connections) — `content/radio/README.md`
-- **Running the verifier** (1 connections) — `content/radio/README.md`
-- **Updating the directory** (1 connections) — `content/radio/README.md`
+- **create()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **.bundledEntry()** (5 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **SourceAdaptersTest** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **SourceAdapters** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **SourceAdapters.kt** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- **.`dispatches bundled entries to the app version adapter`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **.`rejects a blank app version for bundled entries`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **String** (1 connections)
+- **SourceAdaptersTest.kt** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (3 shared connections)
+- [Task statuses](Task_statuses.md) (2 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
+- [PositionStateController](PositionStateController.md) (1 shared connections)
+- [ControllerHarness](ControllerHarness.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (1 shared connections)
+- [create](create.md) (1 shared connections)
 
 ## Source Files
 
-- `content/radio/README.md`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 15 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 27 (82%)
+- INFERRED: 6 (18%)
 - AMBIGUOUS: 0 (0%)
 
 ---

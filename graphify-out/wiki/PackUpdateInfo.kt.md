@@ -1,32 +1,30 @@
 # PackUpdateInfo.kt
 
-> 7 nodes · cohesion 0.57
+> 9 nodes · cohesion 0.36
 
 ## Key Concepts
 
-- **PackUpdateInfo.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **sanitizeHttpIfRangeValidator()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **Boolean** (4 connections)
-- **.toDownloadSpec()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **String** (4 connections)
-- **isStrongQuotedEtag()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **isRfc1123HttpDate()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- **.toEntity()** (5 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **GuideIndexParser** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **.parseIndex()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **GuideIndexParser.kt** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **GuideIndexEntry** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **String** (3 connections)
+- **.stripFrontmatter()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **GuideIndexDocument** (1 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **List** (1 connections)
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
-- [FakePacksGateway](FakePacksGateway.md) (2 shared connections)
-- [UpdateCheckFormatter](UpdateCheckFormatter.md) (1 shared connections)
-- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
-- [DownloadSpec](DownloadSpec.md) (1 shared connections)
+- [TopicRouter](TopicRouter.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 32 (100%)
+- EXTRACTED: 27 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

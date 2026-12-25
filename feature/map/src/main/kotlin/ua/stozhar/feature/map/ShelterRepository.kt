@@ -162,6 +162,14 @@ class ShelterRepository(
             }
 
             ShelterFetchResult.NotModified -> {
+                if (previous != null && previous.lastStatus.startsWith(STATUS_ERROR_PREFIX)) {
+                    shelterDao.upsertSyncState(
+                        previous.copy(
+                            updatedAtEpochMs = now,
+                            lastStatus = STATUS_OK,
+                        ),
+                    )
+                }
                 SourceRefreshResult(parsed = readLocalSnapshot(source, previous))
             }
 

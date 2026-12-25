@@ -1,42 +1,42 @@
 # VerifyRadioTest
 
-> 20 nodes · cohesion 0.23
+> 18 nodes · cohesion 0.28
 
 ## Key Concepts
 
-- **VerifyRadioTest** (14 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **valid_payload()** (13 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **write_content()** (13 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **test_verify_radio.py** (5 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.test_emit_copies_dataset_into_radio_asset_dir()** (4 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **Path** (3 connections)
-- **.test_valid_dataset_passes()** (3 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.test_snapshot_checksum_mismatch_fails()** (3 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.test_entry_missing_from_snapshot_fails()** (3 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.test_unrepresented_snapshot_line_fails_unless_omitted()** (3 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.test_omitted_line_must_exist_in_snapshot()** (3 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.test_frequency_outside_fm_band_fails()** (3 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.test_oblast_without_ukrainske_radio_fails()** (3 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.test_duplicate_frequency_entry_fails()** (3 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.test_unknown_channel_fails()** (3 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.test_dates_must_be_ordered()** (3 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **sha256_text()** (2 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.setUp()** (2 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **_load_module()** (1 connections) — `content/radio/tools/tests/test_verify_radio.py`
-- **.test_bundled_content_is_valid()** (1 connections) — `content/radio/tools/tests/test_verify_radio.py`
+- **drawCompassFace()** (11 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDial.kt** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDial()** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawCardinalLabels()** (8 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **Offset** (7 connections)
+- **Float** (6 connections)
+- **drawUprightCardinalLabel()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawNorthMarker()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **rememberCardinalDialLabels()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **drawDegreeTicks()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CardinalDialLabel** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **CompassDialColors** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
+- **List** (3 connections)
+- **Color** (3 connections)
+- **TextMeasurer** (2 connections)
+- **Modifier** (1 connections)
+- **TextLayoutResult** (1 connections)
+- **Int** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [Tools: Battery Saver Mode (`:core:model`, `:core:ui`, `:feature:tools`, `:feature:map`, `:core:llm`, `:app`)](Tools-_Battery_Saver_Mode_%28%60-core-model%60%2C_%60-core-ui%60%2C_%60-feature-tools%60%2C_%60-feature-map%60%2C_%60-core-llm%60%2C_%60-app%60%29.md) (1 shared connections)
+- [ZIM Engine (`:core:zim`)](ZIM_Engine_%28%60-core-zim%60%29.md) (1 shared connections)
+- [.cancelBeforeNativeGenerateStartsIsNotLost](cancelBeforeNativeGenerateStartsIsNotLost.md) (1 shared connections)
 
 ## Source Files
 
-- `content/radio/tools/tests/test_verify_radio.py`
+- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassDial.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 88 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 87 (97%)
+- INFERRED: 3 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

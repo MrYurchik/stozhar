@@ -1,50 +1,51 @@
 # GuideFts5Schema
 
-> 31 nodes · cohesion 0.10
+> 17 nodes · cohesion 0.35
 
 ## Key Concepts
 
-- **GuideFts5Schema** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
-- **PoiFts5Schema** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **RagChunkFts5Schema** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/RagChunkFts5Schema.kt`
-- **RoomDatabase** (4 connections)
-- **.create()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
-- **.onCreate()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
-- **.create()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **.onCreate()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **.create()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/RagChunkFts5Schema.kt`
-- **.onCreate()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/RagChunkFts5Schema.kt`
-- **SQLiteConnection** (3 connections)
-- **SupportSQLiteDatabase** (3 connections)
-- **.rebuild()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
-- **GuideFts5Callback** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
-- **SQLiteConnection** (3 connections)
-- **SupportSQLiteDatabase** (3 connections)
-- **.rebuild()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **PoiFts5Callback** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **SQLiteConnection** (3 connections)
-- **SupportSQLiteDatabase** (3 connections)
-- **.rebuild()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/RagChunkFts5Schema.kt`
-- **RagChunkFts5Callback** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/RagChunkFts5Schema.kt`
-- **GuideFts5Schema.kt** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
-- **PoiFts5Schema.kt** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- **RagChunkFts5Schema.kt** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/fts/RagChunkFts5Schema.kt`
-- *... and 6 more nodes in this community*
+- **PackType** (11 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
+- **SourceEntryFactory** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.toEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.httpFileEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.kiwixEntry()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.overpassEntry()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **UpdateSignal** (8 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
+- **.huggingFaceEntry()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.bundledEntry()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.requireText()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **SourceDto** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **.requireHttpUrl()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **.optionalText()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **String** (3 connections)
+- **.typeFieldsAbsent()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **SourceEntryFactory.kt** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- **Boolean** (1 connections)
 
 ## Relationships
 
-- [StozharDatabase](StozharDatabase.md) (1 shared connections)
+- [create](create.md) (7 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (5 shared connections)
+- [Task statuses](Task_statuses.md) (2 shared connections)
+- [GuideDomain](GuideDomain.md) (2 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
+- [GuideAssetRepositoryTest](GuideAssetRepositoryTest.md) (1 shared connections)
+- [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
+- [SensitiveDataFilterTest](SensitiveDataFilterTest.md) (1 shared connections)
+- [PositionStateController](PositionStateController.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/fts/RagChunkFts5Schema.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/DataPack.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/DataSource.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntryFactory.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 91 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 110 (95%)
+- INFERRED: 6 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

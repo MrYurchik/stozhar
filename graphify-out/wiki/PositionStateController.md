@@ -1,53 +1,45 @@
 # PositionStateController
 
-> 32 nodes · cohesion 0.12
+> 16 nodes · cohesion 0.25
 
 ## Key Concepts
 
-- **ShelterOverlayLayer** (17 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **ShelterCluster** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterModels.kt`
-- **MapShelterOverlayHolder** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **.draw()** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **.findHitCluster()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **.attach()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **.update()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **.update()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **.onTap()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **.isOffScreen()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **.colorFor()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **Int** (4 connections)
-- **.drawDiamond()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **MapShelterOverlayHolder.kt** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **MapView** (3 connections)
-- **List** (3 connections)
-- **String** (3 connections)
-- **.detach()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **Canvas** (3 connections)
-- **Point** (3 connections)
-- **ShelterKindColors** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- **Float** (2 connections)
-- **LatLong** (2 connections)
-- **Boolean** (2 connections)
-- **Unit** (1 connections)
-- *... and 7 more nodes in this community*
+- **HuggingFaceAdapter** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **.check()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **HuggingFaceEntry** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **.fetchJson()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **.treeUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **.resolveUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **HuggingFaceAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **HttpUrl** (4 connections)
+- **String** (4 connections)
+- **.revisionUrl()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **.parseIsoInstant()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **T** (1 connections)
+- **Instant** (1 connections)
+- **RevisionDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **TreeItemDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **LfsDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
 
 ## Relationships
 
-- [.enqueue](enqueue.md) (3 shared connections)
-- [ExternalLinkConfirmationDialog](ExternalLinkConfirmationDialog.md) (2 shared connections)
-- [PoiCategory](PoiCategory.md) (1 shared connections)
-- [PoiOverlayLayer](PoiOverlayLayer.md) (1 shared connections)
-- [Double](Double.md) (1 shared connections)
+- [Task statuses](Task_statuses.md) (4 shared connections)
+- [RollingLogFile](RollingLogFile.md) (3 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (2 shared connections)
+- [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (1 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
+- [create](create.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapShelterOverlayHolder.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterModels.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 126 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 70 (96%)
+- INFERRED: 3 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---
