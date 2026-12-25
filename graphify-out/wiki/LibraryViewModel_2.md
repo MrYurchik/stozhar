@@ -2,7 +2,7 @@
 
 > God node · 35 connections · `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
 
-**Community:** [LibraryResource](LibraryResource.md)
+**Community:** [Int](Int.md)
 
 ## Connections by Relation
 

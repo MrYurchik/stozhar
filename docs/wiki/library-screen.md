@@ -30,7 +30,13 @@ APP-402 implements the offline Wikipedia / ZIM library screen inside
   local schemes (`data:`, `about:`, `blob:`) are passed back to WebView
   (`null` response) so `data:` images render without any network access.
   Missing archive entries return HTTP 404 and every external request returns
-  HTTP 403. Injects a pure-black OLED CSS theme.
+  HTTP 403. `LibraryUrlResolver.injectOledThemeCss` ensures full HTML documents
+  start with `<!DOCTYPE html>` (standards mode / `CSS1Compat`), injects the
+  pure-black OLED stylesheet before `</head>` (after archive stylesheets), and
+  resets Kiwix/mwoffliner `body.page-list-home #container` / `#content` from
+  `position: absolute; height: 100%; overflow: auto;` to normal document flow
+  so mini Wikipedia main pages (`index`) do not collapse to `0px` and render a
+  black screen in Android WebView.
 - **External link confirmation**: `shouldOverrideUrlLoading` intercepts every
   tap and routes it through `LibraryUrlResolver.classifyLink`. Internal
   relative/synthetic links open inside the same ZIM archive with reader back

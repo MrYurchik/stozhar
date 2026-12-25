@@ -1,4 +1,4 @@
-# LibraryResource
+# Int
 
 > 32 nodes · cohesion 0.11
 

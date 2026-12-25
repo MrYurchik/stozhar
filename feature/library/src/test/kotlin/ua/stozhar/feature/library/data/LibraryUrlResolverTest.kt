@@ -92,12 +92,39 @@ class LibraryUrlResolverTest {
 
     @Test
     fun `injectOledThemeCss inserts style inside head when present`() {
-        val html = "<html><head><title>T</title></head><body><p>Hello</p></body></html>"
+        val html =
+            "<html><head><title>T</title>" +
+                "<link rel=\"stylesheet\" href=\"./_res_/style.css\"></head>" +
+                "<body><p>Hello</p></body></html>"
         val result = LibraryUrlResolver.injectOledThemeCss(html)
         val styleIndex = result.indexOf("stozhar-oled-theme")
+        val linkIndex = result.indexOf("style.css")
         val headEndIndex = result.indexOf("</head>")
-        assertTrue(styleIndex in 1 until headEndIndex)
+        assertTrue(styleIndex in (linkIndex + 1) until headEndIndex)
         assertTrue(result.contains("#000000"))
+        assertTrue(result.startsWith("<!DOCTYPE html>\n"))
+    }
+
+    @Test
+    fun `injectOledThemeCss preserves existing doctype and inserts style after it when head is missing`() {
+        val html = "<!DOCTYPE html><html><body><p>No head</p></body></html>"
+        val result = LibraryUrlResolver.injectOledThemeCss(html)
+        assertTrue(result.startsWith("<!DOCTYPE html>\n<style id=\"stozhar-oled-theme\">"))
+        assertEquals(1, Regex("<!doctype", RegexOption.IGNORE_CASE).findAll(result).count())
+    }
+
+    @Test
+    fun `injectOledThemeCss prepends doctype for mwoffliner main page without doctype`() {
+        val html =
+            "<html><head><link href=\"./_res_/mobile_main_page.css\" rel=\"stylesheet\"></head>" +
+                "<body class=\"page-list-home nojs\">" +
+                "<div id=\"container\"><div id=\"content\"></div></div></body></html>"
+        val result = LibraryUrlResolver.injectOledThemeCss(html)
+        assertTrue(result.startsWith("<!DOCTYPE html>\n<html>"))
+        assertTrue(result.contains("min-height: 100%;"))
+        assertTrue(result.contains("body.page-list-home #container"))
+        assertTrue(result.contains("position: static !important;"))
+        assertTrue(result.indexOf("stozhar-oled-theme") > result.indexOf("mobile_main_page.css"))
     }
 
     @Test

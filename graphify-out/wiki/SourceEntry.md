@@ -1,42 +1,32 @@
 # SourceEntry
 
-> God node · 34 connections · `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+> 9 nodes · cohesion 0.22
 
-**Community:** [ReportFormatterTest](ReportFormatterTest.md)
+## Key Concepts
 
-## Connections by Relation
+- **Алгоритм дій під час обстрілів** (5 connections) — `content/guides/guides/shelling-safety.md`
+- **shelling-safety.md** (4 connections) — `content/guides/guides/shelling-safety.md`
+- **Види обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **Правила поведінки під час обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **У приміщенні** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **У транспорті** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **На вулиці** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **Дії після обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **Чого не можна робити під час обстрілів та бомбардувань** (1 connections) — `content/guides/guides/shelling-safety.md`
 
-### contains
-- SourceEntry.kt `EXTRACTED`
+## Relationships
 
-### implements
-- HttpFileEntry `EXTRACTED`
-- OverpassEntry `EXTRACTED`
-- BundledEntry `EXTRACTED`
-- HuggingFaceEntry `EXTRACTED`
-- KiwixEntry `EXTRACTED`
+- No strong cross-community connections detected
 
-### references
-- [PacksViewModel](PacksViewModel.md) `EXTRACTED`
-- DataSource `EXTRACTED`
-- [OnboardingViewModel](OnboardingViewModel.md) `EXTRACTED`
-- [SourceRegistry](SourceRegistry.md) `EXTRACTED`
-- .sampleRegistry() `EXTRACTED`
-- [PackType](PackType.md) `EXTRACTED`
-- .toEntry() `EXTRACTED`
-- .mapItems() `EXTRACTED`
-- .selectEntries() `EXTRACTED`
-- .buildBundles() `EXTRACTED`
-- .checkEntry() `EXTRACTED`
-- .failureSnapshot() `EXTRACTED`
-- .offlineSnapshot() `EXTRACTED`
-- .requireUnique() `EXTRACTED`
-- .resolveSizeBytes() `EXTRACTED`
-- .loadEntries() `EXTRACTED`
-- .check() `EXTRACTED`
-- Long `EXTRACTED`
-- String `EXTRACTED`
-- .byPackType() `EXTRACTED`
+## Source Files
+
+- `content/guides/guides/shelling-safety.md`
+
+## Audit Trail
+
+- EXTRACTED: 16 (100%)
+- INFERRED: 0 (0%)
+- AMBIGUOUS: 0 (0%)
 
 ---
 

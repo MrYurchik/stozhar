@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **LibraryUrlResolverTest** (14 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryUrlResolverTest.kt`
+- **LibraryUrlResolverTest** (16 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryUrlResolverTest.kt`
 - **LibraryUrlResolverTest.kt** (1 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryUrlResolverTest.kt`
 - **.`buildArticleUrl encodes segments and extractZimPath round-trips Cyrillic`()** (1 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryUrlResolverTest.kt`
 - **.`extractZimPath returns null for external hosts`()** (1 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryUrlResolverTest.kt`
@@ -30,7 +30,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 28 (100%)
+- EXTRACTED: 30 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
