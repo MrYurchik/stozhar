@@ -225,8 +225,19 @@ object ShelterParsers {
                     lat = row.double("lat") ?: row.double("latitude"),
                     lon = row.double("lon") ?: row.double("longitude"),
                 ) ?: return@mapIndexedNotNull null
-            val street = joinNonBlank(row.str("street_type"), row.str("street_name"), row.str("housenumber"), " ")
-            val address = joinNonBlank(row.str("settlement"), street)
+            val street =
+                joinNonBlank(
+                    row.str("addressThoroughfare"),
+                    row.str("addressLocatorDesignator"),
+                    row.str("addressLocatorBuilding"),
+                    " ",
+                ) ?: joinNonBlank(
+                    row.str("street_type"),
+                    row.str("street_name"),
+                    row.str("housenumber"),
+                    " ",
+                )
+            val address = joinNonBlank(row.str("addressPostName") ?: row.str("settlement"), street)
             Shelter(
                 id = "${source.id}:$index",
                 name = row.str("object_type") ?: row.str("object") ?: "",
@@ -305,7 +316,7 @@ object ShelterParsers {
             val rawId = props.str("Number") ?: "$index"
             val address = joinNonBlank(props.str("Rajon"), props.str("City"), props.str("Adress"))
             Shelter(
-                id = "${source.id}:$rawId",
+                id = "${source.id}:$rawId:$index",
                 name = props.str("Name") ?: "",
                 kind = ShelterKind.PROTECTIVE_STRUCTURE,
                 location = point,
@@ -393,8 +404,8 @@ object ShelterParsers {
     private fun parseBooleanFlag(raw: String?): Boolean? {
         val normalized = raw?.trim()?.lowercase().orEmpty()
         return when (normalized) {
-            "1", "true", "yes", "так", "є", "+" -> true
-            "0", "false", "no", "ні", "немає", "-" -> false
+            "1", "true", "yes", "так", "є", "наявний", "+" -> true
+            "0", "false", "no", "ні", "немає", "відсутній", "-" -> false
             else -> null
         }
     }

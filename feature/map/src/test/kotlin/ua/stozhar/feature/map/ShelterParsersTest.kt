@@ -190,4 +190,81 @@ class ShelterParsersTest {
             """.trimIndent()
         assertEquals("https://example.org/new.geojson", ShelterParsers.resolveCkanResourceUrl(raw))
     }
+
+    @Test
+    fun zakarpattiaDuplicateAndZeroNumbersProduceUniqueIds() {
+        val zakSource = ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_ZAKARPATTIA_SHELTERS)!!
+        val raw =
+            """
+            {
+              "type": "FeatureCollection",
+              "features": [
+                {
+                  "geometry": {"type": "Point", "coordinates": [22.2879, 48.6208]},
+                  "properties": {"Number": 0, "City": "Ужгород", "Adress": "вул. А, 1"}
+                },
+                {
+                  "geometry": {"type": "Point", "coordinates": [22.2900, 48.6210]},
+                  "properties": {"Number": 0, "City": "Ужгород", "Adress": "вул. Б, 2"}
+                },
+                {
+                  "geometry": {"type": "Point", "coordinates": [22.2950, 48.6220]},
+                  "properties": {"Number": 24409, "City": "Мукачево", "Adress": "вул. В, 3"}
+                },
+                {
+                  "geometry": {"type": "Point", "coordinates": [22.2960, 48.6230]},
+                  "properties": {"Number": 24409, "City": "Мукачево", "Adress": "вул. Г, 4"}
+                }
+              ]
+            }
+            """.trimIndent()
+
+        val result = ShelterParsers.parse(zakSource, raw)
+        assertEquals(4, result.size)
+        assertEquals(4, result.map { it.id }.toSet().size)
+    }
+
+    @Test
+    fun parsesLvivDualUseCsvWithLiveAddressColumns() {
+        val source = ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_LVIV_DUAL_USE)!!
+        val raw =
+            "addressPostName,district,addressThoroughfare,addressLocatorDesignator," +
+                "addressLocatorBuilding,object,allDayAccess,area,capacity,lon,lat\n" +
+                "Львів,Галицький,вул. Городоцька,10,А,Підземний паркінг,так,500,300,24.0200,49.8400\n"
+
+        val result = ShelterParsers.parse(source, raw)
+        assertEquals(1, result.size)
+        val item = result.first()
+        assertEquals(ShelterKind.DUAL_USE, item.kind)
+        assertEquals("Львів, вул. Городоцька 10 А", item.address)
+        assertEquals(300, item.capacity)
+        assertEquals(true, item.access24h)
+    }
+
+    @Test
+    fun parsesChernivtsiAccessibilityPresenceFlags() {
+        val source = ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_CHERNIVTSI_INVINCIBILITY)!!
+        val raw =
+            """
+            [
+              {
+                "name": "Пункт А",
+                "accessibilityPeople": "наявний",
+                "Lat": 48.2921,
+                "Long": 25.9358
+              },
+              {
+                "name": "Пункт Б",
+                "accessibilityPeople": "відсутній",
+                "Lat": 48.2930,
+                "Long": 25.9360
+              }
+            ]
+            """.trimIndent()
+
+        val result = ShelterParsers.parse(source, raw)
+        assertEquals(2, result.size)
+        assertEquals(true, result[0].accessible)
+        assertEquals(false, result[1].accessible)
+    }
 }

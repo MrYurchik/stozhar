@@ -126,8 +126,9 @@ class ShelterRepository(
                 }
                 if (allParsed.isEmpty()) {
                     val existing = shelterDao.count()
+                    val note = "updated=$updatedSources failed=$failedSources skipped=$skippedSources"
                     return@withContext if (existing > 0) {
-                        buildReadyOutcome(totalCount = existing, mergedDuplicateCount = 0)
+                        buildReadyOutcome(totalCount = existing, mergedDuplicateCount = 0, note = note)
                     } else {
                         ShelterLoadOutcome.Failed("No approved shelter sources could be loaded")
                     }
@@ -223,6 +224,7 @@ class ShelterRepository(
     ): List<Shelter> =
         locator
             .findInstalledFile(source)
+            ?.takeIf { it.length() <= ShelterDefaults.MAX_DOWNLOAD_BYTES }
             ?.let { file ->
                 val datasetDate = previous?.datasetDate ?: source.defaultDatasetDate
                 val raw = file.readText()
@@ -304,7 +306,11 @@ class ShelterRepository(
         source: ShelterSource,
         now: Long,
     ): List<Shelter> {
-        val file = locator.findInstalledFile(source) ?: return emptyList()
+        val file =
+            locator
+                .findInstalledFile(source)
+                ?.takeIf { it.length() <= ShelterDefaults.MAX_DOWNLOAD_BYTES }
+                ?: return emptyList()
         val previous = shelterDao.getSyncState(source.id)
         val datasetDate = previous?.datasetDate ?: source.defaultDatasetDate
         val raw = file.readText()
