@@ -218,6 +218,60 @@ class StozharDatabaseMigrationTest {
             }
     }
 
+    @Test
+    fun migration5To6CreatesSheltersTables() {
+        helper.createDatabase(5).apply {
+            execSQL(
+                "INSERT INTO radio_frequencies (id, oblastId, oblastName, oblastOrder, channelId, channelName, " +
+                    "settlement, frequencyMhz, isOblastCenter, note, sortOrder, sourcePublisher, sourceUrl, " +
+                    "sourcePublishedAt, sourceModifiedAt, retrievedAt, sourceSnapshotSha256) VALUES (" +
+                    "'kyiv|ukrainske_radio|Київ|105.0', 'kyiv', 'Київ та область', 0, 'ukrainske_radio', " +
+                    "'Українське Радіо', 'Київ', 105.0, 1, NULL, 0, 'Суспільне Мовлення', " +
+                    "'https://corp.suspilne.media/novyny/54406', '2025-10-22', '2026-02-03', '2026-12-25', 'abc')",
+            )
+            close()
+        }
+
+        val migrated =
+            helper.runMigrationsAndValidate(
+                StozharDatabase.VERSION,
+                DatabaseMigrations.ALL.toList(),
+            )
+
+        migrated.prepare("SELECT oblastName FROM radio_frequencies WHERE id = ?").use { statement ->
+            statement.bindText(1, "kyiv|ukrainske_radio|Київ|105.0")
+            assertTrue("Expected the radio row to survive migration", statement.step())
+            assertEquals("Київ та область", statement.getText(0))
+        }
+
+        migrated.execSQL(
+            "INSERT INTO shelters (id, name, kind, latitude, longitude, address, phone, workingHours, " +
+                "capacity, areaSqm, access24h, accessible, sourceId, sourcePublisher, sourceUrl, " +
+                "datasetDate, isStale, isMonitoringSnapshot, mergedSourceIds) VALUES (" +
+                "'kyiv-shelters:1', 'Укриття 1', 'SIMPLE_SHELTER', 50.4501, 30.5234, " +
+                "'вул. Хрещатик, 1', NULL, NULL, 120, NULL, 1, NULL, 'kyiv-shelters', " +
+                "'Kyiv City State Administration', " +
+                "'https://data.gov.ua/dataset/16026e7a-65dc-48cb-98ec-51fd702b8ef8', " +
+                "'2026-12-23', 0, 0, '')",
+        )
+        migrated.prepare("SELECT kind, sourceId FROM shelters WHERE id = ?").use { statement ->
+            statement.bindText(1, "kyiv-shelters:1")
+            assertTrue("Expected the shelter row to exist", statement.step())
+            assertEquals("SIMPLE_SHELTER", statement.getText(0))
+            assertEquals("kyiv-shelters", statement.getText(1))
+        }
+
+        migrated.execSQL(
+            "INSERT INTO shelter_sync_state (sourceId, etag, lastModified, datasetDate, recordCount, " +
+                "updatedAtEpochMs, lastStatus) VALUES ('kyiv-shelters', NULL, NULL, '2026-12-23', 1, 1000, 'ok')",
+        )
+        migrated.prepare("SELECT recordCount FROM shelter_sync_state WHERE sourceId = ?").use { statement ->
+            statement.bindText(1, "kyiv-shelters")
+            assertTrue("Expected the sync state row to exist", statement.step())
+            assertEquals(1, statement.getInt(0))
+        }
+    }
+
     private fun androidx.sqlite.SQLiteConnection.queryFirstId(
         match: String,
         expected: (String) -> Boolean,

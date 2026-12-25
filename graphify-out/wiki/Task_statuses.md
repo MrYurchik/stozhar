@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [DownloadSpec](DownloadSpec.md) (8 shared connections)
+- [ShelterRepository](ShelterRepository.md) (8 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (7 shared connections)
 - [ControllerHarness](ControllerHarness.md) (7 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (5 shared connections)

@@ -34,7 +34,7 @@
 ## Relationships
 
 - [DeviceProfile](DeviceProfile.md) (3 shared connections)
-- [LibraryResource](LibraryResource.md) (3 shared connections)
+- [Int](Int.md) (3 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)
 - [.toEntity](toEntity.md) (1 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)

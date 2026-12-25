@@ -6,10 +6,10 @@
 
 - **PoiFts5SearchTest** (19 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **PoiDao** (16 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
+- **StozharDatabase** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
 - **PoiEntity** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
 - **.search()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **.samplePois()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **StozharDatabase** (13 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
 - **.requireQuery()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **.pharmacy()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **builder()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
@@ -35,7 +35,7 @@
 
 - [owner-build.sh](owner-build.sh.md) (2 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (1 shared connections)
-- [.nearest](nearest.md) (1 shared connections)
+- [GeoBounds](GeoBounds.md) (1 shared connections)
 - [PackLabels](PackLabels.md) (1 shared connections)
 
 ## Source Files
@@ -49,7 +49,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 260 (100%)
+- EXTRACTED: 261 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

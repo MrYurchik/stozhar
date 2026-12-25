@@ -1,4 +1,4 @@
-# .nearest
+# GeoBounds
 
 > 26 nodes · cohesion 0.14
 

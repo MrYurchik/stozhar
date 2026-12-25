@@ -27,7 +27,7 @@
 
 - [PositionStateController](PositionStateController.md) (1 shared connections)
 - [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)
-- [.nearest](nearest.md) (1 shared connections)
+- [GeoBounds](GeoBounds.md) (1 shared connections)
 - [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
 
 ## Source Files

@@ -4,11 +4,11 @@
 
 ## Key Concepts
 
-- **MapScreenContent()** (29 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **MapScreenActions** (24 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- **MapScreenContent()** (30 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **MapScreenActions** (25 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
+- **PositionState** (23 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **StozharTheme()** (21 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
 - **MapScreenTest** (21 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
-- **PositionState** (20 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **MapCameraPosition** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
 - **.trackingStateShowsAccuracyIndicator()** (7 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
 - **.permissionDeniedStateRendersCleanlyAndAllowsManualPin()** (6 connections) — `feature/map/src/androidTest/kotlin/ua/stozhar/feature/map/MapScreenTest.kt`
@@ -45,8 +45,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 79 (45%)
-- INFERRED: 95 (55%)
+- EXTRACTED: 84 (47%)
+- INFERRED: 95 (53%)
 - AMBIGUOUS: 0 (0%)
 
 ---

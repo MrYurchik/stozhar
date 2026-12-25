@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [DownloadSpec](DownloadSpec.md) (3 shared connections)
+- [ShelterRepository](ShelterRepository.md) (3 shared connections)
 - [create](create.md) (1 shared connections)
 
 ## Source Files

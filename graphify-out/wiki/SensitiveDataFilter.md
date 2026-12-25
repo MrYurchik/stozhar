@@ -25,7 +25,7 @@
 - [Алгоритм дій під час обстрілів](%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%B4%D1%96%D0%B9_%D0%BF%D1%96%D0%B4_%D1%87%D0%B0%D1%81_%D0%BE%D0%B1%D1%81%D1%82%D1%80%D1%96%D0%BB%D1%96%D0%B2.md) (1 shared connections)
 - [FtsQueryTest](FtsQueryTest.md) (1 shared connections)
 - [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (1 shared connections)
-- [RadioFrequencyEntity](RadioFrequencyEntity.md) (1 shared connections)
+- [RadioFrequencyDao](RadioFrequencyDao.md) (1 shared connections)
 
 ## Source Files
 

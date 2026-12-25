@@ -33,7 +33,7 @@
 
 - [create](create.md) (8 shared connections)
 - [Task statuses](Task_statuses.md) (5 shared connections)
-- [DownloadSpec](DownloadSpec.md) (5 shared connections)
+- [ShelterRepository](ShelterRepository.md) (5 shared connections)
 - [GuideFts5Schema](GuideFts5Schema.md) (5 shared connections)
 - [PoiTagMapperTest](PoiTagMapperTest.md) (4 shared connections)
 - [DeviceCapabilityProfilerTest](DeviceCapabilityProfilerTest.md) (4 shared connections)

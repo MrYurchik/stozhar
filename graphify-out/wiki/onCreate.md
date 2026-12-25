@@ -17,12 +17,12 @@
 - **FixedPixelCircle** (3 connections)
 - **.detach()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **.toLatLong()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
+- **Layer** (3 connections)
 - **MapPositionOverlayHolder.kt** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **Circle** (2 connections)
 - **Boolean** (2 connections)
 - **AndroidGraphicFactory** (2 connections)
 - **Int** (2 connections)
-- **Layer** (2 connections)
 - **Unit** (1 connections)
 - **Float** (1 connections)
 
@@ -37,7 +37,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 88 (100%)
+- EXTRACTED: 89 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

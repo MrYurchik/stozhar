@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **MapEngineState** (18 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
+- **MapEngineState** (20 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
 - **MapEngine** (13 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
 - **MapEngine.kt** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
 - **MapDefaults** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapEngine.kt`
@@ -42,7 +42,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 81 (100%)
+- EXTRACTED: 83 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

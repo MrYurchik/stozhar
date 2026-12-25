@@ -23,7 +23,7 @@
 ## Relationships
 
 - [RadioDirectoryParserTest](RadioDirectoryParserTest.md) (3 shared connections)
-- [GuidesHeader](GuidesHeader.md) (2 shared connections)
+- [ShelterKind](ShelterKind.md) (2 shared connections)
 - [signingValue](signingValue.md) (1 shared connections)
 - [VerifyRadioTest](VerifyRadioTest.md) (1 shared connections)
 

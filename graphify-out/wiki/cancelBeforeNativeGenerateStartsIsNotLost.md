@@ -17,11 +17,11 @@
 - **.targetArchives()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
 - **mapSuggestionToHit()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
 - **createDefault()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
+- **defaultDirectories()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
 - **.suggest()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
 - **.openMainEntry()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
 - **.readArticle()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
 - **resolveArchiveTitle()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
-- **defaultDirectories()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
 - **.search()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
 - **Int** (4 connections)
 - **.readResource()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
@@ -37,7 +37,7 @@
 - [build.gradle.kts](build.gradle.kts.md) (5 shared connections)
 - [Packs Management Screen (`:feature:packs`)](Packs_Management_Screen_%28%60-feature-packs%60%29.md) (5 shared connections)
 - [BenchmarkCandidates](BenchmarkCandidates.md) (4 shared connections)
-- [OnboardingModels.kt](OnboardingModels.kt.md) (3 shared connections)
+- [ShelterOverlayLayer](ShelterOverlayLayer.md) (3 shared connections)
 - [Shelter Data Sources](Shelter_Data_Sources.md) (2 shared connections)
 - [AtomicReplaceTest](AtomicReplaceTest.md) (1 shared connections)
 - [VerifyRadioTest](VerifyRadioTest.md) (1 shared connections)
@@ -50,7 +50,7 @@
 ## Audit Trail
 
 - EXTRACTED: 170 (97%)
-- INFERRED: 5 (3%)
+- INFERRED: 6 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

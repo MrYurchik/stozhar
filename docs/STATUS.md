@@ -57,7 +57,7 @@ Last updated: 2026-12-25 (APP-505 radio directory in review).
 | APP-302 | Geolocation | APP-301 | REVIEW | Branch `feat/APP-302-geolocation`; platform `LocationManager` GPS without Play Services, accuracy indicator & circle, manual position pin for GPS jamming, clean permission-denied handling |
 | APP-303 | POI | APP-103, APP-301 | REVIEW | Branch `feat/APP-303-poi-layer`; offline POI layer from the `ukraine.poi` pack, 6 category filters (hospitals, pharmacies, drinking water, fuel, police, DSNS), clustering, detail card and nearest-POI search verified on Kyiv test coordinates |
 | APP-304 | Shelter research | APP-201 | REVIEW | Report `docs/SHELTERS.md`; live source verification done, CP-3 options ready, PR open |
-| APP-305 | Shelter layer | APP-303, APP-304, CP-3 | TODO | Approved sources only |
+| APP-305 | Shelter layer | APP-303, APP-304, CP-3 | REVIEW | Approved CP-3 Variant A allowlist, deduplication, Room v6, source/date + warning |
 | APP-306 | Place search | APP-103, APP-301 | TODO | Settlements, POI names, coordinates |
 | APP-307 | Routes | APP-302 | TODO | Embedded BRouter, walking and driving |
 | APP-308 | Markers | APP-103, APP-301 | TODO | Create, edit, GPX import/export |
@@ -117,7 +117,7 @@ Last updated: 2026-12-25 (APP-505 radio directory in review).
 | CP-0 First build | APP-005, APP-007, APP-101 | APK installs, opens, UI is usable | nothing | PENDING |
 | CP-1 AI test | Benchmark from APP-602 | Speed, heat, answer quality | APP-602 completion | PENDING |
 | CP-2 Alpha-1 | APP-205, APP-206, APP-302, APP-303 | Downloads, map, GPS, POI | nothing | PENDING |
-| CP-3 Shelters | APP-304 | Source decision (no APK) | APP-305 | PENDING |
+| CP-3 Shelters | APP-304 | Source decision (no APK) | APP-305 | DONE |
 | CP-4 Alpha-2 | E3, E4, E5 | Routes, Wikipedia, guides, tools | nothing | PENDING |
 | CP-5 Alpha-3 | APP-603, APP-607 | Offline AI assistant | nothing | PENDING |
 | CP-6 Release candidate | APP-701, APP-703 | Full checklist from APP-702 | APP-704 | PENDING |

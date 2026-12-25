@@ -41,7 +41,7 @@
 - [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
 - [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (1 shared connections)
 - [FtsQueryTest](FtsQueryTest.md) (1 shared connections)
-- [RadioFrequencyEntity](RadioFrequencyEntity.md) (1 shared connections)
+- [RadioFrequencyDao](RadioFrequencyDao.md) (1 shared connections)
 
 ## Source Files
 

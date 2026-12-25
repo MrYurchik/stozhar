@@ -36,7 +36,7 @@
 - [Task statuses](Task_statuses.md) (7 shared connections)
 - [PoiTagMapperTest](PoiTagMapperTest.md) (3 shared connections)
 - [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (2 shared connections)
-- [DownloadSpec](DownloadSpec.md) (2 shared connections)
+- [ShelterRepository](ShelterRepository.md) (2 shared connections)
 - [SensitiveDataFilterTest](SensitiveDataFilterTest.md) (2 shared connections)
 - [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)

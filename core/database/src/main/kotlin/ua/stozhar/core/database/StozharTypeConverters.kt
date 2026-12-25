@@ -4,6 +4,7 @@ import androidx.room.TypeConverter
 import ua.stozhar.core.model.GuideDomain
 import ua.stozhar.core.model.PackState
 import ua.stozhar.core.model.PoiCategory
+import ua.stozhar.core.model.ShelterKind
 
 /**
  * Room type converters for domain enums.
@@ -31,4 +32,11 @@ internal class StozharTypeConverters {
 
     @TypeConverter
     fun toGuideDomain(value: String): GuideDomain = GuideDomain.fromKey(value) ?: GuideDomain.GENERAL
+
+    @TypeConverter
+    fun fromShelterKind(kind: ShelterKind): String = kind.name
+
+    @TypeConverter
+    fun toShelterKind(value: String): ShelterKind =
+        ShelterKind.entries.firstOrNull { it.name == value } ?: ShelterKind.UNKNOWN
 }

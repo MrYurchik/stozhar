@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **MapsforgeMapEngine** (20 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- **MapsforgeMapEngine** (22 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **MapsforgeLayerHolder** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **.attachOfflineLayer()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
 - **MapsforgeMapEngine.kt** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
@@ -47,7 +47,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 140 (97%)
+- EXTRACTED: 142 (97%)
 - INFERRED: 5 (3%)
 - AMBIGUOUS: 0 (0%)
 
