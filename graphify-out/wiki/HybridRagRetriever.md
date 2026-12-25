@@ -1,38 +1,49 @@
 # HybridRagRetriever
 
-> 11 nodes · cohesion 0.35
+> 20 nodes · cohesion 0.18
 
 ## Key Concepts
 
-- **SourceRegistryException** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- **.parse()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
-- **.requireUnique()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
-- **SourceRegistryParser** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
-- **.decode()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
-- **String** (4 connections)
-- **.parseEnum()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
-- **SourceRegistryParser.kt** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
-- **RegistryDto** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
-- **E** (1 connections)
-- **List** (1 connections)
+- **GuideEntity** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
+- **GuideDao** (12 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **List** (7 connections)
+- **.observeByDomain()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.observeSearch()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.observeAll()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.search()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.upsertAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.getAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **Flow** (3 connections)
+- **.findById()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.deleteNotIn()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.guideDao()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **String** (2 connections)
+- **.count()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **SupportSQLiteQuery** (2 connections)
+- **GuideDao.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **Int** (1 connections)
+- **.deleteAll()** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **GuideEntity.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
 
 ## Relationships
 
-- [ReportFormatterTest](ReportFormatterTest.md) (4 shared connections)
-- [GuideFts5Schema](GuideFts5Schema.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
-- [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
-- [Shared Domain Contracts](Shared_Domain_Contracts.md) (1 shared connections)
+- [GuidesNavigationTest](GuidesNavigationTest.md) (2 shared connections)
+- [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (2 shared connections)
+- [PositionStateController](PositionStateController.md) (1 shared connections)
+- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
+- [RagChunkDao](RagChunkDao.md) (1 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 36 (77%)
-- INFERRED: 11 (23%)
+- EXTRACTED: 78 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

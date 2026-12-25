@@ -38,8 +38,8 @@
 - [FtsQueryTest](FtsQueryTest.md) (3 shared connections)
 - [Emergency Guide Policy](Emergency_Guide_Policy.md) (2 shared connections)
 - [ZimArchive](ZimArchive.md) (1 shared connections)
-- [HybridRagRetriever](HybridRagRetriever.md) (1 shared connections)
-- [OnboardingModels.kt](OnboardingModels.kt.md) (1 shared connections)
+- [GuideDomain](GuideDomain.md) (1 shared connections)
+- [SafeAiGuardrail](SafeAiGuardrail.md) (1 shared connections)
 
 ## Source Files
 

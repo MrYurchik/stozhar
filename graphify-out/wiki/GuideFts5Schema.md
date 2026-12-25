@@ -27,7 +27,7 @@
 - [create](create.md) (7 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (5 shared connections)
 - [Task statuses](Task_statuses.md) (2 shared connections)
-- [HybridRagRetriever](HybridRagRetriever.md) (2 shared connections)
+- [GuideDomain](GuideDomain.md) (2 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
 - [GuideAssetRepositoryTest](GuideAssetRepositoryTest.md) (1 shared connections)
 - [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
