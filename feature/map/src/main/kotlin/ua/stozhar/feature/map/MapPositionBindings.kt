@@ -95,6 +95,7 @@ internal fun buildMapScreenActions(
         onTogglePoiCategory = poiController::toggleCategory,
         onSelectPoi = { poi ->
             shelterController.selectShelter(null)
+            bookmarkController.clearSelection()
             poiController.selectPoi(poi)
         },
         onShowPoiOnMap = { poi ->
@@ -113,6 +114,7 @@ internal fun buildMapScreenActions(
         onToggleShelterKind = shelterController::toggleKind,
         onSelectShelter = { shelter ->
             poiController.selectPoi(null)
+            bookmarkController.clearSelection()
             shelterController.selectShelter(shelter)
         },
         onShowShelterOnMap = { shelter ->

@@ -170,6 +170,8 @@ fun MapScreen(
         positionState = positionState,
         poiState = poiState,
         poiImportAttempt = poiImportAttempt,
+        shelterController = shelterController,
+        bookmarkController = bookmarkController,
     )
     ShelterLayerEffects(
         engine = engine,
@@ -179,6 +181,8 @@ fun MapScreen(
         positionState = positionState,
         shelterState = shelterState,
         shelterRefreshAttempt = shelterRefreshAttempt,
+        poiController = poiController,
+        bookmarkController = bookmarkController,
     )
     PlaceSearchEffects(
         placeSearchRepository = placeSearchRepository,
@@ -202,6 +206,8 @@ fun MapScreen(
         engine = engine,
         bookmarkRepository = bookmarkRepository,
         bookmarkController = bookmarkController,
+        poiController = poiController,
+        shelterController = shelterController,
         bookmarkState = bookmarkState,
     )
 
@@ -237,16 +243,20 @@ fun MapScreen(
                 onRetrySettlementImport = { settlementImportAttempt += 1 },
                 onSaveBookmark = { bookmark ->
                     coroutineScope.launch {
-                        bookmarkRepository.save(bookmark)
-                        bookmarkController.dismissEditor()
-                        bookmarkController.setStatus(BookmarkStatus.Saved(bookmark.name))
+                        saveBookmarkWithFeedback(
+                            bookmark = bookmark,
+                            bookmarkRepository = bookmarkRepository,
+                            bookmarkController = bookmarkController,
+                        )
                     }
                 },
                 onDeleteBookmark = { bookmark ->
                     coroutineScope.launch {
-                        bookmarkRepository.delete(bookmark.id)
-                        bookmarkController.clearSelection()
-                        bookmarkController.setStatus(BookmarkStatus.Deleted(bookmark.name))
+                        deleteBookmarkWithFeedback(
+                            bookmark = bookmark,
+                            bookmarkRepository = bookmarkRepository,
+                            bookmarkController = bookmarkController,
+                        )
                     }
                 },
                 onExportBookmarksGpx = {

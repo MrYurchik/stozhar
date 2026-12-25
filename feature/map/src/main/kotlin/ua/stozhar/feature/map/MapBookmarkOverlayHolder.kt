@@ -201,9 +201,11 @@ internal class BookmarkMarkerLayer(
         private const val HEX_RADIX: Int = 16
         private const val ALPHA_OPAQUE_MASK: Long = 0xFF000000L
 
+        private fun Char.isAsciiHexDigit(): Boolean = this in '0'..'9' || this in 'a'..'f' || this in 'A'..'F'
+
         fun resolveBookmarkColor(bookmark: MapBookmark): Int {
             val hex = bookmark.colorHex?.trim()?.removePrefix("#")
-            if (hex != null && hex.length == HEX_RGB_LENGTH) {
+            if (hex != null && hex.length == HEX_RGB_LENGTH && hex.all { it.isAsciiHexDigit() }) {
                 hex.toLongOrNull(HEX_RADIX)?.let { rgb ->
                     return (ALPHA_OPAQUE_MASK or rgb).toInt()
                 }

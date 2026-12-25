@@ -1090,8 +1090,8 @@
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt": {
-    "mtime": 1798182102.1242926,
-    "ast_hash": "88e900ffd0dc73f794bd6d6e67e13289",
+    "mtime": 1798183902.0304527,
+    "ast_hash": "b698b88ada750f8a274e6cda85bf97f1",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt": {
@@ -1105,8 +1105,8 @@
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt": {
-    "mtime": 1798182272.4056585,
-    "ast_hash": "69284e3590a81911010f833cca7fc848",
+    "mtime": 1798183901.762989,
+    "ast_hash": "c84defdd176f4f93f59a052cbe35a1cc",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt": {
@@ -1145,8 +1145,8 @@
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/PoiLayerEffects.kt": {
-    "mtime": 1798181903.3501027,
-    "ast_hash": "73f8394079f24088845947ba5b3a1925",
+    "mtime": 1798183901.0206754,
+    "ast_hash": "c2e00ff1b30a5dd701b8780dea12fab6",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/PoiModels.kt": {
@@ -1650,8 +1650,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/map-module.md": {
-    "mtime": 1798183086.044645,
-    "ast_hash": "973e182f2b6e1d714ed417781720a4ab",
+    "mtime": 1798184091.6163483,
+    "ast_hash": "e06def893741fcb9ff7f8d0f31402ad3",
     "semantic_hash": ""
   },
   "docs/wiki/owner-build.md": {
@@ -2140,8 +2140,8 @@
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterLayerEffects.kt": {
-    "mtime": 1798181903.3511026,
-    "ast_hash": "9aa0b6fc65d8fa1a9f496dde63e99c77",
+    "mtime": 1798183901.2601056,
+    "ast_hash": "f75a3fddd9483358696beb7c9c1a0028",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterModels.kt": {
@@ -2880,13 +2880,13 @@
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/BookmarkControls.kt": {
-    "mtime": 1798183029.6436825,
-    "ast_hash": "93395032a27fad2b2460749590afa000",
+    "mtime": 1798183902.5010145,
+    "ast_hash": "4b30d6ce7176fcad31b581b8b8d5feb1",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/BookmarkLayerEffects.kt": {
-    "mtime": 1798183029.7250826,
-    "ast_hash": "b9472888a7eb27e972b19575109e20d9",
+    "mtime": 1798183997.912555,
+    "ast_hash": "982d9d6638135f9c41819bcacb07dbef",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/BookmarkModels.kt": {
@@ -2895,18 +2895,18 @@
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/BookmarkRepository.kt": {
-    "mtime": 1798183029.960685,
-    "ast_hash": "92a887e7e5bd9a1e30d0f28d28b664e3",
+    "mtime": 1798183902.5040145,
+    "ast_hash": "551bf845ae644e69d7bd45b9c5f9ddfc",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/GpxBookmarkCodec.kt": {
-    "mtime": 1798183300.7807477,
-    "ast_hash": "c63feb253dc39b3f7134e0a55224a3c7",
+    "mtime": 1798183900.7106347,
+    "ast_hash": "978477e9c1f1c514c2d743d44dde68bb",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapBookmarkOverlayHolder.kt": {
-    "mtime": 1798183030.9476707,
-    "ast_hash": "2c8d806232d847fbea498e5a6dcc886a",
+    "mtime": 1798183997.9414387,
+    "ast_hash": "841a3b1dd1382d292fa0c88281da45a3",
     "semantic_hash": ""
   },
   "feature/map/src/test/kotlin/ua/stozhar/feature/map/BookmarkControllerTest.kt": {
@@ -2915,8 +2915,8 @@
     "semantic_hash": ""
   },
   "feature/map/src/test/kotlin/ua/stozhar/feature/map/GpxBookmarkCodecTest.kt": {
-    "mtime": 1798182134.2758543,
-    "ast_hash": "91e8f1491d2fe66ce06f88e8f23bd06a",
+    "mtime": 1798183998.1769927,
+    "ast_hash": "a91ddfd6ffa8c0baf9198fea429f5435",
     "semantic_hash": ""
   }
 }

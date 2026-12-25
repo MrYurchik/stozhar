@@ -14,7 +14,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (3 shared connections)
+- [PackVersion](PackVersion.md) (3 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (2 shared connections)
 - [.query](query.md) (1 shared connections)
 - [AboutScreen](AboutScreen.md) (1 shared connections)

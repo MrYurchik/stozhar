@@ -44,13 +44,6 @@ class BookmarkRepository(
             bookmarkDao.deleteById(id)
         }
 
-    /** Exports all stored bookmarks into a GPX 1.1 XML string. */
-    suspend fun exportGpx(): String =
-        withContext(ioDispatcher) {
-            val all = bookmarkDao.getAll().map { it.toBookmark() }
-            GpxBookmarkCodec.export(all)
-        }
-
     /** Imports bookmarks from a GPX 1.1 XML string, upserting by stable id. */
     suspend fun importGpx(xml: String): GpxImportResult =
         withContext(ioDispatcher) {

@@ -34,7 +34,7 @@
 - [PacksModels.kt](PacksModels.kt.md) (3 shared connections)
 - [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (2 shared connections)
 - [CompassMath](CompassMath.md) (2 shared connections)
-- [UpdateCheckSummary](UpdateCheckSummary.md) (1 shared connections)
+- [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
 - [PoiCategory](PoiCategory.md) (1 shared connections)

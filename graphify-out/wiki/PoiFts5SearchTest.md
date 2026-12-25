@@ -24,7 +24,7 @@
 ## Relationships
 
 - [RadioDirectoryContent](RadioDirectoryContent.md) (3 shared connections)
-- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
+- [LibraryComponents.kt](LibraryComponents.kt.md) (1 shared connections)
 - [.spec](spec.md) (1 shared connections)
 
 ## Source Files

@@ -203,9 +203,21 @@ object GpxBookmarkCodec {
         val symbol = directChildText(element, TAG_SYM)
 
         val extensions = directChildElement(element, TAG_EXTENSIONS)
-        val extId = extensions?.let { directChildText(it, TAG_EXT_ID) }?.takeIf { it.isNotBlank() }
-        val extColor = extensions?.let { directChildText(it, TAG_EXT_COLOR) }?.takeIf { it.isNotBlank() }
-        val extUpdatedAt = extensions?.let { parseInstantOrNull(directChildText(it, TAG_EXT_UPDATED_AT)) }
+        val extId =
+            extensions
+                ?.let { directChildText(it, TAG_EXT_ID, BookmarkDefaults.STOZHAR_GPX_NAMESPACE) }
+                ?.takeIf { it.isNotBlank() }
+        val extColor =
+            extensions
+                ?.let { directChildText(it, TAG_EXT_COLOR, BookmarkDefaults.STOZHAR_GPX_NAMESPACE) }
+                ?.takeIf { it.isNotBlank() }
+        val extUpdatedAt =
+            extensions
+                ?.let {
+                    parseInstantOrNull(
+                        directChildText(it, TAG_EXT_UPDATED_AT, BookmarkDefaults.STOZHAR_GPX_NAMESPACE),
+                    )
+                }
 
         return MapBookmark(
             id = extId ?: idGenerator(),
@@ -240,15 +252,22 @@ object GpxBookmarkCodec {
 private fun directChildElement(
     parent: Element,
     localName: String,
+    namespaceUri: String? = null,
 ): Element? {
     val children = parent.childNodes
     for (i in 0 until children.length) {
         val node = children.item(i)
         if (node.nodeType != Node.ELEMENT_NODE) continue
         val element = node as Element
-        val name = element.localName ?: element.tagName
-        val unqualified = name.substringAfter(':')
-        if (name.equals(localName, ignoreCase = true) || unqualified.equals(localName, ignoreCase = true)) {
+        val matches =
+            if (namespaceUri != null) {
+                element.namespaceURI == namespaceUri && element.localName == localName
+            } else {
+                val name = element.localName ?: element.tagName
+                val unqualified = name.substringAfter(':')
+                name.equals(localName, ignoreCase = true) || unqualified.equals(localName, ignoreCase = true)
+            }
+        if (matches) {
             return element
         }
     }
@@ -258,7 +277,8 @@ private fun directChildElement(
 private fun directChildText(
     parent: Element,
     localName: String,
-): String? = directChildElement(parent, localName)?.textContent
+    namespaceUri: String? = null,
+): String? = directChildElement(parent, localName, namespaceUri)?.textContent
 
 private fun parseInstantOrNull(raw: String?): Long? {
     if (raw.isNullOrBlank()) return null

@@ -36,7 +36,7 @@
 - [owner-build.sh](owner-build.sh.md) (2 shared connections)
 - [GpxBookmarkCodec.kt](GpxBookmarkCodec.kt.md) (1 shared connections)
 - [ShelterSource](ShelterSource.md) (1 shared connections)
-- [PackLabels](PackLabels.md) (1 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 
 ## Source Files
 

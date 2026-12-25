@@ -150,5 +150,115 @@ class GpxBookmarkCodecTest {
 
         val invalidHex = withHex.copy(colorHex = "not-a-hex")
         assertEquals(BookmarkCategory.WATER.colorArgb, BookmarkMarkerLayer.resolveBookmarkColor(invalidHex))
+
+        val negativeSignedHex = withHex.copy(colorHex = "-12345")
+        assertEquals(BookmarkCategory.WATER.colorArgb, BookmarkMarkerLayer.resolveBookmarkColor(negativeSignedHex))
+
+        val positiveSignedHex = withHex.copy(colorHex = "+12345")
+        assertEquals(BookmarkCategory.WATER.colorArgb, BookmarkMarkerLayer.resolveBookmarkColor(positiveSignedHex))
+    }
+
+    @Test
+    fun ignoresForeignNamespaceExtensionsAlongsideStozharExtensions() {
+        val xml =
+            """
+            <?xml version="1.0" encoding="UTF-8"?>
+            <gpx version="1.1"
+                 creator="ExternalApp"
+                 xmlns="http://www.topografix.com/GPX/1/1"
+                 xmlns:other="https://example.invalid/other"
+                 xmlns:stozhar="${BookmarkDefaults.STOZHAR_GPX_NAMESPACE}">
+              <wpt lat="50.45" lon="30.52">
+                <time>2026-12-20T12:00:00Z</time>
+                <name>Namespace Check</name>
+                <extensions>
+                  <other:id>foreign-id</other:id>
+                  <other:color>#000000</other:color>
+                  <other:updatedAt>2020-01-01T00:00:00Z</other:updatedAt>
+                  <stozhar:id>real-id</stozhar:id>
+                  <stozhar:color>#12AB34</stozhar:color>
+                  <stozhar:updatedAt>2026-12-21T15:30:00.250Z</stozhar:updatedAt>
+                </extensions>
+              </wpt>
+            </gpx>
+            """.trimIndent()
+
+        val result = GpxBookmarkCodec.import(xml, nowEpochMs = 1798180000000L, idGenerator = { "gen-1" })
+        assertTrue("Expected Success, got $result", result is GpxImportResult.Success)
+        val bm = (result as GpxImportResult.Success).bookmarks.single()
+        assertEquals("real-id", bm.id)
+        assertEquals("#12AB34", bm.colorHex)
+        assertEquals(
+            java.time.Instant
+                .parse("2026-12-21T15:30:00.250Z")
+                .toEpochMilli(),
+            bm.updatedAtEpochMs,
+        )
+    }
+
+    @Test
+    fun ignoresForeignNamespaceExtensionsWithoutStozharExtensions() {
+        val xml =
+            """
+            <?xml version="1.0" encoding="UTF-8"?>
+            <gpx version="1.1"
+                 creator="ExternalApp"
+                 xmlns="http://www.topografix.com/GPX/1/1"
+                 xmlns:other="https://example.invalid/other">
+              <wpt lat="50.45" lon="30.52">
+                <time>2026-12-20T12:00:00Z</time>
+                <name>Foreign Only</name>
+                <extensions>
+                  <other:id>foreign-id</other:id>
+                  <other:color>#000000</other:color>
+                  <other:updatedAt>2020-01-01T00:00:00Z</other:updatedAt>
+                </extensions>
+              </wpt>
+            </gpx>
+            """.trimIndent()
+
+        val result = GpxBookmarkCodec.import(xml, nowEpochMs = 1798180000000L, idGenerator = { "gen-only" })
+        assertTrue("Expected Success, got $result", result is GpxImportResult.Success)
+        val bm = (result as GpxImportResult.Success).bookmarks.single()
+        assertEquals("gen-only", bm.id)
+        assertEquals(null, bm.colorHex)
+        assertEquals(
+            java.time.Instant
+                .parse("2026-12-20T12:00:00Z")
+                .toEpochMilli(),
+            bm.updatedAtEpochMs,
+        )
+    }
+
+    @Test
+    fun rejectsDoctypeAndXxePayloads() {
+        val xxe =
+            """
+            <?xml version="1.0" encoding="UTF-8"?>
+            <!DOCTYPE gpx [
+              <!ENTITY xxe SYSTEM "file:///etc/passwd">
+            ]>
+            <gpx version="1.1" xmlns="http://www.topografix.com/GPX/1/1">
+              <wpt lat="50.45" lon="30.52"><name>&xxe;</name></wpt>
+            </gpx>
+            """.trimIndent()
+
+        val result = GpxBookmarkCodec.import(xxe)
+        assertTrue("Expected Error for DOCTYPE/XXE payload, got $result", result is GpxImportResult.Error)
+    }
+
+    @Test
+    fun readBoundedUtf8TextRejectsOversizedStreams() {
+        val small = "hello".byteInputStream(Charsets.UTF_8)
+        assertEquals("hello", readBoundedUtf8Text(small, maxBytes = 5L))
+
+        val oversized = "123456".byteInputStream(Charsets.UTF_8)
+        var threw = false
+        try {
+            readBoundedUtf8Text(oversized, maxBytes = 5L)
+        } catch (_: java.io.IOException) {
+            threw = true
+        }
+        assertTrue("Expected IOException when exceeding byte limit", threw)
     }
 }

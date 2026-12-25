@@ -22,7 +22,7 @@
 - [ZIM Engine (`:core:zim`)](ZIM_Engine_%28%60-core-zim%60%29.md) (3 shared connections)
 - [GuideEmbeddingsBundle.kt](GuideEmbeddingsBundle.kt.md) (3 shared connections)
 - [Tools: Battery Saver Mode (`:core:model`, `:core:ui`, `:feature:tools`, `:feature:map`, `:core:llm`, `:app`)](Tools-_Battery_Saver_Mode_%28%60-core-model%60%2C_%60-core-ui%60%2C_%60-feature-tools%60%2C_%60-feature-map%60%2C_%60-core-llm%60%2C_%60-app%60%29.md) (1 shared connections)
-- [PlaceSearchResult](PlaceSearchResult.md) (1 shared connections)
+- [PlaceSearchPanel](PlaceSearchPanel.md) (1 shared connections)
 - [LocalAnimationsEnabled.kt](LocalAnimationsEnabled.kt.md) (1 shared connections)
 
 ## Source Files

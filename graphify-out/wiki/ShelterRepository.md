@@ -1,4 +1,4 @@
-# ShelterRepository.kt
+# ShelterRepository
 
 > 13 nodes · cohesion 0.15
 

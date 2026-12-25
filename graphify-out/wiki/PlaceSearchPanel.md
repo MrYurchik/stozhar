@@ -1,4 +1,4 @@
-# PlaceSearchResult
+# PlaceSearchPanel
 
 > 6 nodes · cohesion 0.67
 

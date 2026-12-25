@@ -495,12 +495,16 @@ internal fun BookmarkEditorDialog(
 ) {
     var name by remember(editingBookmark, initialPoint) { mutableStateOf(editingBookmark?.name.orEmpty()) }
     var note by remember(editingBookmark, initialPoint) { mutableStateOf(editingBookmark?.note.orEmpty()) }
-    var latText by remember(editingBookmark, initialPoint) {
-        mutableStateOf(String.format(Locale.ROOT, "%.6f", (editingBookmark?.point ?: initialPoint).latitude))
-    }
-    var lonText by remember(editingBookmark, initialPoint) {
-        mutableStateOf(String.format(Locale.ROOT, "%.6f", (editingBookmark?.point ?: initialPoint).longitude))
-    }
+    val initialLatText =
+        remember(editingBookmark, initialPoint) {
+            String.format(Locale.ROOT, "%.6f", (editingBookmark?.point ?: initialPoint).latitude)
+        }
+    val initialLonText =
+        remember(editingBookmark, initialPoint) {
+            String.format(Locale.ROOT, "%.6f", (editingBookmark?.point ?: initialPoint).longitude)
+        }
+    var latText by remember(editingBookmark, initialPoint) { mutableStateOf(initialLatText) }
+    var lonText by remember(editingBookmark, initialPoint) { mutableStateOf(initialLonText) }
     var eleText by remember(editingBookmark, initialPoint) {
         mutableStateOf(editingBookmark?.elevationMeters?.toString().orEmpty())
     }
@@ -614,8 +618,19 @@ internal fun BookmarkEditorDialog(
                         errorText = nameError
                         return@Button
                     }
-                    val lat = latText.trim().replace(',', '.').toDoubleOrNull()
-                    val lon = lonText.trim().replace(',', '.').toDoubleOrNull()
+                    val originalPoint = editingBookmark?.point
+                    val lat =
+                        if (originalPoint != null && latText == initialLatText) {
+                            originalPoint.latitude
+                        } else {
+                            latText.trim().replace(',', '.').toDoubleOrNull()
+                        }
+                    val lon =
+                        if (originalPoint != null && lonText == initialLonText) {
+                            originalPoint.longitude
+                        } else {
+                            lonText.trim().replace(',', '.').toDoubleOrNull()
+                        }
                     val point = if (lat != null && lon != null) GeoPoint.ofOrNull(lat, lon) else null
                     if (point == null) {
                         errorText = coordsError
@@ -636,12 +651,18 @@ internal fun BookmarkEditorDialog(
                                 }
                         }
                     val now = System.currentTimeMillis()
+                    val resolvedNote =
+                        when {
+                            note.isNotEmpty() -> note
+                            editingBookmark?.note == "" -> ""
+                            else -> null
+                        }
                     val result =
                         MapBookmark(
                             id = editingBookmark?.id ?: UUID.randomUUID().toString(),
                             name = trimmedName,
                             point = point,
-                            note = note.takeIf { it.isNotEmpty() },
+                            note = resolvedNote,
                             elevationMeters = elevation,
                             category = category,
                             symbol = editingBookmark?.symbol,
