@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (10 shared connections)
+- [PackVersion](PackVersion.md) (10 shared connections)
 - [BenchmarkMetrics](BenchmarkMetrics.md) (2 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (2 shared connections)
 - [GuideDomainTest](GuideDomainTest.md) (1 shared connections)

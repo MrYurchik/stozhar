@@ -22,7 +22,7 @@
 ## Relationships
 
 - [MapScreenContent](MapScreenContent.md) (2 shared connections)
-- [RadioFrequencyEntity](RadioFrequencyEntity.md) (1 shared connections)
+- [RadioFrequencyDao](RadioFrequencyDao.md) (1 shared connections)
 
 ## Source Files
 

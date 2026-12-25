@@ -51,8 +51,10 @@ internal fun buildMapScreenActions(
     requestPermissions: () -> Unit,
     poiController: PoiLayerController,
     shelterController: ShelterLayerController,
+    placeSearchController: PlaceSearchController,
     onRetryPoiImport: () -> Unit,
     onRefreshShelters: () -> Unit,
+    onRetrySettlementImport: () -> Unit,
 ): MapScreenActions =
     MapScreenActions(
         onRetry = { engine.loadMap(locator.ukraineMapFile()) },
@@ -113,6 +115,17 @@ internal fun buildMapScreenActions(
         },
         onCloseShelterDetails = { shelterController.selectShelter(null) },
         onRefreshShelters = onRefreshShelters,
+        onSearchQueryChange = placeSearchController::onQueryChange,
+        onClearSearchQuery = placeSearchController::clearQuery,
+        onSelectSearchResult = { result ->
+            engine.setCenter(result.location)
+            engine.setZoom(result.targetZoom)
+            if (result is PlaceSearchResult.PoiItem) {
+                shelterController.selectShelter(null)
+                poiController.selectPoi(result.poi)
+            }
+        },
+        onRetrySettlementImport = onRetrySettlementImport,
         attachMapView = engine::attachMapView,
         detachMapView = engine::detachMapView,
     )

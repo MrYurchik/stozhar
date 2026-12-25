@@ -1,29 +1,50 @@
 # DownloadRecord
 
-> 6 nodes · cohesion 0.33
+> God node · 51 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
 
-## Key Concepts
+**Community:** [build_guide_embeddings.py](build_guide_embeddings.py.md)
 
-- **Shared Domain Contracts** (6 connections) — `docs/wiki/domain-model.md`
-- **Packs and versions** (1 connections) — `docs/wiki/domain-model.md`
-- **Sources and POI** (1 connections) — `docs/wiki/domain-model.md`
-- **Device and guides** (1 connections) — `docs/wiki/domain-model.md`
-- **Tests and boundaries** (1 connections) — `docs/wiki/domain-model.md`
-- **See also** (1 connections) — `docs/wiki/domain-model.md`
+## Connections by Relation
 
-## Relationships
+### calls
+- .installPack() `INFERRED`
+- .`loads entries storage and reacts to download updates`() `EXTRACTED`
+- .`uses live update size when available and excludes installed packs`() `INFERRED`
+- .`refreshed device profile survives subsequent flow emissions`() `EXTRACTED`
+- .`merges installed pack with available update and disk size`() `INFERRED`
+- .`all installed bundle requires zero extra storage`() `INFERRED`
+- .`all unknown size downloadable bundle requires headroom storage`() `INFERRED`
+- .`downloading and paused actions match lifecycle state`() `INFERRED`
+- .`record progress fraction tolerates unknown and zero totals`() `INFERRED`
+- .`record survives a round trip through the room entity`() `INFERRED`
 
-- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
+### contains
+- DownloadRecord.kt `EXTRACTED`
 
-## Source Files
+### method
+- .toSpec() `EXTRACTED`
 
-- `docs/wiki/domain-model.md`
-
-## Audit Trail
-
-- EXTRACTED: 11 (100%)
-- INFERRED: 0 (0%)
-- AMBIGUOUS: 0 (0%)
+### references
+- [OnboardingViewModel](OnboardingViewModel.md) `EXTRACTED`
+- .run() `EXTRACTED`
+- .persistOutcome() `EXTRACTED`
+- .runDownload() `EXTRACTED`
+- .find() `EXTRACTED`
+- .upsert() `EXTRACTED`
+- .mapItems() `EXTRACTED`
+- .resultNotification() `EXTRACTED`
+- .buildBundles() `EXTRACTED`
+- .foregroundInfo() `EXTRACTED`
+- .progressNotification() `EXTRACTED`
+- .finish() `EXTRACTED`
+- .applySnapshot() `EXTRACTED`
+- .notifyFinished() `EXTRACTED`
+- fromSpec() `EXTRACTED`
+- .onState() `EXTRACTED`
+- .observe() `EXTRACTED`
+- toRecord() `EXTRACTED`
+- .observe() `EXTRACTED`
+- .observeAll() `EXTRACTED`
 
 ---
 

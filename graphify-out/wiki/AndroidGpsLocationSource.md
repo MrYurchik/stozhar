@@ -1,10 +1,15 @@
 # AndroidGpsLocationSource
 
-> 1 nodes · cohesion 1.00
+> 6 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **settings.gradle.kts** (0 connections) — `settings.gradle.kts`
+- **StozharNavigationTest** (5 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
+- **StozharNavigationTest.kt** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
+- **.bottomBarShowsFiveAccessibleTabs()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
+- **.tabsSwitchBetweenScreens()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
+- **.aboutScreenShowsVersionLicenseAndRepositoryLink()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
+- **.aboutBackButtonReturnsToHome()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
 
 ## Relationships
 
@@ -12,11 +17,11 @@
 
 ## Source Files
 
-- `settings.gradle.kts`
+- `app/src/androidTest/kotlin/ua/stozhar/app/StozharNavigationTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
+- EXTRACTED: 10 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

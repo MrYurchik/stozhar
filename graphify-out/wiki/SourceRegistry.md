@@ -1,55 +1,31 @@
 # SourceRegistry
 
-> 27 nodes · cohesion 0.14
+> 9 nodes · cohesion 0.22
 
 ## Key Concepts
 
-- **LlmEngine** (29 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.generate()** (13 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **LlmModels.kt** (8 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **Generation** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **LlmException** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **.load()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.cancelGeneration()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.stopReasonFor()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **LlmNativeException** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **.releaseLoadedHandle()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **GenerationEvent** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **Boolean** (3 connections)
-- **String** (3 connections)
-- **.unload()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.beginGeneration()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.isCancelled()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **RuntimeException** (3 connections)
-- **LlmEngine.kt** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **Long** (2 connections)
-- **.cancel()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **.endGeneration()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **Token** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **Completed** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **StopReason** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
-- **Flow** (1 connections)
-- *... and 2 more nodes in this community*
+- **Алгоритм дій під час обстрілів** (5 connections) — `content/guides/guides/shelling-safety.md`
+- **shelling-safety.md** (4 connections) — `content/guides/guides/shelling-safety.md`
+- **Види обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **Правила поведінки під час обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **У приміщенні** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **У транспорті** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **На вулиці** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **Дії після обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **Чого не можна робити під час обстрілів та бомбардувань** (1 connections) — `content/guides/guides/shelling-safety.md`
 
 ## Relationships
 
-- [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (7 shared connections)
-- [CompassScreen.kt](CompassScreen.kt.md) (5 shared connections)
-- [FtsQueryTest](FtsQueryTest.md) (3 shared connections)
-- [Emergency Guide Policy](Emergency_Guide_Policy.md) (2 shared connections)
-- [ZimArchive](ZimArchive.md) (1 shared connections)
-- [GuideDomain](GuideDomain.md) (1 shared connections)
-- [SafeAiGuardrail](SafeAiGuardrail.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- `content/guides/guides/shelling-safety.md`
 
 ## Audit Trail
 
-- EXTRACTED: 107 (86%)
-- INFERRED: 18 (14%)
+- EXTRACTED: 16 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

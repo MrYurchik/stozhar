@@ -35,7 +35,7 @@
 
 - [build_guide_embeddings.py](build_guide_embeddings.py.md) (7 shared connections)
 - [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (2 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [PackVersion](PackVersion.md) (2 shared connections)
 - [ShelterOverlayLayer](ShelterOverlayLayer.md) (1 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
 - [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)

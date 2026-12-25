@@ -31,7 +31,7 @@
 
 - [RagChunkDao](RagChunkDao.md) (5 shared connections)
 - [RadioDirectoryRepository](RadioDirectoryRepository.md) (2 shared connections)
-- [TopicRouter](TopicRouter.md) (2 shared connections)
+- [VerifiedGuideReference](VerifiedGuideReference.md) (2 shared connections)
 - [CpuInfoParser](CpuInfoParser.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [GuidesNavigationTest](GuidesNavigationTest.md) (1 shared connections)

@@ -18,7 +18,7 @@
 
 ## Relationships
 
-- [ShelterLayerController](ShelterLayerController.md) (1 shared connections)
+- [MapPositionControls.kt](MapPositionControls.kt.md) (1 shared connections)
 
 ## Source Files
 

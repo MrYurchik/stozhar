@@ -36,7 +36,7 @@
 - [SafeAiGuardrail](SafeAiGuardrail.md) (14 shared connections)
 - [PowerSavePolicy](PowerSavePolicy.md) (12 shared connections)
 - [BenchmarkCandidates](BenchmarkCandidates.md) (6 shared connections)
-- [LocationModels.kt](LocationModels.kt.md) (5 shared connections)
+- [TopicKeywordRules](TopicKeywordRules.md) (5 shared connections)
 - [.cancelBeforeNativeGenerateStartsIsNotLost](cancelBeforeNativeGenerateStartsIsNotLost.md) (1 shared connections)
 - [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (1 shared connections)
 

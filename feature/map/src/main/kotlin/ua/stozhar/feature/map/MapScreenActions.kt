@@ -56,6 +56,10 @@ internal data class MapScreenActions(
     val onShowShelterOnMap: (Shelter) -> Unit = {},
     val onCloseShelterDetails: () -> Unit = {},
     val onRefreshShelters: () -> Unit = {},
+    val onSearchQueryChange: (String) -> Unit = {},
+    val onClearSearchQuery: () -> Unit = {},
+    val onSelectSearchResult: (PlaceSearchResult) -> Unit = {},
+    val onRetrySettlementImport: () -> Unit = {},
     val attachMapView: (MapView) -> Unit = {},
     val detachMapView: () -> Unit = {},
 )

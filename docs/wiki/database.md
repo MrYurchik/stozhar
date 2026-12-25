@@ -29,14 +29,17 @@ exposes the same configuration for callers that need a custom file name.
 
 | Object | Kind | Purpose |
 |---|---|---|
-| `pois` | Room entity (`PoiEntity`) | Points of interest: `id`, `name`, `category`, `latitude`, `longitude`, `sourceId`, `address`, `phone`, `openingHours` |
-| `pois_fts` | FTS5 virtual table | External content index over `pois.name` and `pois.address` |
+| `pois` | Room entity (`PoiEntity`) | Points of interest: `id`, `name`, `category`, `latitude`, `longitude`, `sourceId`, `address`, `phone`, `openingHours`, `nameSearchText` (apostrophe-folded name) |
+| `pois_fts` | FTS5 virtual table | External content index over `pois.name`, `pois.address` and apostrophe-folded `pois.nameSearchText` |
 | `pois_fts_after_insert`, `pois_fts_after_delete`, `pois_fts_after_update` | SQLite triggers | Keep `pois_fts` in sync with `pois` |
 | `downloads` | Room entity (`DownloadEntity`) | Durable state of pack downloads: `packId` (PK), `sourceId`, `url`, `mirrors` (newline-separated), `fileName`, `versionValue`, `validator`, `expectedSha256`, `expectedSizeBytes`, `totalBytes`, `downloadedBytes`, `state` (`PackState`), `errorCode`, `attempts`, `updatedAt` |
 | `guides` | Room entity (`GuideEntity`) | Offline emergency guides synced from `assets/guides/`: `id` (PK), `title`, `domain` (`GuideDomain`), `critical`, `sourceUrl`, `sourceDate`, `retrievedAt`, `sourceSha256`, `status`, `bodyMarkdown`, `assetFile` |
 | `guides_fts` | FTS5 virtual table | External content index over `guides.title` and `guides.bodyMarkdown` |
 | `guides_fts_after_insert`, `guides_fts_after_delete`, `guides_fts_after_update` | SQLite triggers | Keep `guides_fts` in sync with `guides` |
 | `radio_frequencies` | Room entity (`RadioFrequencyEntity`) | Offline Ukrainian Radio directory synced from `assets/radio/frequencies.json`: `id` (PK), `oblastId`, `oblastName`, `oblastOrder`, `channelId`, `channelName`, `settlement`, `frequencyMhz`, `isOblastCenter`, `note`, `sortOrder` plus repeated source attribution columns (`sourcePublisher`, `sourceUrl`, `sourcePublishedAt`, `sourceModifiedAt`, `retrievedAt`, `sourceSnapshotSha256`) |
+| `settlements` | Room entity (`SettlementEntity`) | Offline GeoNames UA populated places (`feature_class = 'P'`): `id` (PK, `geonameid`), `name`, `asciiName`, `searchText`, `latitude`, `longitude`, `featureCode`, `admin1Code`, `population`, `sourceId` |
+| `settlements_fts` | FTS5 virtual table | External content index over `settlements.name` and apostrophe-folded `settlements.searchText` |
+| `settlements_fts_after_insert`, `settlements_fts_after_delete`, `settlements_fts_after_update` | SQLite triggers | Keep `settlements_fts` in sync with `settlements` |
 
 `PoiEntity` mirrors the shared `Poi` contract from `:core:model`; `toEntity()`
 and `toModel()` convert between the two. `PoiCategory` is stored by enum name
@@ -69,6 +72,7 @@ with raw SQL from `PoiFts5Schema`:
 CREATE VIRTUAL TABLE IF NOT EXISTS pois_fts USING fts5(
     name,
     address,
+    nameSearchText,
     content='pois',
     content_rowid='rowid',
     tokenize='unicode61 remove_diacritics 1'
@@ -84,11 +88,16 @@ CREATE VIRTUAL TABLE IF NOT EXISTS pois_fts USING fts5(
   must go through `PoiDao.upsert` (`@Upsert` issues an `UPDATE`), which fires
   the update trigger.
 
-The same DDL runs in two places:
+The DDL runs in three places:
 
-1. `PoiFts5Callback.onCreate` on a fresh database file.
-2. `DatabaseMigrations.MIGRATION_1_2` on upgrade, followed by an FTS5
-   `'rebuild'` command that indexes rows written before the trigger existed.
+1. `PoiFts5Callback.onCreate` on a fresh database file (v9+ schema).
+2. `DatabaseMigrations.MIGRATION_1_2` calls `PoiFts5Schema.createLegacy()` on
+   upgrade from version 1 (legacy `name`/`address` schema), followed by an
+   FTS5 `'rebuild'` command that indexes rows written before the trigger
+   existed.
+3. `DatabaseMigrations.MIGRATION_8_9` calls `PoiFts5Schema.recreateAndRebuild()`
+   to replace the legacy virtual table and triggers with the v9+ schema
+   including `nameSearchText`, then rebuilds the index.
 
 ## Search
 
@@ -99,6 +108,14 @@ The same DDL runs in two places:
 - `FtsQuery.match(input)` quotes every term, drops terms without letters or
   digits, combines terms with implicit `AND` and turns the last term into a
   prefix query. User input cannot inject FTS5 operators or syntax errors.
+- `PoiSearch.queryByName(text, limit)` filters strictly on `nameSearchText : (...)`
+  (parenthesized so multi-term queries never leak into `address`) using
+  `UkrainianTextNormalizer.nameOnlyFtsMatch`.
+- `GeoNamesParser` resolves authoritative Ukrainian settlement display names from
+  the bundled `ua_uk_names.tsv` lookup generated from GeoNames
+  `alternateNamesV2.zip` (`isoLanguage=uk`, excluding historic/colloquial rows),
+  falling back to `UA.txt` alternates only when absent, and restricts the
+  non-Cyrillic alternate filter strictly to Latin characters.
 - Blank or punctuation-only input returns `null` from `PoiSearch.query`; callers
   show an empty result instead of running SQL.
 
@@ -137,6 +154,9 @@ Schema history:
 | 4 | `guides` table and `guides_fts` FTS5 virtual table with sync triggers (`GuideEntity`, `GuideDao`, `GuideSearch`, `GuideFts5Schema`) |
 | 5 | `radio_frequencies` table for the offline regional radio directory (`RadioFrequencyEntity`, `RadioFrequencyDao`) |
 | 6 | `rag_chunks` table, secondary indexes (`sourceId`, `domain`) and `rag_chunks_fts` FTS5 virtual table with sync triggers (`RagChunkEntity`, `RagChunkDao`, `RagChunkSearch`, `RagChunkFts5Schema`) |
+| 7 | `shelters` and `shelter_sync_state` tables for the CP-3 approved open-data shelters map layer (`ShelterEntity`, `ShelterSyncStateEntity`, `ShelterDao`) |
+| 8 | `settlements` table and `settlements_fts` FTS5 virtual table with sync triggers (`SettlementEntity`, `SettlementDao`, `SettlementSearch`, `SettlementFts5Schema`, `GeoNamesParser`, `UkrainianTextNormalizer`) for offline place search |
+| 9 | `pois.nameSearchText` apostrophe-folded column and recreated `pois_fts` index (`MIGRATION_8_9`, `PoiFts5Schema.recreateAndRebuild`) for parenthesized, apostrophe-insensitive POI name-only search across U+0027, U+2019, U+02BC and omitted apostrophes |
 
 Migrations are defined in `DatabaseMigrations` and passed to Room through
 `DatabaseMigrations.ALL`. Exported versions are committed under

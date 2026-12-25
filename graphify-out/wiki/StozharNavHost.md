@@ -23,7 +23,7 @@
 
 - [RagChunkDao](RagChunkDao.md) (3 shared connections)
 - [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (2 shared connections)
-- [TopicRouter](TopicRouter.md) (1 shared connections)
+- [VerifiedGuideReference](VerifiedGuideReference.md) (1 shared connections)
 - [StozharTypography.kt](StozharTypography.kt.md) (1 shared connections)
 - [GuidesNavigationTest](GuidesNavigationTest.md) (1 shared connections)
 - [owner-build.sh](owner-build.sh.md) (1 shared connections)

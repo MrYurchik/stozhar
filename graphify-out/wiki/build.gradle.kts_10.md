@@ -6,8 +6,8 @@
 
 - **PositionStateController** (25 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
 - **AndroidGpsLocationSource** (17 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **MapScreen()** (14 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **buildMapScreenActions()** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
+- **MapScreen()** (16 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **buildMapScreenActions()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
 - **MapScreen.kt** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
 - **.startListening()** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **MapScreenEffects()** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
@@ -34,7 +34,7 @@
 ## Relationships
 
 - [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (9 shared connections)
-- [TopicRouterTest](TopicRouterTest.md) (8 shared connections)
+- [TopicRouter](TopicRouter.md) (8 shared connections)
 - [navAnimationsEnabled](navAnimationsEnabled.md) (5 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (2 shared connections)
@@ -49,8 +49,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 156 (91%)
-- INFERRED: 15 (9%)
+- EXTRACTED: 157 (90%)
+- INFERRED: 17 (10%)
 - AMBIGUOUS: 0 (0%)
 
 ---

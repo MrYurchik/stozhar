@@ -12,7 +12,7 @@
 - **GuideListCard()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
 - **domainLabelRes()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
 - **GuidesScreen()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **GuideSearchField()** (5 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
+- **GuideSearchField()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
 - **TopicChip()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
 - **EmptyState()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
 - **GuidesUiState** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
@@ -31,7 +31,7 @@
 - [OfflineReaderResponse](OfflineReaderResponse.md) (3 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [RadioDirectoryRepository](RadioDirectoryRepository.md) (1 shared connections)
-- [TopicRouter](TopicRouter.md) (1 shared connections)
+- [VerifiedGuideReference](VerifiedGuideReference.md) (1 shared connections)
 
 ## Source Files
 
@@ -42,8 +42,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 81 (87%)
-- INFERRED: 12 (13%)
+- EXTRACTED: 81 (88%)
+- INFERRED: 11 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

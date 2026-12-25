@@ -1,24 +1,35 @@
 # PoiCategory
 
-> 2 nodes · cohesion 1.00
+> 13 nodes · cohesion 0.21
 
 ## Key Concepts
 
-- **StozharOledPalette.kt** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharOledPalette.kt`
-- **StozharOledPalette** (1 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharOledPalette.kt`
+- **StozharDarkRenderTheme** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt`
+- **XmlRenderThemeMenuCallback** (3 connections)
+- **XmlThemeResourceProvider** (3 connections)
+- **.getMenuCallback()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt`
+- **.getRelativePathPrefix()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt`
+- **.getRenderThemeAsStream()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt`
+- **.getResourceProvider()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt`
+- **.setMenuCallback()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt`
+- **.setResourceProvider()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt`
+- **StozharDarkRenderTheme.kt** (1 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt`
+- **XmlRenderTheme** (1 connections)
+- **String** (1 connections)
+- **InputStream** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [navAnimationsEnabled](navAnimationsEnabled.md) (1 shared connections)
 
 ## Source Files
 
-- `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharOledPalette.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/StozharDarkRenderTheme.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 2 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 32 (97%)
+- INFERRED: 1 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---
