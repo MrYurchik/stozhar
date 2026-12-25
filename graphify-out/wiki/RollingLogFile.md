@@ -25,7 +25,7 @@
 
 ## Relationships
 
-- [RagSourceDocument](RagSourceDocument.md) (3 shared connections)
+- [BookmarkController](BookmarkController.md) (3 shared connections)
 - [create](create.md) (1 shared connections)
 
 ## Source Files

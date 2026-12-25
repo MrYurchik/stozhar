@@ -5,7 +5,7 @@
 ## Key Concepts
 
 - **PoiFts5SearchTest** (22 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **StozharDatabase** (16 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **StozharDatabase** (17 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
 - **PoiDao** (16 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
 - **PoiEntity** (15 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
 - **.search()** (14 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
@@ -34,9 +34,9 @@
 ## Relationships
 
 - [owner-build.sh](owner-build.sh.md) (2 shared connections)
-- [SafeAiGuardrailTest](SafeAiGuardrailTest.md) (1 shared connections)
+- [GpxBookmarkCodec.kt](GpxBookmarkCodec.kt.md) (1 shared connections)
 - [ShelterSource](ShelterSource.md) (1 shared connections)
-- [PackLabels](PackLabels.md) (1 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 
 ## Source Files
 
@@ -49,7 +49,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 283 (100%)
+- EXTRACTED: 284 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

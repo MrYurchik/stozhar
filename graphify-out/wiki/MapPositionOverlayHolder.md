@@ -1,28 +1,30 @@
 # MapPositionOverlayHolder
 
-> 7 nodes · cohesion 0.29
+> 9 nodes · cohesion 0.36
 
 ## Key Concepts
 
-- **CpuInfoParserTest** (6 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **CpuInfoParserTest.kt** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`parses arm64 features line`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`parses x86 flags line`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`merges features from every core`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`normalizes feature names and ignores blank tokens`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
-- **.`returns empty set when features are absent`()** (1 connections) — `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
+- **.toEntity()** (5 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **GuideIndexParser** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **.parseIndex()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **GuideIndexParser.kt** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **GuideIndexEntry** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **String** (3 connections)
+- **.stripFrontmatter()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **GuideIndexDocument** (1 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
+- **List** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [GpxBookmarkCodec.kt](GpxBookmarkCodec.kt.md) (1 shared connections)
 
 ## Source Files
 
-- `core/device/src/test/kotlin/ua/stozhar/core/device/CpuInfoParserTest.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideIndexParser.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 12 (100%)
+- EXTRACTED: 27 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

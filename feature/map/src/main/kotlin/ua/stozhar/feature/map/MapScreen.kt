@@ -28,6 +28,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -49,6 +50,7 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.mapsforge.map.android.view.MapView
 import ua.stozhar.core.ui.power.PowerSaveSettings
@@ -90,6 +92,9 @@ fun MapScreen(
     val placeSearchRepository = remember(context) { PlaceSearchRepositoryProvider.get(context) }
     val routePackLocator = remember(context) { RoutePackLocator.from(context) }
     val routingController = remember { RoutingController() }
+    val bookmarkController = remember { BookmarkController() }
+    val bookmarkRepository = remember(context) { BookmarkRepositoryProvider.get(context) }
+    val coroutineScope = rememberCoroutineScope()
     val routeEngine =
         remember(routePackLocator) {
             BRouterEngine(
@@ -107,9 +112,40 @@ fun MapScreen(
     val shelterState by shelterController.state.collectAsStateWithLifecycle()
     val searchState by placeSearchController.state.collectAsStateWithLifecycle()
     val routingState by routingController.state.collectAsStateWithLifecycle()
+    val bookmarkState by bookmarkController.state.collectAsStateWithLifecycle()
     var poiImportAttempt by remember { mutableIntStateOf(0) }
     var shelterRefreshAttempt by remember { mutableIntStateOf(0) }
     var settlementImportAttempt by remember { mutableIntStateOf(0) }
+    val exportGpxLauncher =
+        rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.CreateDocument(BookmarkDefaults.GPX_MIME_TYPE),
+        ) { uri ->
+            if (uri != null) {
+                coroutineScope.launch {
+                    exportBookmarksToUri(
+                        contentResolver = context.contentResolver,
+                        uri = uri,
+                        bookmarkRepository = bookmarkRepository,
+                        bookmarkController = bookmarkController,
+                    )
+                }
+            }
+        }
+    val importGpxLauncher =
+        rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.OpenDocument(),
+        ) { uri ->
+            if (uri != null) {
+                coroutineScope.launch {
+                    importBookmarksFromUri(
+                        contentResolver = context.contentResolver,
+                        uri = uri,
+                        bookmarkRepository = bookmarkRepository,
+                        bookmarkController = bookmarkController,
+                    )
+                }
+            }
+        }
     val permissionLauncher =
         rememberLauncherForActivityResult(
             contract = ActivityResultContracts.RequestMultiplePermissions(),
@@ -134,6 +170,8 @@ fun MapScreen(
         positionState = positionState,
         poiState = poiState,
         poiImportAttempt = poiImportAttempt,
+        shelterController = shelterController,
+        bookmarkController = bookmarkController,
     )
     ShelterLayerEffects(
         engine = engine,
@@ -143,6 +181,8 @@ fun MapScreen(
         positionState = positionState,
         shelterState = shelterState,
         shelterRefreshAttempt = shelterRefreshAttempt,
+        poiController = poiController,
+        bookmarkController = bookmarkController,
     )
     PlaceSearchEffects(
         placeSearchRepository = placeSearchRepository,
@@ -162,6 +202,14 @@ fun MapScreen(
             }
         },
     )
+    BookmarkLayerEffects(
+        engine = engine,
+        bookmarkRepository = bookmarkRepository,
+        bookmarkController = bookmarkController,
+        poiController = poiController,
+        shelterController = shelterController,
+        bookmarkState = bookmarkState,
+    )
 
     val actions =
         remember(
@@ -174,6 +222,11 @@ fun MapScreen(
             shelterController,
             placeSearchController,
             routingController,
+            bookmarkController,
+            bookmarkRepository,
+            coroutineScope,
+            exportGpxLauncher,
+            importGpxLauncher,
         ) {
             buildMapScreenActions(
                 engine = engine,
@@ -184,9 +237,34 @@ fun MapScreen(
                 shelterController = shelterController,
                 placeSearchController = placeSearchController,
                 routingController = routingController,
+                bookmarkController = bookmarkController,
                 onRetryPoiImport = { poiImportAttempt += 1 },
                 onRefreshShelters = { shelterRefreshAttempt += 1 },
                 onRetrySettlementImport = { settlementImportAttempt += 1 },
+                onSaveBookmark = { bookmark ->
+                    coroutineScope.launch {
+                        saveBookmarkWithFeedback(
+                            bookmark = bookmark,
+                            bookmarkRepository = bookmarkRepository,
+                            bookmarkController = bookmarkController,
+                        )
+                    }
+                },
+                onDeleteBookmark = { bookmark ->
+                    coroutineScope.launch {
+                        deleteBookmarkWithFeedback(
+                            bookmark = bookmark,
+                            bookmarkRepository = bookmarkRepository,
+                            bookmarkController = bookmarkController,
+                        )
+                    }
+                },
+                onExportBookmarksGpx = {
+                    exportGpxLauncher.launch(BookmarkDefaults.GPX_FILE_NAME)
+                },
+                onImportBookmarksGpx = {
+                    importGpxLauncher.launch(arrayOf("*/*"))
+                },
                 requestPermissions = { permissionLauncher.launch(AndroidGpsLocationSource.REQUIRED_PERMISSIONS) },
             )
         }
@@ -199,6 +277,7 @@ fun MapScreen(
         shelterState = shelterState,
         searchState = searchState,
         routingState = routingState,
+        bookmarkState = bookmarkState,
         modifier = modifier,
     )
 }
@@ -259,6 +338,8 @@ private fun MapScreenEffects(
         onDispose {
             engine.positionOverlay.onMapTapListener = null
             engine.routeOverlay.onMapTapListener = null
+            engine.bookmarkOverlay.onBookmarkTapListener = null
+            engine.bookmarkOverlay.onMapTapListener = null
             engine.poiOverlay.onPoiTapListener = null
             engine.shelterOverlay.onShelterTapListener = null
             engine.release()
@@ -280,6 +361,7 @@ internal fun MapScreenContent(
     shelterState: ShelterLayerState = ShelterLayerState(),
     searchState: PlaceSearchState = PlaceSearchState(),
     routingState: RoutingState = RoutingState(),
+    bookmarkState: BookmarkLayerState = BookmarkLayerState(),
 ) {
     Box(
         modifier =
@@ -316,6 +398,7 @@ internal fun MapScreenContent(
                     shelterState = shelterState,
                     searchState = searchState,
                     routingState = routingState,
+                    bookmarkState = bookmarkState,
                     actions = actions,
                 )
             }
@@ -436,7 +519,7 @@ private fun MapErrorState(
     }
 }
 
-@Suppress("LongMethod", "LongParameterList")
+@Suppress("LongMethod", "LongParameterList", "CyclomaticComplexMethod")
 @Composable
 private fun MapReadyViewport(
     state: MapEngineState.Ready,
@@ -445,13 +528,16 @@ private fun MapReadyViewport(
     shelterState: ShelterLayerState,
     searchState: PlaceSearchState,
     routingState: RoutingState,
+    bookmarkState: BookmarkLayerState,
     actions: MapScreenActions,
 ) {
     var poiPanelExpanded by rememberSaveable { mutableStateOf(false) }
     var shelterPanelExpanded by rememberSaveable { mutableStateOf(false) }
     var searchPanelExpanded by rememberSaveable { mutableStateOf(false) }
     var routePanelExpanded by rememberSaveable { mutableStateOf(false) }
-    val anyPanelExpanded = poiPanelExpanded || shelterPanelExpanded || searchPanelExpanded || routePanelExpanded
+    var bookmarkPanelExpanded by rememberSaveable { mutableStateOf(false) }
+    val anyPanelExpanded =
+        poiPanelExpanded || shelterPanelExpanded || searchPanelExpanded || routePanelExpanded || bookmarkPanelExpanded
     LaunchedEffect(poiState.selectionEvent) {
         if (poiState.selectionEvent > 0L) {
             poiPanelExpanded = false
@@ -467,6 +553,16 @@ private fun MapReadyViewport(
             routePanelExpanded = false
         }
     }
+    LaunchedEffect(bookmarkState.isPickingLocation) {
+        if (bookmarkState.isPickingLocation) {
+            bookmarkPanelExpanded = false
+        }
+    }
+    LaunchedEffect(bookmarkState.selectionEvent) {
+        if (bookmarkState.selectionEvent > 0L) {
+            bookmarkPanelExpanded = false
+        }
+    }
     BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
         MapViewHost(
             attachMapView = actions.attachMapView,
@@ -479,6 +575,7 @@ private fun MapReadyViewport(
             shelterState = shelterState,
             searchState = searchState,
             routingState = routingState,
+            bookmarkState = bookmarkState,
             actions = actions,
             poiPanelExpanded = poiPanelExpanded,
             onPoiPanelExpandedChange = { expanded ->
@@ -487,6 +584,7 @@ private fun MapReadyViewport(
                     shelterPanelExpanded = false
                     searchPanelExpanded = false
                     routePanelExpanded = false
+                    bookmarkPanelExpanded = false
                 }
             },
             shelterPanelExpanded = shelterPanelExpanded,
@@ -496,6 +594,7 @@ private fun MapReadyViewport(
                     poiPanelExpanded = false
                     searchPanelExpanded = false
                     routePanelExpanded = false
+                    bookmarkPanelExpanded = false
                 }
             },
             searchPanelExpanded = searchPanelExpanded,
@@ -505,6 +604,7 @@ private fun MapReadyViewport(
                     poiPanelExpanded = false
                     shelterPanelExpanded = false
                     routePanelExpanded = false
+                    bookmarkPanelExpanded = false
                 }
             },
             routePanelExpanded = routePanelExpanded,
@@ -514,6 +614,17 @@ private fun MapReadyViewport(
                     poiPanelExpanded = false
                     shelterPanelExpanded = false
                     searchPanelExpanded = false
+                    bookmarkPanelExpanded = false
+                }
+            },
+            bookmarkPanelExpanded = bookmarkPanelExpanded,
+            onBookmarkPanelExpandedChange = { expanded ->
+                bookmarkPanelExpanded = expanded
+                if (expanded) {
+                    poiPanelExpanded = false
+                    shelterPanelExpanded = false
+                    searchPanelExpanded = false
+                    routePanelExpanded = false
                 }
             },
             panelMaxHeight = maxHeight * PANEL_MAX_HEIGHT_FRACTION,
@@ -553,6 +664,27 @@ private fun MapReadyViewport(
                 positionState = positionState,
                 actions = actions,
             )
+            bookmarkState.selectedBookmark?.let { selected ->
+                BookmarkDetailCard(
+                    bookmark = selected,
+                    onShowOnMap = { actions.onShowBookmarkOnMap(selected) },
+                    onEdit = { actions.onEditBookmark(selected) },
+                    onDelete = { actions.onDeleteBookmark(selected) },
+                    onClose = actions.onCloseBookmarkDetails,
+                    modifier =
+                        Modifier
+                            .align(Alignment.BottomCenter)
+                            .padding(bottom = ATTRIBUTION_CLEARANCE),
+                )
+            }
+        }
+        if (bookmarkState.isEditorOpen) {
+            BookmarkEditorDialog(
+                editingBookmark = bookmarkState.editingBookmark,
+                initialPoint = bookmarkState.editorInitialPoint ?: state.position.center,
+                onSave = actions.onSaveBookmark,
+                onDismiss = actions.onDismissBookmarkEditor,
+            )
         }
     }
 }
@@ -566,6 +698,7 @@ private fun MapTopOverlays(
     shelterState: ShelterLayerState,
     searchState: PlaceSearchState,
     routingState: RoutingState,
+    bookmarkState: BookmarkLayerState,
     actions: MapScreenActions,
     poiPanelExpanded: Boolean,
     onPoiPanelExpandedChange: (Boolean) -> Unit,
@@ -575,6 +708,8 @@ private fun MapTopOverlays(
     onSearchPanelExpandedChange: (Boolean) -> Unit,
     routePanelExpanded: Boolean,
     onRoutePanelExpandedChange: (Boolean) -> Unit,
+    bookmarkPanelExpanded: Boolean,
+    onBookmarkPanelExpandedChange: (Boolean) -> Unit,
     panelMaxHeight: Dp,
     modifier: Modifier = Modifier,
 ) {
@@ -602,6 +737,11 @@ private fun MapTopOverlays(
             RoutePickModeBar(
                 target = target,
                 onCancel = actions.onCancelRoutePick,
+            )
+        }
+        if (bookmarkState.isPickingLocation) {
+            BookmarkPickModeBar(
+                onCancel = actions.onCancelBookmarkPick,
             )
         }
         PoiControls(
@@ -673,6 +813,32 @@ private fun MapTopOverlays(
                 onUseCurrentPositionAsStart = actions.onUseCurrentPositionAsRouteStart,
                 onSwapEndpoints = actions.onSwapRouteEndpoints,
                 onClearRoute = actions.onClearRoute,
+                panelMaxHeight = panelMaxHeight * (SEARCH_PANEL_MAX_HEIGHT_FRACTION / PANEL_MAX_HEIGHT_FRACTION),
+                modifier = Modifier.weight(1f, fill = false),
+            )
+        }
+        BookmarkPanelPill(
+            bookmarkState = bookmarkState,
+            expanded = bookmarkPanelExpanded,
+            onToggle = { onBookmarkPanelExpandedChange(!bookmarkPanelExpanded) },
+            modifier = Modifier.padding(horizontal = 12.dp),
+        )
+        if (bookmarkPanelExpanded) {
+            BookmarkPanel(
+                bookmarkState = bookmarkState,
+                onAddAtCenter = {
+                    onBookmarkPanelExpandedChange(false)
+                    actions.onAddBookmarkAtCenter()
+                },
+                onPickOnMap = actions.onPickBookmarkLocation,
+                onExportGpx = actions.onExportBookmarksGpx,
+                onImportGpx = actions.onImportBookmarksGpx,
+                onSelectBookmark = { bookmark ->
+                    onBookmarkPanelExpandedChange(false)
+                    actions.onSelectBookmark(bookmark)
+                },
+                onEditBookmark = actions.onEditBookmark,
+                onDeleteBookmark = actions.onDeleteBookmark,
                 panelMaxHeight = panelMaxHeight * (SEARCH_PANEL_MAX_HEIGHT_FRACTION / PANEL_MAX_HEIGHT_FRACTION),
                 modifier = Modifier.weight(1f, fill = false),
             )

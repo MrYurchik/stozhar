@@ -36,7 +36,7 @@
 - [build.gradle.kts](build.gradle.kts.md) (3 shared connections)
 - [GuideSearchTest](GuideSearchTest.md) (3 shared connections)
 - [build_guide_embeddings.py](build_guide_embeddings.py.md) (2 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [PackVersion](PackVersion.md) (2 shared connections)
 - [StozharDatabase](StozharDatabase.md) (2 shared connections)
 - [OfflineReaderResponse](OfflineReaderResponse.md) (1 shared connections)
 - [create](create.md) (1 shared connections)

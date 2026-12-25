@@ -23,7 +23,7 @@
 ## Relationships
 
 - [RadioDirectoryParserTest](RadioDirectoryParserTest.md) (3 shared connections)
-- [PlaceSearchResult](PlaceSearchResult.md) (2 shared connections)
+- [PlaceSearchPanel](PlaceSearchPanel.md) (2 shared connections)
 - [signingValue](signingValue.md) (1 shared connections)
 - [VerifyRadioTest](VerifyRadioTest.md) (1 shared connections)
 

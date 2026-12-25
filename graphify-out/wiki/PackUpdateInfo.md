@@ -37,8 +37,8 @@
 - [UpdateCheckFormatterAndPolicyTest](UpdateCheckFormatterAndPolicyTest.md) (1 shared connections)
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
-- [MapsforgePoiPackReader](MapsforgePoiPackReader.md) (1 shared connections)
-- [DownloadStore](DownloadStore.md) (1 shared connections)
+- [PoiCategory](PoiCategory.md) (1 shared connections)
+- [BookmarkMarkerLayer](BookmarkMarkerLayer.md) (1 shared connections)
 - [Device Capability Profiler](Device_Capability_Profiler.md) (1 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 

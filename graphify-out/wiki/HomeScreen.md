@@ -1,4 +1,4 @@
-# ScreenHeading
+# HomeScreen
 
 > 11 nodes · cohesion 0.25
 

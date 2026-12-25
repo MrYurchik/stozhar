@@ -32,7 +32,7 @@
 - [GuideAssetRepositoryTest](GuideAssetRepositoryTest.md) (1 shared connections)
 - [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
 - [SensitiveDataFilterTest](SensitiveDataFilterTest.md) (1 shared connections)
-- [RagSourceDocument](RagSourceDocument.md) (1 shared connections)
+- [BookmarkController](BookmarkController.md) (1 shared connections)
 - [DownloadSpec](DownloadSpec.md) (1 shared connections)
 
 ## Source Files

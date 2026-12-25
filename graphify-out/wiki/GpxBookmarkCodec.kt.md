@@ -1,4 +1,4 @@
-# SafeAiGuardrailTest
+# GpxBookmarkCodec.kt
 
 > 20 nodes · cohesion 0.18
 
@@ -31,7 +31,7 @@
 - [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (2 shared connections)
 - [ShelterOverlayLayer](ShelterOverlayLayer.md) (1 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)
-- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
+- [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (1 shared connections)
 - [RagChunkDao](RagChunkDao.md) (1 shared connections)
 
 ## Source Files

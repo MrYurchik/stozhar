@@ -34,11 +34,11 @@
 ## Relationships
 
 - [build_guide_embeddings.py](build_guide_embeddings.py.md) (6 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [PackVersion](PackVersion.md) (2 shared connections)
 - [StozharNavHost](StozharNavHost.md) (2 shared connections)
 - [PoiRepositoryTest](PoiRepositoryTest.md) (2 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
-- [PackLabels](PackLabels.md) (1 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
 - [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (1 shared connections)
 - [GuideContentBlock](GuideContentBlock.md) (1 shared connections)
 - [ShelterSource](ShelterSource.md) (1 shared connections)

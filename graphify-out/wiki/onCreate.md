@@ -8,11 +8,11 @@
 - **.attach()** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **.createStrokePaint()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **ManualPinTapLayer** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
+- **Layer** (6 connections)
 - **.draw()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **.update()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **.createFillPaint()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **.updateMarker()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
-- **Layer** (4 connections)
 - **.onTap()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **MapView** (3 connections)
 - **.detach()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
@@ -35,7 +35,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 85 (100%)
+- EXTRACTED: 87 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

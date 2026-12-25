@@ -18,6 +18,8 @@ internal fun PoiLayerEffects(
     positionState: PositionState,
     poiState: PoiLayerState,
     poiImportAttempt: Int,
+    shelterController: ShelterLayerController,
+    bookmarkController: BookmarkController,
 ) {
     LaunchedEffect(poiRepository, poiImportAttempt) {
         poiController.setStatus(PoiLayerStatus.Importing)
@@ -79,10 +81,12 @@ internal fun PoiLayerEffects(
             }
         poiController.setNearest(nearest)
     }
-    LaunchedEffect(engine, poiController) {
+    LaunchedEffect(engine, poiController, shelterController, bookmarkController) {
         engine.poiOverlay.onPoiTapListener = { cluster ->
             val single = cluster.singlePoi
             if (single != null) {
+                shelterController.selectShelter(null)
+                bookmarkController.clearSelection()
                 poiController.selectPoi(single)
             } else {
                 engine.setCenter(cluster.center)

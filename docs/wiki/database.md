@@ -40,6 +40,7 @@ exposes the same configuration for callers that need a custom file name.
 | `settlements` | Room entity (`SettlementEntity`) | Offline GeoNames UA populated places (`feature_class = 'P'`): `id` (PK, `geonameid`), `name`, `asciiName`, `searchText`, `latitude`, `longitude`, `featureCode`, `admin1Code`, `population`, `sourceId` |
 | `settlements_fts` | FTS5 virtual table | External content index over `settlements.name` and apostrophe-folded `settlements.searchText` |
 | `settlements_fts_after_insert`, `settlements_fts_after_delete`, `settlements_fts_after_update` | SQLite triggers | Keep `settlements_fts` in sync with `settlements` |
+| `bookmarks` | Room entity (`BookmarkEntity`) | User-saved map bookmarks and GPX round-trip storage (schema v10): `id` (PK), `name`, `note`, `latitude`, `longitude`, `elevationMeters`, `category`, `symbol`, `colorHex`, `createdAtEpochMs`, `updatedAtEpochMs` |
 
 `PoiEntity` mirrors the shared `Poi` contract from `:core:model`; `toEntity()`
 and `toModel()` convert between the two. `PoiCategory` is stored by enum name

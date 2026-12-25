@@ -19,6 +19,8 @@ internal fun ShelterLayerEffects(
     positionState: PositionState,
     shelterState: ShelterLayerState,
     shelterRefreshAttempt: Int,
+    poiController: PoiLayerController,
+    bookmarkController: BookmarkController,
 ) {
     LaunchedEffect(shelterRepository, shelterRefreshAttempt) {
         loadShelters(shelterRepository, shelterController, shelterRefreshAttempt)
@@ -35,10 +37,12 @@ internal fun ShelterLayerEffects(
     ) {
         refreshShelterViewport(engine, shelterRepository, shelterController, state, positionState, shelterState)
     }
-    LaunchedEffect(engine, shelterController) {
+    LaunchedEffect(engine, shelterController, poiController, bookmarkController) {
         engine.shelterOverlay.onShelterTapListener = { cluster ->
             val single = cluster.singleShelter
             if (single != null) {
+                poiController.selectPoi(null)
+                bookmarkController.clearSelection()
                 shelterController.selectShelter(single)
             } else {
                 engine.setCenter(cluster.center)
