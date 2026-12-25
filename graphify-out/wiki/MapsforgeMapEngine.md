@@ -1,56 +1,47 @@
 # MapsforgeMapEngine
 
-> 37 nodes · cohesion 0.10
+> 25 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **MapsforgeMapEngine** (22 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **MapsforgeLayerHolder** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.attachOfflineLayer()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **MapsforgeMapEngine.kt** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **ManagedTileRendererLayer** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **resolveRenderTheme()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.attachMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.detachMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **configureMapView()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **openMapFile()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **MapViewHost()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **MapView** (4 connections)
-- **.setZoom()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **MapDataStore** (4 connections)
-- **.destroyLayerAndCache()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.cleanupFailedAttach()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **toEngineError()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **Context** (3 connections)
-- **.setCenter()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **Int** (3 connections)
-- **.panBy()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.loadMap()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **File** (2 connections)
-- **.zoomIn()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- **.zoomOut()** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
-- *... and 12 more nodes in this community*
+- **setup.sh** (24 connections) — `scripts/setup.sh`
+- **main()** (15 connections) — `scripts/setup.sh`
+- **info()** (12 connections) — `scripts/setup.sh`
+- **die()** (12 connections) — `scripts/setup.sh`
+- **download_verified()** (6 connections) — `scripts/setup.sh`
+- **install_cmdline_tools()** (6 connections) — `scripts/setup.sh`
+- **install_jdk()** (5 connections) — `scripts/setup.sh`
+- **install_android_sdk_packages()** (5 connections) — `scripts/setup.sh`
+- **verify_android_sdk_pins()** (5 connections) — `scripts/setup.sh`
+- **create_avd()** (5 connections) — `scripts/setup.sh`
+- **verify_emulator_boot()** (5 connections) — `scripts/setup.sh`
+- **warn()** (4 connections) — `scripts/setup.sh`
+- **assert_contains()** (4 connections) — `scripts/setup.sh`
+- **preflight()** (4 connections) — `scripts/setup.sh`
+- **parse_args()** (4 connections) — `scripts/setup.sh`
+- **android_sdk_install()** (3 connections) — `scripts/setup.sh`
+- **write_env_file()** (3 connections) — `scripts/setup.sh`
+- **write_local_properties()** (3 connections) — `scripts/setup.sh`
+- **setup.sh script** (2 connections) — `scripts/setup.sh`
+- **usage()** (2 connections) — `scripts/setup.sh`
+- **set_ini_value()** (2 connections) — `scripts/setup.sh`
+- **print_summary()** (2 connections) — `scripts/setup.sh`
+- **cleanup()** (1 connections) — `scripts/setup.sh`
+- **sha256_of()** (1 connections) — `scripts/setup.sh`
+- **pick_emulator_port()** (1 connections) — `scripts/setup.sh`
 
 ## Relationships
 
-- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (5 shared connections)
-- [MapEngineState](MapEngineState.md) (4 shared connections)
-- [MapEngineStateController](MapEngineStateController.md) (4 shared connections)
-- [PositionState](PositionState.md) (3 shared connections)
-- [GeoPoint](GeoPoint.md) (2 shared connections)
-- [PoiModels.kt](PoiModels.kt.md) (1 shared connections)
-- [MapScreenContent](MapScreenContent.md) (1 shared connections)
-- [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapsforgeMapEngine.kt`
+- `scripts/setup.sh`
 
 ## Audit Trail
 
-- EXTRACTED: 144 (97%)
-- INFERRED: 5 (3%)
+- EXTRACTED: 136 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

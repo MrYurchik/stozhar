@@ -40,6 +40,12 @@ engine-agnostic `MapEngine` interface (APP-301).
 | `MapShelterOverlayHolder.kt` | Mapsforge overlay layer rendering diamond shelter markers and numbered clusters with tap hit-testing |
 | `ShelterControls.kt`, `ShelterDetailCard.kt`, `ShelterLabels.kt` | Ukrainian shelter filter panel, disclaimer banner, source/date attribution, detail card and kind labels |
 | `ShelterLayerEffects.kt` | Compose effects: local load, explicit allowlist refresh, debounced viewport/nearest loading, overlay updates and tap handling |
+| `SettlementPackLocator.kt` | Resolves `<filesDir>/packs/settlements-ukraine/UA.zip` and the import marker file |
+| `CoordinateSearchParser.kt` | Pure Kotlin parser for WGS84 (decimal, decimal-comma, DMS) and MGRS coordinate queries via `MgrsConverter` |
+| `PlaceSearchModels.kt` | Place search defaults, import status, result types (`Coordinates`, `Settlement`, `PoiItem`) and UI state |
+| `PlaceSearchRepository.kt` | One-time GeoNames `UA.zip` import and offline search combining coordinates, settlements and POI names (no address search in MVP) |
+| `PlaceSearchController.kt` | Engine-independent place search state holder (`StateFlow<PlaceSearchState>`) |
+| `PlaceSearchControls.kt`, `PlaceSearchEffects.kt` | Ukrainian search pill, expandable panel, GeoNames attribution and debounced offline query effects |
 | `assets/mapsforge/stozhar-dark.xml` | Self-contained Mapsforge v5 dark render theme (`#000000` background, amber roads, teal borders) |
 | `res/values/strings.xml` | Ukrainian UI strings, control descriptions and OSM attribution |
 

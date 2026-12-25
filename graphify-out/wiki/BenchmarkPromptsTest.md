@@ -1,28 +1,44 @@
 # BenchmarkPromptsTest
 
-> 6 nodes · cohesion 0.33
+> 17 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **BenchmarkPromptsTest** (5 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
-- **BenchmarkPromptsTest.kt** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
-- **.suiteHasExactly50UniqueUkrainianPrompts()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
-- **.suiteCoversEveryCategoryAndCriticalPrompts()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
-- **.quickSubsetContainsFivePromptsFromSuite()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
-- **.candidateCatalogFlagsGatedAndLicenseCompatibility()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
+- **LibraryScreen.kt** (11 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryBrowserContent()** (11 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryScreen()** (10 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **Modifier** (8 connections)
+- **LibraryArchivesList()** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryUiState** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **addSearchContent()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **addSearchHitGroup()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryBookmarksList()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibrarySearchResultsList()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryTabBar()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibrarySearchField()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryBrowserActions** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **LibraryHeader()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- **String** (2 connections)
+- **Int** (2 connections)
+- **List** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [Packs Management Screen (`:feature:packs`)](Packs_Management_Screen_%28%60-feature-packs%60%29.md) (11 shared connections)
+- [GuideIndexParserTest](GuideIndexParserTest.md) (4 shared connections)
+- [LibraryResource](LibraryResource.md) (4 shared connections)
+- [build.gradle.kts](build.gradle.kts.md) (2 shared connections)
+- [DatabaseMigrations](DatabaseMigrations.md) (1 shared connections)
 
 ## Source Files
 
-- `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkPromptsTest.kt`
+- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
+- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 86 (84%)
+- INFERRED: 16 (16%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,29 +1,38 @@
 # Tools: Flashlight & SOS Morse (`:feature:tools`)
 
-> 7 nodes · cohesion 0.29
+> 15 nodes · cohesion 0.31
 
 ## Key Concepts
 
-- **Tools: Flashlight & SOS Morse (`:feature:tools`)** (7 connections) — `docs/wiki/tools-flashlight.md`
-- **Components** (1 connections) — `docs/wiki/tools-flashlight.md`
-- **Morse timing** (1 connections) — `docs/wiki/tools-flashlight.md`
-- **Safety & lifecycle behavior** (1 connections) — `docs/wiki/tools-flashlight.md`
-- **Accessibility & UI** (1 connections) — `docs/wiki/tools-flashlight.md`
-- **Tests** (1 connections) — `docs/wiki/tools-flashlight.md`
-- **See also** (1 connections) — `docs/wiki/tools-flashlight.md`
+- **HomeScreen.kt** (11 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **ExportState** (9 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **HomeScreen()** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **exportReport()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **ExportReportCard()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **Modifier** (5 connections)
+- **HomeActionButton()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **ExportReportButton()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **ExportStatusMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **Saved** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **Failed** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **Idle** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **InProgress** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
+- **Int** (1 connections)
+- **Context** (1 connections)
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- [build.gradle.kts](build.gradle.kts.md) (3 shared connections)
+- [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/wiki/tools-flashlight.md`
+- `app/src/main/kotlin/ua/stozhar/app/ui/HomeScreen.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 13 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 66 (94%)
+- INFERRED: 4 (6%)
 - AMBIGUOUS: 0 (0%)
 
 ---

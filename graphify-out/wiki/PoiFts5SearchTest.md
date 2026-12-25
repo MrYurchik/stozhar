@@ -1,44 +1,42 @@
 # PoiFts5SearchTest
 
-> 21 nodes · cohesion 0.21
+> 16 nodes · cohesion 0.16
 
 ## Key Concepts
 
-- **PoiFts5SearchTest** (19 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.search()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.samplePois()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.requireQuery()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.pharmacy()** (5 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.keepsFts5IndexInSyncOnUpdateAndDelete()** (4 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.findsUkrainianPoiByNameWithCaseInsensitivePrefix()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.findsUkrainianPoiByAddress()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.requiresAllTermsAndSearchesAcrossNameAndAddress()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.doesNotMixUkrainianAndLatinTokens()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.returnsEmptyResultsForBlankOrUnknownText()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.treatsFts5OperatorsAsPlainText()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.persistsIndexedPoisAcrossDatabaseReopen()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.observesSearchResultsAsFlow()** (3 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **String** (3 connections)
-- **List** (2 connections)
-- **PoiFts5SearchTest.kt** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **Context** (1 connections)
-- **.setUp()** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **.tearDown()** (1 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
-- **SupportSQLiteQuery** (1 connections)
+- **AndroidDeviceProbe** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
+- **DeviceReadings** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt`
+- **.read()** (5 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
+- **.readMemory()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
+- **.readStorage()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
+- **.readCpuFeatures()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
+- **DeviceProbe** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt`
+- **.read()** (2 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt`
+- **AndroidDeviceProbe.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
+- **ActivityManager** (1 connections)
+- **Pair** (1 connections)
+- **Long** (1 connections)
+- **Set** (1 connections)
+- **String** (1 connections)
+- **DeviceProbe.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt`
+- **DeviceReadings.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt`
 
 ## Relationships
 
-- [PoiDao](PoiDao.md) (4 shared connections)
-- [StozharDatabase](StozharDatabase.md) (1 shared connections)
+- [RadioDirectoryContent](RadioDirectoryContent.md) (3 shared connections)
+- [LibraryScreen.kt](LibraryScreen.kt.md) (1 shared connections)
+- [.spec](spec.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
+- `core/device/src/main/kotlin/ua/stozhar/core/device/AndroidDeviceProbe.kt`
+- `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceProbe.kt`
+- `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceReadings.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 93 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 39 (91%)
+- INFERRED: 4 (9%)
 - AMBIGUOUS: 0 (0%)
 
 ---

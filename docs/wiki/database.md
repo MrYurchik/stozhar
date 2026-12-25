@@ -37,6 +37,9 @@ exposes the same configuration for callers that need a custom file name.
 | `guides_fts` | FTS5 virtual table | External content index over `guides.title` and `guides.bodyMarkdown` |
 | `guides_fts_after_insert`, `guides_fts_after_delete`, `guides_fts_after_update` | SQLite triggers | Keep `guides_fts` in sync with `guides` |
 | `radio_frequencies` | Room entity (`RadioFrequencyEntity`) | Offline Ukrainian Radio directory synced from `assets/radio/frequencies.json`: `id` (PK), `oblastId`, `oblastName`, `oblastOrder`, `channelId`, `channelName`, `settlement`, `frequencyMhz`, `isOblastCenter`, `note`, `sortOrder` plus repeated source attribution columns (`sourcePublisher`, `sourceUrl`, `sourcePublishedAt`, `sourceModifiedAt`, `retrievedAt`, `sourceSnapshotSha256`) |
+| `settlements` | Room entity (`SettlementEntity`) | Offline GeoNames UA populated places (`feature_class = 'P'`): `id` (PK, `geonameid`), `name`, `asciiName`, `searchText`, `latitude`, `longitude`, `featureCode`, `admin1Code`, `population`, `sourceId` |
+| `settlements_fts` | FTS5 virtual table | External content index over `settlements.name` and apostrophe-folded `settlements.searchText` |
+| `settlements_fts_after_insert`, `settlements_fts_after_delete`, `settlements_fts_after_update` | SQLite triggers | Keep `settlements_fts` in sync with `settlements` |
 
 `PoiEntity` mirrors the shared `Poi` contract from `:core:model`; `toEntity()`
 and `toModel()` convert between the two. `PoiCategory` is stored by enum name
@@ -137,6 +140,8 @@ Schema history:
 | 4 | `guides` table and `guides_fts` FTS5 virtual table with sync triggers (`GuideEntity`, `GuideDao`, `GuideSearch`, `GuideFts5Schema`) |
 | 5 | `radio_frequencies` table for the offline regional radio directory (`RadioFrequencyEntity`, `RadioFrequencyDao`) |
 | 6 | `rag_chunks` table, secondary indexes (`sourceId`, `domain`) and `rag_chunks_fts` FTS5 virtual table with sync triggers (`RagChunkEntity`, `RagChunkDao`, `RagChunkSearch`, `RagChunkFts5Schema`) |
+| 7 | `shelters` and `shelter_sync_state` tables for the CP-3 approved open-data shelters map layer (`ShelterEntity`, `ShelterSyncStateEntity`, `ShelterDao`) |
+| 8 | `settlements` table and `settlements_fts` FTS5 virtual table with sync triggers (`SettlementEntity`, `SettlementDao`, `SettlementSearch`, `SettlementFts5Schema`, `GeoNamesParser`, `UkrainianTextNormalizer`) for offline place search |
 
 Migrations are defined in `DatabaseMigrations` and passed to Room through
 `DatabaseMigrations.ALL`. Exported versions are committed under

@@ -30,4 +30,17 @@ object PoiSearch {
         val match = FtsQuery.match(text) ?: return null
         return SimpleSQLiteQuery(SQL, arrayOf<Any>(match, limit))
     }
+
+    /**
+     * Returns a search query restricted strictly to POI names (no address
+     * search in MVP), with apostrophe-variant-safe tokenization.
+     */
+    fun queryByName(
+        text: String,
+        limit: Int = DEFAULT_LIMIT,
+    ): SupportSQLiteQuery? {
+        require(limit > 0) { "Search limit must be positive" }
+        val match = UkrainianTextNormalizer.nameOnlyFtsMatch(text) ?: return null
+        return SimpleSQLiteQuery(SQL, arrayOf<Any>(match, limit))
+    }
 }

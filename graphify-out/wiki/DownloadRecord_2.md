@@ -2,7 +2,7 @@
 
 > God node · 51 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRecord.kt`
 
-**Community:** [DownloadRecord](DownloadRecord.md)
+**Community:** [build_guide_embeddings.py](build_guide_embeddings.py.md)
 
 ## Connections by Relation
 

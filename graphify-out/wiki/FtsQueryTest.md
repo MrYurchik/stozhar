@@ -1,32 +1,43 @@
 # FtsQueryTest
 
-> 10 nodes · cohesion 0.20
+> 13 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **FtsQueryTest** (9 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt`
-- **FtsQueryTest.kt** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt`
-- **.`quotes a single term and matches it as a prefix`()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt`
-- **.`quotes every term and makes only the last one a prefix`()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt`
-- **.`collapses newlines and tabs between terms`()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt`
-- **.`returns null for blank input`()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt`
-- **.`drops terms without letters or digits`()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt`
-- **.`neutralizes FTS5 operators by quoting them`()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt`
-- **.`escapes embedded double quotes`()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt`
-- **.`keeps latin and apostrophes inside terms`()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt`
+- **LlmConfig** (12 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **FakeBenchmarkBridge** (12 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunnerTest.kt`
+- **.generate()** (7 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunnerTest.kt`
+- **Long** (5 connections)
+- **String** (4 connections)
+- **.load()** (4 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunnerTest.kt`
+- **.configRejectsInvalidValues()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- **.version()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunnerTest.kt`
+- **.cancel()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunnerTest.kt`
+- **.resetCancel()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunnerTest.kt`
+- **.unload()** (2 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunnerTest.kt`
+- **Int** (1 connections)
+- **.trimHeap()** (1 connections) — `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunnerTest.kt`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [Emergency Guide Policy](Emergency_Guide_Policy.md) (5 shared connections)
+- [ZimArchive](ZimArchive.md) (4 shared connections)
+- [CompassScreen.kt](CompassScreen.kt.md) (4 shared connections)
+- [SourceEntry](SourceEntry.md) (3 shared connections)
+- [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (2 shared connections)
+- [MapScreenContent](MapScreenContent.md) (1 shared connections)
+- [SensitiveDataFilter](SensitiveDataFilter.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/test/kotlin/ua/stozhar/core/database/search/FtsQueryTest.kt`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- `core/llm/src/test/kotlin/ua/stozhar/core/llm/LlmEngineTest.kt`
+- `core/llm/src/test/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkRunnerTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 18 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 53 (95%)
+- INFERRED: 3 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

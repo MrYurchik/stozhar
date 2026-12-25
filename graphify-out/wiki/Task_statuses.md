@@ -1,36 +1,61 @@
 # Task statuses
 
-> 14 nodes · cohesion 0.14
+> 26 nodes · cohesion 0.19
 
 ## Key Concepts
 
-- **Task statuses** (10 connections) — `docs/STATUS.md`
-- **Stozhar Status Board** (5 connections) — `docs/STATUS.md`
-- **Status legend** (1 connections) — `docs/STATUS.md`
-- **E0. Infrastructure** (1 connections) — `docs/STATUS.md`
-- **E1. Foundation** (1 connections) — `docs/STATUS.md`
-- **E2. Packs and updates** (1 connections) — `docs/STATUS.md`
-- **E3. Map** (1 connections) — `docs/STATUS.md`
-- **E4. Knowledge** (1 connections) — `docs/STATUS.md`
-- **E5. Tools** (1 connections) — `docs/STATUS.md`
-- **E6. Local AI** (1 connections) — `docs/STATUS.md`
-- **E7. Release** (1 connections) — `docs/STATUS.md`
-- **E8. Post-MVP** (1 connections) — `docs/STATUS.md`
-- **Owner checkpoints** (1 connections) — `docs/STATUS.md`
-- **Notes** (1 connections) — `docs/STATUS.md`
+- **SourceCheckException** (16 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **SourceVersion** (15 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **HttpFileEntry** (15 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **.fetchRange()** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.fetch()** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **HttpFileSourceAdapter** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.versionFrom()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.notModified()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **String** (8 connections)
+- **.conditionalHeaders()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **SourceAdapter** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **parseHttpDate()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **HttpFileSourceAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **contentRangeTotal()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **normalizeEtag()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **SourceAdapter.kt** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **.`normalizes etags and parses http dates`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
+- **List** (2 connections)
+- **Pair** (2 connections)
+- **Response** (2 connections)
+- **Long** (2 connections)
+- **HttpUrl** (1 connections)
+- **Instant** (1 connections)
+- *... and 1 more nodes in this community*
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (8 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (7 shared connections)
+- [ControllerHarness](ControllerHarness.md) (7 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (5 shared connections)
+- [RagSourceDocument](RagSourceDocument.md) (4 shared connections)
+- [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (2 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (2 shared connections)
+- [SensitiveDataFilterTest](SensitiveDataFilterTest.md) (2 shared connections)
+- [create](create.md) (2 shared connections)
+- [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
+- [Shared Domain Contracts](Shared_Domain_Contracts.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/STATUS.md`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 27 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 140 (85%)
+- INFERRED: 25 (15%)
 - AMBIGUOUS: 0 (0%)
 
 ---

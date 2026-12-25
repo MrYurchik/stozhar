@@ -1,35 +1,23 @@
 # .poi
 
-> 12 nodes · cohesion 0.27
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **.poi()** (13 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiClustererTest.kt`
-- **PoiClustererTest** (9 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiClustererTest.kt`
-- **.clustersDistantPoisAtCountryZoom()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiClustererTest.kt`
-- **.splitsPoisIntoIndividualMarkersAtStreetZoom()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiClustererTest.kt`
-- **.mergesCoLocatedPoisEvenAtHighZoom()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiClustererTest.kt`
-- **.dominantCategoryPrefersHigherCountThenPriority()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiClustererTest.kt`
-- **.centerIsAverageOfClusterMembers()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiClustererTest.kt`
-- **.multiClustersComeBeforeSinglesSortedDeterministically()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiClustererTest.kt`
-- **.emptyInputAndInvalidTileSize()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiClustererTest.kt`
-- **PoiClustererTest.kt** (1 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiClustererTest.kt`
-- **String** (1 connections)
-- **Double** (1 connections)
+- **StozharTypography.kt** (0 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTypography.kt`
 
 ## Relationships
 
-- [Poi](Poi.md) (2 shared connections)
-- [GeoPoint](GeoPoint.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `feature/map/src/test/kotlin/ua/stozhar/feature/map/PoiClustererTest.kt`
+- `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTypography.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 38 (97%)
-- INFERRED: 1 (3%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

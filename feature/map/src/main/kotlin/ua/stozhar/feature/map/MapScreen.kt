@@ -78,6 +78,8 @@ fun MapScreen(
     val poiRepository = remember(context) { PoiRepositoryProvider.get(context) }
     val shelterController = remember { ShelterLayerController() }
     val shelterRepository = remember(context) { ShelterRepositoryProvider.get(context) }
+    val placeSearchController = remember { PlaceSearchController() }
+    val placeSearchRepository = remember(context) { PlaceSearchRepositoryProvider.get(context) }
     val resolvedPowerSave = powerSaveSettings ?: remember(context) { PowerSaveSettings.create(context) }
     val powerSaveEnabled by resolvedPowerSave.enabled.collectAsStateWithLifecycle()
     val locationSource = rememberLocationSource(context, positionController, powerSaveEnabled)
@@ -85,8 +87,10 @@ fun MapScreen(
     val positionState by positionController.state.collectAsStateWithLifecycle()
     val poiState by poiController.state.collectAsStateWithLifecycle()
     val shelterState by shelterController.state.collectAsStateWithLifecycle()
+    val searchState by placeSearchController.state.collectAsStateWithLifecycle()
     var poiImportAttempt by remember { mutableIntStateOf(0) }
     var shelterRefreshAttempt by remember { mutableIntStateOf(0) }
+    var settlementImportAttempt by remember { mutableIntStateOf(0) }
     val permissionLauncher =
         rememberLauncherForActivityResult(
             contract = ActivityResultContracts.RequestMultiplePermissions(),
@@ -121,6 +125,12 @@ fun MapScreen(
         shelterState = shelterState,
         shelterRefreshAttempt = shelterRefreshAttempt,
     )
+    PlaceSearchEffects(
+        placeSearchRepository = placeSearchRepository,
+        placeSearchController = placeSearchController,
+        searchState = searchState,
+        importAttempt = settlementImportAttempt,
+    )
 
     val actions =
         remember(
@@ -131,6 +141,7 @@ fun MapScreen(
             permissionLauncher,
             poiController,
             shelterController,
+            placeSearchController,
         ) {
             buildMapScreenActions(
                 engine = engine,
@@ -139,8 +150,10 @@ fun MapScreen(
                 locationSource = locationSource,
                 poiController = poiController,
                 shelterController = shelterController,
+                placeSearchController = placeSearchController,
                 onRetryPoiImport = { poiImportAttempt += 1 },
                 onRefreshShelters = { shelterRefreshAttempt += 1 },
+                onRetrySettlementImport = { settlementImportAttempt += 1 },
                 requestPermissions = { permissionLauncher.launch(AndroidGpsLocationSource.REQUIRED_PERMISSIONS) },
             )
         }
@@ -151,6 +164,7 @@ fun MapScreen(
         positionState = positionState,
         poiState = poiState,
         shelterState = shelterState,
+        searchState = searchState,
         modifier = modifier,
     )
 }
@@ -229,6 +243,7 @@ internal fun MapScreenContent(
     positionState: PositionState = PositionState(),
     poiState: PoiLayerState = PoiLayerState(),
     shelterState: ShelterLayerState = ShelterLayerState(),
+    searchState: PlaceSearchState = PlaceSearchState(),
 ) {
     Box(
         modifier =
@@ -263,6 +278,7 @@ internal fun MapScreenContent(
                     positionState = positionState,
                     poiState = poiState,
                     shelterState = shelterState,
+                    searchState = searchState,
                     actions = actions,
                 )
             }
@@ -383,18 +399,20 @@ private fun MapErrorState(
     }
 }
 
-@Suppress("LongMethod")
+@Suppress("LongMethod", "LongParameterList")
 @Composable
 private fun MapReadyViewport(
     state: MapEngineState.Ready,
     positionState: PositionState,
     poiState: PoiLayerState,
     shelterState: ShelterLayerState,
+    searchState: PlaceSearchState,
     actions: MapScreenActions,
 ) {
     var poiPanelExpanded by rememberSaveable { mutableStateOf(false) }
     var shelterPanelExpanded by rememberSaveable { mutableStateOf(false) }
-    val anyPanelExpanded = poiPanelExpanded || shelterPanelExpanded
+    var searchPanelExpanded by rememberSaveable { mutableStateOf(false) }
+    val anyPanelExpanded = poiPanelExpanded || shelterPanelExpanded || searchPanelExpanded
     LaunchedEffect(poiState.selectionEvent) {
         if (poiState.selectionEvent > 0L) {
             poiPanelExpanded = false
@@ -415,16 +433,31 @@ private fun MapReadyViewport(
             positionState = positionState,
             poiState = poiState,
             shelterState = shelterState,
+            searchState = searchState,
             actions = actions,
             poiPanelExpanded = poiPanelExpanded,
             onPoiPanelExpandedChange = { expanded ->
                 poiPanelExpanded = expanded
-                if (expanded) shelterPanelExpanded = false
+                if (expanded) {
+                    shelterPanelExpanded = false
+                    searchPanelExpanded = false
+                }
             },
             shelterPanelExpanded = shelterPanelExpanded,
             onShelterPanelExpandedChange = { expanded ->
                 shelterPanelExpanded = expanded
-                if (expanded) poiPanelExpanded = false
+                if (expanded) {
+                    poiPanelExpanded = false
+                    searchPanelExpanded = false
+                }
+            },
+            searchPanelExpanded = searchPanelExpanded,
+            onSearchPanelExpandedChange = { expanded ->
+                searchPanelExpanded = expanded
+                if (expanded) {
+                    poiPanelExpanded = false
+                    shelterPanelExpanded = false
+                }
             },
             panelMaxHeight = maxHeight * PANEL_MAX_HEIGHT_FRACTION,
             modifier = Modifier.align(Alignment.TopCenter).fillMaxWidth(),
@@ -463,18 +496,21 @@ private fun MapReadyViewport(
     }
 }
 
-@Suppress("LongParameterList")
+@Suppress("LongMethod", "LongParameterList")
 @Composable
 private fun MapTopOverlays(
     state: MapEngineState.Ready,
     positionState: PositionState,
     poiState: PoiLayerState,
     shelterState: ShelterLayerState,
+    searchState: PlaceSearchState,
     actions: MapScreenActions,
     poiPanelExpanded: Boolean,
     onPoiPanelExpandedChange: (Boolean) -> Unit,
     shelterPanelExpanded: Boolean,
     onShelterPanelExpandedChange: (Boolean) -> Unit,
+    searchPanelExpanded: Boolean,
+    onSearchPanelExpandedChange: (Boolean) -> Unit,
     panelMaxHeight: Dp,
     modifier: Modifier = Modifier,
 ) {
@@ -527,6 +563,24 @@ private fun MapTopOverlays(
                     actions.onSelectShelter(shelter)
                 },
                 onRefresh = actions.onRefreshShelters,
+                panelMaxHeight = panelMaxHeight,
+            )
+        }
+        PlaceSearchPill(
+            expanded = searchPanelExpanded,
+            onToggle = { onSearchPanelExpandedChange(!searchPanelExpanded) },
+            modifier = Modifier.padding(horizontal = 12.dp),
+        )
+        if (searchPanelExpanded) {
+            PlaceSearchPanel(
+                searchState = searchState,
+                onQueryChange = actions.onSearchQueryChange,
+                onClearQuery = actions.onClearSearchQuery,
+                onSelectResult = { result ->
+                    onSearchPanelExpandedChange(false)
+                    actions.onSelectSearchResult(result)
+                },
+                onRetryImport = actions.onRetrySettlementImport,
                 panelMaxHeight = panelMaxHeight,
             )
         }

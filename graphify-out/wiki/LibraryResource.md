@@ -1,38 +1,53 @@
 # LibraryResource
 
-> 12 nodes · cohesion 0.23
+> 32 nodes · cohesion 0.11
 
 ## Key Concepts
 
-- **LibraryResource** (9 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryModels.kt`
-- **Int** (4 connections)
-- **LibraryFontScale** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryModels.kt`
-- **.clamp()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryModels.kt`
-- **.equals()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryModels.kt`
-- **.increase()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryModels.kt`
-- **.decrease()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryModels.kt`
-- **.readResource()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
-- **.readResource()** (3 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/ui/LibraryViewModelTest.kt`
-- **.hashCode()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryModels.kt`
-- **Any** (1 connections)
-- **Boolean** (1 connections)
+- **LibraryViewModel** (35 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.openArticle()** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **String** (7 connections)
+- **.executeSearch()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **LibraryViewModel.kt** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.openArchiveMain()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.applyFontScale()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **LibraryReaderState** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **Boolean** (4 connections)
+- **.onSearchQueryChange()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.navigateReaderBack()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.applyLoadedArticle()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.applyReaderError()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **ReaderErrorKind** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.selectArchiveFilter()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.onLinkClicked()** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.submitSearch()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.clearSearch()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.closeReader()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.increaseFontSize()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.decreaseFontSize()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.resetFontSize()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.confirmExternalLink()** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **StateFlow** (1 connections)
+- **Job** (1 connections)
+- *... and 7 more nodes in this community*
 
 ## Relationships
 
-- [ZimLibraryDataSource](ZimLibraryDataSource.md) (5 shared connections)
-- [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (2 shared connections)
-- [FakeLibraryDataSource](FakeLibraryDataSource.md) (2 shared connections)
-- [LibraryViewModel](LibraryViewModel.md) (1 shared connections)
+- [BenchmarkPromptsTest](BenchmarkPromptsTest.md) (4 shared connections)
+- [DatabaseMigrations](DatabaseMigrations.md) (4 shared connections)
+- [OfflineReaderResponse](OfflineReaderResponse.md) (3 shared connections)
+- [build.gradle.kts](build.gradle.kts.md) (3 shared connections)
+- [GuideIndexParserTest](GuideIndexParserTest.md) (2 shared connections)
+- [Shelter Data Sources](Shelter_Data_Sources.md) (2 shared connections)
+- [Packs Management Screen (`:feature:packs`)](Packs_Management_Screen_%28%60-feature-packs%60%29.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryModels.kt`
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryRepository.kt`
-- `feature/library/src/test/kotlin/ua/stozhar/feature/library/ui/LibraryViewModelTest.kt`
+- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 40 (100%)
+- EXTRACTED: 127 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,52 +1,60 @@
 # SourceCheckException
 
-> 23 nodes · cohesion 0.21
+> 36 nodes · cohesion 0.14
 
 ## Key Concepts
 
-- **SourceCheckException** (16 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
-- **KiwixCatalogAdapter** (14 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **String** (11 connections)
-- **.toCatalogItem()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **.check()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **.parseCatalog()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **childElements()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **.parseXml()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **.parseDocument()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **KiwixCatalogAdapter.kt** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **.fetchText()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **.fetchChecksum()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **.parseIsoInstant()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **childText()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **Element** (3 connections)
-- **.isAcquisitionLink()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **.resolveUrl()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **CatalogItem** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **elementName()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **List** (2 connections)
-- **DocumentBuilder** (1 connections)
-- **Boolean** (1 connections)
-- **Instant** (1 connections)
+- **PackUpdateInfo** (63 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- **SharedPreferencesUpdateCheckStore** (15 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **String** (14 connections)
+- **UpdateCheckStore.kt** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **UpdateCheckStore** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **writePackUpdateInfo()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **readPackUpdateInfo()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **List** (6 connections)
+- **.saveAll()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **readOptionalLong()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **putOptionalLong()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.loadAll()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **updateKeyPrefix()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **removePackUpdateInfo()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **putOptionalString()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **Flow** (4 connections)
+- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.delete()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.writeInfo()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.removeInfo()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.find()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- **.listAll()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- *... and 11 more nodes in this community*
 
 ## Relationships
 
-- [SourceVersion](SourceVersion.md) (8 shared connections)
-- [OverpassAdapter](OverpassAdapter.md) (3 shared connections)
-- [SourceEntry](SourceEntry.md) (2 shared connections)
-- [OfflineReaderResponse](OfflineReaderResponse.md) (2 shared connections)
-- [HuggingFaceAdapter](HuggingFaceAdapter.md) (2 shared connections)
-- [create](create.md) (1 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
+- [PackItemUiModel](PackItemUiModel.md) (10 shared connections)
+- [HomeScreen.kt](HomeScreen.kt.md) (9 shared connections)
+- [PoiTagMapperTest](PoiTagMapperTest.md) (6 shared connections)
+- [StozharDestinationTest](StozharDestinationTest.md) (3 shared connections)
+- [StozharDatabase](StozharDatabase.md) (3 shared connections)
+- [create](create.md) (3 shared connections)
+- [CompassUiState](CompassUiState.md) (3 shared connections)
+- [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (2 shared connections)
+- [.query](query.md) (2 shared connections)
+- [AboutScreen](AboutScreen.md) (2 shared connections)
+- [Гіпотермія: ознаки переохолодження](%D0%93%D1%96%D0%BF%D0%BE%D1%82%D0%B5%D1%80%D0%BC%D1%96%D1%8F-_%D0%BE%D0%B7%D0%BD%D0%B0%D0%BA%D0%B8_%D0%BF%D0%B5%D1%80%D0%B5%D0%BE%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.md) (2 shared connections)
+- [.toEntity](toEntity.md) (2 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 107 (84%)
-- INFERRED: 20 (16%)
+- EXTRACTED: 216 (92%)
+- INFERRED: 20 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -58,7 +58,7 @@ Last updated: 2026-12-25 (APP-505 radio directory in review).
 | APP-303 | POI | APP-103, APP-301 | REVIEW | Branch `feat/APP-303-poi-layer`; offline POI layer from the `ukraine.poi` pack, 6 category filters (hospitals, pharmacies, drinking water, fuel, police, DSNS), clustering, detail card and nearest-POI search verified on Kyiv test coordinates |
 | APP-304 | Shelter research | APP-201 | REVIEW | Report `docs/SHELTERS.md`; live source verification done, CP-3 options ready, PR open |
 | APP-305 | Shelter layer | APP-303, APP-304, CP-3 | REVIEW | Approved CP-3 Variant A allowlist, deduplication, Room v7, source/date + warning |
-| APP-306 | Place search | APP-103, APP-301 | TODO | Settlements, POI names, coordinates |
+| APP-306 | Place search | APP-103, APP-301 | REVIEW | Branch `feat/APP-306-place-search`; offline GeoNames UA settlements (Room v8 + `settlements_fts`), POI name-only search (no address search in MVP), WGS84/MGRS coordinate parsing, Ukrainian apostrophe normalization |
 | APP-307 | Routes | APP-302 | TODO | Embedded BRouter, walking and driving |
 | APP-308 | Markers | APP-103, APP-301 | TODO | Create, edit, GPX import/export |
 

@@ -1,51 +1,45 @@
 # GuideEntity
 
-> 21 nodes · cohesion 0.17
+> 24 nodes · cohesion 0.08
 
 ## Key Concepts
 
-- **GuideEntity** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
-- **GuideDao** (12 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **List** (7 connections)
-- **.observeByDomain()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.observeSearch()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.observeAll()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.search()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.upsertAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.getAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **Flow** (3 connections)
-- **.findById()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.deleteNotIn()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **SourceMetadataCard()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
-- **.guideDao()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **String** (2 connections)
-- **.count()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **SupportSQLiteQuery** (2 connections)
-- **GuideDao.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **Int** (1 connections)
-- **.deleteAll()** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **GuideEntity.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
+- **Stozhar Shelter Data Sources — Verification Report (APP-304)** (14 connections) — `docs/SHELTERS.md`
+- **4. Municipal datasets** (6 connections) — `docs/SHELTERS.md`
+- **9. Recommendation for CP-3** (6 connections) — `docs/SHELTERS.md`
+- **TL;DR for CP-3** (1 connections) — `docs/SHELTERS.md`
+- **Source comparison** (1 connections) — `docs/SHELTERS.md`
+- **1. OSM tags** (1 connections) — `docs/SHELTERS.md`
+- **2. Official DSNS protective-structures registry** (1 connections) — `docs/SHELTERS.md`
+- **3. National open data portal data.gov.ua** (1 connections) — `docs/SHELTERS.md`
+- **4.1 Kyiv city** (1 connections) — `docs/SHELTERS.md`
+- **4.2 Lviv city (municipal territorial community)** (1 connections) — `docs/SHELTERS.md`
+- **4.3 Zakarpattia oblast (Carpathia open data portal)** (1 connections) — `docs/SHELTERS.md`
+- **4.4 Ternopil oblast** (1 connections) — `docs/SHELTERS.md`
+- **4.5 Other municipal portals checked (2026-12-23)** (1 connections) — `docs/SHELTERS.md`
+- **5. Regions and Points of Invincibility** (1 connections) — `docs/SHELTERS.md`
+- **6. Ministry of Communities barrier-free monitoring (national dataset)** (1 connections) — `docs/SHELTERS.md`
+- **7. Coverage assessment** (1 connections) — `docs/SHELTERS.md`
+- **8. Licenses and attribution** (1 connections) — `docs/SHELTERS.md`
+- **Option A (recommended): curated open-data shelter layer, clearly labelled** (1 connections) — `docs/SHELTERS.md`
+- **Option B: no shelter layer in MVP** (1 connections) — `docs/SHELTERS.md`
+- **Option C: request official DSNS/MoI access first** (1 connections) — `docs/SHELTERS.md`
+- **Recommended decision** (1 connections) — `docs/SHELTERS.md`
+- **Open questions for the owner (CP-3)** (1 connections) — `docs/SHELTERS.md`
+- **Verification commands (reproducible)** (1 connections) — `docs/SHELTERS.md`
+- **References** (1 connections) — `docs/SHELTERS.md`
 
 ## Relationships
 
-- [GuideAssetRepository](GuideAssetRepository.md) (2 shared connections)
-- [GuideDetailScreen.kt](GuideDetailScreen.kt.md) (2 shared connections)
-- [StozharDatabase](StozharDatabase.md) (1 shared connections)
-- [GuideDomain](GuideDomain.md) (1 shared connections)
-- [.toEntity](toEntity.md) (1 shared connections)
-- [domainLabelRes](domainLabelRes.md) (1 shared connections)
-- [GuidesScreen.kt](GuidesScreen.kt.md) (1 shared connections)
+- [PackUpdateChecker](PackUpdateChecker.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
-- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuideDetailScreen.kt`
+- `docs/SHELTERS.md`
 
 ## Audit Trail
 
-- EXTRACTED: 81 (100%)
+- EXTRACTED: 47 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

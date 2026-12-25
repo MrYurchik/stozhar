@@ -1,10 +1,14 @@
 # build.gradle.kts
 
-> 1 nodes · cohesion 1.00
+> 5 nodes · cohesion 0.40
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `core/zim/build.gradle.kts`
+- **BookmarkManagerAndFontScaleTest** (4 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
+- **BookmarkManagerAndFontScaleTest.kt** (1 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
+- **.`toggle adds new bookmark at top and removes existing`()** (1 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
+- **.`remove leaves other bookmarks untouched`()** (1 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
+- **.`font scale clamps to bounds and steps by 25 percent`()** (1 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
 
 ## Relationships
 
@@ -12,11 +16,11 @@
 
 ## Source Files
 
-- `core/zim/build.gradle.kts`
+- `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/BookmarkManagerAndFontScaleTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
+- EXTRACTED: 8 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

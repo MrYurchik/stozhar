@@ -1,23 +1,33 @@
 # build.gradle.kts
 
-> 1 nodes · cohesion 1.00
+> 10 nodes · cohesion 0.27
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `core/model/build.gradle.kts`
+- **formatAppVersion()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
+- **readAppVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
+- **AppVersion.kt** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
+- **AppVersion** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
+- **AppVersionTest** (3 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
+- **.`formats version name and code`()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
+- **.`formats multi digit version codes`()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
+- **String** (1 connections)
+- **Context** (1 connections)
+- **AppVersionTest.kt** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [water-disinfection.md](water-disinfection.md.md) (2 shared connections)
 
 ## Source Files
 
-- `core/model/build.gradle.kts`
+- `app/src/main/kotlin/ua/stozhar/app/version/AppVersion.kt`
+- `app/src/test/kotlin/ua/stozhar/app/version/AppVersionTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 20 (77%)
+- INFERRED: 6 (23%)
 - AMBIGUOUS: 0 (0%)
 
 ---

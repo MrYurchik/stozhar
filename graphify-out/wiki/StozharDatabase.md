@@ -1,43 +1,55 @@
 # StozharDatabase
 
-> 12 nodes · cohesion 0.26
+> 27 nodes · cohesion 0.12
 
 ## Key Concepts
 
-- **StozharDatabase** (15 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **builder()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **create()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **StozharDatabaseProvider** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDatabaseProvider.kt`
-- **.get()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDatabaseProvider.kt`
-- **StozharDatabase.kt** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **.poiDao()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **.ragChunkDao()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **Context** (2 connections)
-- **String** (2 connections)
-- **StozharDatabaseProvider.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDatabaseProvider.kt`
-- **Context** (1 connections)
+- **AndroidPacksGateway** (17 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **String** (8 connections)
+- **.downloadPack()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **.updatePack()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **.observeDownloads()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **.observeUpdates()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **.isOffline()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **Boolean** (4 connections)
+- **.storageStats()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **PacksStorageSnapshot** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
+- **.storageStats()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
+- **.loadEntries()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **List** (3 connections)
+- **.deletePack()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **PackUpdateResolver** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **.resolveForDownload()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **.resolveForUpdate()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **AndroidPacksGateway.kt** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **Flow** (2 connections)
+- **.isWifiOnly()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **.setWifiOnly()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **.pausePack()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **.resumePack()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **.retryPack()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- **.cancelDownload()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- *... and 2 more nodes in this community*
 
 ## Relationships
 
-- [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
-- [DownloadDao](DownloadDao.md) (1 shared connections)
-- [GuideEntity](GuideEntity.md) (1 shared connections)
-- [RadioFrequencyEntity](RadioFrequencyEntity.md) (1 shared connections)
-- [MapPositionOverlayHolder](MapPositionOverlayHolder.md) (1 shared connections)
-- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
-- [RoomDownloadStore](RoomDownloadStore.md) (1 shared connections)
-- [PoiRepositoryTest](PoiRepositoryTest.md) (1 shared connections)
-- [PoiDao](PoiDao.md) (1 shared connections)
-- [RagChunkDao](RagChunkDao.md) (1 shared connections)
+- [SourceCheckException](SourceCheckException.md) (3 shared connections)
+- [GuideSearchTest](GuideSearchTest.md) (3 shared connections)
+- [StozharThemeTest](StozharThemeTest.md) (2 shared connections)
+- [Shared Domain Contracts](Shared_Domain_Contracts.md) (2 shared connections)
+- [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
+- [build_guide_embeddings.py](build_guide_embeddings.py.md) (1 shared connections)
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDatabaseProvider.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidPacksGateway.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
+- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PacksViewModelTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 44 (100%)
+- EXTRACTED: 99 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

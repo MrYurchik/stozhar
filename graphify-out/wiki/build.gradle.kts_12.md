@@ -1,22 +1,29 @@
 # build.gradle.kts
 
-> 1 nodes · cohesion 1.00
+> 6 nodes · cohesion 0.60
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `feature/map/build.gradle.kts`
+- **OnboardingModels.kt** (10 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **OnboardingMessage** (7 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **NoStorageAvailable** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **Offline** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **StartPartialFailure** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **StartFailed** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [StozharFontScaleTest](StozharFontScaleTest.md) (2 shared connections)
+- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
+- [.toEntity](toEntity.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/map/build.gradle.kts`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
+- EXTRACTED: 25 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

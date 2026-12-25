@@ -1,23 +1,27 @@
 # check.sh
 
-> 2 nodes · cohesion 1.00
+> 6 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **check.sh** (1 connections) — `scripts/check.sh`
-- **check.sh script** (1 connections) — `scripts/check.sh`
+- **ZIM Engine (`:core:zim`)** (6 connections) — `docs/wiki/zim-engine.md`
+- **Dependency and licensing** (1 connections) — `docs/wiki/zim-engine.md`
+- **Public API** (1 connections) — `docs/wiki/zim-engine.md`
+- **Native lifecycle and JNI quirks** (1 connections) — `docs/wiki/zim-engine.md`
+- **Testing** (1 connections) — `docs/wiki/zim-engine.md`
+- **Future integration notes** (1 connections) — `docs/wiki/zim-engine.md`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 
 ## Source Files
 
-- `scripts/check.sh`
+- `docs/wiki/zim-engine.md`
 
 ## Audit Trail
 
-- EXTRACTED: 2 (100%)
+- EXTRACTED: 11 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

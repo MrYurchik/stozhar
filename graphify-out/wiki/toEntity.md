@@ -1,36 +1,29 @@
 # .toEntity
 
-> 13 nodes · cohesion 0.40
+> 7 nodes · cohesion 0.38
 
 ## Key Concepts
 
-- **.toEntity()** (11 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/PoiTagMapper.kt`
-- **PoiTagMapper** (9 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/PoiTagMapper.kt`
-- **String** (8 connections)
-- **Map** (7 connections)
-- **.categoryFromTags()** (6 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/PoiTagMapper.kt`
-- **.displayName()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/PoiTagMapper.kt`
-- **.address()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/PoiTagMapper.kt`
-- **.phone()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/PoiTagMapper.kt`
-- **.openingHours()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/PoiTagMapper.kt`
-- **.tokenSet()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/PoiTagMapper.kt`
-- **.parseTags()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/PoiTagMapper.kt`
-- **PoiTagMapper.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/PoiTagMapper.kt`
-- **Set** (1 connections)
+- **BenchmarkCandidates** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt`
+- **.findByFileName()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt`
+- **BenchmarkModelCandidate** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkModels.kt`
+- **String** (2 connections)
+- **.resolveUrl()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt`
+- **BenchmarkCandidates.kt** (1 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt`
+- **List** (1 connections)
 
 ## Relationships
 
-- [Poi](Poi.md) (2 shared connections)
-- [PoiDao](PoiDao.md) (1 shared connections)
-- [GeoPoint](GeoPoint.md) (1 shared connections)
+- [Development Workflow](Development_Workflow.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/main/kotlin/ua/stozhar/core/database/poi/PoiTagMapper.kt`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkCandidates.kt`
+- `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkModels.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 66 (100%)
+- EXTRACTED: 17 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

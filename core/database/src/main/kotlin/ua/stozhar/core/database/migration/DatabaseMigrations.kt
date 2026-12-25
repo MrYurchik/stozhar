@@ -7,6 +7,7 @@ import androidx.sqlite.execSQL
 import ua.stozhar.core.database.fts.GuideFts5Schema
 import ua.stozhar.core.database.fts.PoiFts5Schema
 import ua.stozhar.core.database.fts.RagChunkFts5Schema
+import ua.stozhar.core.database.fts.SettlementFts5Schema
 
 /**
  * Schema migrations for the Stozhar database.
@@ -128,9 +129,37 @@ object DatabaseMigrations {
             }
         }
 
+    /**
+     * Version 8 adds the `settlements` table and its external content FTS5
+     * index `settlements_fts` (with sync triggers) for offline GeoNames UA
+     * place search (APP-306). Existing tables are untouched.
+     */
+    val MIGRATION_7_8: Migration =
+        object : Migration(VERSION_7, VERSION_8) {
+            override fun migrate(connection: SQLiteConnection) {
+                connection.execSQL(CREATE_SETTLEMENTS_TABLE)
+                SettlementFts5Schema.create(connection)
+                SettlementFts5Schema.rebuild(connection)
+            }
+
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(CREATE_SETTLEMENTS_TABLE)
+                SettlementFts5Schema.create(db)
+                SettlementFts5Schema.rebuild(db)
+            }
+        }
+
     /** Every migration known to the application, in ascending order. */
     val ALL: Array<Migration> =
-        arrayOf(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7)
+        arrayOf(
+            MIGRATION_1_2,
+            MIGRATION_2_3,
+            MIGRATION_3_4,
+            MIGRATION_4_5,
+            MIGRATION_5_6,
+            MIGRATION_6_7,
+            MIGRATION_7_8,
+        )
 
     private const val VERSION_2 = 2
     private const val VERSION_3 = 3
@@ -138,6 +167,21 @@ object DatabaseMigrations {
     private const val VERSION_5 = 5
     private const val VERSION_6 = 6
     private const val VERSION_7 = 7
+    private const val VERSION_8 = 8
+
+    private const val CREATE_SETTLEMENTS_TABLE =
+        "CREATE TABLE IF NOT EXISTS `settlements` (" +
+            "`id` INTEGER NOT NULL, " +
+            "`name` TEXT NOT NULL, " +
+            "`asciiName` TEXT NOT NULL, " +
+            "`searchText` TEXT NOT NULL, " +
+            "`latitude` REAL NOT NULL, " +
+            "`longitude` REAL NOT NULL, " +
+            "`featureCode` TEXT NOT NULL, " +
+            "`admin1Code` TEXT NOT NULL, " +
+            "`population` INTEGER NOT NULL, " +
+            "`sourceId` TEXT NOT NULL, " +
+            "PRIMARY KEY(`id`))"
 
     private const val CREATE_SHELTERS_TABLE =
         "CREATE TABLE IF NOT EXISTS `shelters` (" +

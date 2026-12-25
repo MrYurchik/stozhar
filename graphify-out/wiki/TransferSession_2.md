@@ -2,7 +2,7 @@
 
 > God node · 38 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 
-**Community:** [TransferSession](TransferSession.md)
+**Community:** [PoiRepositoryTest](PoiRepositoryTest.md)
 
 ## Connections by Relation
 
@@ -39,8 +39,8 @@
 - .retryOrFail() `EXTRACTED`
 - .install() `EXTRACTED`
 - .newSession() `EXTRACTED`
-- .pauseResult() `EXTRACTED`
 - .verifyAndInstall() `EXTRACTED`
+- .pauseResult() `EXTRACTED`
 - File `EXTRACTED`
 
 ---

@@ -1,36 +1,57 @@
 # OfflineReaderResponse
 
-> 11 nodes · cohesion 0.45
+> 49 nodes · cohesion 0.06
 
 ## Key Concepts
 
-- **OfflineReaderResponse** (9 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **OfflineReaderRequestHandler** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **.loadArchiveResource()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **OfflineReaderRequestHandler.kt** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **.handle()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **Document** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **.rejectNonArchiveUrl()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **HttpError** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **Resource** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
-- **String** (3 connections)
-- **PassThrough** (2 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
+- **PacksViewModel** (26 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- **GuidesViewModel** (12 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **String** (7 connections)
+- **ViewModel** (5 connections)
+- **.refreshStorageSnapshot()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- **.applyActionResult()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- **.syncGuides()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **.create()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **.create()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **GuidesViewModel.kt** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **.handleSyncError()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **Factory** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **ViewModelProvider** (3 connections)
+- **Factory** (3 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- **.downloadPack()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- **.pausePack()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- **.cancelDownload()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- **.updatePack()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- **factory()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- **.onSearchQueryChange()** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **.onRetry()** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- **PacksViewModel.kt** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- **.retryLoad()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- **.refreshEnvironment()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- **.setWifiOnly()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
+- *... and 24 more nodes in this community*
 
 ## Relationships
 
-- [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (4 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
-- [.newHandler](newHandler.md) (1 shared connections)
-- [LibraryViewModel](LibraryViewModel.md) (1 shared connections)
+- [RagChunkDao](RagChunkDao.md) (3 shared connections)
+- [LibraryResource](LibraryResource.md) (3 shared connections)
+- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- [.toEntity](toEntity.md) (1 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
+- [CpuInfoParserTest](CpuInfoParserTest.md) (1 shared connections)
+- [Shared Domain Contracts](Shared_Domain_Contracts.md) (1 shared connections)
+- [GuideSearchTest](GuideSearchTest.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/OfflineReaderRequestHandler.kt`
+- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksViewModel.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 57 (98%)
-- INFERRED: 1 (2%)
+- EXTRACTED: 144 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

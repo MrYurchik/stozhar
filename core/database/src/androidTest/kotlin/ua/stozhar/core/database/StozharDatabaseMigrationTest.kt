@@ -321,6 +321,56 @@ class StozharDatabaseMigrationTest {
         }
     }
 
+    @Test
+    fun migration7To8CreatesSettlementsTableAndFts5Index() {
+        helper.createDatabase(7).apply {
+            execSQL(
+                "INSERT INTO shelters (id, name, kind, latitude, longitude, address, phone, workingHours, " +
+                    "capacity, areaSqm, access24h, accessible, sourceId, sourcePublisher, sourceUrl, " +
+                    "datasetDate, isStale, isMonitoringSnapshot, mergedSourceIds) VALUES (" +
+                    "'kyiv-shelters:7', 'Укриття 7', 'SIMPLE_SHELTER', 50.4501, 30.5234, " +
+                    "'вул. Хрещатик, 7', NULL, NULL, 100, NULL, 1, NULL, 'kyiv-shelters', " +
+                    "'Kyiv City State Administration', " +
+                    "'https://data.gov.ua/dataset/16026e7a-65dc-48cb-98ec-51fd702b8ef8', " +
+                    "'2026-12-23', 0, 0, '')",
+            )
+            close()
+        }
+
+        val migrated =
+            helper.runMigrationsAndValidate(
+                StozharDatabase.VERSION,
+                DatabaseMigrations.ALL.toList(),
+            )
+
+        migrated.prepare("SELECT name FROM shelters WHERE id = ?").use { statement ->
+            statement.bindText(1, "kyiv-shelters:7")
+            assertTrue("Expected the shelter row to survive migration", statement.step())
+            assertEquals("Укриття 7", statement.getText(0))
+        }
+
+        migrated.execSQL(
+            "INSERT INTO settlements (id, name, asciiName, searchText, latitude, longitude, " +
+                "featureCode, admin1Code, population, sourceId) VALUES (" +
+                "707500, 'Кам’янець-Подільський', 'Kamyanets-Podilskyy', " +
+                "'камянець подільський kamyanets podilskyy', 48.68056, 26.58056, " +
+                "'PPLA2', '09', 97908, 'geonames_ua')",
+        )
+
+        migrated
+            .prepare(
+                "SELECT settlements.id, settlements.name FROM settlements " +
+                    "JOIN settlements_fts ON settlements_fts.rowid = settlements.rowid " +
+                    "WHERE settlements_fts MATCH ?",
+            ).use { statement ->
+                statement.bindText(1, "\"камянець\"*")
+                assertTrue("Expected an FTS5 match in settlements_fts", statement.step())
+                assertEquals(707500L, statement.getLong(0))
+                assertEquals("Кам’янець-Подільський", statement.getText(1))
+                assertFalse("Expected a single FTS5 match", statement.step())
+            }
+    }
+
     private fun androidx.sqlite.SQLiteConnection.queryFirstId(
         match: String,
         expected: (String) -> Boolean,

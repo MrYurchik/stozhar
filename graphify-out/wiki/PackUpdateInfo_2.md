@@ -2,7 +2,7 @@
 
 > God node · 63 connections · `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
 
-**Community:** [PackUpdateInfo](PackUpdateInfo.md)
+**Community:** [SourceCheckException](SourceCheckException.md)
 
 ## Connections by Relation
 
@@ -23,7 +23,7 @@
 - .`toDownloadSpec returns null when required fields are missing`() `INFERRED`
 
 ### contains
-- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) `EXTRACTED`
+- PackUpdateInfo.kt `EXTRACTED`
 
 ### method
 - .toDownloadSpec() `EXTRACTED`
