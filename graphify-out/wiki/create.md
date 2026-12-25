@@ -35,14 +35,14 @@
 
 - [ReportFormatterTest](ReportFormatterTest.md) (8 shared connections)
 - [GuideFts5Schema](GuideFts5Schema.md) (7 shared connections)
-- [DeviceProfile](DeviceProfile.md) (5 shared connections)
-- [SourceVersion](SourceVersion.md) (3 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (5 shared connections)
+- [SourceCheckException](SourceCheckException.md) (3 shared connections)
 - [Task statuses](Task_statuses.md) (2 shared connections)
 - [SensitiveDataFilterTest](SensitiveDataFilterTest.md) (1 shared connections)
 - [RollingLogFile](RollingLogFile.md) (1 shared connections)
 - [PackType](PackType.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
-- [Community 262](Community_262.md) (1 shared connections)
+- [.run](run.md) (1 shared connections)
+- [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (1 shared connections)
 - [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
 - [Shared Domain Contracts](Shared_Domain_Contracts.md) (1 shared connections)
 

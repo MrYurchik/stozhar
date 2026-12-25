@@ -19,7 +19,7 @@
 ## Relationships
 
 - [build.gradle.kts](build.gradle.kts.md) (5 shared connections)
-- [ofOrNull](ofOrNull.md) (1 shared connections)
+- [RadioDirectoryRepository](RadioDirectoryRepository.md) (1 shared connections)
 
 ## Source Files
 

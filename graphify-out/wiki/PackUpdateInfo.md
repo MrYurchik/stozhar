@@ -4,22 +4,22 @@
 
 ## Key Concepts
 
-- **index.md** (26 connections) — `docs/wiki/index.md`
-- **architecture.md** (21 connections) — `docs/wiki/architecture.md`
+- **index.md** (27 connections) — `docs/wiki/index.md`
+- **architecture.md** (22 connections) — `docs/wiki/architecture.md`
 - **ui-shell.md** (11 connections) — `docs/wiki/ui-shell.md`
 - **workflow.md** (11 connections) — `docs/wiki/workflow.md`
 - **domain-model.md** (9 connections) — `docs/wiki/domain-model.md`
+- **tools-compass.md** (9 connections) — `docs/wiki/tools-compass.md`
+- **tools-flashlight.md** (9 connections) — `docs/wiki/tools-flashlight.md`
 - **AGENTS.md** (8 connections) — `AGENTS.md`
-- **tools-compass.md** (8 connections) — `docs/wiki/tools-compass.md`
-- **tools-flashlight.md** (8 connections) — `docs/wiki/tools-flashlight.md`
 - **downloads-module.md** (7 connections) — `docs/wiki/downloads-module.md`
 - **map-module.md** (7 connections) — `docs/wiki/map-module.md`
 - **sources-module.md** (7 connections) — `docs/wiki/sources-module.md`
 - **owner-build.md** (6 connections) — `docs/wiki/owner-build.md`
+- **graphify.md** (5 connections) — `docs/wiki/graphify.md`
 - **packs-screen.md** (5 connections) — `docs/wiki/packs-screen.md`
 - **STATUS.md** (4 connections) — `docs/STATUS.md`
 - **device-profile.md** (4 connections) — `docs/wiki/device-profile.md`
-- **graphify.md** (4 connections) — `docs/wiki/graphify.md`
 - **Stozhar LLM Wiki — Index** (4 connections) — `docs/wiki/index.md`
 - **library-screen.md** (4 connections) — `docs/wiki/library-screen.md`
 - **zim-engine.md** (4 connections) — `docs/wiki/zim-engine.md`
@@ -38,7 +38,7 @@
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
 - [MapsforgePoiPackReader](MapsforgePoiPackReader.md) (1 shared connections)
-- [DownloadStore](DownloadStore.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 - [Device Capability Profiler](Device_Capability_Profiler.md) (1 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 
@@ -65,7 +65,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 161 (100%)
+- EXTRACTED: 166 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

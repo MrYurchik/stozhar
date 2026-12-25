@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `feature/tools/build.gradle.kts`
+- **build.gradle.kts** (1 connections) — `feature/tools/build.gradle.kts`
 
 ## Relationships
 
@@ -16,7 +16,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
+- EXTRACTED: 1 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

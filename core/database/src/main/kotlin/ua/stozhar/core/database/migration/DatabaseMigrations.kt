@@ -69,12 +69,50 @@ object DatabaseMigrations {
             }
         }
 
+    /**
+     * Version 5 adds the `radio_frequencies` table that stores the offline
+     * Ukrainian Radio frequency directory (APP-505). Existing tables are
+     * untouched; the rows are filled from the bundled asset on first open.
+     */
+    val MIGRATION_4_5: Migration =
+        object : Migration(VERSION_4, VERSION_5) {
+            override fun migrate(connection: SQLiteConnection) {
+                connection.execSQL(CREATE_RADIO_FREQUENCIES_TABLE)
+            }
+
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(CREATE_RADIO_FREQUENCIES_TABLE)
+            }
+        }
+
     /** Every migration known to the application, in ascending order. */
-    val ALL: Array<Migration> = arrayOf(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4)
+    val ALL: Array<Migration> = arrayOf(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5)
 
     private const val VERSION_2 = 2
     private const val VERSION_3 = 3
     private const val VERSION_4 = 4
+    private const val VERSION_5 = 5
+
+    private const val CREATE_RADIO_FREQUENCIES_TABLE =
+        "CREATE TABLE IF NOT EXISTS `radio_frequencies` (" +
+            "`id` TEXT NOT NULL, " +
+            "`oblastId` TEXT NOT NULL, " +
+            "`oblastName` TEXT NOT NULL, " +
+            "`oblastOrder` INTEGER NOT NULL, " +
+            "`channelId` TEXT NOT NULL, " +
+            "`channelName` TEXT NOT NULL, " +
+            "`settlement` TEXT NOT NULL, " +
+            "`frequencyMhz` REAL NOT NULL, " +
+            "`isOblastCenter` INTEGER NOT NULL, " +
+            "`note` TEXT, " +
+            "`sortOrder` INTEGER NOT NULL, " +
+            "`sourcePublisher` TEXT NOT NULL, " +
+            "`sourceUrl` TEXT NOT NULL, " +
+            "`sourcePublishedAt` TEXT NOT NULL, " +
+            "`sourceModifiedAt` TEXT NOT NULL, " +
+            "`retrievedAt` TEXT NOT NULL, " +
+            "`sourceSnapshotSha256` TEXT NOT NULL, " +
+            "PRIMARY KEY(`id`))"
 
     private const val CREATE_GUIDES_TABLE =
         "CREATE TABLE IF NOT EXISTS `guides` (" +

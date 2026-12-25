@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **.run()** (16 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **.run()** (17 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **.persistOutcome()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunner.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunOutcome** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
@@ -24,10 +24,10 @@
 ## Relationships
 
 - [BenchmarkMetrics](BenchmarkMetrics.md) (5 shared connections)
-- [DeviceProfile](DeviceProfile.md) (4 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (4 shared connections)
 - [GuideContentBlock](GuideContentBlock.md) (2 shared connections)
 - [PoiRepositoryTest](PoiRepositoryTest.md) (2 shared connections)
-- [NearestPoiSearchTest](NearestPoiSearchTest.md) (1 shared connections)
+- [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)
 - [GuidesNavigationTest](GuidesNavigationTest.md) (1 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
 - [PoiTagMapperTest](PoiTagMapperTest.md) (1 shared connections)
@@ -40,8 +40,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 78 (93%)
-- INFERRED: 6 (7%)
+- EXTRACTED: 78 (92%)
+- INFERRED: 7 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

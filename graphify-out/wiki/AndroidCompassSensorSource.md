@@ -35,12 +35,12 @@
 
 - [BenchmarkMetrics](BenchmarkMetrics.md) (4 shared connections)
 - [OnboardingGateway](OnboardingGateway.md) (4 shared connections)
-- [DeviceProfile](DeviceProfile.md) (4 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (4 shared connections)
 - [PoiRepositoryTest](PoiRepositoryTest.md) (3 shared connections)
 - [.nearest](nearest.md) (2 shared connections)
 - [__init__.py](__init__.py.md) (2 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
-- [Community 262](Community_262.md) (1 shared connections)
+- [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (1 shared connections)
 - [StozharDestinationTest](StozharDestinationTest.md) (1 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
 

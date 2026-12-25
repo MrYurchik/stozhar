@@ -1,14 +1,12 @@
 # PauseControl
 
-> 8 nodes · cohesion 0.25
+> 6 nodes · cohesion 0.25
 
 ## Key Concepts
 
 - **GenerateGuideAssetsTask** (7 connections) — `feature/guides/build.gradle.kts`
+- **DefaultTask** (2 connections)
 - **build.gradle.kts** (1 connections) — `feature/guides/build.gradle.kts`
-- **DefaultTask** (1 connections)
-- **DirectoryProperty** (1 connections)
-- **RegularFileProperty** (1 connections)
 - **Property** (1 connections)
 - **String** (1 connections)
 - **.generate()** (1 connections) — `feature/guides/build.gradle.kts`
@@ -23,7 +21,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 14 (100%)
+- EXTRACTED: 13 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

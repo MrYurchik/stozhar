@@ -29,8 +29,8 @@
 
 ## Relationships
 
-- [DeviceProfileTest](DeviceProfileTest.md) (5 shared connections)
-- [ofOrNull](ofOrNull.md) (2 shared connections)
+- [DeviceProfile](DeviceProfile.md) (5 shared connections)
+- [RadioDirectoryRepository](RadioDirectoryRepository.md) (2 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
 - [CpuInfoParser](CpuInfoParser.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)

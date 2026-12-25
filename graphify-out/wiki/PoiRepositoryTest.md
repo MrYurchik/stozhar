@@ -24,11 +24,11 @@
 - **.retryOrFail()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.handleResponse()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.pumpBody()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
+- **StozharDatabaseMigrationTest** (8 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt`
 - **.install()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **AttemptOutcome** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.prepare()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.partSize()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
-- **.reportedDownloaded()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - *... and 67 more nodes in this community*
 
 ## Relationships
@@ -38,7 +38,7 @@
 - [StozharBottomBar](StozharBottomBar.md) (3 shared connections)
 - [GuideDomainTest](GuideDomainTest.md) (2 shared connections)
 - [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (2 shared connections)
-- [NearestPoiSearchTest](NearestPoiSearchTest.md) (2 shared connections)
+- [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (2 shared connections)
 - [BenchmarkMetrics](BenchmarkMetrics.md) (1 shared connections)
 
 ## Source Files
@@ -51,7 +51,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 552 (99%)
+- EXTRACTED: 553 (99%)
 - INFERRED: 7 (1%)
 - AMBIGUOUS: 0 (0%)
 

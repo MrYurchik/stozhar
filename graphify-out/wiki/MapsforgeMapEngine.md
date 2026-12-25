@@ -1,47 +1,45 @@
 # MapsforgeMapEngine
 
-> 25 nodes · cohesion 0.23
+> 16 nodes · cohesion 0.25
 
 ## Key Concepts
 
-- **setup.sh** (24 connections) — `scripts/setup.sh`
-- **main()** (15 connections) — `scripts/setup.sh`
-- **info()** (12 connections) — `scripts/setup.sh`
-- **die()** (12 connections) — `scripts/setup.sh`
-- **download_verified()** (6 connections) — `scripts/setup.sh`
-- **install_cmdline_tools()** (6 connections) — `scripts/setup.sh`
-- **install_jdk()** (5 connections) — `scripts/setup.sh`
-- **install_android_sdk_packages()** (5 connections) — `scripts/setup.sh`
-- **verify_android_sdk_pins()** (5 connections) — `scripts/setup.sh`
-- **create_avd()** (5 connections) — `scripts/setup.sh`
-- **verify_emulator_boot()** (5 connections) — `scripts/setup.sh`
-- **warn()** (4 connections) — `scripts/setup.sh`
-- **assert_contains()** (4 connections) — `scripts/setup.sh`
-- **preflight()** (4 connections) — `scripts/setup.sh`
-- **parse_args()** (4 connections) — `scripts/setup.sh`
-- **android_sdk_install()** (3 connections) — `scripts/setup.sh`
-- **write_env_file()** (3 connections) — `scripts/setup.sh`
-- **write_local_properties()** (3 connections) — `scripts/setup.sh`
-- **setup.sh script** (2 connections) — `scripts/setup.sh`
-- **usage()** (2 connections) — `scripts/setup.sh`
-- **set_ini_value()** (2 connections) — `scripts/setup.sh`
-- **print_summary()** (2 connections) — `scripts/setup.sh`
-- **cleanup()** (1 connections) — `scripts/setup.sh`
-- **sha256_of()** (1 connections) — `scripts/setup.sh`
-- **pick_emulator_port()** (1 connections) — `scripts/setup.sh`
+- **HuggingFaceAdapter** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **.check()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **HuggingFaceEntry** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **.fetchJson()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **.treeUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **.resolveUrl()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **HuggingFaceAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **HttpUrl** (4 connections)
+- **String** (4 connections)
+- **.revisionUrl()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **.parseIsoInstant()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **T** (1 connections)
+- **Instant** (1 connections)
+- **RevisionDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **TreeItemDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- **LfsDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [Task statuses](Task_statuses.md) (4 shared connections)
+- [RollingLogFile](RollingLogFile.md) (3 shared connections)
+- [ReportFormatterTest](ReportFormatterTest.md) (2 shared connections)
+- [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (1 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
+- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
+- [create](create.md) (1 shared connections)
 
 ## Source Files
 
-- `scripts/setup.sh`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/HuggingFaceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 136 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 70 (96%)
+- INFERRED: 3 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

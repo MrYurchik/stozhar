@@ -41,6 +41,7 @@ human-and-agent-readable companion to the machine-generated knowledge graph in
 | [tools-flashlight.md](tools-flashlight.md) | `:feature:tools` offline flashlight, ITU SOS Morse timing, lifecycle-safe torch control and `ToolsScreen` tab host | Working on the Tools tab, flashlight, SOS signaling or CameraManager torch |
 | [tools-coordinates.md](tools-coordinates.md) | `:core:model` & `:feature:tools` offline WGS84 <-> MGRS converter with one-tap copy | Working on coordinate conversion, MGRS formatting/parsing or the Tools tab |
 | [tools-battery-saver.md](tools-battery-saver.md) | App-wide battery saver switch: rarer GPS cadence, no navigation animations, local AI disabled, immediate effect | Working on battery saving, GPS cadence, animations or the local AI gate |
+| [tools-radio-directory.md](tools-radio-directory.md) | Offline Ukrainian Radio frequencies by oblast: bundled validated dataset, Room sync, source and dates shown offline | Working on the radio directory, `content/radio`, or Tools tab additions |
 
 ## Graph entry points
 

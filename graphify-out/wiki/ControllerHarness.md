@@ -32,7 +32,7 @@
 - [Task statuses](Task_statuses.md) (7 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (2 shared connections)
 - [GuideIndexParserTest](GuideIndexParserTest.md) (2 shared connections)
-- [Community 262](Community_262.md) (1 shared connections)
+- [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (1 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
 
 ## Source Files

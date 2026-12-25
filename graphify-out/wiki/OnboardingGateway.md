@@ -39,7 +39,7 @@
 - [BenchmarkMetrics](BenchmarkMetrics.md) (1 shared connections)
 - [GuideDomainTest](GuideDomainTest.md) (1 shared connections)
 - [__init__.py](__init__.py.md) (1 shared connections)
-- [DeviceProfile](DeviceProfile.md) (1 shared connections)
+- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
 
 ## Source Files
 
