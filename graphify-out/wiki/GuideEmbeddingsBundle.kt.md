@@ -1,4 +1,4 @@
-# PoiFts5Schema
+# GuideEmbeddingsBundle.kt
 
 > 10 nodes · cohesion 0.44
 

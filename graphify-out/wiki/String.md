@@ -1,4 +1,4 @@
-# ExternalLinkConfirmationDialog
+# String
 
 > 15 nodes · cohesion 0.18
 

@@ -1,4 +1,4 @@
-# DeviceCapabilityProfiler
+# build_guide_embeddings.py
 
 > 24 nodes · cohesion 0.13
 

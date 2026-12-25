@@ -17,7 +17,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (3 shared connections)
+- [SourceVersion](SourceVersion.md) (3 shared connections)
 - [.query](query.md) (1 shared connections)
 
 ## Source Files

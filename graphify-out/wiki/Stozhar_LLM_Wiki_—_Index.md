@@ -25,8 +25,8 @@
 - [.spec](spec.md) (1 shared connections)
 - [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (1 shared connections)
-- [SourceCheckException](SourceCheckException.md) (1 shared connections)
+- [build_guide_embeddings.py](build_guide_embeddings.py.md) (1 shared connections)
+- [SourceVersion](SourceVersion.md) (1 shared connections)
 - [.toEntity](toEntity.md) (1 shared connections)
 
 ## Source Files

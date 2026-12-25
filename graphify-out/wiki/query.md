@@ -22,7 +22,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [SourceVersion](SourceVersion.md) (2 shared connections)
 - [StozharDestinationTest](StozharDestinationTest.md) (1 shared connections)
 - [CompassUiState](CompassUiState.md) (1 shared connections)
 
