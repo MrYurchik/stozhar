@@ -232,8 +232,15 @@ This matches `DownloadRuntime` (`filesDir/packs`) and the
 - **Offline-first updates and deduplication**: On map load, `ShelterRepository`
   reads stored Room rows or imports snapshots cached under
   `<filesDir>/packs/shelters/`. Explicit refresh fetches only allowlisted
-  sources using `If-None-Match` / `If-Modified-Since` and preserves existing
-  offline records when offline or on fetch errors. `ShelterDeduplicator` merges
+  sources using `If-None-Match` / `If-Modified-Since` with a consistent
+  `User-Agent` and a 10 MiB download cap, rejects HTML responses and CKAN
+  `package_show` envelopes before parsing, persists normalized `Last-Modified`
+  dates (`YYYY-MM-DD`), replaces rows atomically inside a Room `@Transaction`,
+  and preserves existing offline records when offline, empty-parsed, or on
+  fetch errors. The ~27.2 MB Ministry barrier-free monitoring GeoJSON is
+  disabled by default (`isEnabledByDefault = false`) until streaming import is
+  implemented. `ShelterDeduplicator` uses a `0.001°` grid cell (>= 68.5 m E-W
+  across Ukraine) and merges
   duplicates within the same kind group (protective/simple/dual-use shelters
   vs Points of Invincibility) when within ~50 m with matching normalized address
   or ~15 m without both addresses, preferring official municipal records over
@@ -249,9 +256,12 @@ This matches `DownloadRuntime` (`filesDir/packs`) and the
   `shelterPanelExpanded` are mutually exclusive; opening either panel hides
   zoom/position controls and suppresses detail cards so nothing overlaps.
 - **Unit tests**: `ShelterSourceRegistryTest`, `ShelterParsersTest`,
-  `ShelterDeduplicatorTest`, `ShelterClustererTest`, and
-  `ShelterLayerControllerTest` verify allowlist exclusions, format parsing,
-  duplicate merging priority, clustering, and controller state transitions.
+  `ShelterDeduplicatorTest`, `ShelterClustererTest`,
+  `ShelterLayerControllerTest`, and `ShelterRepositoryTest` verify allowlist
+  exclusions, direct resource URLs, HTML/CKAN envelope rejection, bounded
+  downloads, transactional replacement, RFC 7231 `Last-Modified`
+  normalization, duplicate merging across the full Ukraine latitude range,
+  clustering, and controller state transitions.
 
 ## See also
 

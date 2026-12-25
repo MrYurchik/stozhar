@@ -159,4 +159,35 @@ class ShelterParsersTest {
         assertEquals("2025-11-12", minResult.first().datasetDate)
         assertEquals(true, minResult.first().accessible)
     }
+
+    @Test(expected = IllegalArgumentException::class)
+    fun rejectsHtmlPayloadBeforeParsing() {
+        val source = ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_LVIV_DUAL_USE)!!
+        ShelterParsers.parse(source, "<!DOCTYPE html><html><body>Just a moment...</body></html>")
+    }
+
+    @Test(expected = IllegalArgumentException::class)
+    fun rejectsCkanPackageShowEnvelopeForZakarpattiaGeoJson() {
+        val source = ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_ZAKARPATTIA_SHELTERS)!!
+        val wrapper = """{"help":"x","success":true,"result":{"resources":[]}}"""
+        ShelterParsers.parse(source, wrapper)
+    }
+
+    @Test
+    fun resolvesLatestHttpsCkanResourceUrl() {
+        val raw =
+            """
+            {
+              "success": true,
+              "result": {
+                "resources": [
+                  {"format": "GeoJSON", "url": "https://example.org/old.geojson", "last_modified": "2024-01-01"},
+                  {"format": "GeoJSON", "url": "https://example.org/new.geojson", "last_modified": "2026-05-01"},
+                  {"format": "PDF", "url": "https://example.org/doc.pdf", "last_modified": "2026-06-01"}
+                ]
+              }
+            }
+            """.trimIndent()
+        assertEquals("https://example.org/new.geojson", ShelterParsers.resolveCkanResourceUrl(raw))
+    }
 }

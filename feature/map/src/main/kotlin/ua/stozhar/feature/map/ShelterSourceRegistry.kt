@@ -92,8 +92,8 @@ object ShelterSourceRegistry {
                 license = LICENSE_CC_BY,
                 pageUrl = "https://opendata.city-adm.lviv.ua/dataset/sporudy-podviynoho-pryznachennia-lvivska-mtg",
                 downloadUrl =
-                    "https://opendata.city-adm.lviv.ua/dataset/" +
-                        "sporudy-podviynoho-pryznachennia-lvivska-mtg",
+                    "https://opendata.city-adm.lviv.ua/dataset/513062e9-7962-4bc6-b973-970092eb9521/" +
+                        "resource/ea0a9269-c05d-40bd-81f5-0cafb3e3f476/download/shelters.csv",
                 format = ShelterSourceFormat.LVIV_DUAL_USE_CSV,
                 priority = ShelterSourcePriority.MUNICIPAL,
                 defaultDatasetDate = "2026-10-30",
@@ -105,7 +105,9 @@ object ShelterSourceRegistry {
                 publisher = "Chernivtsi Regional State Administration",
                 license = LICENSE_CC_BY_4,
                 pageUrl = "https://data.gov.ua/dataset/538d77ae-f0ed-461e-8f35-ed910ea8094a",
-                downloadUrl = "https://data.gov.ua/dataset/538d77ae-f0ed-461e-8f35-ed910ea8094a",
+                downloadUrl =
+                    "https://data.gov.ua/dataset/ff20d3d8-d384-4230-bbd2-a6623711cb7b/" +
+                        "resource/c7b1bad9-3b4e-4f8b-a2f4-4757ebf2e6de/download/pointinvincibility.json",
                 format = ShelterSourceFormat.CHERNIVTSI_JSON,
                 priority = ShelterSourcePriority.MUNICIPAL,
                 defaultDatasetDate = "2026-08-26",
@@ -117,8 +119,8 @@ object ShelterSourceRegistry {
                 license = LICENSE_CC_BY_4,
                 pageUrl = "https://data.carpathia.gov.ua/dataset/a5d41e84-071a-4841-b23d-c69da873e6cc",
                 downloadUrl =
-                    "https://data.carpathia.gov.ua/api/3/action/package_show?id=" +
-                        "a5d41e84-071a-4841-b23d-c69da873e6cc",
+                    "https://testdata.carpathia.gov.ua/dataset/f9a3dd3a-0204-490d-b6e0-013ddecfcc4c/" +
+                        "resource/07b0c2e9-6456-4096-ba67-09e230f68fe1/download/transcarpathianbombshelters.geojson",
                 format = ShelterSourceFormat.ZAKARPATTIA_GEOJSON,
                 priority = ShelterSourcePriority.MUNICIPAL,
                 defaultDatasetDate = "2024-06-20",
@@ -137,6 +139,9 @@ object ShelterSourceRegistry {
                 priority = ShelterSourcePriority.MINISTRY_MONITORING,
                 defaultDatasetDate = "2025-12-24",
                 isMonitoringSnapshot = true,
+                // Live Content-Length is 27,188,175 B (~27.2 MB); disabled by default until
+                // streaming import is implemented so refreshFromAllowlist() cannot OOM devices.
+                isEnabledByDefault = false,
             ),
         )
 

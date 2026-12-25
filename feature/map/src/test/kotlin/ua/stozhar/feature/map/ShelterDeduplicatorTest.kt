@@ -96,4 +96,25 @@ class ShelterDeduplicatorTest {
         assertEquals(2, result.shelters.size)
         assertTrue(result.mergedDuplicateCount == 0)
     }
+
+    @Test
+    fun mergesKyivLatitudeBoundaryPairAcrossPreviousTwoCellGap() {
+        val first =
+            Shelter(
+                id = "kyiv-shelters:a",
+                name = "A",
+                kind = ShelterKind.SIMPLE_SHELTER,
+                location = GeoPoint(50.45, 30.000599),
+                address = "вул. Хрещатик, 1",
+                sourceId = ShelterSourceRegistry.ID_KYIV_SHELTERS,
+                sourcePublisher = "Kyiv",
+                sourceUrl = "https://data.gov.ua/dataset/16026e7a-65dc-48cb-98ec-51fd702b8ef8",
+                datasetDate = "2026-12-23",
+            )
+        val second = first.copy(id = "kyiv-shelters:b", location = GeoPoint(50.45, 30.001201))
+
+        val result = ShelterDeduplicator.deduplicate(listOf(first, second))
+        assertEquals(1, result.shelters.size)
+        assertEquals(1, result.mergedDuplicateCount)
+    }
 }

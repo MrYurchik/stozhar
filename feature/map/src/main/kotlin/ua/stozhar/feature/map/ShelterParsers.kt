@@ -31,6 +31,8 @@ object ShelterParsers {
     private const val MAX_LON = 180.0
     private const val MIN_GEOJSON_COORDS = 2
     private const val DEFAULT_DATE_LENGTH = 10
+    private const val HTML_PREFIX_LENGTH = 64
+    private val DEFAULT_CKAN_FORMATS = setOf("geojson", "json", "csv")
     private val json = Json { ignoreUnknownKeys = true }
 
     /** Parses [raw] according to [source]'s declared format. */
@@ -40,6 +42,7 @@ object ShelterParsers {
         datasetDate: String = source.defaultDatasetDate,
     ): List<Shelter> {
         if (raw.isBlank()) return emptyList()
+        require(!looksLikeHtml(raw)) { "HTML payload is not valid shelter data for ${source.id}" }
         return when (source.format) {
             ShelterSourceFormat.ARCGIS_JSON -> parseArcGis(source, raw, datasetDate)
             ShelterSourceFormat.LVIV_PROTECTIVE_CSV -> parseLvivProtectiveCsv(source, raw, datasetDate)
@@ -49,6 +52,53 @@ object ShelterParsers {
             ShelterSourceFormat.ZAKARPATTIA_GEOJSON -> parseZakarpattiaGeoJson(source, raw, datasetDate)
             ShelterSourceFormat.MINISTRY_GEOJSON -> parseMinistryGeoJson(source, raw, datasetDate)
         }
+    }
+
+    /** Returns true when [raw] starts like an HTML document rather than structured data. */
+    fun looksLikeHtml(raw: String): Boolean {
+        val prefix =
+            raw
+                .removePrefix("\uFEFF")
+                .trimStart()
+                .take(HTML_PREFIX_LENGTH)
+                .lowercase()
+        return prefix.startsWith("<!doctype html") ||
+            prefix.startsWith("<html") ||
+            prefix.startsWith("<head")
+    }
+
+    /** Returns true when [contentType] indicates an HTML/XHTML response. */
+    fun isHtmlContentType(contentType: String?): Boolean {
+        val normalized =
+            contentType
+                ?.substringBefore(';')
+                ?.trim()
+                ?.lowercase()
+                .orEmpty()
+        return normalized == "text/html" || normalized == "application/xhtml+xml"
+    }
+
+    /**
+     * Extracts a direct machine-readable resource URL from a CKAN `package_show`
+     * wrapper if [raw] matches that envelope, otherwise returns `null`.
+     */
+    internal fun resolveCkanResourceUrl(
+        raw: String,
+        preferredFormats: Set<String> = DEFAULT_CKAN_FORMATS,
+    ): String? {
+        val root = runCatching { json.parseToJsonElement(raw) as? JsonObject }.getOrNull()
+        val resources = (root?.get("result") as? JsonObject)?.get("resources") as? JsonArray
+        return resources
+            ?.mapNotNull { element ->
+                val obj = element as? JsonObject ?: return@mapNotNull null
+                val url = obj.str("url")?.takeIf { it.startsWith("https://") } ?: return@mapNotNull null
+                val format = obj.str("format")?.lowercase().orEmpty()
+                val modified = obj.str("last_modified") ?: obj.str("created") ?: ""
+                Triple(url, format, modified)
+            }?.filter { (_, format, _) -> format in preferredFormats }
+            ?.sortedByDescending { (_, _, modified) -> modified }
+            ?.firstOrNull()
+            ?.first
     }
 
     private fun parseArcGis(
@@ -245,6 +295,8 @@ object ShelterParsers {
         datasetDate: String,
     ): List<Shelter> {
         val root = json.parseToJsonElement(raw).jsonObject
+        val isCkanEnvelope = root["result"] is JsonObject && root["success"] != null
+        require(!isCkanEnvelope) { "CKAN package_show envelope is not a GeoJSON FeatureCollection" }
         val features = root["features"]?.jsonArray ?: return emptyList()
         return features.mapIndexedNotNull { index, element ->
             val obj = element.jsonObject

@@ -61,6 +61,7 @@ data class ShelterSource(
     val isStale: Boolean = false,
     val isMonitoringSnapshot: Boolean = false,
     val requiresBrowserUserAgent: Boolean = false,
+    val isEnabledByDefault: Boolean = true,
 ) {
     init {
         require(id.isNotBlank()) { "Shelter source id must not be blank" }

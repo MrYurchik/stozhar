@@ -28,7 +28,10 @@ data class ShelterDeduplicationResult(
  * filled from the duplicate, and all contributing source ids are preserved.
  */
 object ShelterDeduplicator {
-    private const val CELL_DEGREES = 0.0006
+    // 0.001 deg longitude is >= 68.5 m E-W across Ukraine (44.5N–52.0N) and ~111 m N-S,
+    // strictly exceeding ShelterDefaults.DEDUPE_DISTANCE_METERS (50.0 m) so the -1..1
+    // neighborhood always contains every pair within merge range.
+    private const val CELL_DEGREES = 0.001
     private val WHITESPACE_REGEX = Regex("\\s+")
     private val PUNCTUATION_REGEX = Regex("[^\\p{L}\\p{N}\\s]")
     private val STREET_PREFIX_TOKENS =

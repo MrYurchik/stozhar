@@ -33,11 +33,17 @@ object ShelterDefaults {
     /** Number of shelter rows written per database batch during import. */
     const val IMPORT_CHUNK_SIZE: Int = 500
 
+    /** Hard download cap (10 MiB) to prevent OOM when reading remote payloads into memory. */
+    const val MAX_DOWNLOAD_BYTES: Long = 10L * 1024L * 1024L
+
     /** Max distance in meters to consider two records with matching address as duplicates. */
     const val DEDUPE_DISTANCE_METERS: Double = 50.0
 
     /** Tight distance in meters to merge duplicates even when one record has no address. */
     const val DEDUPE_STRICT_DISTANCE_METERS: Double = 15.0
+
+    /** Descriptive User-Agent sent for portals that do not require a desktop browser UA. */
+    const val APP_USER_AGENT: String = "Stozhar/1.0 (Android; offline survival map)"
 
     /** Desktop browser User-Agent required by Lviv and Kyiv open-data portals (403 on bare UA). */
     const val BROWSER_USER_AGENT: String =

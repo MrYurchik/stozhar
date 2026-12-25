@@ -2,6 +2,7 @@ package ua.stozhar.core.database.dao
 
 import androidx.room.Dao
 import androidx.room.Query
+import androidx.room.Transaction
 import androidx.room.Upsert
 import ua.stozhar.core.database.entity.ShelterEntity
 import ua.stozhar.core.database.entity.ShelterSyncStateEntity
@@ -29,6 +30,20 @@ interface ShelterDao {
 
     @Query("DELETE FROM shelters WHERE sourceId = :sourceId")
     suspend fun deleteBySource(sourceId: String)
+
+    /**
+     * Atomically replaces all stored shelter rows in a single Room transaction.
+     */
+    @Transaction
+    suspend fun replaceAll(
+        shelters: List<ShelterEntity>,
+        chunkSize: Int = DEFAULT_REPLACE_CHUNK_SIZE,
+    ) {
+        deleteAll()
+        shelters.chunked(chunkSize).forEach { chunk ->
+            upsertAll(chunk)
+        }
+    }
 
     /**
      * Returns stored shelters inside the WGS84 bounding box whose kind is one
@@ -64,4 +79,8 @@ interface ShelterDao {
 
     @Query("SELECT * FROM shelter_sync_state ORDER BY sourceId")
     suspend fun getSyncStates(): List<ShelterSyncStateEntity>
+
+    companion object {
+        const val DEFAULT_REPLACE_CHUNK_SIZE: Int = 500
+    }
 }

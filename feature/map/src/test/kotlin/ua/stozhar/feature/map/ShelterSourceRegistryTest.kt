@@ -56,10 +56,23 @@ class ShelterSourceRegistryTest {
         val ministry = ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_MININFRA_BARRIER_FREE)
         assertNotNull(ministry)
         assertTrue(ministry!!.isMonitoringSnapshot)
+        assertFalse(ministry.isEnabledByDefault)
         assertEquals(ShelterSourcePriority.MINISTRY_MONITORING, ministry.priority)
 
         val lvivSimple = ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_LVIV_SIMPLE)
         assertNotNull(lvivSimple)
         assertTrue(lvivSimple!!.requiresBrowserUserAgent)
+        assertTrue(lvivSimple.isEnabledByDefault)
+
+        val lvivDual = ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_LVIV_DUAL_USE)
+        assertNotNull(lvivDual)
+        assertTrue(lvivDual!!.downloadUrl.endsWith(".csv"))
+
+        val chernivtsi = ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_CHERNIVTSI_INVINCIBILITY)
+        assertNotNull(chernivtsi)
+        assertTrue(chernivtsi!!.downloadUrl.endsWith(".json"))
+
+        assertTrue(zakarpattia.downloadUrl.endsWith(".geojson"))
+        assertFalse("package_show" in zakarpattia.downloadUrl)
     }
 }
