@@ -1,28 +1,23 @@
 # build.gradle.kts
 
-> 5 nodes · cohesion 0.40
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **.onCreate()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **MainActivity** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **MainActivity.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
-- **ComponentActivity** (1 connections)
-- **Bundle** (1 connections)
+- **build.gradle.kts** (0 connections) — `core/database/build.gradle.kts`
 
 ## Relationships
 
-- [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
-- [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/MainActivity.kt`
+- `core/database/build.gradle.kts`
 
 ## Audit Trail
 
-- EXTRACTED: 8 (80%)
-- INFERRED: 2 (20%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

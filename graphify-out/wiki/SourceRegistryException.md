@@ -1,31 +1,38 @@
 # SourceRegistryException
 
-> 9 nodes · cohesion 0.22
+> 11 nodes · cohesion 0.35
 
 ## Key Concepts
 
-- **Алгоритм дій під час обстрілів** (5 connections) — `content/guides/guides/shelling-safety.md`
-- **shelling-safety.md** (4 connections) — `content/guides/guides/shelling-safety.md`
-- **Види обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
-- **Правила поведінки під час обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
-- **У приміщенні** (1 connections) — `content/guides/guides/shelling-safety.md`
-- **У транспорті** (1 connections) — `content/guides/guides/shelling-safety.md`
-- **На вулиці** (1 connections) — `content/guides/guides/shelling-safety.md`
-- **Дії після обстрілів** (1 connections) — `content/guides/guides/shelling-safety.md`
-- **Чого не можна робити під час обстрілів та бомбардувань** (1 connections) — `content/guides/guides/shelling-safety.md`
+- **SourceRegistryException** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- **.parse()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **.requireUnique()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **SourceRegistryParser** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **.decode()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **String** (4 connections)
+- **.parseEnum()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **SourceRegistryParser.kt** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **RegistryDto** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
+- **E** (1 connections)
+- **List** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [SourceEntry](SourceEntry.md) (4 shared connections)
+- [PackType](PackType.md) (2 shared connections)
+- [ZimModels.kt](ZimModels.kt.md) (1 shared connections)
+- [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
+- [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
 
 ## Source Files
 
-- `content/guides/guides/shelling-safety.md`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistry.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceRegistryParser.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 16 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 36 (77%)
+- INFERRED: 11 (23%)
 - AMBIGUOUS: 0 (0%)
 
 ---

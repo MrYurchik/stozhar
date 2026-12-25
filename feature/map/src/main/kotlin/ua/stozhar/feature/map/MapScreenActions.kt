@@ -26,6 +26,8 @@ import androidx.compose.ui.unit.dp
 import org.mapsforge.map.android.view.MapView
 import ua.stozhar.core.model.Poi
 import ua.stozhar.core.model.PoiCategory
+import ua.stozhar.core.model.Shelter
+import ua.stozhar.core.model.ShelterKind
 import ua.stozhar.core.ui.theme.StozharDimens
 
 /**
@@ -48,6 +50,12 @@ internal data class MapScreenActions(
     val onShowPoiOnMap: (Poi) -> Unit = {},
     val onClosePoiDetails: () -> Unit = {},
     val onRetryPoiImport: () -> Unit = {},
+    val onToggleShelterLayer: () -> Unit = {},
+    val onToggleShelterKind: (ShelterKind) -> Unit = {},
+    val onSelectShelter: (Shelter) -> Unit = {},
+    val onShowShelterOnMap: (Shelter) -> Unit = {},
+    val onCloseShelterDetails: () -> Unit = {},
+    val onRefreshShelters: () -> Unit = {},
     val attachMapView: (MapView) -> Unit = {},
     val detachMapView: () -> Unit = {},
 )

@@ -1,41 +1,40 @@
 # RollingLogFile
 
-> 18 nodes · cohesion 0.27
+> 17 nodes · cohesion 0.16
 
 ## Key Concepts
 
-- **HuggingFaceAdapterTest** (17 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.entry()** (13 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.enqueueMetadata()** (9 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.enqueueTree()** (8 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.`resolves the revision and returns commit version size and checksum`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.`resolves a branch name to the commit sha`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.`normalizes an uppercase lfs oid`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.`reports only the size for a non-lfs file`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.`fails when the file is missing from the revision`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.`ignores directory entries`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.setUp()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **String** (3 connections)
-- **.`fails on an empty revision sha`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **MockWebServer** (2 connections)
-- **.`fails when the repository is gated for anonymous clients`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.`fails on malformed metadata`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **HuggingFaceAdapterTest.kt** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
-- **.tearDown()** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
+- **RollingLogFile** (11 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **RollingLogFileTest** (9 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.tail()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **.append()** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **String** (2 connections)
+- **.appendWritesTimestampedSanitizedLine()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.appendKeepsOnlyNewestLines()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.tailHonoursLimit()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.tailReturnsEmptyForMissingFile()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.appendTruncatesLongMessages()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.rejectsNonPositiveMaxLines()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **RollingLogFile.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **Int** (1 connections)
+- **List** (1 connections)
+- **RollingLogFileTest.kt** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **File** (1 connections)
+- **.tearDown()** (1 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
 
 ## Relationships
 
-- [RagChunk](RagChunk.md) (3 shared connections)
-- [create](create.md) (1 shared connections)
+- [DownloadPolicy.kt](DownloadPolicy.kt.md) (2 shared connections)
 
 ## Source Files
 
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/HuggingFaceAdapterTest.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 87 (99%)
-- INFERRED: 1 (1%)
+- EXTRACTED: 34 (74%)
+- INFERRED: 12 (26%)
 - AMBIGUOUS: 0 (0%)
 
 ---

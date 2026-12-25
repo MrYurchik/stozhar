@@ -1,50 +1,54 @@
 # LocationModels.kt
 
-> 32 nodes · cohesion 0.20
+> 35 nodes · cohesion 0.09
 
 ## Key Concepts
 
-- **FakeArchiveHandle** (23 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **ZimEngineTest** (18 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.fakeInfo()** (16 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.engineWith()** (14 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.createDummyZim()** (12 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`open reads main entry path title and metadata`()** (11 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.search()** (10 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **String** (8 connections)
-- **.`close is idempotent and blocks subsequent operations`()** (7 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.readByPath()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.suggest()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`readByPath throws when entry is missing`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`search trims query and skips backend on blank query`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`search throws when archive lacks fulltext index`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`suggest trims query and skips backend on blank query`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`probe closes archive and isValidZim catches open errors`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`search rejects negative offset`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`search rejects limit above max`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.readByTitle()** (5 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **Boolean** (4 connections)
-- **.readMainEntry()** (4 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.hasPath()** (4 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.hasTitle()** (4 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`open rejects blank path`()** (4 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`open rejects missing file`()** (4 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- *... and 7 more nodes in this community*
+- **LocationModels.kt** (15 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **LocationFix** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **PositionStateControllerTest** (9 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
+- **GpsStatus** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **.dispatchLocation()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
+- **PositionDefaults** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **classifyAccuracy()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **normalizeAccuracyMeters()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **formatCoordinates()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **Float** (4 connections)
+- **.manualPinOverridesGpsAndDisablesFollowDuringJamming()** (4 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
+- **.onLocationFix()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
+- **AccuracyLevel** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **GpsUpdateInterval** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **.updateInterval()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **.onLocationFix()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
+- **.locationFixUpdatesTrackingAndSanitizesAccuracy()** (3 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
+- **.onSearchingDoesNotDowngradeActiveTracking()** (3 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
+- **Idle** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **PermissionDenied** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **ProviderDisabled** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **Searching** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **Tracking** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **Unavailable** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- **Boolean** (2 connections)
+- *... and 10 more nodes in this community*
 
 ## Relationships
 
-- [SafeAiGuardrail](SafeAiGuardrail.md) (8 shared connections)
-- [AtomicReplaceTest](AtomicReplaceTest.md) (5 shared connections)
-- [BenchmarkCandidates](BenchmarkCandidates.md) (2 shared connections)
+- [AndroidGpsLocationSource](AndroidGpsLocationSource.md) (9 shared connections)
+- [PositionState](PositionState.md) (7 shared connections)
+- [MapScreenContent](MapScreenContent.md) (2 shared connections)
+- [GeoPoint](GeoPoint.md) (2 shared connections)
 
 ## Source Files
 
-- `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
+- `feature/map/src/test/kotlin/ua/stozhar/feature/map/PositionStateControllerTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 212 (98%)
-- INFERRED: 5 (2%)
+- EXTRACTED: 98 (79%)
+- INFERRED: 26 (21%)
 - AMBIGUOUS: 0 (0%)
 
 ---

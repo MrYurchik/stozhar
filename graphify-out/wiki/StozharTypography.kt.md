@@ -1,27 +1,22 @@
 # StozharTypography.kt
 
-> 6 nodes · cohesion 0.33
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **.query()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
-- **GuideSearch** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
-- **GuideSearch.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
-- **String** (1 connections)
-- **Int** (1 connections)
-- **SupportSQLiteQuery** (1 connections)
+- **StozharTypography.kt** (0 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTypography.kt`
 
 ## Relationships
 
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `core/database/src/main/kotlin/ua/stozhar/core/database/search/GuideSearch.kt`
+- `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTypography.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
+- EXTRACTED: 0 (0%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,31 +1,35 @@
 # GuideEmbeddingsBundle.kt
 
-> 10 nodes · cohesion 0.44
+> 13 nodes · cohesion 0.24
 
 ## Key Concepts
 
-- **SensorComputationState** (9 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **.handleEvent()** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **Float** (6 connections)
-- **.computeAzimuthFromRotationMatrix()** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **Int** (5 connections)
-- **.computeAzimuthFromAccelAndMag()** (5 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **.remapForDisplay()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **.magnitude()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **.updateSmoothedAzimuth()** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
-- **SensorEvent** (1 connections)
+- **GuideEmbeddingsBundle.kt** (7 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/GuideEmbeddingsBundle.kt`
+- **load()** (6 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/GuideEmbeddingsBundle.kt`
+- **readBinary()** (5 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/GuideEmbeddingsBundle.kt`
+- **GuideEmbeddingsBundle** (4 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/GuideEmbeddingsBundle.kt`
+- **sha256Bytes()** (4 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/GuideEmbeddingsBundle.kt`
+- **.vectorFor()** (3 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/GuideEmbeddingsBundle.kt`
+- **ByteArray** (3 connections)
+- **String** (2 connections)
+- **BinaryVectors** (2 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/GuideEmbeddingsBundle.kt`
+- **EmbeddingsBundleManifest** (1 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/GuideEmbeddingsBundle.kt`
+- **EmbeddedChunkMeta** (1 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/GuideEmbeddingsBundle.kt`
+- **FloatArray** (1 connections)
+- **InputStream** (1 connections)
 
 ## Relationships
 
-- [RadioDirectoryParserTest](RadioDirectoryParserTest.md) (3 shared connections)
+- [RagChunk](RagChunk.md) (1 shared connections)
+- [GuideDomain](GuideDomain.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassSensorSource.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/GuideEmbeddingsBundle.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 49 (100%)
+- EXTRACTED: 40 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

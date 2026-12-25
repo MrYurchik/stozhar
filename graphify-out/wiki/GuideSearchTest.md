@@ -1,42 +1,27 @@
 # GuideSearchTest
 
-> 16 nodes · cohesion 0.24
+> 6 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **PacksModels.kt** (21 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **PacksMessage** (13 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **PackActionResult** (13 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdateUnavailable** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdatesUpToDate** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdatesFound** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdatesOffline** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdatesPartialError** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **UpdatesFailed** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **DownloadOffline** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **DownloadStartFailed** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **DeleteFailed** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **PackDeleted** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **Started** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **Offline** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
-- **Failed** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
+- **GuideSearchTest** (5 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
+- **GuideSearchTest.kt** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
+- **.blankQueryReturnsNull()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
+- **.queryWithoutDomainOrdersCriticalFirstAndUsesFts5()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
+- **.queryWithDomainFiltersByDomainKey()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
+- **.nonPositiveLimitThrows()** (1 connections) — `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
 
 ## Relationships
 
-- [StozharThemeTest](StozharThemeTest.md) (4 shared connections)
-- [CpuInfoParserTest](CpuInfoParserTest.md) (4 shared connections)
-- [StozharDatabase](StozharDatabase.md) (3 shared connections)
-- [Shared Domain Contracts](Shared_Domain_Contracts.md) (3 shared connections)
-- [Tools: Compass (`:feature:tools`)](Tools-_Compass_%28%60-feature-tools%60%29.md) (1 shared connections)
-- [OfflineReaderResponse](OfflineReaderResponse.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PacksModels.kt`
+- `core/database/src/test/kotlin/ua/stozhar/core/database/search/GuideSearchTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 74 (100%)
+- EXTRACTED: 10 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

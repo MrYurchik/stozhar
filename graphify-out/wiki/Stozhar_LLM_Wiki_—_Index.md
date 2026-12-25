@@ -1,41 +1,25 @@
 # Stozhar LLM Wiki — Index
 
-> 12 nodes · cohesion 0.24
+> 4 nodes · cohesion 0.50
 
 ## Key Concepts
 
-- **OnboardingGateway** (11 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **List** (4 connections)
-- **.observeDownloads()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **.observeUpdates()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **.startBundleDownload()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **Boolean** (3 connections)
-- **.loadEntries()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **Flow** (2 connections)
-- **.isOffline()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **.isCompleted()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **String** (1 connections)
-- **.markCompleted()** (1 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **Stozhar LLM Wiki — Index** (4 connections) — `docs/wiki/index.md`
+- **Articles** (1 connections) — `docs/wiki/index.md`
+- **Graph entry points** (1 connections) — `docs/wiki/index.md`
+- **Source of truth** (1 connections) — `docs/wiki/index.md`
 
 ## Relationships
 
-- [StozharFontScaleTest](StozharFontScaleTest.md) (1 shared connections)
-- [FtsQuery](FtsQuery.md) (1 shared connections)
-- [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
-- [.spec](spec.md) (1 shared connections)
-- [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
-- [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
-- [build_guide_embeddings.py](build_guide_embeddings.py.md) (1 shared connections)
-- [SourceVersion](SourceVersion.md) (1 shared connections)
-- [.toEntity](toEntity.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- `docs/wiki/index.md`
 
 ## Audit Trail
 
-- EXTRACTED: 41 (100%)
+- EXTRACTED: 7 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

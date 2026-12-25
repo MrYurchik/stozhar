@@ -4,20 +4,20 @@
 
 ## Key Concepts
 
-- **Tools: Compass (`:feature:tools`)** (6 connections) — `docs/wiki/tools-compass.md`
-- **Components** (1 connections) — `docs/wiki/tools-compass.md`
-- **Sensor behavior** (1 connections) — `docs/wiki/tools-compass.md`
-- **Accessibility & UI** (1 connections) — `docs/wiki/tools-compass.md`
-- **Tests** (1 connections) — `docs/wiki/tools-compass.md`
-- **See also** (1 connections) — `docs/wiki/tools-compass.md`
+- **Offline Library Screen (`:feature:library`)** (6 connections) — `docs/wiki/library-screen.md`
+- **Features** (1 connections) — `docs/wiki/library-screen.md`
+- **Persistence** (1 connections) — `docs/wiki/library-screen.md`
+- **Manifest integration** (1 connections) — `docs/wiki/library-screen.md`
+- **Tests** (1 connections) — `docs/wiki/library-screen.md`
+- **See also** (1 connections) — `docs/wiki/library-screen.md`
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/wiki/tools-compass.md`
+- `docs/wiki/library-screen.md`
 
 ## Audit Trail
 

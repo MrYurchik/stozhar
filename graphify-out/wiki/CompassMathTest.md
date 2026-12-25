@@ -1,24 +1,30 @@
 # CompassMathTest
 
-> 3 nodes · cohesion 0.67
+> 9 nodes · cohesion 0.22
 
 ## Key Concepts
 
-- **signingValue()** (2 connections) — `benchmark-llm/build.gradle.kts`
-- **build.gradle.kts** (1 connections) — `benchmark-llm/build.gradle.kts`
-- **String** (1 connections)
+- **CompassMathTest** (9 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **CompassMathTest.kt** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.normalizeAzimuthWrapsIntoHalfOpenRange()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.normalizeAzimuthOrNullRejectsNonFiniteValues()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.cardinalDirectionMapsAllEightSectorsAndBoundaries()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.shortestAngleDeltaCrossesNorthBoundary()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.smoothAzimuthWrapsSmoothlyAcrossZero()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.formatAzimuthDegreesWrapsRoundingAtThreeSixty()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.compassAccuracyMapsSensorStatusAndCalibrationFlag()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (1 shared connections)
 
 ## Source Files
 
-- `benchmark-llm/build.gradle.kts`
+- `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 4 (100%)
+- EXTRACTED: 17 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

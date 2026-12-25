@@ -1,35 +1,27 @@
 # GuideAssetRepositoryTest
 
-> 14 nodes · cohesion 0.30
+> 6 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **PackLabels** (9 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt`
-- **.mapErrorCode()** (6 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt`
-- **String** (5 connections)
-- **PackLabels.kt** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt`
-- **.displayName()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt`
-- **.knownNameRes()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt`
-- **.errorMessage()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt`
-- **PackErrorText** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt`
-- **.typeLabelRes()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt`
-- **Int** (3 connections)
-- **Resource** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt`
-- **Http** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt`
-- **Context** (2 connections)
-- **Map** (1 connections)
+- **GuideAssetRepositoryTest** (5 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
+- **GuideAssetRepositoryTest.kt** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
+- **.resolveAssetPathDoesNotDoublePrefixGuidesDir()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
+- **.resolveAssetPathPrependsGuidesDirWhenMissing()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
+- **.resolveAssetPathNormalizesLeadingSlashWithGuidesPrefix()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
+- **.resolveAssetPathMatchesRealIndexJsonContract()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
 
 ## Relationships
 
-- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackLabels.kt`
+- `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepositoryTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 55 (100%)
+- EXTRACTED: 10 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

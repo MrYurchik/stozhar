@@ -1,33 +1,38 @@
 # ScreenHeading
 
-> 11 nodes · cohesion 0.25
+> 12 nodes · cohesion 0.26
 
 ## Key Concepts
 
-- **BenchmarkMetrics** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetrics.kt`
-- **.computeTokensPerSecond()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetrics.kt`
-- **Double** (3 connections)
-- **.computeAverage()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetrics.kt`
-- **.computeMedian()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetrics.kt`
-- **.thermalStatusLabel()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetrics.kt`
-- **Int** (2 connections)
-- **List** (2 connections)
-- **BenchmarkMetrics.kt** (1 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetrics.kt`
-- **Long** (1 connections)
+- **ScreenHeading()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
+- **SectionPlaceholderScreen()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt`
+- **StozharScreenColumn()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
+- **addPlaceholderDestinations()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- **LocalAiDisabledScreen()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt`
+- **Boolean** (2 connections)
+- **PlaceholderScreen.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt`
+- **Modifier** (2 connections)
+- **StozharScreenColumn.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
+- **Modifier** (2 connections)
+- **Int** (1 connections)
 - **String** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [StozharNavHost](StozharNavHost.md) (3 shared connections)
+- [AboutScreen](AboutScreen.md) (2 shared connections)
+- [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
 
 ## Source Files
 
-- `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkMetrics.kt`
+- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharApp.kt`
+- `app/src/main/kotlin/ua/stozhar/app/ui/PlaceholderScreen.kt`
+- `app/src/main/kotlin/ua/stozhar/app/ui/StozharScreenColumn.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 28 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 25 (61%)
+- INFERRED: 16 (39%)
 - AMBIGUOUS: 0 (0%)
 
 ---

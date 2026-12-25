@@ -1,57 +1,59 @@
 # SafeAiGuardrail
 
-> 28 nodes · cohesion 0.13
+> 30 nodes · cohesion 0.16
 
 ## Key Concepts
 
-- **executeSearch()** (10 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **ZimModels.kt** (10 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **ZimSuggestion** (9 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **.search()** (8 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **executeSuggest()** (8 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **ZimSearchUnavailableException** (8 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **Int** (7 connections)
-- **.suggest()** (7 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **ZimEntryNotFoundException** (7 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **computeHasMore()** (6 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **ZimSearchResult** (6 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **ZimException** (6 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **ZimOpenException** (6 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **.suggest()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **drainSearchHits()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **createSuggestionSearcher()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- **List** (4 connections)
-- **SuggestionSearcher** (3 connections)
-- **ZimSearchHit** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **ZimClosedException** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- **LibraryRepositorySuggestionTest** (3 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryRepositorySuggestionTest.kt`
-- **.`suggestion snippets strip libzim bold highlight markup`()** (3 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryRepositorySuggestionTest.kt`
-- **.`suggestion without snippet or title falls back safely`()** (3 connections) — `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryRepositorySuggestionTest.kt`
-- **Query** (2 connections)
-- **.`computeHasMore requires a full page below estimated matches`()** (2 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- *... and 3 more nodes in this community*
+- **SafeAiGuardrail** (15 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt`
+- **SafeAiResponse** (13 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeResponseModels.kt`
+- **SafeResponseModels.kt** (11 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeResponseModels.kt`
+- **.respondNonEmpty()** (8 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt`
+- **.handleCriticalQuery()** (8 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt`
+- **.handleNonCriticalQuery()** (8 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt`
+- **SafeCitation** (8 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeResponseModels.kt`
+- **String** (7 connections)
+- **.verifyGeneratedAnswer()** (7 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt`
+- **.buildCitations()** (7 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt`
+- **.respond()** (6 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt`
+- **.collectCriticalGuideIds()** (6 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt`
+- **TopicRouteDecision** (6 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRoutingModels.kt`
+- **RoutedSearchResult** (6 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRoutingModels.kt`
+- **List** (5 connections)
+- **.buildGroundedUserPrompt()** (5 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt`
+- **SafeResponseKind** (5 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeResponseModels.kt`
+- **CriticalTopicAssessment** (4 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/CriticalTopicPolicy.kt`
+- **.emptyDecision()** (4 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt`
+- **.search()** (4 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRoutedRetriever.kt`
+- **OpenVerifiedGuideCard** (3 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeResponseModels.kt`
+- **GroundedAnswer** (3 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeResponseModels.kt`
+- **HonestRefusal** (3 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeResponseModels.kt`
+- **Int** (2 connections)
+- **.blocksOutputWithoutCitationOrWithOutOfRangeCitation()** (2 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- *... and 5 more nodes in this community*
 
 ## Relationships
 
-- [AtomicReplaceTest](AtomicReplaceTest.md) (14 shared connections)
-- [PowerSavePolicy](PowerSavePolicy.md) (10 shared connections)
-- [LocationModels.kt](LocationModels.kt.md) (8 shared connections)
-- [BenchmarkCandidates](BenchmarkCandidates.md) (5 shared connections)
-- [.cancelBeforeNativeGenerateStartsIsNotLost](cancelBeforeNativeGenerateStartsIsNotLost.md) (3 shared connections)
-- [DatabaseMigrations](DatabaseMigrations.md) (3 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [HybridRagRetriever](HybridRagRetriever.md) (8 shared connections)
+- [.findVerifiedByIds](findVerifiedByIds.md) (4 shared connections)
+- [.hasAnyPhrase](hasAnyPhrase.md) (2 shared connections)
+- [TopicRouter](TopicRouter.md) (2 shared connections)
+- [.verifyAgainstCitations](verifyAgainstCitations.md) (2 shared connections)
+- [TopicRoutingModels.kt](TopicRoutingModels.kt.md) (2 shared connections)
+- [GuideDomain](GuideDomain.md) (1 shared connections)
 
 ## Source Files
 
-- `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimBackend.kt`
-- `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimModels.kt`
-- `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- `feature/library/src/test/kotlin/ua/stozhar/feature/library/data/LibraryRepositorySuggestionTest.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/CriticalTopicPolicy.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeAiGuardrail.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeResponseModels.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRoutedRetriever.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRoutingModels.kt`
+- `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 113 (80%)
-- INFERRED: 29 (20%)
+- EXTRACTED: 153 (95%)
+- INFERRED: 8 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

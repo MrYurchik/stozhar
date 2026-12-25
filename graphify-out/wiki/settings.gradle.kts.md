@@ -1,28 +1,23 @@
 # settings.gradle.kts
 
-> 5 nodes · cohesion 0.50
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **OnboardingPrefs** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
-- **.isCompleted()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
-- **.markCompleted()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
-- **AndroidOnboardingGateway.kt** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
-- **Context** (2 connections)
+- **settings.gradle.kts** (0 connections) — `settings.gradle.kts`
 
 ## Relationships
 
-- [FtsQuery](FtsQuery.md) (2 shared connections)
-- [HomeScreen.kt](HomeScreen.kt.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- `settings.gradle.kts`
 
 ## Audit Trail
 
-- EXTRACTED: 12 (92%)
-- INFERRED: 1 (8%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

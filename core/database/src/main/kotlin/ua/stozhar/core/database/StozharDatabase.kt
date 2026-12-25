@@ -11,11 +11,14 @@ import ua.stozhar.core.database.dao.GuideDao
 import ua.stozhar.core.database.dao.PoiDao
 import ua.stozhar.core.database.dao.RadioFrequencyDao
 import ua.stozhar.core.database.dao.RagChunkDao
+import ua.stozhar.core.database.dao.ShelterDao
 import ua.stozhar.core.database.entity.DownloadEntity
 import ua.stozhar.core.database.entity.GuideEntity
 import ua.stozhar.core.database.entity.PoiEntity
 import ua.stozhar.core.database.entity.RadioFrequencyEntity
 import ua.stozhar.core.database.entity.RagChunkEntity
+import ua.stozhar.core.database.entity.ShelterEntity
+import ua.stozhar.core.database.entity.ShelterSyncStateEntity
 import ua.stozhar.core.database.fts.GuideFts5Callback
 import ua.stozhar.core.database.fts.PoiFts5Callback
 import ua.stozhar.core.database.fts.RagChunkFts5Callback
@@ -31,6 +34,7 @@ import ua.stozhar.core.database.migration.DatabaseMigrations
  * - version 4: `guides` table and FTS5 search index (`guides_fts`) for offline guides.
  * - version 5: `radio_frequencies` table for the offline Ukrainian Radio directory.
  * - version 6: `rag_chunks` table and FTS5 search index (`rag_chunks_fts`) for hybrid RAG.
+ * - version 7: `shelters` and `shelter_sync_state` tables for the shelters map layer.
  *
  * Room has no FTS5 entity annotations, so the virtual tables and triggers are
  * created by [PoiFts5Callback] / [GuideFts5Callback] / [RagChunkFts5Callback]
@@ -48,6 +52,8 @@ import ua.stozhar.core.database.migration.DatabaseMigrations
         GuideEntity::class,
         RadioFrequencyEntity::class,
         RagChunkEntity::class,
+        ShelterEntity::class,
+        ShelterSyncStateEntity::class,
     ],
     version = StozharDatabase.VERSION,
     exportSchema = true,
@@ -64,12 +70,14 @@ abstract class StozharDatabase : RoomDatabase() {
 
     abstract fun ragChunkDao(): RagChunkDao
 
+    abstract fun shelterDao(): ShelterDao
+
     companion object {
         /** Default database file name on the device. */
         const val NAME = "stozhar.db"
 
         /** Current schema version; see the class documentation for the history. */
-        const val VERSION = 6
+        const val VERSION = 7
 
         /**
          * Returns a builder wired with the bundled SQLite driver, every known

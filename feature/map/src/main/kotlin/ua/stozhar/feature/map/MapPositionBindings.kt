@@ -42,7 +42,7 @@ internal fun handleLocationResume(
 }
 
 /** Builds stateless UI callbacks connecting [MapScreenContent] to map and GPS engines. */
-@Suppress("LongParameterList")
+@Suppress("LongMethod", "LongParameterList")
 internal fun buildMapScreenActions(
     engine: MapsforgeMapEngine,
     locator: MapPackLocator,
@@ -50,7 +50,9 @@ internal fun buildMapScreenActions(
     locationSource: AndroidGpsLocationSource,
     requestPermissions: () -> Unit,
     poiController: PoiLayerController,
+    shelterController: ShelterLayerController,
     onRetryPoiImport: () -> Unit,
+    onRefreshShelters: () -> Unit,
 ): MapScreenActions =
     MapScreenActions(
         onRetry = { engine.loadMap(locator.ukraineMapFile()) },
@@ -79,7 +81,10 @@ internal fun buildMapScreenActions(
             poiController.setLayerVisible(!poiController.state.value.isLayerVisible)
         },
         onTogglePoiCategory = poiController::toggleCategory,
-        onSelectPoi = poiController::selectPoi,
+        onSelectPoi = { poi ->
+            shelterController.selectShelter(null)
+            poiController.selectPoi(poi)
+        },
         onShowPoiOnMap = { poi ->
             engine.setCenter(poi.location)
             val zoom =
@@ -90,6 +95,24 @@ internal fun buildMapScreenActions(
         },
         onClosePoiDetails = { poiController.selectPoi(null) },
         onRetryPoiImport = onRetryPoiImport,
+        onToggleShelterLayer = {
+            shelterController.setLayerVisible(!shelterController.state.value.isLayerVisible)
+        },
+        onToggleShelterKind = shelterController::toggleKind,
+        onSelectShelter = { shelter ->
+            poiController.selectPoi(null)
+            shelterController.selectShelter(shelter)
+        },
+        onShowShelterOnMap = { shelter ->
+            engine.setCenter(shelter.location)
+            val zoom =
+                (engine.state.value as? MapEngineState.Ready)?.position?.zoomLevel ?: MapDefaults.DEFAULT_ZOOM
+            if (zoom < ShelterDefaults.SHELTER_FOCUS_ZOOM) {
+                engine.setZoom(ShelterDefaults.SHELTER_FOCUS_ZOOM)
+            }
+        },
+        onCloseShelterDetails = { shelterController.selectShelter(null) },
+        onRefreshShelters = onRefreshShelters,
         attachMapView = engine::attachMapView,
         detachMapView = engine::detachMapView,
     )

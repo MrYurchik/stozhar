@@ -1,49 +1,45 @@
 # RagChunkDao
 
-> 19 nodes · cohesion 0.23
+> 19 nodes · cohesion 0.18
 
 ## Key Concepts
 
-- **GuidesScreen.kt** (10 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **GuidesScreenContent()** (10 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **Modifier** (8 connections)
-- **guideListItems()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **TopicFilterRow()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **GuideListCard()** (7 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **domainLabelRes()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
-- **GuidesScreen()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **GuideSearchField()** (5 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **TopicChip()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **EmptyState()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **GuidesUiState** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
-- **LoadingState()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **ErrorState()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- **GuidesScreenActions** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreenActions.kt`
-- **String** (2 connections)
-- **Boolean** (2 connections)
+- **RagChunkDao** (11 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- **RagChunkEntity** (10 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/RagChunkEntity.kt`
+- **List** (6 connections)
+- **.getByDomain()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- **.getBySourceId()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- **.searchFts()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- **.upsertAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- **.getAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- **String** (3 connections)
+- **.countWithEmbedding()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- **.deleteNotIn()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- **.count()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- **Int** (2 connections)
+- **.hashCode()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/RagChunkEntity.kt`
+- **RagChunkDao.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- **.deleteAll()** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- **SupportSQLiteQuery** (1 connections)
+- **RagChunkEntity.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/RagChunkEntity.kt`
 - **Int** (1 connections)
-- **GuidesScreenActions.kt** (1 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreenActions.kt`
 
 ## Relationships
 
-- [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (5 shared connections)
-- [StozharNavHost](StozharNavHost.md) (3 shared connections)
-- [OfflineReaderResponse](OfflineReaderResponse.md) (3 shared connections)
-- [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
-- [RadioDirectoryRepository](RadioDirectoryRepository.md) (1 shared connections)
-- [HybridRagRetriever](HybridRagRetriever.md) (1 shared connections)
+- [.equals](equals.md) (2 shared connections)
+- [StozharDatabase](StozharDatabase.md) (1 shared connections)
+- [GuideDomain](GuideDomain.md) (1 shared connections)
+- [RagChunk](RagChunk.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesComponents.kt`
-- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreen.kt`
-- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesScreenActions.kt`
-- `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/ui/GuidesViewModel.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/RagChunkDao.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/RagChunkEntity.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 81 (87%)
-- INFERRED: 12 (13%)
+- EXTRACTED: 65 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

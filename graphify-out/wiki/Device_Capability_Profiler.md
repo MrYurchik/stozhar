@@ -1,28 +1,29 @@
 # Device Capability Profiler
 
-> 7 nodes · cohesion 0.29
+> 8 nodes · cohesion 0.25
 
 ## Key Concepts
 
-- **Graphify and the Knowledge Graph** (7 connections) — `docs/wiki/graphify.md`
-- **Artifacts** (1 connections) — `docs/wiki/graphify.md`
-- **Before coding** (1 connections) — `docs/wiki/graphify.md`
-- **After changing code or docs** (1 connections) — `docs/wiki/graphify.md`
-- **How the wiki export works** (1 connections) — `docs/wiki/graphify.md`
-- **Troubleshooting** (1 connections) — `docs/wiki/graphify.md`
-- **See also** (1 connections) — `docs/wiki/graphify.md`
+- **Device Capability Profiler** (8 connections) — `docs/wiki/device-profile.md`
+- **Detected characteristics** (1 connections) — `docs/wiki/device-profile.md`
+- **Components** (1 connections) — `docs/wiki/device-profile.md`
+- **Normalization rules** (1 connections) — `docs/wiki/device-profile.md`
+- **Usage** (1 connections) — `docs/wiki/device-profile.md`
+- **Tests** (1 connections) — `docs/wiki/device-profile.md`
+- **Module dependencies** (1 connections) — `docs/wiki/device-profile.md`
+- **See also** (1 connections) — `docs/wiki/device-profile.md`
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/wiki/graphify.md`
+- `docs/wiki/device-profile.md`
 
 ## Audit Trail
 
-- EXTRACTED: 13 (100%)
+- EXTRACTED: 15 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

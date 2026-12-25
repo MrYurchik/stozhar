@@ -29,6 +29,17 @@ engine-agnostic `MapEngine` interface (APP-301).
 | `MapPoiOverlayHolder.kt` | Mapsforge overlay layer drawing category markers and numbered clusters with tap hit-testing |
 | `PoiControls.kt`, `PoiDetailCard.kt`, `PoiLabels.kt` | Ukrainian POI filter panel, nearest list, detail card and distance/category formatting |
 | `PoiLayerEffects.kt` | Compose effects: import, debounced viewport/nearest loading, overlay updates and tap handling |
+| `ShelterModels.kt` | Shelter layer defaults, status, cluster, viewport result and UI state models (`ShelterDefaults`, `ShelterLayerState`, `ShelterCluster`) |
+| `ShelterSourceRegistry.kt` | Curated CP-3 Variant A allowlist of approved CC BY municipal and Ministry barrier-free shelter datasets |
+| `ShelterPackLocator.kt` | Resolves `<filesDir>/packs/shelters/<source-id>.<ext>` for locally cached offline snapshots |
+| `ShelterParsers.kt` | Pure Kotlin parsers for ArcGIS GeoJSON/JSON, Lviv municipal CSVs, Chernivtsi JSON, Zakarpattia GeoJSON, and Ministry barrier-free GeoJSON |
+| `ShelterDeduplicator.kt` | Deterministic multi-source deduplication (municipal priority over Ministry monitoring snapshot) |
+| `ShelterClusterer.kt` | Pure Kotlin Web-Mercator grid clustering (`60 px` cell) for shelter markers |
+| `ShelterLayerController.kt` | Engine-independent shelter layer state holder (`StateFlow<ShelterLayerState>`) |
+| `ShelterRepository.kt` | Room-backed offline-first repository with conditional HTTP sync (`If-None-Match` / `If-Modified-Since`) |
+| `MapShelterOverlayHolder.kt` | Mapsforge overlay layer rendering diamond shelter markers and numbered clusters with tap hit-testing |
+| `ShelterControls.kt`, `ShelterDetailCard.kt`, `ShelterLabels.kt` | Ukrainian shelter filter panel, disclaimer banner, source/date attribution, detail card and kind labels |
+| `ShelterLayerEffects.kt` | Compose effects: local load, explicit allowlist refresh, debounced viewport/nearest loading, overlay updates and tap handling |
 | `assets/mapsforge/stozhar-dark.xml` | Self-contained Mapsforge v5 dark render theme (`#000000` background, amber roads, teal borders) |
 | `res/values/strings.xml` | Ukrainian UI strings, control descriptions and OSM attribution |
 
@@ -200,6 +211,57 @@ This matches `DownloadRuntime` (`filesDir/packs`) and the
   capped label documents that the count is a lower bound, not the full
   viewport total. `PoiRepositoryTest` covers the truncation boundary and
   `PoiLayerControllerTest` covers flag lifecycle.
+
+## Shelters layer (APP-305)
+
+- **Approved sources only (CP-3 Variant A)**: `ShelterSourceRegistry` restricts
+  all local imports and HTTP refreshes to the owner-approved open CC BY
+  datasets documented in `docs/SHELTERS.md`: Kyiv protective structures and
+  Points of Invincibility (ArcGIS REST), Lviv municipal CSVs, Chernivtsi
+  Points of Invincibility JSON, Zakarpattia GeoJSON, and the Ministry of
+  Infrastructure barrier-free monitoring GeoJSON snapshot. OpenStreetMap
+  `amenity=shelter` tags, the DSNS registry API, and `nezlamnist.gov.ua` /
+  chatbot scraping are explicitly excluded.
+- **Room schema v7**: `:core:database` adds dedicated `shelters` and
+  `shelter_sync_state` tables (`MIGRATION_6_7`, schema exported to
+  `core/database/schemas/ua.stozhar.core.database.StozharDatabase/7.json`) so
+  shelters remain separate from `pois` and retain full provenance (`sourceId`,
+  `sourcePublisher`, `sourceUrl`, `datasetDate`, `isStale`,
+  `isMonitoringSnapshot`, `mergedSourceIds`) plus conditional HTTP sync metadata
+  (`etag`, `lastModified`, `recordCount`, `updatedAtEpochMs`, `lastStatus`).
+- **Offline-first updates and deduplication**: On map load, `ShelterRepository`
+  reads stored Room rows or imports snapshots cached under
+  `<filesDir>/packs/shelters/`. Explicit refresh fetches only allowlisted
+  sources using `If-None-Match` / `If-Modified-Since` with a consistent
+  `User-Agent` and a 10 MiB download cap, rejects HTML responses and CKAN
+  `package_show` envelopes before parsing, persists normalized `Last-Modified`
+  dates (`YYYY-MM-DD`), replaces rows atomically inside a Room `@Transaction`,
+  and preserves existing offline records when offline, empty-parsed, or on
+  fetch errors. The ~27.2 MB Ministry barrier-free monitoring GeoJSON is
+  disabled by default (`isEnabledByDefault = false`) until streaming import is
+  implemented. `ShelterDeduplicator` uses a `0.001°` grid cell (>= 68.5 m E-W
+  across Ukraine) and merges
+  duplicates within the same kind group (protective/simple/dual-use shelters
+  vs Points of Invincibility) when within ~50 m with matching normalized address
+  or ~15 m without both addresses, preferring official municipal records over
+  the Ministry monitoring snapshot and keeping all contributing source IDs.
+- **Safety disclaimer and attribution**: Both the expanded shelter panel and
+  every shelter detail card display source name, dataset date, and the
+  Ukrainian warning to verify availability beforehand (`strings.xml`). Records
+  from the Ministry barrier-free dataset are additionally marked as not an
+  official registry / 2025 monitoring data.
+- **Overlay and panel behavior**: `MapShelterOverlayHolder` draws diamond
+  markers distinct from circular POI markers and clusters at 60 px in
+  Web-Mercator coordinates. In `MapReadyViewport`, `poiPanelExpanded` and
+  `shelterPanelExpanded` are mutually exclusive; opening either panel hides
+  zoom/position controls and suppresses detail cards so nothing overlaps.
+- **Unit tests**: `ShelterSourceRegistryTest`, `ShelterParsersTest`,
+  `ShelterDeduplicatorTest`, `ShelterClustererTest`,
+  `ShelterLayerControllerTest`, and `ShelterRepositoryTest` verify allowlist
+  exclusions, direct resource URLs, HTML/CKAN envelope rejection, bounded
+  downloads, transactional replacement, RFC 7231 `Last-Modified`
+  normalization, duplicate merging across the full Ukraine latitude range,
+  clustering, and controller state transitions.
 
 ## See also
 

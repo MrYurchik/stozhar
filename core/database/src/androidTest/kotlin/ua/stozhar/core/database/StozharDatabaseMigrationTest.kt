@@ -267,6 +267,60 @@ class StozharDatabaseMigrationTest {
             }
     }
 
+    @Test
+    fun migration6To7CreatesSheltersTables() {
+        helper.createDatabase(6).apply {
+            execSQL(
+                "INSERT INTO rag_chunks (id, sourceId, sourceTitle, domain, critical, heading, headingPath, " +
+                    "content, ordinal, sourceUrl, sourceDate, sourceSha256, embeddingModel, embedding) VALUES (" +
+                    "'warmth-hypothermia#0', 'warmth-hypothermia', 'Гіпотермія', 'survival', 1, " +
+                    "'Перша допомога при обмороженні', 'Перша допомога при обмороженні', " +
+                    "'Перемістіть постраждалого у тепле приміщення.', 0, " +
+                    "'https://bezpeka.dsns.gov.ua/materials/hipotermiya', '2026-01-13', 'abc', NULL, NULL)",
+            )
+            close()
+        }
+
+        val migrated =
+            helper.runMigrationsAndValidate(
+                StozharDatabase.VERSION,
+                DatabaseMigrations.ALL.toList(),
+            )
+
+        migrated.prepare("SELECT domain FROM rag_chunks WHERE id = ?").use { statement ->
+            statement.bindText(1, "warmth-hypothermia#0")
+            assertTrue("Expected the rag_chunks row to survive migration", statement.step())
+            assertEquals("survival", statement.getText(0))
+        }
+
+        migrated.execSQL(
+            "INSERT INTO shelters (id, name, kind, latitude, longitude, address, phone, workingHours, " +
+                "capacity, areaSqm, access24h, accessible, sourceId, sourcePublisher, sourceUrl, " +
+                "datasetDate, isStale, isMonitoringSnapshot, mergedSourceIds) VALUES (" +
+                "'kyiv-shelters:1', 'Укриття 1', 'SIMPLE_SHELTER', 50.4501, 30.5234, " +
+                "'вул. Хрещатик, 1', NULL, NULL, 120, NULL, 1, NULL, 'kyiv-shelters', " +
+                "'Kyiv City State Administration', " +
+                "'https://data.gov.ua/dataset/16026e7a-65dc-48cb-98ec-51fd702b8ef8', " +
+                "'2026-12-23', 0, 0, '')",
+        )
+        migrated.prepare("SELECT kind, sourceId FROM shelters WHERE id = ?").use { statement ->
+            statement.bindText(1, "kyiv-shelters:1")
+            assertTrue("Expected the shelter row to exist", statement.step())
+            assertEquals("SIMPLE_SHELTER", statement.getText(0))
+            assertEquals("kyiv-shelters", statement.getText(1))
+        }
+
+        migrated.execSQL(
+            "INSERT INTO shelter_sync_state (sourceId, etag, lastModified, datasetDate, recordCount, " +
+                "updatedAtEpochMs, lastStatus) VALUES ('kyiv-shelters', NULL, NULL, '2026-12-23', 1, 1000, 'ok')",
+        )
+        migrated.prepare("SELECT recordCount FROM shelter_sync_state WHERE sourceId = ?").use { statement ->
+            statement.bindText(1, "kyiv-shelters")
+            assertTrue("Expected the sync state row to exist", statement.step())
+            assertEquals(1, statement.getInt(0))
+        }
+    }
+
     private fun androidx.sqlite.SQLiteConnection.queryFirstId(
         match: String,
         expected: (String) -> Boolean,

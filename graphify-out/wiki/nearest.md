@@ -1,56 +1,55 @@
 # .nearest
 
-> 26 nodes · cohesion 0.14
+> 31 nodes · cohesion 0.24
 
 ## Key Concepts
 
-- **RoomDownloadStore** (14 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **DownloadResumeInstrumentedTest** (8 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
-- **String** (8 connections)
-- **encodeMirrors()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **decodeMirrors()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **RoomDownloadStore.kt** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **.observe()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **toRecord()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **.find()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **.updateState()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **.updateAttempts()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **toEntity()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **.setUp()** (3 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
-- **.deleteDatabaseFiles()** (3 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
-- **.upsert()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **Long** (3 connections)
-- **.updateProgress()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **List** (3 connections)
-- **.`mirror list encoding round trips and ignores blank lines`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
-- **.tearDown()** (2 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
-- **.delete()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- **Flow** (2 connections)
-- **DownloadResumeInstrumentedTest.kt** (1 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
-- **Context** (1 connections)
-- *... and 1 more nodes in this community*
+- **ShelterParsers** (23 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **ShelterSource** (22 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/Shelter.kt`
+- **String** (21 connections)
+- **.parseArcGisFeature()** (14 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.parse()** (12 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.parseLvivProtectiveCsv()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.parseLvivSimpleCsv()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.parseLvivDualUseCsv()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.parseChernivtsiJson()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **List** (10 connections)
+- **.parseZakarpattiaGeoJson()** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.parseMinistryGeoJson()** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.geoPointFromDoubles()** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.double()** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.parseBooleanFlag()** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.joinNonBlank()** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.geoPointFromGeoJson()** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.parseCsvRows()** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.parseArcGis()** (7 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **Boolean** (4 connections)
+- **.resolveCkanResourceUrl()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.classifyKyivKind()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.looksLikeHtml()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.isHtmlContentType()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- **.int()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
+- *... and 6 more nodes in this community*
 
 ## Relationships
 
-- [build_guide_embeddings.py](build_guide_embeddings.py.md) (7 shared connections)
-- [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (2 shared connections)
-- [SourceVersion](SourceVersion.md) (2 shared connections)
-- [PositionStateController](PositionStateController.md) (1 shared connections)
-- [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
-- [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)
-- [PackLabels](PackLabels.md) (1 shared connections)
+- [Double](Double.md) (15 shared connections)
+- [CsvParserState](CsvParserState.md) (8 shared connections)
+- [.openAndProbe](openAndProbe.md) (3 shared connections)
+- [GeoPoint](GeoPoint.md) (3 shared connections)
+- [ShelterPackLocator](ShelterPackLocator.md) (2 shared connections)
+- [ShelterRepository.kt](ShelterRepository.kt.md) (2 shared connections)
+- [.enqueue](enqueue.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/RoomDownloadStore.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/RoomDownloadStoreMappingTest.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/Shelter.kt`
+- `feature/map/src/main/kotlin/ua/stozhar/feature/map/ShelterParsers.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 100 (93%)
-- INFERRED: 7 (7%)
+- EXTRACTED: 255 (100%)
+- INFERRED: 1 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,51 +1,52 @@
 # ZimArchive
 
-> 31 nodes · cohesion 0.14
+> 26 nodes · cohesion 0.15
 
 ## Key Concepts
 
-- **JniLlmBridge** (16 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **Long** (15 connections)
-- **LlmNativeBridge** (11 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **LlmTokenSink** (9 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **String** (9 connections)
-- **.generate()** (7 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.nativeGenerate()** (7 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.generate()** (6 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.load()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.nativeLoad()** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **LlmNativeBridge.kt** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.load()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.cancel()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.resetCancel()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.unload()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.version()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.nativeCancel()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.nativeResetCancel()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.nativeUnload()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.nativeVersion()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.onToken()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.cancel()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.resetCancel()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.unload()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- **.version()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
-- *... and 6 more nodes in this community*
+- **ZimArchive** (18 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **.withOpenHandle()** (11 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **ZimEngine** (8 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **String** (7 connections)
+- **.suggest()** (6 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **Boolean** (5 connections)
+- **.search()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **.open()** (5 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **.readByPath()** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **.readByTitle()** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **.hasPath()** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **.hasTitle()** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **.probe()** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **.isValidZim()** (4 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **ZimEngineInstrumentedTest** (3 connections) — `core/zim/src/androidTest/kotlin/ua/stozhar/core/zim/ZimEngineInstrumentedTest.kt`
+- **.readMainEntry()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **.verifyIntegrity()** (3 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **File** (3 connections)
+- **.openMissingAndCorruptFilesFailCleanly()** (2 connections) — `core/zim/src/androidTest/kotlin/ua/stozhar/core/zim/ZimEngineInstrumentedTest.kt`
+- **.openReadAndSearchRealZimOffline()** (2 connections) — `core/zim/src/androidTest/kotlin/ua/stozhar/core/zim/ZimEngineInstrumentedTest.kt`
+- **ZimEngine.kt** (2 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- **Int** (2 connections)
+- **ZimEngineInstrumentedTest.kt** (1 connections) — `core/zim/src/androidTest/kotlin/ua/stozhar/core/zim/ZimEngineInstrumentedTest.kt`
+- **List** (1 connections)
+- **.close()** (1 connections) — `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
+- *... and 1 more nodes in this community*
 
 ## Relationships
 
-- [CompassScreen.kt](CompassScreen.kt.md) (6 shared connections)
-- [FtsQueryTest](FtsQueryTest.md) (4 shared connections)
-- [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [String](String.md) (6 shared connections)
+- [ZimLibraryDataSource](ZimLibraryDataSource.md) (4 shared connections)
+- [ZimModels.kt](ZimModels.kt.md) (4 shared connections)
+- [FakeArchiveHandle](FakeArchiveHandle.md) (1 shared connections)
 
 ## Source Files
 
-- `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmNativeBridge.kt`
+- `core/zim/src/androidTest/kotlin/ua/stozhar/core/zim/ZimEngineInstrumentedTest.kt`
+- `core/zim/src/main/kotlin/ua/stozhar/core/zim/ZimEngine.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 140 (99%)
-- INFERRED: 1 (1%)
+- EXTRACTED: 106 (94%)
+- INFERRED: 7 (6%)
 - AMBIGUOUS: 0 (0%)
 
 ---

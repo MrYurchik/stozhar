@@ -1,34 +1,23 @@
 # water-disinfection.md
 
-> 11 nodes · cohesion 0.45
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **AboutScreen()** (10 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **AboutScreen.kt** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **Modifier** (6 connections)
-- **LicenseCard()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **SourceCard()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **AboutSection()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **AboutHeader()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **LinkErrorMessage()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **rememberAppVersion()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
-- **String** (3 connections)
-- **AppVersion** (1 connections)
+- **water-disinfection.md** (0 connections) — `content/guides/guides/water-disinfection.md`
 
 ## Relationships
 
-- [build.gradle.kts](build.gradle.kts.md) (5 shared connections)
-- [RadioDirectoryRepository](RadioDirectoryRepository.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/ui/AboutScreen.kt`
+- `content/guides/guides/water-disinfection.md`
 
 ## Audit Trail
 
-- EXTRACTED: 50 (89%)
-- INFERRED: 6 (11%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

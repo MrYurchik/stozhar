@@ -1,30 +1,44 @@
 # MapsforgePoiPackReader
 
-> 8 nodes · cohesion 0.25
+> 19 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **Device Capability Profiler** (8 connections) — `docs/wiki/device-profile.md`
-- **Detected characteristics** (1 connections) — `docs/wiki/device-profile.md`
-- **Components** (1 connections) — `docs/wiki/device-profile.md`
-- **Normalization rules** (1 connections) — `docs/wiki/device-profile.md`
-- **Usage** (1 connections) — `docs/wiki/device-profile.md`
-- **Tests** (1 connections) — `docs/wiki/device-profile.md`
-- **Module dependencies** (1 connections) — `docs/wiki/device-profile.md`
-- **See also** (1 connections) — `docs/wiki/device-profile.md`
+- **MapsforgePoiPackReader** (11 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
+- **.readFromConnection()** (8 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
+- **.readRow()** (8 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
+- **.registerCategoryRow()** (8 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
+- **.resolveCategoryIds()** (7 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
+- **.readPois()** (6 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
+- **String** (5 connections)
+- **.matchCategory()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
+- **.openConnection()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
+- **.englishNames()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
+- **PoiPackReadResult** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
+- **SQLiteConnection** (3 connections)
+- **Int** (3 connections)
+- **List** (3 connections)
+- **MapsforgePoiPackReader.kt** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
+- **File** (2 connections)
+- **SQLiteStatement** (2 connections)
+- **Map** (2 connections)
+- **MutableMap** (1 connections)
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
+- [Poi](Poi.md) (4 shared connections)
+- [PoiPackLocator](PoiPackLocator.md) (1 shared connections)
+- [PoiRepositoryTest](PoiRepositoryTest.md) (1 shared connections)
+- [PoiDao](PoiDao.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/wiki/device-profile.md`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 15 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 85 (98%)
+- INFERRED: 2 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

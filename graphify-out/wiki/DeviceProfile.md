@@ -1,45 +1,47 @@
 # DeviceProfile
 
-> 23 nodes · cohesion 0.18
+> 15 nodes · cohesion 0.19
 
 ## Key Concepts
 
-- **SourceRegistryTest** (22 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.bundledJson()** (10 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.registryJson()** (10 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.httpEntryJson()** (6 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **String** (4 connections)
-- **.`rejects missing and invalid fields per source type`()** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.kiwixEntryJson()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`rejects duplicate source and pack ids`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`rejects unknown enum values and unknown fields`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`rejects an update signal that does not match the source type`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`bundled registry parses and matches the verified APP-201 sources`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`bundled map and poi entries use the verified v5 paths with mirrors`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`bundled brouter entries cover the fifteen Ukraine tiles with verified sizes`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`bundled kiwix entries select wikipedia names and flavours`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`bundled hugging face entries pin revisions and derive resolve urls`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`bundled overpass and bundled guides entries are valid`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`lookup helpers filter entries by source type and pack type`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`loads from an input stream`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`rejects malformed json and unsupported schema versions`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`derives the hugging face resolve url and rejects a custom url`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`rejects an overpass entry without endpoints`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **.`rejects a bundled entry with a url`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
-- **SourceRegistryTest.kt** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- **DeviceProfile** (11 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- **DeviceCapabilityProfiler** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.toProfile()** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.resolveAbi()** (5 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.sanitizeCpuFeatures()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.profile()** (3 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **Abi** (3 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- **String** (2 connections)
+- **DeviceProfile.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- **.readDeviceProfile()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- **.readDeviceProfile()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- **.readDeviceProfile()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
+- **DeviceCapabilityProfiler.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **List** (1 connections)
+- **Set** (1 connections)
 
 ## Relationships
 
-- [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
+- [DeviceCapabilityProfilerTest](DeviceCapabilityProfilerTest.md) (3 shared connections)
+- [DeviceProfileTest](DeviceProfileTest.md) (3 shared connections)
+- [AndroidDeviceProbe](AndroidDeviceProbe.md) (1 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
+- [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (1 shared connections)
+- [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
+- [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
 
 ## Source Files
 
-- `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceRegistryTest.kt`
+- `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/AndroidOnboardingGateway.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
+- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 93 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 47 (92%)
+- INFERRED: 4 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

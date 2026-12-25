@@ -1,39 +1,49 @@
 # String
 
-> 15 nodes · cohesion 0.18
+> 21 nodes · cohesion 0.20
 
 ## Key Concepts
 
-- **MapPackLocator** (9 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- **MapEngineContractTest** (7 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.ukraineMapFile()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- **.findInstalledUkraineMap()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- **from()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- **MapPackLocator.kt** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- **File** (2 connections)
-- **.panClampedStaysWithinWgs84Bounds()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.locatorReturnsNullWhenMapFileIsMissingOrEmpty()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.locatorReturnsFileWhenMapExistsAndIsNonEmpty()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.locatorRejectsDirectoryAtMapPath()** (2 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **Context** (1 connections)
-- **MapEngineContractTest.kt** (1 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.ukraineCenterIsValidAndInsideUkraineBounds()** (1 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
-- **.clampZoomRespectsBounds()** (1 connections) — `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
+- **OnboardingBundleUiModel** (11 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **.buildBundles()** (8 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **BundleCard()** (8 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **OnboardingBundleCard.kt** (6 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **OnboardingBundle.kt** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **OnboardingBundleId** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **.resolveSizeBytes()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **BundleCardHeader()** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **OnboardingBundles** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **OnboardingBundleCalculator** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **.recommendedSelection()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **bundleBorderColor()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **bundleTitleRes()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **bundleDescriptionRes()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **List** (3 connections)
+- **Boolean** (3 connections)
+- **BundleSizeDetails()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
+- **OnboardingBundleSpec** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- **Long** (2 connections)
+- **Int** (2 connections)
+- **String** (1 connections)
 
 ## Relationships
 
-- [build.gradle.kts](build.gradle.kts.md) (2 shared connections)
-- [owner-build.sh](owner-build.sh.md) (1 shared connections)
+- [OnboardingScreenContent](OnboardingScreenContent.md) (3 shared connections)
+- [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (2 shared connections)
+- [SourceEntry](SourceEntry.md) (2 shared connections)
+- [OnboardingFeedbackVisibilityTest](OnboardingFeedbackVisibilityTest.md) (1 shared connections)
+- [DownloadRecord](DownloadRecord.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPackLocator.kt`
-- `feature/map/src/test/kotlin/ua/stozhar/feature/map/MapEngineContractTest.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundle.kt`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingBundleCard.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 34 (83%)
-- INFERRED: 7 (17%)
+- EXTRACTED: 92 (99%)
+- INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,45 +1,36 @@
 # .spec
 
-> 14 nodes · cohesion 0.21
+> 13 nodes · cohesion 0.23
 
 ## Key Concepts
 
-- **DeviceProfile** (11 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
-- **DeviceCapabilityProfiler** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
-- **.toProfile()** (6 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
-- **.resolveAbi()** (5 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
-- **.sanitizeCpuFeatures()** (4 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
-- **.profile()** (3 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
-- **Abi** (3 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
-- **String** (2 connections)
-- **DeviceProfile.kt** (2 connections) — `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
-- **.readDeviceProfile()** (2 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- **.readDeviceProfile()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **DeviceCapabilityProfiler.kt** (1 connections) — `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
+- **.spec()** (11 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **DownloadSpecTest** (9 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **.`builds spec from a source version`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **.`candidate urls put primary first and drop duplicates`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **.`rejects pack ids that could escape the storage directory`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **.`rejects unsafe file names`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **.`rejects non http urls and blank identities`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **.`rejects malformed checksum and negative size`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **.`accepts absent checksum and unknown size`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **DownloadSpecTest.kt** (1 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
+- **String** (1 connections)
 - **List** (1 connections)
-- **Set** (1 connections)
+- **Long** (1 connections)
 
 ## Relationships
 
-- [RadioDirectoryContent](RadioDirectoryContent.md) (3 shared connections)
-- [signingValue](signingValue.md) (3 shared connections)
-- [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
-- [FtsQuery](FtsQuery.md) (1 shared connections)
-- [.toEntity](toEntity.md) (1 shared connections)
-- [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
-- [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (1 shared connections)
+- [PackVersion](PackVersion.md) (1 shared connections)
 
 ## Source Files
 
-- `core/device/src/main/kotlin/ua/stozhar/core/device/DeviceCapabilityProfiler.kt`
-- `core/model/src/main/kotlin/ua/stozhar/core/model/DeviceProfile.kt`
-- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/OnboardingModels.kt`
-- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
+- `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 45 (92%)
-- INFERRED: 4 (8%)
+- EXTRACTED: 37 (97%)
+- INFERRED: 1 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

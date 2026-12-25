@@ -1,43 +1,59 @@
 # DownloadSpec
 
-> 14 nodes · cohesion 0.30
+> 24 nodes · cohesion 0.17
 
 ## Key Concepts
 
-- **OverpassEntry** (12 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
-- **OverpassAdapter** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.queryEndpoint()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.executeQuery()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.parseResponse()** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **.parseTimestamp()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **EndpointFailure** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **OverpassAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **DownloadSpec** (23 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
+- **DownloadStorage** (13 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.resumesAfterProcessDeathWithRealRoomStoreAndInstallsVerifiedFile()** (8 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
+- **.partFile()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.packDir()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.backupFile()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **DownloadSpec.kt** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
 - **String** (4 connections)
-- **IOException** (2 connections)
-- **OverpassResponseDto** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- **Instant** (1 connections)
-- **Osm3sDto** (1 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
+- **fromVersion()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
+- **File** (4 connections)
+- **.targetFile()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.partSize()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **.deletePart()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **Boolean** (3 connections)
+- **isHttpUrl()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
+- **isSafeFileName()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
+- **DownloadStorage.kt** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **String** (3 connections)
+- **partFileName()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **backupFileName()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
+- **OkHttpClient** (3 connections)
+- **List** (1 connections)
+- **Long** (1 connections)
+- **Boolean** (1 connections)
 
 ## Relationships
 
-- [Task statuses](Task_statuses.md) (8 shared connections)
-- [ReportFormatterTest](ReportFormatterTest.md) (5 shared connections)
-- [.run](run.md) (3 shared connections)
-- [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
-- [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (1 shared connections)
-- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
+- [DownloadRunnerTest](DownloadRunnerTest.md) (4 shared connections)
+- [DownloadEngineTest](DownloadEngineTest.md) (4 shared connections)
+- [TransferSession](TransferSession.md) (3 shared connections)
+- [RoomDownloadStore](RoomDownloadStore.md) (2 shared connections)
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [.writeFile](writeFile.md) (2 shared connections)
+- [.spec](spec.md) (2 shared connections)
+- [DownloadCoordinator](DownloadCoordinator.md) (1 shared connections)
+- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
+- [PackVersion](PackVersion.md) (1 shared connections)
+- [PauseControl](PauseControl.md) (1 shared connections)
 - [create](create.md) (1 shared connections)
 
 ## Source Files
 
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/OverpassAdapter.kt`
-- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadSpec.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 70 (93%)
-- INFERRED: 5 (7%)
+- EXTRACTED: 106 (91%)
+- INFERRED: 11 (9%)
 - AMBIGUOUS: 0 (0%)
 
 ---

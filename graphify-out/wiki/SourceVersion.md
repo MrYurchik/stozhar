@@ -1,60 +1,60 @@
 # SourceVersion
 
-> 36 nodes · cohesion 0.14
+> 25 nodes · cohesion 0.19
 
 ## Key Concepts
 
-- **PackUpdateInfo** (63 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **SharedPreferencesUpdateCheckStore** (15 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **String** (14 connections)
-- **UpdateCheckStore.kt** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **UpdateCheckStore** (10 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **writePackUpdateInfo()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **readPackUpdateInfo()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **List** (6 connections)
-- **.saveAll()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **readOptionalLong()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **putOptionalLong()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.loadAll()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **updateKeyPrefix()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **removePackUpdateInfo()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **putOptionalString()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **Flow** (4 connections)
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.delete()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.writeInfo()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.removeInfo()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.find()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- **.listAll()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
-- *... and 11 more nodes in this community*
+- **SourceVersion** (15 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **HttpFileEntry** (15 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- **.fetchRange()** (13 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.fetch()** (11 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **HttpFileSourceAdapter** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.versionFrom()** (10 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.notModified()** (9 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **String** (8 connections)
+- **.conditionalHeaders()** (8 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **SourceAdapter** (7 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **.check()** (6 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **parseHttpDate()** (5 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **HttpFileSourceAdapter.kt** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **contentRangeTotal()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **normalizeEtag()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- **SourceAdapter.kt** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- **.`normalizes etags and parses http dates`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
+- **List** (2 connections)
+- **Pair** (2 connections)
+- **Response** (2 connections)
+- **Long** (2 connections)
+- **HttpUrl** (1 connections)
+- **Instant** (1 connections)
+- **E** (1 connections)
 
 ## Relationships
 
-- [PackItemUiModel](PackItemUiModel.md) (10 shared connections)
-- [HomeScreen.kt](HomeScreen.kt.md) (9 shared connections)
-- [PoiTagMapperTest](PoiTagMapperTest.md) (6 shared connections)
-- [StozharDestinationTest](StozharDestinationTest.md) (3 shared connections)
-- [StozharDatabase](StozharDatabase.md) (3 shared connections)
-- [create](create.md) (3 shared connections)
-- [CompassUiState](CompassUiState.md) (3 shared connections)
-- [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (2 shared connections)
-- [.query](query.md) (2 shared connections)
-- [AboutScreen](AboutScreen.md) (2 shared connections)
-- [Гіпотермія: ознаки переохолодження](%D0%93%D1%96%D0%BF%D0%BE%D1%82%D0%B5%D1%80%D0%BC%D1%96%D1%8F-_%D0%BE%D0%B7%D0%BD%D0%B0%D0%BA%D0%B8_%D0%BF%D0%B5%D1%80%D0%B5%D0%BE%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.md) (2 shared connections)
-- [.toEntity](toEntity.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (8 shared connections)
+- [PackVersion](PackVersion.md) (7 shared connections)
+- [SourceEntry](SourceEntry.md) (5 shared connections)
+- [OverpassAdapter](OverpassAdapter.md) (5 shared connections)
+- [create](create.md) (2 shared connections)
+- [PackType](PackType.md) (2 shared connections)
+- [HuggingFaceAdapter](HuggingFaceAdapter.md) (2 shared connections)
+- [HttpFileSourceAdapterTest](HttpFileSourceAdapterTest.md) (2 shared connections)
+- [DataSource](DataSource.md) (2 shared connections)
+- [FakeOnboardingGateway](FakeOnboardingGateway.md) (1 shared connections)
+- [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckStore.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapter.kt`
+- `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceEntry.kt`
+- `core/sources/src/test/kotlin/ua/stozhar/core/sources/HttpFileSourceAdapterTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 216 (92%)
-- INFERRED: 20 (8%)
+- EXTRACTED: 138 (93%)
+- INFERRED: 11 (7%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,30 +1,34 @@
 # Sources Module (`:core:sources`)
 
-> 9 nodes · cohesion 0.36
+> 13 nodes · cohesion 0.15
 
 ## Key Concepts
 
-- **StozharThemeTest** (6 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
-- **.assertContrastAtLeast()** (5 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
-- **.contrastRatio()** (4 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
-- **Color** (3 connections)
-- **.`background and base surfaces are pure black`()** (2 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
-- **.`foreground text keeps WCAG AA contrast on its container`()** (2 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
-- **Double** (2 connections)
-- **StozharThemeTest.kt** (1 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
-- **.`touch targets exceed the 48 dp accessibility minimum`()** (1 connections) — `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
+- **Sources Module (`:core:sources`)** (8 connections) — `docs/wiki/sources-module.md`
+- **Adapter contract** (6 connections) — `docs/wiki/sources-module.md`
+- **What ships in the module** (1 connections) — `docs/wiki/sources-module.md`
+- **`sources.json` schema** (1 connections) — `docs/wiki/sources-module.md`
+- **HTTP file** (1 connections) — `docs/wiki/sources-module.md`
+- **Kiwix catalogue** (1 connections) — `docs/wiki/sources-module.md`
+- **Hugging Face** (1 connections) — `docs/wiki/sources-module.md`
+- **Overpass** (1 connections) — `docs/wiki/sources-module.md`
+- **Bundled** (1 connections) — `docs/wiki/sources-module.md`
+- **Usage** (1 connections) — `docs/wiki/sources-module.md`
+- **Dependencies** (1 connections) — `docs/wiki/sources-module.md`
+- **Tests** (1 connections) — `docs/wiki/sources-module.md`
+- **See also** (1 connections) — `docs/wiki/sources-module.md`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 
-- `core/ui/src/test/kotlin/ua/stozhar/core/ui/theme/StozharThemeTest.kt`
+- `docs/wiki/sources-module.md`
 
 ## Audit Trail
 
-- EXTRACTED: 26 (100%)
+- EXTRACTED: 25 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

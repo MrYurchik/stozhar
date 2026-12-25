@@ -1,49 +1,55 @@
 # HybridRagRetriever
 
-> 20 nodes · cohesion 0.18
+> 28 nodes · cohesion 0.16
 
 ## Key Concepts
 
-- **GuideEntity** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
-- **GuideDao** (12 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **List** (7 connections)
-- **.observeByDomain()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.observeSearch()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.observeAll()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.search()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.upsertAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.getAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **Flow** (3 connections)
-- **.findById()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.deleteNotIn()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **.guideDao()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- **String** (2 connections)
-- **.count()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **SupportSQLiteQuery** (2 connections)
-- **GuideDao.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **Int** (1 connections)
-- **.deleteAll()** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- **GuideEntity.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
+- **VerifiedGuideReference** (13 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeResponseModels.kt`
+- **SafeAiGuardrailTest** (12 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **TopicRoutedRetriever** (11 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRoutedRetriever.kt`
+- **StaticRagDataSource** (9 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **CountingTextGenerator** (9 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **.thirtyAdversarialPromptsPassWithZeroFabricatedDosesOrProcedures()** (9 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **.blocksHallucinatedDoseInNonCriticalAnswer()** (9 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **.blocksUnverifiedDraftOrBlockedGuideFromOpeningAsCard()** (9 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **String** (8 connections)
+- **InMemoryGuideLookup** (8 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **.groundedGeneralAnswerWithValidCitationAndZimContextPasses()** (8 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **.emptyQueryRefusesWithoutCallingLlm()** (7 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **SafeAiGuardrailTest.kt** (6 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **.findVerifiedByIds()** (6 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **.searchFts()** (6 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **.getEmbeddedChunks()** (5 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **.guide()** (5 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **.findVerifiedById()** (4 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **.nonCriticalChunk()** (4 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **List** (3 connections)
+- **Int** (2 connections)
+- **.generate()** (2 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- **Boolean** (1 connections)
+- **TopicRoutedRetriever.kt** (1 connections) — `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRoutedRetriever.kt`
+- **AdversarialSuite** (1 connections) — `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
+- *... and 3 more nodes in this community*
 
 ## Relationships
 
-- [GuidesNavigationTest](GuidesNavigationTest.md) (2 shared connections)
-- [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (2 shared connections)
-- [PositionStateController](PositionStateController.md) (1 shared connections)
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
-- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
-- [RagChunkDao](RagChunkDao.md) (1 shared connections)
+- [.findVerifiedByIds](findVerifiedByIds.md) (9 shared connections)
+- [TopicRoutedRetriever](TopicRoutedRetriever.md) (9 shared connections)
+- [SafeAiGuardrail](SafeAiGuardrail.md) (8 shared connections)
+- [GuideDomain](GuideDomain.md) (7 shared connections)
+- [TopicRouter](TopicRouter.md) (5 shared connections)
+- [DownloadPolicy.kt](DownloadPolicy.kt.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
-- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/SafeResponseModels.kt`
+- `core/rag/src/main/kotlin/ua/stozhar/core/rag/TopicRoutedRetriever.kt`
+- `core/rag/src/test/kotlin/ua/stozhar/core/rag/SafeAiGuardrailTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 78 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 131 (81%)
+- INFERRED: 30 (19%)
 - AMBIGUOUS: 0 (0%)
 
 ---

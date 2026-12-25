@@ -1,34 +1,23 @@
 # first-aid-basic.md
 
-> 11 nodes · cohesion 0.24
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **StozharBottomBar()** (7 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- **BottomBarItem()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- **guideDetailRoute()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt`
-- **StozharTopLevelDestination** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt`
-- **StozharBottomBar.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- **Modifier** (2 connections)
-- **StozharDestination.kt** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt`
-- **List** (1 connections)
-- **String** (1 connections)
-- **Boolean** (1 connections)
-- **String** (1 connections)
+- **first-aid-basic.md** (0 connections) — `content/guides/guides/first-aid-basic.md`
 
 ## Relationships
 
-- [build.gradle.kts](build.gradle.kts.md) (2 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharBottomBar.kt`
-- `app/src/main/kotlin/ua/stozhar/app/navigation/StozharDestination.kt`
+- `content/guides/guides/first-aid-basic.md`
 
 ## Audit Trail
 
-- EXTRACTED: 26 (93%)
-- INFERRED: 2 (7%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

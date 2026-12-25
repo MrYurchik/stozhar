@@ -64,6 +64,7 @@ private const val PANEL_MAX_HEIGHT_FRACTION = 0.7f
  * toggled: the live listener is re-registered with the power-save interval
  * without stopping tracking.
  */
+@Suppress("LongMethod")
 @Composable
 fun MapScreen(
     modifier: Modifier = Modifier,
@@ -75,13 +76,17 @@ fun MapScreen(
     val positionController = remember { PositionStateController() }
     val poiController = remember { PoiLayerController() }
     val poiRepository = remember(context) { PoiRepositoryProvider.get(context) }
+    val shelterController = remember { ShelterLayerController() }
+    val shelterRepository = remember(context) { ShelterRepositoryProvider.get(context) }
     val resolvedPowerSave = powerSaveSettings ?: remember(context) { PowerSaveSettings.create(context) }
     val powerSaveEnabled by resolvedPowerSave.enabled.collectAsStateWithLifecycle()
     val locationSource = rememberLocationSource(context, positionController, powerSaveEnabled)
     val state by engine.state.collectAsStateWithLifecycle()
     val positionState by positionController.state.collectAsStateWithLifecycle()
     val poiState by poiController.state.collectAsStateWithLifecycle()
+    val shelterState by shelterController.state.collectAsStateWithLifecycle()
     var poiImportAttempt by remember { mutableIntStateOf(0) }
+    var shelterRefreshAttempt by remember { mutableIntStateOf(0) }
     val permissionLauncher =
         rememberLauncherForActivityResult(
             contract = ActivityResultContracts.RequestMultiplePermissions(),
@@ -107,16 +112,35 @@ fun MapScreen(
         poiState = poiState,
         poiImportAttempt = poiImportAttempt,
     )
+    ShelterLayerEffects(
+        engine = engine,
+        shelterRepository = shelterRepository,
+        shelterController = shelterController,
+        state = state,
+        positionState = positionState,
+        shelterState = shelterState,
+        shelterRefreshAttempt = shelterRefreshAttempt,
+    )
 
     val actions =
-        remember(engine, locator, positionController, locationSource, permissionLauncher, poiController) {
+        remember(
+            engine,
+            locator,
+            positionController,
+            locationSource,
+            permissionLauncher,
+            poiController,
+            shelterController,
+        ) {
             buildMapScreenActions(
                 engine = engine,
                 locator = locator,
                 positionController = positionController,
                 locationSource = locationSource,
                 poiController = poiController,
+                shelterController = shelterController,
                 onRetryPoiImport = { poiImportAttempt += 1 },
+                onRefreshShelters = { shelterRefreshAttempt += 1 },
                 requestPermissions = { permissionLauncher.launch(AndroidGpsLocationSource.REQUIRED_PERMISSIONS) },
             )
         }
@@ -126,6 +150,7 @@ fun MapScreen(
         actions = actions,
         positionState = positionState,
         poiState = poiState,
+        shelterState = shelterState,
         modifier = modifier,
     )
 }
@@ -186,6 +211,7 @@ private fun MapScreenEffects(
         onDispose {
             engine.positionOverlay.onMapTapListener = null
             engine.poiOverlay.onPoiTapListener = null
+            engine.shelterOverlay.onShelterTapListener = null
             engine.release()
         }
     }
@@ -194,6 +220,7 @@ private fun MapScreenEffects(
 /**
  * Stateless map viewport and overlay UI, exposed for tests and previews.
  */
+@Suppress("LongParameterList")
 @Composable
 internal fun MapScreenContent(
     state: MapEngineState,
@@ -201,6 +228,7 @@ internal fun MapScreenContent(
     modifier: Modifier = Modifier,
     positionState: PositionState = PositionState(),
     poiState: PoiLayerState = PoiLayerState(),
+    shelterState: ShelterLayerState = ShelterLayerState(),
 ) {
     Box(
         modifier =
@@ -234,6 +262,7 @@ internal fun MapScreenContent(
                     state = state,
                     positionState = positionState,
                     poiState = poiState,
+                    shelterState = shelterState,
                     actions = actions,
                 )
             }
@@ -354,21 +383,26 @@ private fun MapErrorState(
     }
 }
 
+@Suppress("LongMethod")
 @Composable
 private fun MapReadyViewport(
     state: MapEngineState.Ready,
     positionState: PositionState,
     poiState: PoiLayerState,
+    shelterState: ShelterLayerState,
     actions: MapScreenActions,
 ) {
     var poiPanelExpanded by rememberSaveable { mutableStateOf(false) }
-    // Selecting a POI (nearest row or map marker) collapses the panel so the
-    // detail card is never drawn over a half-visible filter panel. Keyed on the
-    // selection event rather than the selected id so re-selecting the
-    // already-selected POI still collapses the panel.
+    var shelterPanelExpanded by rememberSaveable { mutableStateOf(false) }
+    val anyPanelExpanded = poiPanelExpanded || shelterPanelExpanded
     LaunchedEffect(poiState.selectionEvent) {
         if (poiState.selectionEvent > 0L) {
             poiPanelExpanded = false
+        }
+    }
+    LaunchedEffect(shelterState.selectionEvent) {
+        if (shelterState.selectionEvent > 0L) {
+            shelterPanelExpanded = false
         }
     }
     BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
@@ -380,16 +414,22 @@ private fun MapReadyViewport(
             state = state,
             positionState = positionState,
             poiState = poiState,
+            shelterState = shelterState,
             actions = actions,
             poiPanelExpanded = poiPanelExpanded,
-            onPoiPanelExpandedChange = { expanded -> poiPanelExpanded = expanded },
+            onPoiPanelExpandedChange = { expanded ->
+                poiPanelExpanded = expanded
+                if (expanded) shelterPanelExpanded = false
+            },
+            shelterPanelExpanded = shelterPanelExpanded,
+            onShelterPanelExpandedChange = { expanded ->
+                shelterPanelExpanded = expanded
+                if (expanded) poiPanelExpanded = false
+            },
             panelMaxHeight = maxHeight * PANEL_MAX_HEIGHT_FRACTION,
             modifier = Modifier.align(Alignment.TopCenter).fillMaxWidth(),
         )
-        // Zoom and position controls occupy the right-hand side of the map and
-        // would overlap the expanded panel and its nearest rows, so they are
-        // hidden while the panel is open and return when it collapses.
-        if (!poiPanelExpanded) {
+        if (!anyPanelExpanded) {
             MapZoomControls(
                 onZoomIn = actions.onZoomIn,
                 onZoomOut = actions.onZoomOut,
@@ -408,9 +448,14 @@ private fun MapReadyViewport(
                     .align(Alignment.BottomStart)
                     .padding(12.dp),
         )
-        if (!poiPanelExpanded) {
+        if (!anyPanelExpanded) {
             PoiDetailOverlay(
                 poiState = poiState,
+                positionState = positionState,
+                actions = actions,
+            )
+            ShelterDetailOverlay(
+                shelterState = shelterState,
                 positionState = positionState,
                 actions = actions,
             )
@@ -424,9 +469,12 @@ private fun MapTopOverlays(
     state: MapEngineState.Ready,
     positionState: PositionState,
     poiState: PoiLayerState,
+    shelterState: ShelterLayerState,
     actions: MapScreenActions,
     poiPanelExpanded: Boolean,
     onPoiPanelExpandedChange: (Boolean) -> Unit,
+    shelterPanelExpanded: Boolean,
+    onShelterPanelExpandedChange: (Boolean) -> Unit,
     panelMaxHeight: Dp,
     modifier: Modifier = Modifier,
 ) {
@@ -457,14 +505,31 @@ private fun MapTopOverlays(
             onTogglePoiLayer = actions.onTogglePoiLayer,
             onToggleCategory = actions.onTogglePoiCategory,
             onSelectPoi = { poi ->
-                // Collapse from the tap itself so re-selecting the current POI
-                // cannot leave the panel expanded over the detail card.
                 onPoiPanelExpandedChange(false)
                 actions.onSelectPoi(poi)
             },
             onRetryImport = actions.onRetryPoiImport,
             panelMaxHeight = panelMaxHeight,
         )
+        ShelterPanelPill(
+            shelterState = shelterState,
+            expanded = shelterPanelExpanded,
+            onToggle = { onShelterPanelExpandedChange(!shelterPanelExpanded) },
+            modifier = Modifier.padding(horizontal = 12.dp),
+        )
+        if (shelterPanelExpanded) {
+            ShelterFilterPanel(
+                shelterState = shelterState,
+                onToggleLayer = actions.onToggleShelterLayer,
+                onToggleKind = actions.onToggleShelterKind,
+                onSelectShelter = { shelter ->
+                    onShelterPanelExpandedChange(false)
+                    actions.onSelectShelter(shelter)
+                },
+                onRefresh = actions.onRefreshShelters,
+                panelMaxHeight = panelMaxHeight,
+            )
+        }
     }
 }
 

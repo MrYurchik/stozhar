@@ -110,15 +110,68 @@ object DatabaseMigrations {
             }
         }
 
+    /**
+     * Version 7 adds the `shelters` and `shelter_sync_state` tables for the
+     * CP-3 approved open-data shelters map layer (APP-305). Existing tables
+     * are untouched.
+     */
+    val MIGRATION_6_7: Migration =
+        object : Migration(VERSION_6, VERSION_7) {
+            override fun migrate(connection: SQLiteConnection) {
+                connection.execSQL(CREATE_SHELTERS_TABLE)
+                connection.execSQL(CREATE_SHELTER_SYNC_STATE_TABLE)
+            }
+
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(CREATE_SHELTERS_TABLE)
+                db.execSQL(CREATE_SHELTER_SYNC_STATE_TABLE)
+            }
+        }
+
     /** Every migration known to the application, in ascending order. */
     val ALL: Array<Migration> =
-        arrayOf(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6)
+        arrayOf(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7)
 
     private const val VERSION_2 = 2
     private const val VERSION_3 = 3
     private const val VERSION_4 = 4
     private const val VERSION_5 = 5
     private const val VERSION_6 = 6
+    private const val VERSION_7 = 7
+
+    private const val CREATE_SHELTERS_TABLE =
+        "CREATE TABLE IF NOT EXISTS `shelters` (" +
+            "`id` TEXT NOT NULL, " +
+            "`name` TEXT NOT NULL, " +
+            "`kind` TEXT NOT NULL, " +
+            "`latitude` REAL NOT NULL, " +
+            "`longitude` REAL NOT NULL, " +
+            "`address` TEXT, " +
+            "`phone` TEXT, " +
+            "`workingHours` TEXT, " +
+            "`capacity` INTEGER, " +
+            "`areaSqm` REAL, " +
+            "`access24h` INTEGER, " +
+            "`accessible` INTEGER, " +
+            "`sourceId` TEXT NOT NULL, " +
+            "`sourcePublisher` TEXT NOT NULL, " +
+            "`sourceUrl` TEXT NOT NULL, " +
+            "`datasetDate` TEXT NOT NULL, " +
+            "`isStale` INTEGER NOT NULL, " +
+            "`isMonitoringSnapshot` INTEGER NOT NULL, " +
+            "`mergedSourceIds` TEXT NOT NULL, " +
+            "PRIMARY KEY(`id`))"
+
+    private const val CREATE_SHELTER_SYNC_STATE_TABLE =
+        "CREATE TABLE IF NOT EXISTS `shelter_sync_state` (" +
+            "`sourceId` TEXT NOT NULL, " +
+            "`etag` TEXT, " +
+            "`lastModified` TEXT, " +
+            "`datasetDate` TEXT NOT NULL, " +
+            "`recordCount` INTEGER NOT NULL, " +
+            "`updatedAtEpochMs` INTEGER NOT NULL, " +
+            "`lastStatus` TEXT NOT NULL, " +
+            "PRIMARY KEY(`sourceId`))"
 
     private const val CREATE_RAG_CHUNKS_TABLE =
         "CREATE TABLE IF NOT EXISTS `rag_chunks` (" +

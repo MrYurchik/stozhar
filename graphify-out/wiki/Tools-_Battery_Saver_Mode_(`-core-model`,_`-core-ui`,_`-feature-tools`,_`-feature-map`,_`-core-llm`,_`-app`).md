@@ -1,33 +1,28 @@
 # Tools: Battery Saver Mode (`:core:model`, `:core:ui`, `:feature:tools`, `:feature:map`, `:core:llm`, `:app`)
 
-> 11 nodes · cohesion 0.40
+> 7 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **CompassMath** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
-- **.normalizeAzimuth()** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
-- **Float** (6 connections)
-- **.cardinalDirection()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
-- **.shortestAngleDelta()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
-- **.smoothAzimuth()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
-- **.formatAzimuthDegrees()** (4 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
-- **CompassMath.kt** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
-- **CardinalDirection** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
-- **.normalizeAzimuthOrNull()** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
-- **Int** (1 connections)
+- **Tools: Battery Saver Mode (`:core:model`, `:core:ui`, `:feature:tools`, `:feature:map`, `:core:llm`, `:app`)** (7 connections) — `docs/wiki/tools-battery-saver.md`
+- **Components** (1 connections) — `docs/wiki/tools-battery-saver.md`
+- **Where the state lives and why** (1 connections) — `docs/wiki/tools-battery-saver.md`
+- **Effects and immediate application** (1 connections) — `docs/wiki/tools-battery-saver.md`
+- **UI and accessibility** (1 connections) — `docs/wiki/tools-battery-saver.md`
+- **Tests** (1 connections) — `docs/wiki/tools-battery-saver.md`
+- **See also** (1 connections) — `docs/wiki/tools-battery-saver.md`
 
 ## Relationships
 
-- [RadioDirectoryParserTest](RadioDirectoryParserTest.md) (1 shared connections)
-- [VerifyRadioTest](VerifyRadioTest.md) (1 shared connections)
+- [index.md](index.md.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassMath.kt`
+- `docs/wiki/tools-battery-saver.md`
 
 ## Audit Trail
 
-- EXTRACTED: 46 (100%)
+- EXTRACTED: 13 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

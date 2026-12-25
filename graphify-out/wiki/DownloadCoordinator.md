@@ -1,25 +1,37 @@
 # DownloadCoordinator
 
-> 4 nodes · cohesion 0.50
+> 15 nodes · cohesion 0.22
 
 ## Key Concepts
 
-- **DatabaseMigrations** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt`
-- **DatabaseMigrations.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt`
-- **Migration** (1 connections)
-- **Array** (1 connections)
+- **DownloadCoordinator** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **String** (5 connections)
+- **.resume()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.enqueue()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.pause()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.retry()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **.cancel()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **Boolean** (2 connections)
+- **.setWifiOnly()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **Flow** (2 connections)
+- **DownloadCoordinator.kt** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
+- **Context** (1 connections)
+- **List** (1 connections)
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [DownloadRecord](DownloadRecord.md) (2 shared connections)
+- [DownloadSpec](DownloadSpec.md) (1 shared connections)
 
 ## Source Files
 
-- `core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt`
+- `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 6 (100%)
+- EXTRACTED: 49 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
