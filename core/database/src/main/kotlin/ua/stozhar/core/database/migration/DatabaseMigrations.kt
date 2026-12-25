@@ -6,6 +6,7 @@ import androidx.sqlite.db.SupportSQLiteDatabase
 import androidx.sqlite.execSQL
 import ua.stozhar.core.database.fts.GuideFts5Schema
 import ua.stozhar.core.database.fts.PoiFts5Schema
+import ua.stozhar.core.database.fts.RagChunkFts5Schema
 
 /**
  * Schema migrations for the Stozhar database.
@@ -86,12 +87,36 @@ object DatabaseMigrations {
         }
 
     /**
-     * Version 6 adds the `shelters` and `shelter_sync_state` tables for the
-     * CP-3 approved open-data shelters map layer (APP-305). Existing tables
-     * are untouched.
+     * Version 6 adds the `rag_chunks` table, its secondary indexes and its
+     * external content FTS5 index `rag_chunks_fts` (with sync triggers) for
+     * the hybrid RAG index (APP-604). Existing tables are untouched.
      */
     val MIGRATION_5_6: Migration =
         object : Migration(VERSION_5, VERSION_6) {
+            override fun migrate(connection: SQLiteConnection) {
+                connection.execSQL(CREATE_RAG_CHUNKS_TABLE)
+                connection.execSQL(CREATE_RAG_CHUNKS_SOURCE_INDEX)
+                connection.execSQL(CREATE_RAG_CHUNKS_DOMAIN_INDEX)
+                RagChunkFts5Schema.create(connection)
+                RagChunkFts5Schema.rebuild(connection)
+            }
+
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(CREATE_RAG_CHUNKS_TABLE)
+                db.execSQL(CREATE_RAG_CHUNKS_SOURCE_INDEX)
+                db.execSQL(CREATE_RAG_CHUNKS_DOMAIN_INDEX)
+                RagChunkFts5Schema.create(db)
+                RagChunkFts5Schema.rebuild(db)
+            }
+        }
+
+    /**
+     * Version 7 adds the `shelters` and `shelter_sync_state` tables for the
+     * CP-3 approved open-data shelters map layer (APP-305). Existing tables
+     * are untouched.
+     */
+    val MIGRATION_6_7: Migration =
+        object : Migration(VERSION_6, VERSION_7) {
             override fun migrate(connection: SQLiteConnection) {
                 connection.execSQL(CREATE_SHELTERS_TABLE)
                 connection.execSQL(CREATE_SHELTER_SYNC_STATE_TABLE)
@@ -104,13 +129,15 @@ object DatabaseMigrations {
         }
 
     /** Every migration known to the application, in ascending order. */
-    val ALL: Array<Migration> = arrayOf(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6)
+    val ALL: Array<Migration> =
+        arrayOf(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7)
 
     private const val VERSION_2 = 2
     private const val VERSION_3 = 3
     private const val VERSION_4 = 4
     private const val VERSION_5 = 5
     private const val VERSION_6 = 6
+    private const val VERSION_7 = 7
 
     private const val CREATE_SHELTERS_TABLE =
         "CREATE TABLE IF NOT EXISTS `shelters` (" +
@@ -145,6 +172,30 @@ object DatabaseMigrations {
             "`updatedAtEpochMs` INTEGER NOT NULL, " +
             "`lastStatus` TEXT NOT NULL, " +
             "PRIMARY KEY(`sourceId`))"
+
+    private const val CREATE_RAG_CHUNKS_TABLE =
+        "CREATE TABLE IF NOT EXISTS `rag_chunks` (" +
+            "`id` TEXT NOT NULL, " +
+            "`sourceId` TEXT NOT NULL, " +
+            "`sourceTitle` TEXT NOT NULL, " +
+            "`domain` TEXT NOT NULL, " +
+            "`critical` INTEGER NOT NULL, " +
+            "`heading` TEXT NOT NULL, " +
+            "`headingPath` TEXT NOT NULL, " +
+            "`content` TEXT NOT NULL, " +
+            "`ordinal` INTEGER NOT NULL, " +
+            "`sourceUrl` TEXT NOT NULL, " +
+            "`sourceDate` TEXT NOT NULL, " +
+            "`sourceSha256` TEXT NOT NULL, " +
+            "`embeddingModel` TEXT, " +
+            "`embedding` BLOB, " +
+            "PRIMARY KEY(`id`))"
+
+    private const val CREATE_RAG_CHUNKS_SOURCE_INDEX =
+        "CREATE INDEX IF NOT EXISTS `index_rag_chunks_sourceId` ON `rag_chunks` (`sourceId`)"
+
+    private const val CREATE_RAG_CHUNKS_DOMAIN_INDEX =
+        "CREATE INDEX IF NOT EXISTS `index_rag_chunks_domain` ON `rag_chunks` (`domain`)"
 
     private const val CREATE_RADIO_FREQUENCIES_TABLE =
         "CREATE TABLE IF NOT EXISTS `radio_frequencies` (" +

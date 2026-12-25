@@ -222,9 +222,9 @@ This matches `DownloadRuntime` (`filesDir/packs`) and the
   Infrastructure barrier-free monitoring GeoJSON snapshot. OpenStreetMap
   `amenity=shelter` tags, the DSNS registry API, and `nezlamnist.gov.ua` /
   chatbot scraping are explicitly excluded.
-- **Room schema v6**: `:core:database` adds dedicated `shelters` and
-  `shelter_sync_state` tables (`MIGRATION_5_6`, schema exported to
-  `core/database/schemas/ua.stozhar.core.database.StozharDatabase/6.json`) so
+- **Room schema v7**: `:core:database` adds dedicated `shelters` and
+  `shelter_sync_state` tables (`MIGRATION_6_7`, schema exported to
+  `core/database/schemas/ua.stozhar.core.database.StozharDatabase/7.json`) so
   shelters remain separate from `pois` and retain full provenance (`sourceId`,
   `sourcePublisher`, `sourceUrl`, `datasetDate`, `isStale`,
   `isMonitoringSnapshot`, `mergedSourceIds`) plus conditional HTTP sync metadata

@@ -4,8 +4,8 @@
 
 ## Key Concepts
 
+- **guides-policy.md** (8 connections) — `docs/wiki/guides-policy.md`
 - **Emergency Guides Content** (7 connections) — `content/guides/README.md`
-- **guides-policy.md** (7 connections) — `docs/wiki/guides-policy.md`
 - **Emergency Guide Content and Dual Verification (APP-404)** (6 connections) — `docs/guides-content.md`
 - **README.md** (4 connections) — `content/guides/README.md`
 - **4. Dual verification record** (4 connections) — `docs/guides-content.md`
@@ -38,7 +38,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 44 (100%)
+- EXTRACTED: 45 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

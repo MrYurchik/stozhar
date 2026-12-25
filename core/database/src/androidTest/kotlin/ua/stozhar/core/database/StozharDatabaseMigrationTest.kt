@@ -219,7 +219,7 @@ class StozharDatabaseMigrationTest {
     }
 
     @Test
-    fun migration5To6CreatesSheltersTables() {
+    fun migration5To6CreatesRagChunksTableAndFts5Index() {
         helper.createDatabase(5).apply {
             execSQL(
                 "INSERT INTO radio_frequencies (id, oblastId, oblastName, oblastOrder, channelId, channelName, " +
@@ -240,8 +240,57 @@ class StozharDatabaseMigrationTest {
 
         migrated.prepare("SELECT oblastName FROM radio_frequencies WHERE id = ?").use { statement ->
             statement.bindText(1, "kyiv|ukrainske_radio|Київ|105.0")
-            assertTrue("Expected the radio row to survive migration", statement.step())
+            assertTrue("Expected the radio frequency row to survive migration", statement.step())
             assertEquals("Київ та область", statement.getText(0))
+        }
+
+        migrated.execSQL(
+            "INSERT INTO rag_chunks (id, sourceId, sourceTitle, domain, critical, heading, headingPath, " +
+                "content, ordinal, sourceUrl, sourceDate, sourceSha256, embeddingModel, embedding) VALUES (" +
+                "'warmth-hypothermia#0', 'warmth-hypothermia', 'Гіпотермія', 'survival', 1, " +
+                "'Перша допомога при обмороженні', 'Перша допомога при обмороженні', " +
+                "'Перемістіть постраждалого у тепле приміщення.', 0, " +
+                "'https://bezpeka.dsns.gov.ua/materials/hipotermiya', '2026-01-13', 'abc', NULL, NULL)",
+        )
+
+        migrated
+            .prepare(
+                "SELECT rag_chunks.id, rag_chunks.domain FROM rag_chunks " +
+                    "JOIN rag_chunks_fts ON rag_chunks_fts.rowid = rag_chunks.rowid " +
+                    "WHERE rag_chunks_fts MATCH ?",
+            ).use { statement ->
+                statement.bindText(1, "\"обморожен\"*")
+                assertTrue("Expected an FTS5 match in rag_chunks_fts", statement.step())
+                assertEquals("warmth-hypothermia#0", statement.getText(0))
+                assertEquals("survival", statement.getText(1))
+                assertFalse("Expected a single FTS5 match", statement.step())
+            }
+    }
+
+    @Test
+    fun migration6To7CreatesSheltersTables() {
+        helper.createDatabase(6).apply {
+            execSQL(
+                "INSERT INTO rag_chunks (id, sourceId, sourceTitle, domain, critical, heading, headingPath, " +
+                    "content, ordinal, sourceUrl, sourceDate, sourceSha256, embeddingModel, embedding) VALUES (" +
+                    "'warmth-hypothermia#0', 'warmth-hypothermia', 'Гіпотермія', 'survival', 1, " +
+                    "'Перша допомога при обмороженні', 'Перша допомога при обмороженні', " +
+                    "'Перемістіть постраждалого у тепле приміщення.', 0, " +
+                    "'https://bezpeka.dsns.gov.ua/materials/hipotermiya', '2026-01-13', 'abc', NULL, NULL)",
+            )
+            close()
+        }
+
+        val migrated =
+            helper.runMigrationsAndValidate(
+                StozharDatabase.VERSION,
+                DatabaseMigrations.ALL.toList(),
+            )
+
+        migrated.prepare("SELECT domain FROM rag_chunks WHERE id = ?").use { statement ->
+            statement.bindText(1, "warmth-hypothermia#0")
+            assertTrue("Expected the rag_chunks row to survive migration", statement.step())
+            assertEquals("survival", statement.getText(0))
         }
 
         migrated.execSQL(

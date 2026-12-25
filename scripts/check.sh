@@ -68,6 +68,15 @@ PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover \
     -s "${REPO_ROOT}/content/radio/tools/tests" \
     -t "${REPO_ROOT}/content/radio/tools"
 
+echo "==> RAG embeddings bundle verification"
+PYTHONDONTWRITEBYTECODE=1 python3 \
+    "${REPO_ROOT}/content/rag/tools/build_guide_embeddings.py" --verify
+
+echo "==> RAG embeddings tool unit tests"
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover \
+    -s "${REPO_ROOT}/content/rag/tools/tests" \
+    -t "${REPO_ROOT}/content/rag/tools"
+
 echo "==> deploy-local.sh activity-filter self-test"
 "${REPO_ROOT}/scripts/deploy-local.sh" --self-test
 
