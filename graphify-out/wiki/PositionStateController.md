@@ -6,7 +6,7 @@
 
 - **PoiFts5SearchTest** (19 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **PoiDao** (16 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/PoiDao.kt`
-- **StozharDatabase** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **StozharDatabase** (15 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
 - **PoiEntity** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt`
 - **.search()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
 - **.samplePois()** (13 connections) — `core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt`
@@ -49,7 +49,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 262 (100%)
+- EXTRACTED: 263 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

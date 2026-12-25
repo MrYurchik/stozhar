@@ -37,7 +37,7 @@
 - [build.gradle.kts](build.gradle.kts.md) (5 shared connections)
 - [Packs Management Screen (`:feature:packs`)](Packs_Management_Screen_%28%60-feature-packs%60%29.md) (5 shared connections)
 - [BenchmarkCandidates](BenchmarkCandidates.md) (4 shared connections)
-- [ShelterOverlayLayer](ShelterOverlayLayer.md) (3 shared connections)
+- [OnboardingModels.kt](OnboardingModels.kt.md) (3 shared connections)
 - [Shelter Data Sources](Shelter_Data_Sources.md) (2 shared connections)
 - [AtomicReplaceTest](AtomicReplaceTest.md) (1 shared connections)
 - [VerifyRadioTest](VerifyRadioTest.md) (1 shared connections)

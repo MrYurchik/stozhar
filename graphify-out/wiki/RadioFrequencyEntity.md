@@ -1,4 +1,4 @@
-# RadioFrequencyDao
+# RadioFrequencyEntity
 
 > 22 nodes · cohesion 0.24
 

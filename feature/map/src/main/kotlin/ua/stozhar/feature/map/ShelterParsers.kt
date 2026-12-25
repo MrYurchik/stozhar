@@ -438,7 +438,8 @@ object ShelterParsers {
         return primitive.intOrNull ?: primitive.contentOrNull?.trim()?.toIntOrNull()
     }
 
-    private fun Map<String, String>.str(key: String): String? = this[key]?.trim()?.ifBlank { null }
+    private fun Map<String, String>.str(key: String): String? =
+        this[key]?.trim()?.takeUnless { it.isEmpty() || it.equals("null", ignoreCase = true) }
 
     private fun Map<String, String>.double(key: String): Double? =
         this[key]?.trim()?.replace(',', '.')?.toDoubleOrNull()

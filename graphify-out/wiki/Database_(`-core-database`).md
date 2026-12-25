@@ -24,7 +24,7 @@
 ## Relationships
 
 - [BenchmarkMetrics](BenchmarkMetrics.md) (5 shared connections)
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (4 shared connections)
+- [build_guide_embeddings.py](build_guide_embeddings.py.md) (4 shared connections)
 - [GuideContentBlock](GuideContentBlock.md) (2 shared connections)
 - [PoiRepositoryTest](PoiRepositoryTest.md) (2 shared connections)
 - [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)

@@ -267,4 +267,27 @@ class ShelterParsersTest {
         assertEquals(true, result[0].accessible)
         assertEquals(false, result[1].accessible)
     }
+
+    @Test
+    fun omitsLiteralNullInLvivCsvAddresses() {
+        val dualSource = ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_LVIV_DUAL_USE)!!
+        val dualRaw =
+            "addressPostName,district,addressThoroughfare,addressLocatorDesignator," +
+                "addressLocatorBuilding,object,allDayAccess,area,capacity,lon,lat\n" +
+                "Львів,Сихівський,вул. Стрийська,48г,null,Підземний паркінг,так,500,300,24.0200,49.8400\n"
+        val dualResult = ShelterParsers.parse(dualSource, dualRaw)
+        assertEquals(1, dualResult.size)
+        assertEquals("Львів, вул. Стрийська 48г", dualResult.first().address)
+
+        val simpleSource = ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_LVIV_SIMPLE)!!
+        val simpleRaw =
+            "uid,addressPostName,addressThoroughfare,addressLocatorDesignator," +
+                "addressLocatorBuilding,object,allDayAccess,area,capacity,lon,lat\n" +
+                "1,Львів,вул. Личаківська,92,null,Найпростіше укриття,так,120,80,24.0500,49.8420\n" +
+                "2,Львів,вул. Городоцька,NULL,Null,Укриття,ні,100,50,24.0100,49.8390\n"
+        val simpleResult = ShelterParsers.parse(simpleSource, simpleRaw)
+        assertEquals(2, simpleResult.size)
+        assertEquals("Львів, вул. Личаківська 92", simpleResult[0].address)
+        assertEquals("Львів, вул. Городоцька", simpleResult[1].address)
+    }
 }

@@ -29,7 +29,7 @@
 
 ## Relationships
 
-- [DeviceProfile](DeviceProfile.md) (5 shared connections)
+- [RagChunkDao](RagChunkDao.md) (5 shared connections)
 - [RadioDirectoryRepository](RadioDirectoryRepository.md) (2 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
 - [CpuInfoParser](CpuInfoParser.md) (2 shared connections)

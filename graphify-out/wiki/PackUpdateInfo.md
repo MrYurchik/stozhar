@@ -18,11 +18,11 @@
 - **owner-build.md** (6 connections) — `docs/wiki/owner-build.md`
 - **graphify.md** (5 connections) — `docs/wiki/graphify.md`
 - **packs-screen.md** (5 connections) — `docs/wiki/packs-screen.md`
+- **zim-engine.md** (5 connections) — `docs/wiki/zim-engine.md`
 - **STATUS.md** (4 connections) — `docs/STATUS.md`
 - **device-profile.md** (4 connections) — `docs/wiki/device-profile.md`
 - **Stozhar LLM Wiki — Index** (4 connections) — `docs/wiki/index.md`
 - **library-screen.md** (4 connections) — `docs/wiki/library-screen.md`
-- **zim-engine.md** (4 connections) — `docs/wiki/zim-engine.md`
 - **Articles** (1 connections) — `docs/wiki/index.md`
 - **Graph entry points** (1 connections) — `docs/wiki/index.md`
 - **Source of truth** (1 connections) — `docs/wiki/index.md`
@@ -38,7 +38,7 @@
 - [TransferSession](TransferSession.md) (1 shared connections)
 - [BenchmarkActivity](BenchmarkActivity.md) (1 shared connections)
 - [MapsforgePoiPackReader](MapsforgePoiPackReader.md) (1 shared connections)
-- [DownloadRecord](DownloadRecord.md) (1 shared connections)
+- [DownloadStore](DownloadStore.md) (1 shared connections)
 - [Device Capability Profiler](Device_Capability_Profiler.md) (1 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 
@@ -65,7 +65,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 167 (100%)
+- EXTRACTED: 168 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

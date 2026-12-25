@@ -89,8 +89,8 @@ Last updated: 2026-12-25 (APP-505 radio directory in review).
 | APP-601 | llama.cpp integration | APP-003 | REVIEW | Pinned commit `b13666`, JNI bridge, streaming, cancellation, unload, 16 KB pages; branch `feat/APP-601-llamacpp-jni` |
 | APP-602 | Model benchmark | APP-007, APP-601 | MERGED | PR #22 merged (`125f16a`); 50 Ukrainian prompts, `:benchmark-llm` APK, JSON/MD exporter, `docs/MODELS.md` (CP-1 report pending) |
 | APP-603 | Model recommendation | APP-104, APP-202, APP-601 | TODO | RAM thresholds, post-download test |
-| APP-604 | RAG index | APP-103, APP-403, APP-601 | REVIEW | Branch `feat/APP-604-rag-index`; Room schema v6 `rag_chunks` + `rag_chunks_fts`, `:core:rag` heading chunker, real precomputed `multilingual-e5-small` vectors (84 chunks, 128 KB `SRAG` v1), RRF hybrid fusion + FTS5 fallback; 90% hybrid / 100% E5 top-5 recall on 20 Ukrainian questions |
-| APP-605 | Topic routing | APP-401, APP-604 | TODO | medicine, survival, safety, general |
+| APP-604 | RAG index | APP-103, APP-403, APP-601 | MERGED | PR #45 merged (`3a32bca`); Room schema v6 `rag_chunks` + `rag_chunks_fts`, `:core:rag` heading chunker, real precomputed `multilingual-e5-small` vectors (84 chunks, 128 KB `SRAG` v1), RRF hybrid fusion + FTS5 fallback; QA passed |
+| APP-605 | Topic routing | APP-401, APP-604 | REVIEW | Branch `feat/APP-605-topic-routing`; `:core:rag` rules + centroid-similarity `TopicRouter` across `medicine`/`survival`/`safety`/`general`, low-confidence all-domain fallback, `:core:zim` Wikipedia ZIM search for `general`, 48-query Ukrainian eval set (`>=90%` gate) |
 | APP-606 | Safe answers | APP-404, APP-405, APP-605 | TODO | Critical topics open verified card |
 | APP-607 | Assistant chat | APP-101, APP-603, APP-606 | TODO | Streaming, stop, sources, topic picker |
 

@@ -1,4 +1,4 @@
-# GeoBounds
+# .nearest
 
 > 26 nodes · cohesion 0.14
 
@@ -33,9 +33,9 @@
 
 ## Relationships
 
-- [DeviceCapabilityProfiler](DeviceCapabilityProfiler.md) (7 shared connections)
+- [build_guide_embeddings.py](build_guide_embeddings.py.md) (7 shared connections)
 - [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (2 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [SourceVersion](SourceVersion.md) (2 shared connections)
 - [PositionStateController](PositionStateController.md) (1 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
 - [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)

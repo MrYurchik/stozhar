@@ -33,11 +33,11 @@
 
 ## Relationships
 
-- [ShelterRepository](ShelterRepository.md) (8 shared connections)
+- [DownloadSpec](DownloadSpec.md) (8 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (7 shared connections)
 - [ControllerHarness](ControllerHarness.md) (7 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (5 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (4 shared connections)
+- [RagChunk](RagChunk.md) (4 shared connections)
 - [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (2 shared connections)
 - [GuideFts5Schema](GuideFts5Schema.md) (2 shared connections)
 - [SensitiveDataFilterTest](SensitiveDataFilterTest.md) (2 shared connections)

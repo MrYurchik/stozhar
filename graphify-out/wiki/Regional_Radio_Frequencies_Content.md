@@ -21,9 +21,9 @@
 - [ReportFormatterTest](ReportFormatterTest.md) (3 shared connections)
 - [Task statuses](Task_statuses.md) (2 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (1 shared connections)
-- [MapsforgeMapEngine](MapsforgeMapEngine.md) (1 shared connections)
+- [RagChunk](RagChunk.md) (1 shared connections)
 - [ControllerHarness](ControllerHarness.md) (1 shared connections)
-- [ShelterRepository](ShelterRepository.md) (1 shared connections)
+- [DownloadSpec](DownloadSpec.md) (1 shared connections)
 - [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (1 shared connections)
 - [create](create.md) (1 shared connections)
 

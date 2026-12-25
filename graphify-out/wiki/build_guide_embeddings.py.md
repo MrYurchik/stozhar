@@ -1,4 +1,4 @@
-# DeviceCapabilityProfiler
+# build_guide_embeddings.py
 
 > 24 nodes · cohesion 0.13
 
@@ -31,7 +31,7 @@
 
 ## Relationships
 
-- [GeoBounds](GeoBounds.md) (7 shared connections)
+- [.nearest](nearest.md) (7 shared connections)
 - [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (6 shared connections)
 - [BenchmarkMetrics](BenchmarkMetrics.md) (5 shared connections)
 - [create](create.md) (5 shared connections)

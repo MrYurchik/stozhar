@@ -1,27 +1,22 @@
 # DownloadRecord
 
-> 6 nodes · cohesion 0.33
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **Shared Domain Contracts** (6 connections) — `docs/wiki/domain-model.md`
-- **Packs and versions** (1 connections) — `docs/wiki/domain-model.md`
-- **Sources and POI** (1 connections) — `docs/wiki/domain-model.md`
-- **Device and guides** (1 connections) — `docs/wiki/domain-model.md`
-- **Tests and boundaries** (1 connections) — `docs/wiki/domain-model.md`
-- **See also** (1 connections) — `docs/wiki/domain-model.md`
+- **build.gradle.kts** (0 connections) — `core/rag/build.gradle.kts`
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docs/wiki/domain-model.md`
+- `core/rag/build.gradle.kts`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
+- EXTRACTED: 0 (0%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
