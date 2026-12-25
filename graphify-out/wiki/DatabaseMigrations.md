@@ -37,7 +37,7 @@
 - [build.gradle.kts](build.gradle.kts.md) (4 shared connections)
 - [LibraryResource](LibraryResource.md) (4 shared connections)
 - [Shelter Data Sources](Shelter_Data_Sources.md) (4 shared connections)
-- [OnboardingModels.kt](OnboardingModels.kt.md) (3 shared connections)
+- [SafeAiGuardrail](SafeAiGuardrail.md) (3 shared connections)
 - [Packs Management Screen (`:feature:packs`)](Packs_Management_Screen_%28%60-feature-packs%60%29.md) (2 shared connections)
 - [GuideIndexParserTest](GuideIndexParserTest.md) (1 shared connections)
 - [BenchmarkPromptsTest](BenchmarkPromptsTest.md) (1 shared connections)

@@ -1,6 +1,6 @@
 # OnboardingGateway
 
-> 63 nodes · cohesion 0.12
+> 62 nodes · cohesion 0.12
 
 ## Key Concepts
 
@@ -29,7 +29,7 @@
 - **.`checksum mismatch keeps the old version intact when attempts are exhausted`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
 - **.`truncated response keeps the old version intact and keeps the partial part for resume`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
 - **.`rejects a response whose announced size differs from the expected version size`()** (8 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadEngineTest.kt`
-- *... and 38 more nodes in this community*
+- *... and 37 more nodes in this community*
 
 ## Relationships
 
@@ -49,7 +49,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 457 (98%)
+- EXTRACTED: 456 (98%)
 - INFERRED: 9 (2%)
 - AMBIGUOUS: 0 (0%)
 

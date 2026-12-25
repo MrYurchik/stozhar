@@ -43,7 +43,7 @@
 - [Task statuses](Task_statuses.md) (1 shared connections)
 - [StozharThemeTest](StozharThemeTest.md) (1 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
-- [HybridRagRetriever](HybridRagRetriever.md) (1 shared connections)
+- [GuideDomain](GuideDomain.md) (1 shared connections)
 
 ## Source Files
 

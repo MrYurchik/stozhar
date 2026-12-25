@@ -7,8 +7,8 @@
 - **RollingLogFile** (11 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
 - **RollingLogFileTest** (9 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
 - **AppLog** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.error()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
 - **String** (5 connections)
-- **.error()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
 - **.append()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
 - **.recentLines()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
 - **.tail()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
@@ -43,8 +43,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 72 (84%)
-- INFERRED: 14 (16%)
+- EXTRACTED: 72 (83%)
+- INFERRED: 15 (17%)
 - AMBIGUOUS: 0 (0%)
 
 ---

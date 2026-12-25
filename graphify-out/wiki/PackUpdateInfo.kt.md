@@ -16,7 +16,7 @@
 
 ## Relationships
 
-- [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (1 shared connections)
+- [HybridRagRetriever](HybridRagRetriever.md) (1 shared connections)
 
 ## Source Files
 

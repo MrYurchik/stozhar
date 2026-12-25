@@ -1,4 +1,4 @@
-# decisions.md
+# NNNN. Short decision title
 
 > 52 nodes · cohesion 0.07
 

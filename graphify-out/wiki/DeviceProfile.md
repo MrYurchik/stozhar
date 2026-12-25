@@ -1,4 +1,4 @@
-# DeviceCapabilityProfilerTest
+# DeviceProfile
 
 > 23 nodes · cohesion 0.18
 
