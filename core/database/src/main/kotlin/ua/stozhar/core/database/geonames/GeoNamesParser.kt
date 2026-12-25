@@ -26,6 +26,9 @@ object GeoNamesParser {
     /** Entry name inside the GeoNames Ukraine archive. */
     const val UA_TXT_ENTRY = "UA.txt"
 
+    /** Classpath resource mapping GeoNames `geonameid` to authoritative Ukrainian display names. */
+    const val UKRAINIAN_NAMES_RESOURCE = "/ua/stozhar/core/database/geonames/ua_uk_names.tsv"
+
     private const val MIN_COLUMNS = 15
     private const val COL_GEONAME_ID = 0
     private const val COL_NAME = 1
@@ -42,19 +45,31 @@ object GeoNamesParser {
 
     private val UKRAINIAN_SPECIFIC_LETTERS = setOf('і', 'ї', 'є', 'ґ', 'І', 'Ї', 'Є', 'Ґ')
     private val RUSSIAN_ONLY_LETTERS = setOf('ы', 'э', 'ё', 'ъ', 'Ы', 'Э', 'Ё', 'Ъ')
+    private val LATIN_UNICODE_BLOCKS =
+        setOf(
+            Character.UnicodeBlock.BASIC_LATIN,
+            Character.UnicodeBlock.LATIN_1_SUPPLEMENT,
+            Character.UnicodeBlock.LATIN_EXTENDED_A,
+            Character.UnicodeBlock.LATIN_EXTENDED_B,
+            Character.UnicodeBlock.LATIN_EXTENDED_ADDITIONAL,
+        )
+
+    /** Authoritative `geonameid -> Ukrainian name` lookup loaded from bundled GeoNames `alternateNamesV2`. */
+    val bundledUkrainianNames: Map<Long, String> by lazy { loadBundledUkrainianNames() }
 
     /** Parses populated places from a GeoNames zip archive such as `UA.zip`. */
     fun readFromZip(
         zipFile: File,
         sourceId: String = DEFAULT_SOURCE_ID,
         entryName: String = UA_TXT_ENTRY,
+        ukrainianNames: Map<Long, String> = bundledUkrainianNames,
     ): List<SettlementEntity> {
         ZipFile(zipFile).use { zip ->
             val entry =
                 zip.getEntry(entryName)
                     ?: throw IllegalArgumentException("GeoNames archive missing entry: $entryName")
             zip.getInputStream(entry).use { stream ->
-                return parseStream(stream, sourceId)
+                return parseStream(stream, sourceId, ukrainianNames)
             }
         }
     }
@@ -63,11 +78,12 @@ object GeoNamesParser {
     fun parseStream(
         input: InputStream,
         sourceId: String = DEFAULT_SOURCE_ID,
+        ukrainianNames: Map<Long, String> = bundledUkrainianNames,
     ): List<SettlementEntity> {
         val settlements = ArrayList<SettlementEntity>()
         BufferedReader(InputStreamReader(input, StandardCharsets.UTF_8)).use { reader ->
             reader.forEachLine { line ->
-                parseLine(line, sourceId)?.let(settlements::add)
+                parseLine(line, sourceId, ukrainianNames)?.let(settlements::add)
             }
         }
         return settlements
@@ -78,6 +94,7 @@ object GeoNamesParser {
     fun parseLine(
         line: String,
         sourceId: String = DEFAULT_SOURCE_ID,
+        ukrainianNames: Map<Long, String> = bundledUkrainianNames,
     ): SettlementEntity? {
         if (line.isBlank()) return null
         val fields = line.split('\t')
@@ -97,7 +114,7 @@ object GeoNamesParser {
                 .split(',')
                 .map { it.trim() }
                 .filter { it.isNotEmpty() }
-        val displayName = pickDisplayName(primaryName, alternates)
+        val displayName = ukrainianNames[id] ?: pickDisplayName(primaryName, alternates)
         val searchParts =
             buildList {
                 add(displayName)
@@ -131,10 +148,41 @@ object GeoNamesParser {
     }
 
     private fun isPreferredAlternate(name: String): Boolean =
-        (isCyrillic(name) && !hasRussianOnlyLetter(name)) ||
-            name.all { ch ->
-                ch.isLetterOrDigit() || ch in ALLOWED_LATIN_CHARS
+        (isCyrillic(name) && !hasRussianOnlyLetter(name)) || isLatinName(name)
+
+    private fun isLatinName(name: String): Boolean {
+        var hasLatinLetter = false
+        for (ch in name) {
+            when {
+                isLatinLetter(ch) -> hasLatinLetter = true
+                ch.isDigit() || ch in ALLOWED_LATIN_CHARS -> Unit
+                else -> return false
             }
+        }
+        return hasLatinLetter
+    }
+
+    private fun isLatinLetter(ch: Char): Boolean =
+        ch.isLetter() && Character.UnicodeBlock.of(ch) in LATIN_UNICODE_BLOCKS
+
+    private fun loadBundledUkrainianNames(): Map<Long, String> {
+        val stream =
+            GeoNamesParser::class.java.getResourceAsStream(UKRAINIAN_NAMES_RESOURCE)
+                ?: return emptyMap()
+        val names = HashMap<Long, String>()
+        BufferedReader(InputStreamReader(stream, StandardCharsets.UTF_8)).use { reader ->
+            reader.forEachLine { line ->
+                val tab = line.indexOf('\t')
+                if (tab <= 0) return@forEachLine
+                val id = line.substring(0, tab).toLongOrNull() ?: return@forEachLine
+                val value = line.substring(tab + 1).trim()
+                if (value.isNotEmpty()) {
+                    names[id] = value
+                }
+            }
+        }
+        return names
+    }
 
     private fun isCyrillic(text: String): Boolean =
         text.any { ch -> Character.UnicodeBlock.of(ch) == Character.UnicodeBlock.CYRILLIC }

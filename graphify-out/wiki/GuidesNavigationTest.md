@@ -21,7 +21,7 @@
 
 ## Relationships
 
-- [VerifiedGuideReference](VerifiedGuideReference.md) (2 shared connections)
+- [HybridRagRetriever](HybridRagRetriever.md) (2 shared connections)
 - [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (1 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (1 shared connections)

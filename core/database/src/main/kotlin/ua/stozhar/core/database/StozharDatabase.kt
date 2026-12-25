@@ -39,6 +39,7 @@ import ua.stozhar.core.database.migration.DatabaseMigrations
  * - version 6: `rag_chunks` table and FTS5 search index (`rag_chunks_fts`) for hybrid RAG.
  * - version 7: `shelters` and `shelter_sync_state` tables for the shelters map layer.
  * - version 8: `settlements` table and FTS5 search index (`settlements_fts`) for offline place search.
+ * - version 9: `nameSearchText` column on `pois` and updated `pois_fts` for apostrophe-insensitive name search.
  *
  * Room has no FTS5 entity annotations, so the virtual tables and triggers are
  * created by [PoiFts5Callback] / [GuideFts5Callback] / [RagChunkFts5Callback] /
@@ -84,7 +85,7 @@ abstract class StozharDatabase : RoomDatabase() {
         const val NAME = "stozhar.db"
 
         /** Current schema version; see the class documentation for the history. */
-        const val VERSION = 8
+        const val VERSION = 9
 
         /**
          * Returns a builder wired with the bundled SQLite driver, every known

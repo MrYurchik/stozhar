@@ -25,12 +25,12 @@ object DatabaseMigrations {
     val MIGRATION_1_2: Migration =
         object : Migration(1, 2) {
             override fun migrate(connection: SQLiteConnection) {
-                PoiFts5Schema.create(connection)
+                PoiFts5Schema.createLegacy(connection)
                 PoiFts5Schema.rebuild(connection)
             }
 
             override fun migrate(db: SupportSQLiteDatabase) {
-                PoiFts5Schema.create(db)
+                PoiFts5Schema.createLegacy(db)
                 PoiFts5Schema.rebuild(db)
             }
         }
@@ -149,6 +149,26 @@ object DatabaseMigrations {
             }
         }
 
+    /**
+     * Version 9 adds an apostrophe-folded `nameSearchText` column to `pois`
+     * and recreates `pois_fts` to index it, enabling apostrophe-insensitive
+     * name-only search across U+0027, U+2019, U+02BC and omitted apostrophes.
+     */
+    val MIGRATION_8_9: Migration =
+        object : Migration(VERSION_8, VERSION_9) {
+            override fun migrate(connection: SQLiteConnection) {
+                connection.execSQL(ADD_POIS_NAME_SEARCH_TEXT_COLUMN)
+                connection.execSQL(BACKFILL_POIS_NAME_SEARCH_TEXT)
+                PoiFts5Schema.recreateAndRebuild(connection)
+            }
+
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(ADD_POIS_NAME_SEARCH_TEXT_COLUMN)
+                db.execSQL(BACKFILL_POIS_NAME_SEARCH_TEXT)
+                PoiFts5Schema.recreateAndRebuild(db)
+            }
+        }
+
     /** Every migration known to the application, in ascending order. */
     val ALL: Array<Migration> =
         arrayOf(
@@ -159,6 +179,7 @@ object DatabaseMigrations {
             MIGRATION_5_6,
             MIGRATION_6_7,
             MIGRATION_7_8,
+            MIGRATION_8_9,
         )
 
     private const val VERSION_2 = 2
@@ -168,6 +189,15 @@ object DatabaseMigrations {
     private const val VERSION_6 = 6
     private const val VERSION_7 = 7
     private const val VERSION_8 = 8
+    private const val VERSION_9 = 9
+
+    private const val ADD_POIS_NAME_SEARCH_TEXT_COLUMN =
+        "ALTER TABLE `pois` ADD COLUMN `nameSearchText` TEXT NOT NULL DEFAULT ''"
+
+    private const val BACKFILL_POIS_NAME_SEARCH_TEXT =
+        "UPDATE `pois` SET `nameSearchText` = " +
+            "REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(" +
+            "name, '''', ''), '’', ''), 'ʼ', ''), '‘', ''), '`', ''), '′', ''), '‛', ''), 'ʹ', '')"
 
     private const val CREATE_SETTLEMENTS_TABLE =
         "CREATE TABLE IF NOT EXISTS `settlements` (" +

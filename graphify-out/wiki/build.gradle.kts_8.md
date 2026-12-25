@@ -23,7 +23,7 @@
 
 ## Relationships
 
-- [.cancelBeforeNativeGenerateStartsIsNotLost](cancelBeforeNativeGenerateStartsIsNotLost.md) (5 shared connections)
+- [QueueDispatcher](QueueDispatcher.md) (5 shared connections)
 - [DatabaseMigrations](DatabaseMigrations.md) (4 shared connections)
 - [GuideIndexParserTest](GuideIndexParserTest.md) (3 shared connections)
 - [LibraryResource](LibraryResource.md) (3 shared connections)

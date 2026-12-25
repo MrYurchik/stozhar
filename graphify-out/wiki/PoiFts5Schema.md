@@ -1,4 +1,4 @@
-# GuideFts5Schema
+# PoiFts5Schema
 
 > 17 nodes · cohesion 0.35
 

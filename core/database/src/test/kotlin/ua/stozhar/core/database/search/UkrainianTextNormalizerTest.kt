@@ -41,10 +41,12 @@ class UkrainianTextNormalizerTest {
     }
 
     @Test
-    fun `nameOnlyFtsMatch restricts query to name column and splits apostrophes`() {
-        assertEquals("name : \"аптека\" \"здоров\" \"я\"*", UkrainianTextNormalizer.nameOnlyFtsMatch("Аптека Здоров'я"))
-        assertEquals("name : \"аптека\" \"здоров\" \"я\"*", UkrainianTextNormalizer.nameOnlyFtsMatch("Аптека Здоров’я"))
-        assertEquals("name : \"аптека\" \"здоров\" \"я\"*", UkrainianTextNormalizer.nameOnlyFtsMatch("Аптека Здоровʼя"))
+    fun `nameOnlyFtsMatch parenthesizes terms on nameSearchText and folds apostrophes`() {
+        val expected = "nameSearchText : (\"аптека\" \"здоровя\"*)"
+        assertEquals(expected, UkrainianTextNormalizer.nameOnlyFtsMatch("Аптека Здоров'я"))
+        assertEquals(expected, UkrainianTextNormalizer.nameOnlyFtsMatch("Аптека Здоров’я"))
+        assertEquals(expected, UkrainianTextNormalizer.nameOnlyFtsMatch("Аптека Здоровʼя"))
+        assertEquals(expected, UkrainianTextNormalizer.nameOnlyFtsMatch("Аптека Здоровя"))
         assertNull(UkrainianTextNormalizer.nameOnlyFtsMatch("   ---   "))
     }
 

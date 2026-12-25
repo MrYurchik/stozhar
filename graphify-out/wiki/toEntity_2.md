@@ -29,7 +29,7 @@
 
 - [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (4 shared connections)
 - [build_guide_embeddings.py](build_guide_embeddings.py.md) (2 shared connections)
-- [SourceCheckException](SourceCheckException.md) (2 shared connections)
+- [SourceVersion](SourceVersion.md) (2 shared connections)
 - [Гіпотермія: ознаки переохолодження](%D0%93%D1%96%D0%BF%D0%BE%D1%82%D0%B5%D1%80%D0%BC%D1%96%D1%8F-_%D0%BE%D0%B7%D0%BD%D0%B0%D0%BA%D0%B8_%D0%BF%D0%B5%D1%80%D0%B5%D0%BE%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.md) (2 shared connections)
 - [FtsQuery](FtsQuery.md) (1 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)

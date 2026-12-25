@@ -352,9 +352,9 @@ class StozharDatabaseMigrationTest {
         migrated.execSQL(
             "INSERT INTO settlements (id, name, asciiName, searchText, latitude, longitude, " +
                 "featureCode, admin1Code, population, sourceId) VALUES (" +
-                "707500, 'Кам’янець-Подільський', 'Kamyanets-Podilskyy', " +
+                "706950, 'Кам’янець-Подільський', 'Kamyanets-Podilskyi', " +
                 "'камянець подільський kamyanets podilskyy', 48.68056, 26.58056, " +
-                "'PPLA2', '09', 97908, 'geonames_ua')",
+                "'PPLA2', '09', 109000, 'geonames_ua')",
         )
 
         migrated
@@ -365,9 +365,47 @@ class StozharDatabaseMigrationTest {
             ).use { statement ->
                 statement.bindText(1, "\"камянець\"*")
                 assertTrue("Expected an FTS5 match in settlements_fts", statement.step())
-                assertEquals(707500L, statement.getLong(0))
+                assertEquals(706950L, statement.getLong(0))
                 assertEquals("Кам’янець-Подільський", statement.getText(1))
                 assertFalse("Expected a single FTS5 match", statement.step())
+            }
+    }
+
+    @Test
+    fun migration8To9AddsNameSearchTextAndRebuildsPoiFts5Index() {
+        helper.createDatabase(8).apply {
+            execSQL(
+                "INSERT INTO pois (id, name, category, latitude, longitude, sourceId, address, phone, openingHours) " +
+                    "VALUES ('node/30', 'Аптека Здоровʼя', 'PHARMACY', 50.4501, 30.5234, " +
+                    "'osm_poi_ukraine', 'вул. Хрещатик, 10', NULL, NULL)",
+            )
+            close()
+        }
+
+        val migrated =
+            helper.runMigrationsAndValidate(
+                StozharDatabase.VERSION,
+                DatabaseMigrations.ALL.toList(),
+            )
+
+        migrated
+            .prepare(
+                "SELECT pois.id FROM pois JOIN pois_fts ON pois_fts.rowid = pois.rowid " +
+                    "WHERE pois_fts MATCH ?",
+            ).use { statement ->
+                statement.bindText(1, "nameSearchText : (\"аптека\" \"здоровя\"*)")
+                assertTrue("Expected apostrophe-folded match for U+02BC POI", statement.step())
+                assertEquals("node/30", statement.getText(0))
+                assertFalse("Expected a single FTS5 match", statement.step())
+            }
+
+        migrated
+            .prepare(
+                "SELECT pois.id FROM pois JOIN pois_fts ON pois_fts.rowid = pois.rowid " +
+                    "WHERE pois_fts MATCH ?",
+            ).use { statement ->
+                statement.bindText(1, "nameSearchText : (\"аптека\" \"хрещатик\"*)")
+                assertFalse("Expected multi-term query never to match address", statement.step())
             }
     }
 

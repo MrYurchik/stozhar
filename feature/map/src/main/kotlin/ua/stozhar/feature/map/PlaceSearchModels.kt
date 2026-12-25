@@ -19,7 +19,7 @@ object PlaceSearchDefaults {
     const val IMPORT_MARKER_FILE_NAME = ".imported"
 
     /** Bump to force re-import when parsing or normalization format changes. */
-    const val IMPORT_FORMAT_VERSION = 1
+    const val IMPORT_FORMAT_VERSION = 2
 
     /** Batch size for chunked transactional inserts. */
     const val IMPORT_CHUNK_SIZE = 500

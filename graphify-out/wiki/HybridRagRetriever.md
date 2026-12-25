@@ -1,4 +1,4 @@
-# VerifiedGuideReference
+# HybridRagRetriever
 
 > 20 nodes · cohesion 0.18
 

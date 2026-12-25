@@ -86,21 +86,24 @@ class PlaceSearchRepository(
         if (trimmed.isEmpty()) return emptyList()
 
         val results = ArrayList<PlaceSearchResult>()
-        CoordinateSearchParser.parse(trimmed)?.let(results::add)
+        val coordinates = CoordinateSearchParser.parse(trimmed)
+        if (coordinates != null) {
+            results.add(coordinates)
+        } else {
+            val settlementQuery = SettlementSearch.query(trimmed, settlementLimit)
+            val poiQuery = PoiSearch.queryByName(trimmed, poiLimit)
 
-        val settlementQuery = SettlementSearch.query(trimmed, settlementLimit)
-        val poiQuery = PoiSearch.queryByName(trimmed, poiLimit)
-
-        withContext(ioDispatcher) {
-            if (settlementQuery != null) {
-                settlementDao
-                    .search(settlementQuery)
-                    .mapTo(results) { entity -> entity.toSearchResult() }
-            }
-            if (poiQuery != null) {
-                poiDao
-                    .search(poiQuery)
-                    .mapTo(results) { entity -> PlaceSearchResult.PoiItem(entity.toModel()) }
+            withContext(ioDispatcher) {
+                if (settlementQuery != null) {
+                    settlementDao
+                        .search(settlementQuery)
+                        .mapTo(results) { entity -> entity.toSearchResult() }
+                }
+                if (poiQuery != null) {
+                    poiDao
+                        .search(poiQuery)
+                        .mapTo(results) { entity -> PlaceSearchResult.PoiItem(entity.toModel()) }
+                }
             }
         }
         return results

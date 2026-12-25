@@ -55,6 +55,9 @@ import ua.stozhar.core.ui.theme.StozharDimens
 /** Share of the map viewport the expanded POI panel may occupy before it scrolls. */
 private const val PANEL_MAX_HEIGHT_FRACTION = 0.7f
 
+/** Share of the map viewport the expanded search panel may occupy below stacked pills. */
+private const val SEARCH_PANEL_MAX_HEIGHT_FRACTION = 0.48f
+
 /**
  * Top-level Map tab screen hosting the offline Mapsforge engine behind
  * [MapEngine], platform-only GPS positioning (no Google Play Services), and
@@ -581,7 +584,7 @@ private fun MapTopOverlays(
                     actions.onSelectSearchResult(result)
                 },
                 onRetryImport = actions.onRetrySettlementImport,
-                panelMaxHeight = panelMaxHeight,
+                panelMaxHeight = panelMaxHeight * (SEARCH_PANEL_MAX_HEIGHT_FRACTION / PANEL_MAX_HEIGHT_FRACTION),
             )
         }
     }

@@ -195,18 +195,18 @@
     "semantic_hash": ""
   },
   "core/database/src/androidTest/kotlin/ua/stozhar/core/database/PoiFts5SearchTest.kt": {
-    "mtime": 1798168814.9294221,
-    "ast_hash": "e03dae77fcc7e685d45812ddc7eee2b5",
+    "mtime": 1798176412.6217184,
+    "ast_hash": "79ca139ada7458059cab1ee87d0230dd",
     "semantic_hash": ""
   },
   "core/database/src/androidTest/kotlin/ua/stozhar/core/database/StozharDatabaseMigrationTest.kt": {
-    "mtime": 1798168962.0620592,
-    "ast_hash": "44f119127dff146b6a14404d3b2b4566",
+    "mtime": 1798176412.605903,
+    "ast_hash": "861a233b7c1bfc59737885d396745c79",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt": {
-    "mtime": 1798168943.6113992,
-    "ast_hash": "59bd314c27d43daf0dca67429360aca7",
+    "mtime": 1798176380.2364867,
+    "ast_hash": "92f39ff45e5f8affac973e3e84c9091b",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/StozharTypeConverters.kt": {
@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/entity/PoiEntity.kt": {
-    "mtime": 1798168814.9302008,
-    "ast_hash": "06624d9925b7c71e22e5847b3c183edc",
+    "mtime": 1798176379.7504914,
+    "ast_hash": "a96521d7fb10b1dbe0669e2a1302da88",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/fts/GuideFts5Schema.kt": {
@@ -250,13 +250,13 @@
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/fts/PoiFts5Schema.kt": {
-    "mtime": 1798168814.930698,
-    "ast_hash": "49012c1e85ada1a648e15b425bd235f3",
+    "mtime": 1798176379.7416177,
+    "ast_hash": "2783721a2f9a0962f75646f0cf24f38b",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/migration/DatabaseMigrations.kt": {
-    "mtime": 1798168943.7314935,
-    "ast_hash": "cc2965517ebcfd86ff0ebceefa297880",
+    "mtime": 1798176380.6130145,
+    "ast_hash": "2ffefe37bd764739979db2ccfd4c7eab",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/poi/MapsforgePoiPackReader.kt": {
@@ -285,8 +285,8 @@
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/search/PoiSearch.kt": {
-    "mtime": 1798168943.4313917,
-    "ast_hash": "f6585fafdcb0d289292bc9dd087102c0",
+    "mtime": 1798176379.7504914,
+    "ast_hash": "aa910a4b56567291a8812aaec8c4dc82",
     "semantic_hash": ""
   },
   "core/database/src/test/kotlin/ua/stozhar/core/database/entity/PoiEntityTest.kt": {
@@ -1105,8 +1105,8 @@
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt": {
-    "mtime": 1798169353.2157862,
-    "ast_hash": "9d282c81d27ef8e4a165ad2aeb1994f4",
+    "mtime": 1798176412.622536,
+    "ast_hash": "cf8608951277511112981ccf2f1dc77f",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt": {
@@ -1600,8 +1600,8 @@
     "semantic_hash": ""
   },
   "docs/wiki/database.md": {
-    "mtime": 1798169053.9421601,
-    "ast_hash": "22ff7d460ee70c4bb0123e4513aca98f",
+    "mtime": 1798176579.66375,
+    "ast_hash": "ca79d11e861d6ed6c2043a7ef8da30c3",
     "semantic_hash": ""
   },
   "docs/wiki/decisions.md": {
@@ -2220,8 +2220,8 @@
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/geonames/GeoNamesParser.kt": {
-    "mtime": 1798169353.2157862,
-    "ast_hash": "0e2b795cf1e6d0b2b43bc76aa699e783",
+    "mtime": 1798176412.0779927,
+    "ast_hash": "1cff5746246c2b54b75d09ec7d132240",
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/search/SettlementSearch.kt": {
@@ -2230,13 +2230,13 @@
     "semantic_hash": ""
   },
   "core/database/src/main/kotlin/ua/stozhar/core/database/search/UkrainianTextNormalizer.kt": {
-    "mtime": 1798169353.2567866,
-    "ast_hash": "3b8b79799b6fc3e03cce8f4b942cfc4b",
+    "mtime": 1798176379.7355373,
+    "ast_hash": "9f607f5c33871fd0ab3633ec1c957b93",
     "semantic_hash": ""
   },
   "core/database/src/test/kotlin/ua/stozhar/core/database/geonames/GeoNamesParserTest.kt": {
-    "mtime": 1798169353.1467426,
-    "ast_hash": "73a621e885bf36939e417b2c0830591a",
+    "mtime": 1798176412.5898824,
+    "ast_hash": "f584d26e87f3829d23dcd9bc86df29c0",
     "semantic_hash": ""
   },
   "core/database/src/test/kotlin/ua/stozhar/core/database/search/SettlementSearchTest.kt": {
@@ -2245,8 +2245,8 @@
     "semantic_hash": ""
   },
   "core/database/src/test/kotlin/ua/stozhar/core/database/search/UkrainianTextNormalizerTest.kt": {
-    "mtime": 1798169353.2155926,
-    "ast_hash": "4346d4f9eefba444c3d68ce590afc697",
+    "mtime": 1798176412.605903,
+    "ast_hash": "a381640d247d02c5ee01e429fbb41c08",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/CoordinateSearchParser.kt": {
@@ -2270,13 +2270,13 @@
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/PlaceSearchModels.kt": {
-    "mtime": 1798168992.3523772,
-    "ast_hash": "00946e31c77462282911fe4288ddd84f",
+    "mtime": 1798176380.589372,
+    "ast_hash": "6d152398028703987a25ae3a82500687",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/PlaceSearchRepository.kt": {
-    "mtime": 1798168992.33773,
-    "ast_hash": "991ae4feb4722493999457196545f6cf",
+    "mtime": 1798176579.1430414,
+    "ast_hash": "58847262b46ac1f921a05d6468698c54",
     "semantic_hash": ""
   },
   "feature/map/src/main/kotlin/ua/stozhar/feature/map/SettlementPackLocator.kt": {
@@ -2297,6 +2297,11 @@
   "feature/map/src/test/kotlin/ua/stozhar/feature/map/SettlementPackLocatorTest.kt": {
     "mtime": 1798169038.9458826,
     "ast_hash": "df566433eb48f7179b091ead0dca050a",
+    "semantic_hash": ""
+  },
+  "core/database/schemas/ua.stozhar.core.database.StozharDatabase/9.json": {
+    "mtime": 1798176451.4649715,
+    "ast_hash": "8fe374091b448751812a68107fdbaa44",
     "semantic_hash": ""
   }
 }

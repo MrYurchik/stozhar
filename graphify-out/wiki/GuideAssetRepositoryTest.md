@@ -21,7 +21,7 @@
 
 ## Relationships
 
-- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
+- [PoiFts5Schema](PoiFts5Schema.md) (1 shared connections)
 
 ## Source Files
 

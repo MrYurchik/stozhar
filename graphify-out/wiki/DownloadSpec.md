@@ -26,7 +26,7 @@
 - [.run](run.md) (3 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
 - [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (1 shared connections)
-- [GuideFts5Schema](GuideFts5Schema.md) (1 shared connections)
+- [PoiFts5Schema](PoiFts5Schema.md) (1 shared connections)
 - [create](create.md) (1 shared connections)
 
 ## Source Files

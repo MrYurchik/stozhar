@@ -106,26 +106,17 @@ object UkrainianTextNormalizer {
 
     /**
      * Builds a column-filtered FTS5 `MATCH` expression targeting only the
-     * `name` column of `pois_fts` (no address search in MVP).
+     * apostrophe-folded `nameSearchText` column of `pois_fts` (no address
+     * search in MVP).
      *
-     * Because `pois.name` is indexed verbatim by SQLite `unicode61`,
-     * apostrophe variants are converted to spaces before quoting so any
-     * apostrophe character typed by the user matches any stored variant.
+     * Wrapping all terms in parentheses ensures SQLite FTS5 binds the column
+     * filter to every term instead of only the first token.
      */
     fun nameOnlyFtsMatch(input: String): String? {
-        val cleaned =
-            buildString(input.length) {
-                for (ch in input.lowercase(Locale.ROOT)) {
-                    if (ch in APOSTROPHE_CHARS || !ch.isLetterOrDigit()) {
-                        append(' ')
-                    } else {
-                        append(ch)
-                    }
-                }
-            }
-        val terms = cleaned.trim().split(WHITESPACE).filter { it.isNotEmpty() }
+        val normalized = normalizeForSearch(input)
+        val terms = normalized.split(WHITESPACE).filter { it.isNotEmpty() }
         if (terms.isEmpty()) return null
-        return "name : " + quoteTermsWithPrefix(terms)
+        return "nameSearchText : (${quoteTermsWithPrefix(terms)})"
     }
 
     private fun quoteTermsWithPrefix(terms: List<String>): String =

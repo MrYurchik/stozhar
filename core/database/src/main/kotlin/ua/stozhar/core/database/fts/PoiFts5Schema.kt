@@ -30,8 +30,21 @@ internal object PoiFts5Schema {
     /** Statement that rebuilds the index from every row in `pois`. */
     const val REBUILD_STATEMENT = "INSERT INTO $TABLE($TABLE) VALUES('rebuild')"
 
-    /** Statements that create the virtual table and its sync triggers. */
-    val CREATE_STATEMENTS: List<String> =
+    /** Statements that drop the virtual table and its sync triggers (for schema upgrades). */
+    val DROP_STATEMENTS: List<String> =
+        listOf(
+            "DROP TRIGGER IF EXISTS $TRIGGER_AFTER_INSERT",
+            "DROP TRIGGER IF EXISTS $TRIGGER_AFTER_DELETE",
+            "DROP TRIGGER IF EXISTS $TRIGGER_AFTER_UPDATE",
+            "DROP TABLE IF EXISTS $TABLE",
+        )
+
+    /**
+     * Legacy version 2..8 statements indexing only `name` and `address`.
+     * Kept for [ua.stozhar.core.database.migration.DatabaseMigrations.MIGRATION_1_2]
+     * so upgrades from version 1 succeed before `MIGRATION_8_9` adds `nameSearchText`.
+     */
+    val CREATE_LEGACY_STATEMENTS: List<String> =
         listOf(
             """
             CREATE VIRTUAL TABLE IF NOT EXISTS $TABLE USING fts5(
@@ -59,6 +72,65 @@ internal object PoiFts5Schema {
             END
             """.trimIndent(),
         )
+
+    /** Statements that create the current (v9+) virtual table and its sync triggers. */
+    val CREATE_STATEMENTS: List<String> =
+        listOf(
+            """
+            CREATE VIRTUAL TABLE IF NOT EXISTS $TABLE USING fts5(
+                name,
+                address,
+                nameSearchText,
+                content='pois',
+                content_rowid='rowid',
+                tokenize='unicode61 remove_diacritics 1'
+            )
+            """.trimIndent(),
+            """
+            CREATE TRIGGER IF NOT EXISTS $TRIGGER_AFTER_INSERT AFTER INSERT ON pois BEGIN
+                INSERT INTO $TABLE(rowid, name, address, nameSearchText)
+                VALUES (new.rowid, new.name, new.address, new.nameSearchText);
+            END
+            """.trimIndent(),
+            """
+            CREATE TRIGGER IF NOT EXISTS $TRIGGER_AFTER_DELETE AFTER DELETE ON pois BEGIN
+                INSERT INTO $TABLE($TABLE, rowid, name, address, nameSearchText)
+                VALUES ('delete', old.rowid, old.name, old.address, old.nameSearchText);
+            END
+            """.trimIndent(),
+            """
+            CREATE TRIGGER IF NOT EXISTS $TRIGGER_AFTER_UPDATE AFTER UPDATE ON pois BEGIN
+                INSERT INTO $TABLE($TABLE, rowid, name, address, nameSearchText)
+                VALUES ('delete', old.rowid, old.name, old.address, old.nameSearchText);
+                INSERT INTO $TABLE(rowid, name, address, nameSearchText)
+                VALUES (new.rowid, new.name, new.address, new.nameSearchText);
+            END
+            """.trimIndent(),
+        )
+
+    /** Creates the legacy v2..8 FTS5 table and sync triggers (no `nameSearchText`). */
+    fun createLegacy(connection: SQLiteConnection) {
+        CREATE_LEGACY_STATEMENTS.forEach { statement -> connection.execSQL(statement) }
+    }
+
+    /** Creates the legacy v2..8 FTS5 table and sync triggers (no `nameSearchText`). */
+    fun createLegacy(db: SupportSQLiteDatabase) {
+        CREATE_LEGACY_STATEMENTS.forEach { statement -> db.execSQL(statement) }
+    }
+
+    /** Drops, recreates (with `nameSearchText`), and rebuilds `pois_fts`. */
+    fun recreateAndRebuild(connection: SQLiteConnection) {
+        DROP_STATEMENTS.forEach { statement -> connection.execSQL(statement) }
+        create(connection)
+        rebuild(connection)
+    }
+
+    /** Drops, recreates (with `nameSearchText`), and rebuilds `pois_fts`. */
+    fun recreateAndRebuild(db: SupportSQLiteDatabase) {
+        DROP_STATEMENTS.forEach { statement -> db.execSQL(statement) }
+        create(db)
+        rebuild(db)
+    }
 
     /** Creates the FTS5 table, its shadow tables and sync triggers if missing. */
     fun create(connection: SQLiteConnection) {

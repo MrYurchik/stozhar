@@ -34,7 +34,7 @@
 - [create](create.md) (8 shared connections)
 - [Task statuses](Task_statuses.md) (5 shared connections)
 - [DownloadSpec](DownloadSpec.md) (5 shared connections)
-- [GuideFts5Schema](GuideFts5Schema.md) (5 shared connections)
+- [PoiFts5Schema](PoiFts5Schema.md) (5 shared connections)
 - [PoiTagMapperTest](PoiTagMapperTest.md) (4 shared connections)
 - [GuideDomain](GuideDomain.md) (4 shared connections)
 - [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (3 shared connections)

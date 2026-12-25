@@ -33,7 +33,7 @@
 
 ## Relationships
 
-- [SourceCheckException](SourceCheckException.md) (3 shared connections)
+- [SourceVersion](SourceVersion.md) (3 shared connections)
 - [GuideSearchTest](GuideSearchTest.md) (3 shared connections)
 - [StozharThemeTest](StozharThemeTest.md) (2 shared connections)
 - [Shared Domain Contracts](Shared_Domain_Contracts.md) (2 shared connections)

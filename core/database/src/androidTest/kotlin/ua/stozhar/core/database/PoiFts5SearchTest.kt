@@ -151,7 +151,42 @@ class PoiFts5SearchTest {
             assertEquals(listOf("node/3"), poiDao.observeSearch(query).first().map { it.id })
         }
 
+    @Test
+    fun nameOnlySearchNeverMatchesAddressOnMultiTermQueries() =
+        runBlocking {
+            poiDao.upsertAll(
+                samplePois() +
+                    pharmacy(id = "node/7", name = "Аптека 24", address = "вул. Подільська"),
+            )
+
+            assertTrue(searchByName("аптека хрещатик").isEmpty())
+            assertTrue(searchByName("аптека подільська").isEmpty())
+            assertTrue(searchByName("лікарня шевченка").isEmpty())
+            assertEquals(listOf("node/5"), searchByName("аптека поділ").map { it.id })
+        }
+
+    @Test
+    fun nameOnlySearchFoldsAllApostropheVariantsAndOmittedApostrophes() =
+        runBlocking {
+            poiDao.upsertAll(
+                listOf(
+                    pharmacy(id = "ap/1", name = "Аптека Здоров'я"),
+                    pharmacy(id = "ap/2", name = "Аптека Здоров’я"),
+                    pharmacy(id = "ap/3", name = "Аптека Здоровʼя"),
+                ),
+            )
+            val expectedIds = setOf("ap/1", "ap/2", "ap/3")
+            assertEquals(expectedIds, searchByName("Аптека Здоров'я").map { it.id }.toSet())
+            assertEquals(expectedIds, searchByName("Аптека Здоров’я").map { it.id }.toSet())
+            assertEquals(expectedIds, searchByName("Аптека Здоровʼя").map { it.id }.toSet())
+            assertEquals(expectedIds, searchByName("Аптека Здоровя").map { it.id }.toSet())
+            assertEquals(expectedIds, searchByName("здоровя").map { it.id }.toSet())
+        }
+
     private suspend fun search(text: String): List<PoiEntity> = poiDao.search(requireQuery(text))
+
+    private suspend fun searchByName(text: String): List<PoiEntity> =
+        poiDao.search(requireNotNull(PoiSearch.queryByName(text)))
 
     private fun requireQuery(text: String): SupportSQLiteQuery =
         requireNotNull(PoiSearch.query(text)) { "Expected a search query for non-blank text: '$text'" }

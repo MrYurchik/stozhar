@@ -33,7 +33,9 @@ object PoiSearch {
 
     /**
      * Returns a search query restricted strictly to POI names (no address
-     * search in MVP), with apostrophe-variant-safe tokenization.
+     * search in MVP), matching apostrophe-folded `nameSearchText` across all
+     * recognized apostrophe variants (`'`, `’`, `ʼ`, etc.) and omitted
+     * apostrophes.
      */
     fun queryByName(
         text: String,
