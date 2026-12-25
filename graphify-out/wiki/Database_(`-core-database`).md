@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **.run()** (18 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
+- **.run()** (13 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **.persistOutcome()** (12 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunner.kt** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
 - **DownloadRunOutcome** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadRunner.kt`
@@ -28,11 +28,9 @@
 - [GuideContentBlock](GuideContentBlock.md) (2 shared connections)
 - [PoiRepositoryTest](PoiRepositoryTest.md) (2 shared connections)
 - [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)
-- [GuidesNavigationTest](GuidesNavigationTest.md) (1 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
 - [PoiTagMapperTest](PoiTagMapperTest.md) (1 shared connections)
 - [AtomicReplaceTest](AtomicReplaceTest.md) (1 shared connections)
-- [.cancelBeforeNativeGenerateStartsIsNotLost](cancelBeforeNativeGenerateStartsIsNotLost.md) (1 shared connections)
 
 ## Source Files
 
@@ -40,8 +38,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 78 (91%)
-- INFERRED: 8 (9%)
+- EXTRACTED: 78 (96%)
+- INFERRED: 3 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

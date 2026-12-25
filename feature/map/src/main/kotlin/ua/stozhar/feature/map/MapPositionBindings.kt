@@ -52,6 +52,7 @@ internal fun buildMapScreenActions(
     poiController: PoiLayerController,
     shelterController: ShelterLayerController,
     placeSearchController: PlaceSearchController,
+    routingController: RoutingController,
     onRetryPoiImport: () -> Unit,
     onRefreshShelters: () -> Unit,
     onRetrySettlementImport: () -> Unit,
@@ -69,6 +70,9 @@ internal fun buildMapScreenActions(
         },
         onToggleManualPinMode = {
             val enabled = !positionController.state.value.isManualPinMode
+            if (enabled) {
+                routingController.setPickTarget(null)
+            }
             positionController.setManualPinMode(enabled)
         },
         onPinAtCenter = {
@@ -126,6 +130,23 @@ internal fun buildMapScreenActions(
             }
         },
         onRetrySettlementImport = onRetrySettlementImport,
+        onSelectRouteProfile = routingController::setProfile,
+        onPickRouteStart = {
+            positionController.setManualPinMode(false)
+            routingController.setPickTarget(RoutePointTarget.START)
+        },
+        onPickRouteEnd = {
+            positionController.setManualPinMode(false)
+            routingController.setPickTarget(RoutePointTarget.END)
+        },
+        onCancelRoutePick = { routingController.setPickTarget(null) },
+        onUseCurrentPositionAsRouteStart = {
+            positionController.state.value.effectivePosition?.let { point ->
+                routingController.setStart(point)
+            }
+        },
+        onSwapRouteEndpoints = routingController::swapEndpoints,
+        onClearRoute = routingController::clearRoute,
         attachMapView = engine::attachMapView,
         detachMapView = engine::detachMapView,
     )

@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **MapReadyViewport()** (15 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **MapReadyViewport()** (16 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
 - **MapPositionControls.kt** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
 - **resolvePositionStatusText()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
 - **MapScreenActions.kt** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
@@ -42,7 +42,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 77 (85%)
+- EXTRACTED: 78 (85%)
 - INFERRED: 14 (15%)
 - AMBIGUOUS: 0 (0%)
 

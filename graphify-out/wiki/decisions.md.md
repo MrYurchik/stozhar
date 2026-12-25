@@ -7,9 +7,9 @@
 - **verify_guides.py** (21 connections) — `content/guides/tools/verify_guides.py`
 - **verify_guides_directory()** (13 connections) — `content/guides/tools/verify_guides.py`
 - **AtomicReplace** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/AtomicReplace.kt`
+- **.replace()** (9 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/AtomicReplace.kt`
 - **normalize_newlines()** (8 connections) — `content/guides/tools/verify_guides.py`
 - **normalize_markdown()** (8 connections) — `content/guides/tools/verify_guides.py`
-- **.replace()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/AtomicReplace.kt`
 - **File** (8 connections)
 - **normalize_original()** (6 connections) — `content/guides/tools/verify_guides.py`
 - **emit_assets()** (6 connections) — `content/guides/tools/verify_guides.py`
@@ -42,8 +42,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 192 (99%)
-- INFERRED: 2 (1%)
+- EXTRACTED: 192 (98%)
+- INFERRED: 3 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

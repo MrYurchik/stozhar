@@ -6,10 +6,10 @@
 
 - **GuideAssetRepository** (8 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepository.kt`
 - **.observeGuides()** (6 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepository.kt`
-- **.get()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/GuidesRepositoryProvider.kt`
 - **.syncFromAssets()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepository.kt`
 - **.getGuideById()** (4 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepository.kt`
 - **GuidesRepositoryProvider** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/GuidesRepositoryProvider.kt`
+- **.get()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/GuidesRepositoryProvider.kt`
 - **String** (3 connections)
 - **resolveAssetPath()** (3 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepository.kt`
 - **GuideAssetRepository.kt** (2 connections) — `feature/guides/src/main/kotlin/ua/stozhar/feature/guides/data/GuideAssetRepository.kt`
@@ -21,8 +21,7 @@
 
 ## Relationships
 
-- [VerifiedGuideReference](VerifiedGuideReference.md) (2 shared connections)
-- [Database (`:core:database`)](Database_%28%60-core-database%60%29.md) (1 shared connections)
+- [SafeAiGuardrailTest](SafeAiGuardrailTest.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (1 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)
@@ -34,8 +33,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 41 (98%)
-- INFERRED: 1 (2%)
+- EXTRACTED: 41 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

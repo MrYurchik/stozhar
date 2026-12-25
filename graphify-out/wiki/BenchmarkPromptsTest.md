@@ -26,7 +26,7 @@
 
 - [Packs Management Screen (`:feature:packs`)](Packs_Management_Screen_%28%60-feature-packs%60%29.md) (11 shared connections)
 - [GuideIndexParserTest](GuideIndexParserTest.md) (4 shared connections)
-- [Int](Int.md) (4 shared connections)
+- [LibraryResource](LibraryResource.md) (4 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (2 shared connections)
 - [DatabaseMigrations](DatabaseMigrations.md) (1 shared connections)
 

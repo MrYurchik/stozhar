@@ -1,0 +1,51 @@
+# SafeAiGuardrailTest
+
+> 20 nodes · cohesion 0.18
+
+## Key Concepts
+
+- **GuideEntity** (14 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
+- **GuideDao** (12 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **List** (7 connections)
+- **.observeByDomain()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.observeSearch()** (5 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.observeAll()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.search()** (4 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.upsertAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.getAll()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **Flow** (3 connections)
+- **.findById()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.deleteNotIn()** (3 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **.guideDao()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- **String** (2 connections)
+- **.count()** (2 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **SupportSQLiteQuery** (2 connections)
+- **GuideDao.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **Int** (1 connections)
+- **.deleteAll()** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- **GuideEntity.kt** (1 connections) — `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
+
+## Relationships
+
+- [GuidesNavigationTest](GuidesNavigationTest.md) (2 shared connections)
+- [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (2 shared connections)
+- [ShelterOverlayLayer](ShelterOverlayLayer.md) (1 shared connections)
+- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
+- [RagChunkDao](RagChunkDao.md) (1 shared connections)
+
+## Source Files
+
+- `core/database/src/main/kotlin/ua/stozhar/core/database/StozharDatabase.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/dao/GuideDao.kt`
+- `core/database/src/main/kotlin/ua/stozhar/core/database/entity/GuideEntity.kt`
+
+## Audit Trail
+
+- EXTRACTED: 78 (100%)
+- INFERRED: 0 (0%)
+- AMBIGUOUS: 0 (0%)
+
+---
+
+*Part of the graphify knowledge wiki. See [index](index.md) to navigate.*

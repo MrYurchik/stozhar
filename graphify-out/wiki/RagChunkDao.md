@@ -31,7 +31,7 @@
 - [OfflineReaderResponse](OfflineReaderResponse.md) (3 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [RadioDirectoryRepository](RadioDirectoryRepository.md) (1 shared connections)
-- [VerifiedGuideReference](VerifiedGuideReference.md) (1 shared connections)
+- [SafeAiGuardrailTest](SafeAiGuardrailTest.md) (1 shared connections)
 
 ## Source Files
 

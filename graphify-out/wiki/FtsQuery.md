@@ -24,7 +24,7 @@
 - [Stozhar LLM Wiki — Index](Stozhar_LLM_Wiki_%E2%80%94_Index.md) (1 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (1 shared connections)
 - [build_guide_embeddings.py](build_guide_embeddings.py.md) (1 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
+- [SourceCheckException](SourceCheckException.md) (1 shared connections)
 - [.spec](spec.md) (1 shared connections)
 - [.toEntity](toEntity.md) (1 shared connections)
 

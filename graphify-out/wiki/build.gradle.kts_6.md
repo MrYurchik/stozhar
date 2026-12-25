@@ -25,7 +25,7 @@
 - [StozharDestinationTest](StozharDestinationTest.md) (2 shared connections)
 - [GuideContentBlock](GuideContentBlock.md) (1 shared connections)
 - [PoiTagMapperTest](PoiTagMapperTest.md) (1 shared connections)
-- [PackVersion](PackVersion.md) (1 shared connections)
+- [SourceCheckException](SourceCheckException.md) (1 shared connections)
 - [StozharDatabase](StozharDatabase.md) (1 shared connections)
 - [StozharThemeTest](StozharThemeTest.md) (1 shared connections)
 

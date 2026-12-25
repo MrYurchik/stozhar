@@ -18,11 +18,11 @@
 
 ### references
 - [PacksViewModel](PacksViewModel.md) `EXTRACTED`
-- DataSource `EXTRACTED`
+- [DataSource](DataSource.md) `EXTRACTED`
 - [OnboardingViewModel](OnboardingViewModel.md) `EXTRACTED`
-- [SourceRegistry](SourceRegistry.md) `EXTRACTED`
+- SourceRegistry `EXTRACTED`
 - .sampleRegistry() `EXTRACTED`
-- [PackType](PackType.md) `EXTRACTED`
+- PackType `EXTRACTED`
 - .toEntry() `EXTRACTED`
 - .mapItems() `EXTRACTED`
 - .selectEntries() `EXTRACTED`

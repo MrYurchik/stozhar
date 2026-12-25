@@ -36,7 +36,7 @@
 - [StozharDatabase](StozharDatabase.md) (2 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (2 shared connections)
 - [build_guide_embeddings.py](build_guide_embeddings.py.md) (2 shared connections)
-- [PackVersion](PackVersion.md) (2 shared connections)
+- [SourceCheckException](SourceCheckException.md) (2 shared connections)
 - [CpuInfoParserTest](CpuInfoParserTest.md) (1 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [Shared Domain Contracts](Shared_Domain_Contracts.md) (1 shared connections)

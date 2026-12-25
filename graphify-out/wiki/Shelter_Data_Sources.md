@@ -7,10 +7,10 @@
 - **LibraryBookmark** (15 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryModels.kt`
 - **LibraryPreferencesStore** (9 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryStore.kt`
 - **SharedPreferencesLibraryStore** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryStore.kt`
-- **.remove()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/BookmarkManager.kt`
 - **.isBookmarked()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/BookmarkManager.kt`
 - **LibraryDataSourceProvider** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/LibraryDataSourceProvider.kt`
 - **.toggle()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/BookmarkManager.kt`
+- **.remove()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/BookmarkManager.kt`
 - **.saveBookmarks()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/LibraryStore.kt`
 - **.getPreferencesStore()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/navigation/LibraryDataSourceProvider.kt`
 - **BookmarkManager** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/data/BookmarkManager.kt`
@@ -35,9 +35,8 @@
 
 - [DatabaseMigrations](DatabaseMigrations.md) (4 shared connections)
 - [.cancelBeforeNativeGenerateStartsIsNotLost](cancelBeforeNativeGenerateStartsIsNotLost.md) (2 shared connections)
-- [PackVersion](PackVersion.md) (2 shared connections)
 - [HomeScreen.kt](HomeScreen.kt.md) (2 shared connections)
-- [Int](Int.md) (2 shared connections)
+- [LibraryResource](LibraryResource.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [Packs Management Screen (`:feature:packs`)](Packs_Management_Screen_%28%60-feature-packs%60%29.md) (1 shared connections)
 
@@ -51,8 +50,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 110 (95%)
-- INFERRED: 6 (5%)
+- EXTRACTED: 110 (96%)
+- INFERRED: 4 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

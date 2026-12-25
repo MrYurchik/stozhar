@@ -34,7 +34,7 @@
 ## Relationships
 
 - [owner-build.sh](owner-build.sh.md) (2 shared connections)
-- [VerifiedGuideReference](VerifiedGuideReference.md) (1 shared connections)
+- [SafeAiGuardrailTest](SafeAiGuardrailTest.md) (1 shared connections)
 - [ShelterSource](ShelterSource.md) (1 shared connections)
 - [PackLabels](PackLabels.md) (1 shared connections)
 

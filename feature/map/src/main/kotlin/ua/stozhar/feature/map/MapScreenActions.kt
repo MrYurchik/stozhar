@@ -60,6 +60,13 @@ internal data class MapScreenActions(
     val onClearSearchQuery: () -> Unit = {},
     val onSelectSearchResult: (PlaceSearchResult) -> Unit = {},
     val onRetrySettlementImport: () -> Unit = {},
+    val onSelectRouteProfile: (RouteProfile) -> Unit = {},
+    val onPickRouteStart: () -> Unit = {},
+    val onPickRouteEnd: () -> Unit = {},
+    val onCancelRoutePick: () -> Unit = {},
+    val onUseCurrentPositionAsRouteStart: () -> Unit = {},
+    val onSwapRouteEndpoints: () -> Unit = {},
+    val onClearRoute: () -> Unit = {},
     val attachMapView: (MapView) -> Unit = {},
     val detachMapView: () -> Unit = {},
 )

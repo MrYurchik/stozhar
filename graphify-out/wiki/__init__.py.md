@@ -4,6 +4,7 @@
 
 ## Key Concepts
 
+- **FileInputStream** (16 connections)
 - **.writeFile()** (13 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
 - **FileVerifierTest** (12 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
 - **FileVerifier.kt** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
@@ -28,7 +29,6 @@
 - **.readFully()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
 - **.hasZipHeader()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/FileVerifier.kt`
 - **ByteArray** (4 connections)
-- **.zipBytes()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/FileVerifierTest.kt`
 - *... and 18 more nodes in this community*
 
 ## Relationships
@@ -45,7 +45,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 197 (98%)
+- EXTRACTED: 211 (98%)
 - INFERRED: 4 (2%)
 - AMBIGUOUS: 0 (0%)
 
