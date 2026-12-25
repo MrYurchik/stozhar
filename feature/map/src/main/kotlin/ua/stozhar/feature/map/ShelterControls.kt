@@ -270,30 +270,7 @@ private fun ShelterStatusSection(
             }
 
             is ShelterLayerStatus.Ready -> {
-                val text =
-                    when {
-                        !shelterState.isLayerVisible -> {
-                            stringResource(R.string.map_shelter_status_layer_hidden)
-                        }
-
-                        shelterState.visibleShelterCount == 0 -> {
-                            stringResource(R.string.map_shelter_status_no_match)
-                        }
-
-                        shelterState.isViewportTruncated -> {
-                            stringResource(R.string.map_shelter_status_ready_capped, shelterState.visibleShelterCount)
-                        }
-
-                        else -> {
-                            stringResource(R.string.map_shelter_status_ready, shelterState.visibleShelterCount)
-                        }
-                    }
-                ShelterStatusText(text)
-                if (status.mergedDuplicateCount > 0) {
-                    ShelterStatusText(
-                        stringResource(R.string.map_shelter_status_merged, status.mergedDuplicateCount),
-                    )
-                }
+                ShelterReadyStatus(shelterState = shelterState, status = status)
             }
         }
         TextButton(
@@ -310,6 +287,46 @@ private fun ShelterStatusSection(
 }
 
 @Composable
+private fun ShelterReadyStatus(
+    shelterState: ShelterLayerState,
+    status: ShelterLayerStatus.Ready,
+) {
+    val text =
+        when {
+            !shelterState.isLayerVisible -> {
+                stringResource(R.string.map_shelter_status_layer_hidden)
+            }
+
+            shelterState.visibleShelterCount == 0 -> {
+                stringResource(R.string.map_shelter_status_no_match)
+            }
+
+            shelterState.isViewportTruncated -> {
+                stringResource(R.string.map_shelter_status_ready_capped, shelterState.visibleShelterCount)
+            }
+
+            else -> {
+                stringResource(R.string.map_shelter_status_ready, shelterState.visibleShelterCount)
+            }
+        }
+    ShelterStatusText(text)
+    if (status.mergedDuplicateCount > 0) {
+        ShelterStatusText(
+            stringResource(R.string.map_shelter_status_merged, status.mergedDuplicateCount),
+        )
+    }
+    val failedCount = shelterState.sources.count { it.isError }
+    if (failedCount > 0) {
+        Text(
+            text = stringResource(R.string.map_shelter_status_partial_failure, failedCount),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.error,
+            modifier = Modifier.testTag("shelter_partial_failure"),
+        )
+    }
+}
+
+@Composable
 private fun ShelterSourcesSummary(sources: List<ShelterSourceSummary>) {
     if (sources.isEmpty()) return
     Text(
@@ -318,32 +335,52 @@ private fun ShelterSourcesSummary(sources: List<ShelterSourceSummary>) {
         modifier = Modifier.semantics { heading() },
     )
     sources.forEach { summary ->
+        val errorReason = summary.errorReason
+        val errorFlag = errorReason?.let { stringResource(R.string.map_shelter_flag_error, it) }
         val flags =
             buildList {
                 if (summary.isStale) add(stringResource(R.string.map_shelter_flag_stale))
                 if (summary.isMonitoringSnapshot) add(stringResource(R.string.map_shelter_flag_monitoring))
+                if (errorFlag != null) add(errorFlag)
             }.joinToString(" · ")
         val line =
-            if (flags.isEmpty()) {
-                stringResource(
-                    R.string.map_shelter_source_summary_line,
-                    summary.name,
-                    summary.datasetDate,
-                    summary.recordCount,
-                )
-            } else {
-                stringResource(
-                    R.string.map_shelter_source_summary_line_flagged,
-                    summary.name,
-                    summary.datasetDate,
-                    summary.recordCount,
-                    flags,
-                )
+            when {
+                summary.isError && summary.recordCount <= 0 -> {
+                    stringResource(
+                        R.string.map_shelter_source_summary_line_error,
+                        summary.name,
+                        errorFlag ?: stringResource(R.string.map_shelter_flag_error, summary.lastStatus.orEmpty()),
+                    )
+                }
+
+                flags.isEmpty() -> {
+                    stringResource(
+                        R.string.map_shelter_source_summary_line,
+                        summary.name,
+                        summary.datasetDate,
+                        summary.recordCount,
+                    )
+                }
+
+                else -> {
+                    stringResource(
+                        R.string.map_shelter_source_summary_line_flagged,
+                        summary.name,
+                        summary.datasetDate,
+                        summary.recordCount,
+                        flags,
+                    )
+                }
             }
         Text(
             text = line,
             style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            color =
+                if (summary.isError) {
+                    MaterialTheme.colorScheme.error
+                } else {
+                    MaterialTheme.colorScheme.onSurfaceVariant
+                },
         )
     }
 }

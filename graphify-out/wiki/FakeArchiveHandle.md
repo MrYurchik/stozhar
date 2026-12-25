@@ -1,50 +1,28 @@
 # FakeArchiveHandle
 
-> 32 nodes · cohesion 0.20
+> 6 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **FakeArchiveHandle** (23 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **ZimEngineTest** (18 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.fakeInfo()** (16 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.engineWith()** (14 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.createDummyZim()** (12 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`open reads main entry path title and metadata`()** (11 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.search()** (10 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **String** (8 connections)
-- **.`close is idempotent and blocks subsequent operations`()** (7 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.readByPath()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.suggest()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`readByPath throws when entry is missing`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`search trims query and skips backend on blank query`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`search throws when archive lacks fulltext index`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`suggest trims query and skips backend on blank query`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`probe closes archive and isValidZim catches open errors`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`search rejects negative offset`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`search rejects limit above max`()** (6 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.readByTitle()** (5 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **Boolean** (4 connections)
-- **.readMainEntry()** (4 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.hasPath()** (4 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.hasTitle()** (4 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`open rejects blank path`()** (4 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- **.`open rejects missing file`()** (4 connections) — `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
-- *... and 7 more nodes in this community*
+- **PULL_REQUEST_TEMPLATE.md** (5 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
+- **What changed** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
+- **Related task** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
+- **How to verify** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
+- **Screenshots / screen recording** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
+- **Checklist** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
 
 ## Relationships
 
-- [ZimModels.kt](ZimModels.kt.md) (8 shared connections)
-- [String](String.md) (6 shared connections)
-- [ZimArchive](ZimArchive.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `core/zim/src/test/kotlin/ua/stozhar/core/zim/ZimEngineTest.kt`
+- `.github/PULL_REQUEST_TEMPLATE.md`
 
 ## Audit Trail
 
-- EXTRACTED: 212 (98%)
-- INFERRED: 5 (2%)
+- EXTRACTED: 10 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

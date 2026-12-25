@@ -55,6 +55,9 @@ import ua.stozhar.core.ui.theme.StozharDimens
 /** Share of the map viewport the expanded POI panel may occupy before it scrolls. */
 private const val PANEL_MAX_HEIGHT_FRACTION = 0.7f
 
+/** Bottom padding keeping expanded top panels strictly above the OSM attribution badge. */
+private val ATTRIBUTION_CLEARANCE = 56.dp
+
 /**
  * Top-level Map tab screen hosting the offline Mapsforge engine behind
  * [MapEngine], platform-only GPS positioning (no Google Play Services), and
@@ -427,7 +430,11 @@ private fun MapReadyViewport(
                 if (expanded) poiPanelExpanded = false
             },
             panelMaxHeight = maxHeight * PANEL_MAX_HEIGHT_FRACTION,
-            modifier = Modifier.align(Alignment.TopCenter).fillMaxWidth(),
+            modifier =
+                Modifier
+                    .align(Alignment.TopCenter)
+                    .fillMaxWidth()
+                    .padding(bottom = ATTRIBUTION_CLEARANCE),
         )
         if (!anyPanelExpanded) {
             MapZoomControls(
@@ -510,6 +517,7 @@ private fun MapTopOverlays(
             },
             onRetryImport = actions.onRetryPoiImport,
             panelMaxHeight = panelMaxHeight,
+            modifier = if (poiPanelExpanded) Modifier.weight(1f, fill = false) else Modifier,
         )
         ShelterPanelPill(
             shelterState = shelterState,
@@ -528,6 +536,7 @@ private fun MapTopOverlays(
                 },
                 onRefresh = actions.onRefreshShelters,
                 panelMaxHeight = panelMaxHeight,
+                modifier = Modifier.weight(1f, fill = false),
             )
         }
     }

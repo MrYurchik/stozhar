@@ -1,28 +1,32 @@
 # CompassUiState
 
-> 6 nodes · cohesion 0.67
+> 10 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **CompassUiState** (7 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassState.kt`
-- **CompassState.kt** (6 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassState.kt`
-- **Active** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassState.kt`
-- **toUiState()** (3 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassState.kt`
-- **Loading** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassState.kt`
-- **Unavailable** (2 connections) — `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassState.kt`
+- **.completeUpdate()** (10 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt`
+- **PackUpdateResolverTest** (8 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt`
+- **.`resolveForDownload refreshes cached failed snapshot`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt`
+- **.`resolveForDownload refreshes incomplete cached snapshot`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt`
+- **.`resolveForDownload reuses complete non-failed cached snapshot`()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt`
+- **.`resolveForUpdate ignores cached up-to-date snapshot and checks remote`()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt`
+- **.`resolveForUpdate returns null when remote has no update available`()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt`
+- **.`resolveForUpdate reuses cached snapshot when update is available and complete`()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt`
+- **PackUpdateResolverTest.kt** (1 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt`
+- **String** (1 connections)
 
 ## Relationships
 
-- [CompassScreen.kt](CompassScreen.kt.md) (2 shared connections)
-- [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (1 shared connections)
+- [SourceCheckException](SourceCheckException.md) (3 shared connections)
+- [.query](query.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/tools/src/main/kotlin/ua/stozhar/feature/tools/compass/CompassState.kt`
+- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackUpdateResolverTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 23 (100%)
+- EXTRACTED: 34 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

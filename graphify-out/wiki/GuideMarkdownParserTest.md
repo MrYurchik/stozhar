@@ -1,24 +1,28 @@
 # GuideMarkdownParserTest
 
-> 3 nodes · cohesion 0.67
+> 7 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **GuideMarkdownParserTest** (2 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParserTest.kt`
-- **GuideMarkdownParserTest.kt** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParserTest.kt`
-- **.parsesHeadingsStepsBulletsAndParagraphsVerbatim()** (1 connections) — `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParserTest.kt`
+- **Tools: Flashlight & SOS Morse (`:feature:tools`)** (7 connections) — `docs/wiki/tools-flashlight.md`
+- **Components** (1 connections) — `docs/wiki/tools-flashlight.md`
+- **Morse timing** (1 connections) — `docs/wiki/tools-flashlight.md`
+- **Safety & lifecycle behavior** (1 connections) — `docs/wiki/tools-flashlight.md`
+- **Accessibility & UI** (1 connections) — `docs/wiki/tools-flashlight.md`
+- **Tests** (1 connections) — `docs/wiki/tools-flashlight.md`
+- **See also** (1 connections) — `docs/wiki/tools-flashlight.md`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/guides/src/test/kotlin/ua/stozhar/feature/guides/data/GuideMarkdownParserTest.kt`
+- `docs/wiki/tools-flashlight.md`
 
 ## Audit Trail
 
-- EXTRACTED: 4 (100%)
+- EXTRACTED: 13 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

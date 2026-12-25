@@ -1,30 +1,29 @@
 # deploy-local.sh
 
-> 21 nodes · cohesion 0.17
+> 20 nodes · cohesion 0.10
 
 ## Key Concepts
 
-- **deploy-local.sh** (20 connections) — `scripts/deploy-local.sh`
-- **deploy-local.sh script** (10 connections) — `scripts/deploy-local.sh`
-- **activity_is_focused()** (4 connections) — `scripts/deploy-local.sh`
-- **wait_for_app_drawn()** (4 connections) — `scripts/deploy-local.sh`
-- **run_self_test()** (3 connections) — `scripts/deploy-local.sh`
-- **wait_for_app_focus()** (3 connections) — `scripts/deploy-local.sh`
-- **filter_live_activity_records()** (2 connections) — `scripts/deploy-local.sh`
-- **self_test_case()** (2 connections) — `scripts/deploy-local.sh`
-- **usage()** (2 connections) — `scripts/deploy-local.sh`
-- **record_step()** (2 connections) — `scripts/deploy-local.sh`
-- **fail()** (2 connections) — `scripts/deploy-local.sh`
-- **write_report()** (2 connections) — `scripts/deploy-local.sh`
-- **on_exit()** (2 connections) — `scripts/deploy-local.sh`
-- **app_activity_records()** (2 connections) — `scripts/deploy-local.sh`
-- **wait_for_process_exit()** (2 connections) — `scripts/deploy-local.sh`
-- **app_has_drawn()** (2 connections) — `scripts/deploy-local.sh`
-- **launch_metadata_ok()** (2 connections) — `scripts/deploy-local.sh`
-- **install_maestro()** (2 connections) — `scripts/deploy-local.sh`
-- **resolve_maestro()** (2 connections) — `scripts/deploy-local.sh`
-- **app_pids()** (1 connections) — `scripts/deploy-local.sh`
-- **parse_launch_field()** (1 connections) — `scripts/deploy-local.sh`
+- **cbrn-radiation-chemical.md** (10 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Хімічна загроза: що робити та як евакуюватися** (6 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Алгоритм евакуації** (5 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Радіаційна небезпека: що робити** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Шляхи евакуації при радіаційній небезпеці** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Правила евакуації під час радіаційної небезпеки** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Як відбувається евакуація** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Як безпечно дістатися пункту евакуації** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Якщо евакуація неможлива** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Якщо ви опинилися безпосередньо в зоні зараження** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Вдома** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **На вулиці** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **У транспорті** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **У громадському місці** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Якщо ви перебуваєте в зоні можливого забруднення** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **1. Оповіщення населення** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **2. Пункти збору та транспорт** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **3. Етапність евакуації** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **4. Розміщення на місці** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
+- **Як діяти після хімічної загрози** (1 connections) — `content/guides/guides/cbrn-radiation-chemical.md`
 
 ## Relationships
 
@@ -32,11 +31,11 @@
 
 ## Source Files
 
-- `scripts/deploy-local.sh`
+- `content/guides/guides/cbrn-radiation-chemical.md`
 
 ## Audit Trail
 
-- EXTRACTED: 72 (100%)
+- EXTRACTED: 38 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

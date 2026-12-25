@@ -1,23 +1,28 @@
 # build.gradle.kts
 
-> 1 nodes · cohesion 1.00
+> 5 nodes · cohesion 0.40
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `build.gradle.kts`
+- **StozharFontScaleTest** (4 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
+- **.setDoubleFontScaleContent()** (3 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
+- **StozharFontScaleTest.kt** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
+- **.bottomTabsRemainVisibleAndSwitchableAtDoubleFontScale()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
+- **.aboutScreenRemainsReachableAtDoubleFontScale()** (1 connections) — `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
+- [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (1 shared connections)
 
 ## Source Files
 
-- `build.gradle.kts`
+- `app/src/androidTest/kotlin/ua/stozhar/app/StozharFontScaleTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 8 (80%)
+- INFERRED: 2 (20%)
 - AMBIGUOUS: 0 (0%)
 
 ---

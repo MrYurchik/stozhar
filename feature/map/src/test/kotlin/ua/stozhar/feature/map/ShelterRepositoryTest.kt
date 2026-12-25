@@ -2,8 +2,12 @@ package ua.stozhar.feature.map
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
+import mockwebserver3.MockResponse
+import mockwebserver3.MockWebServer
+import okhttp3.OkHttpClient
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -181,7 +185,72 @@ class ShelterRepositoryTest {
             val outcome = repo.refreshFromAllowlist() as ShelterLoadOutcome.Ready
             assertEquals(1, dao.rows.size)
             assertEquals("2025-12-24", dao.rows.single().datasetDate)
-            assertEquals("2025-12-24", outcome.sources.single().datasetDate)
+            val kyivSummary = outcome.sources.first { it.sourceId == ShelterSourceRegistry.ID_KYIV_SHELTERS }
+            assertEquals("2025-12-24", kyivSummary.datasetDate)
+            assertFalse(kyivSummary.isError)
+            val failedSources = outcome.sources.filter { it.sourceId != ShelterSourceRegistry.ID_KYIV_SHELTERS }
+            assertTrue(failedSources.all { it.isError })
+        }
+
+    @Test
+    fun notModifiedClearsStaleErrorStatusAfterRecovery() =
+        runBlocking {
+            val dao = FakeShelterDao()
+            var mode = "download"
+            val repo =
+                ShelterRepository(
+                    shelterDao = dao,
+                    locator = newLocator(),
+                    ioDispatcher = Dispatchers.Unconfined,
+                    fetcher = { source, previous ->
+                        if (source.id != ShelterSourceRegistry.ID_KYIV_SHELTERS) {
+                            ShelterFetchResult.Error("skip")
+                        } else {
+                            when (mode) {
+                                "download" -> {
+                                    val body = kyivFeatureJson("k1", "Cached", 50.4501, 30.5234, "вул. Хрещатик, 1")
+                                    ShelterFetchResult.Downloaded(
+                                        body = wrapFeatures(body),
+                                        etag = "\"v1\"",
+                                        lastModified = "Wed, 24 Dec 2025 13:12:58 GMT",
+                                        contentType = "application/json",
+                                    )
+                                }
+
+                                "error" -> {
+                                    ShelterFetchResult.Error("HTTP 403")
+                                }
+
+                                else -> {
+                                    assertEquals("\"v1\"", previous?.etag)
+                                    ShelterFetchResult.NotModified
+                                }
+                            }
+                        }
+                    },
+                )
+
+            repo.refreshFromAllowlist()
+
+            mode = "error"
+            val failedOutcome = repo.refreshFromAllowlist() as ShelterLoadOutcome.Ready
+            val failedKyiv = failedOutcome.sources.first { it.sourceId == ShelterSourceRegistry.ID_KYIV_SHELTERS }
+            assertTrue(failedKyiv.isError)
+            assertEquals("HTTP 403", failedKyiv.errorReason)
+            assertEquals("error:HTTP 403", dao.syncStates[ShelterSourceRegistry.ID_KYIV_SHELTERS]?.lastStatus)
+
+            mode = "not-modified"
+            val recoveredOutcome = repo.refreshFromAllowlist() as ShelterLoadOutcome.Ready
+            val recoveredKyiv = recoveredOutcome.sources.first { it.sourceId == ShelterSourceRegistry.ID_KYIV_SHELTERS }
+            assertFalse(recoveredKyiv.isError)
+            assertNull(recoveredKyiv.errorReason)
+            assertEquals("2025-12-24", recoveredKyiv.datasetDate)
+            assertEquals(
+                ShelterRepository.STATUS_OK,
+                dao.syncStates[ShelterSourceRegistry.ID_KYIV_SHELTERS]?.lastStatus,
+            )
+            assertEquals("\"v1\"", dao.syncStates[ShelterSourceRegistry.ID_KYIV_SHELTERS]?.etag)
+            assertEquals(1, dao.rows.size)
         }
 
     @Test
@@ -204,6 +273,127 @@ class ShelterRepositoryTest {
     fun readBoundedUtf8RejectsPayloadExceedingMaxBytes() {
         val stream = ByteArrayInputStream("abcdefghijk".toByteArray(Charsets.UTF_8))
         ShelterRepository.readBoundedUtf8(stream, maxBytes = 5L)
+    }
+
+    @Test
+    fun partialFailuresAreSurfacedInReadySourcesEvenWithZeroRecords() =
+        runBlocking {
+            val dao = FakeShelterDao()
+            val repo =
+                ShelterRepository(
+                    shelterDao = dao,
+                    locator = newLocator(),
+                    ioDispatcher = Dispatchers.Unconfined,
+                    fetcher = { source, _ ->
+                        when (source.id) {
+                            ShelterSourceRegistry.ID_KYIV_SHELTERS -> {
+                                val feature = kyivFeatureJson("k1", "OK", 50.4501, 30.5234, "вул. Хрещатик, 1")
+                                ShelterFetchResult.Downloaded(
+                                    body = wrapFeatures(feature),
+                                    etag = null,
+                                    lastModified = "Wed, 24 Dec 2025 13:12:58 GMT",
+                                    contentType = "application/json",
+                                )
+                            }
+
+                            ShelterSourceRegistry.ID_LVIV_PROTECTIVE -> {
+                                ShelterFetchResult.Error("HTTP 403")
+                            }
+
+                            else -> {
+                                ShelterFetchResult.NotModified
+                            }
+                        }
+                    },
+                )
+
+            val outcome = repo.refreshFromAllowlist() as ShelterLoadOutcome.Ready
+            val kyiv = outcome.sources.first { it.sourceId == ShelterSourceRegistry.ID_KYIV_SHELTERS }
+            val lviv = outcome.sources.first { it.sourceId == ShelterSourceRegistry.ID_LVIV_PROTECTIVE }
+            assertFalse(kyiv.isError)
+            assertNull(kyiv.errorReason)
+            assertTrue(lviv.isError)
+            assertEquals("HTTP 403", lviv.errorReason)
+            assertEquals(0, lviv.recordCount)
+        }
+
+    @Test
+    fun buildRequestSendsBrowserHeadersForBrowserUaSources() {
+        val lviv = requireNotNull(ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_LVIV_PROTECTIVE))
+        val previous =
+            ShelterSyncStateEntity(
+                sourceId = lviv.id,
+                etag = "\"etag-1\"",
+                lastModified = "Wed, 02 Dec 2026 14:37:10 GMT",
+                datasetDate = "2026-12-02",
+                recordCount = 10,
+                updatedAtEpochMs = 0L,
+                lastStatus = ShelterRepository.STATUS_OK,
+            )
+        val request = ShelterRepository.buildRequest(lviv, previous)
+        assertEquals(ShelterDefaults.BROWSER_USER_AGENT, request.header("User-Agent"))
+        assertEquals(ShelterDefaults.BROWSER_ACCEPT, request.header("Accept"))
+        assertEquals(ShelterDefaults.BROWSER_ACCEPT_LANGUAGE, request.header("Accept-Language"))
+        assertEquals(ShelterDefaults.BROWSER_SEC_FETCH_DEST, request.header("Sec-Fetch-Dest"))
+        assertEquals(ShelterDefaults.BROWSER_SEC_FETCH_MODE, request.header("Sec-Fetch-Mode"))
+        assertEquals(ShelterDefaults.BROWSER_SEC_FETCH_SITE, request.header("Sec-Fetch-Site"))
+        assertEquals("\"etag-1\"", request.header("If-None-Match"))
+        assertEquals("Wed, 02 Dec 2026 14:37:10 GMT", request.header("If-Modified-Since"))
+
+        val chernivtsi =
+            requireNotNull(
+                ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_CHERNIVTSI_INVINCIBILITY),
+            )
+        val appRequest = ShelterRepository.buildRequest(chernivtsi, previous = null)
+        assertEquals(ShelterDefaults.APP_USER_AGENT, appRequest.header("User-Agent"))
+        assertNull(appRequest.header("Sec-Fetch-Mode"))
+    }
+
+    @Test
+    fun httpFetchWithClientHandlesOkNotModifiedAndForbidden() {
+        val server = MockWebServer()
+        server.start()
+        try {
+            val client = OkHttpClient()
+            val lviv = requireNotNull(ShelterSourceRegistry.findById(ShelterSourceRegistry.ID_LVIV_PROTECTIVE))
+            val url = server.url("/shelters.csv").toString()
+
+            server.enqueue(
+                MockResponse
+                    .Builder()
+                    .code(200)
+                    .addHeader("Content-Type", "text/csv")
+                    .addHeader("ETag", "\"v2\"")
+                    .body("col\nval\n")
+                    .build(),
+            )
+            val okResult = ShelterRepository.httpFetchWithClient(client, lviv, previous = null, urlOverride = url)
+            assertTrue(okResult is ShelterFetchResult.Downloaded)
+            val downloaded = okResult as ShelterFetchResult.Downloaded
+            assertEquals("text/csv", downloaded.contentType)
+            assertEquals("\"v2\"", downloaded.etag)
+            val recorded = server.takeRequest()
+            assertEquals(ShelterDefaults.BROWSER_USER_AGENT, recorded.headers["User-Agent"])
+            assertEquals(ShelterDefaults.BROWSER_SEC_FETCH_MODE, recorded.headers["Sec-Fetch-Mode"])
+
+            server.enqueue(MockResponse.Builder().code(304).build())
+            val notModified = ShelterRepository.httpFetchWithClient(client, lviv, previous = null, urlOverride = url)
+            assertTrue(notModified is ShelterFetchResult.NotModified)
+
+            server.enqueue(
+                MockResponse
+                    .Builder()
+                    .code(403)
+                    .addHeader("Content-Type", "text/html; charset=UTF-8")
+                    .addHeader("cf-mitigated", "challenge")
+                    .body("<html>challenge</html>")
+                    .build(),
+            )
+            val forbidden = ShelterRepository.httpFetchWithClient(client, lviv, previous = null, urlOverride = url)
+            assertEquals(ShelterFetchResult.Error("HTTP 403"), forbidden)
+        } finally {
+            server.close()
+        }
     }
 
     private fun wrapFeatures(featuresBody: String): String = "{\"features\":[${featuresBody.trimEnd(',')}]}"

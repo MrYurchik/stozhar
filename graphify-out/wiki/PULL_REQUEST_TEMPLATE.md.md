@@ -1,15 +1,20 @@
 # PULL_REQUEST_TEMPLATE.md
 
-> 6 nodes · cohesion 0.33
+> 11 nodes · cohesion 0.33
 
 ## Key Concepts
 
-- **PULL_REQUEST_TEMPLATE.md** (5 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
-- **What changed** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
-- **Related task** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
-- **How to verify** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
-- **Screenshots / screen recording** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
-- **Checklist** (1 connections) — `.github/PULL_REQUEST_TEMPLATE.md`
+- **.sizesByPackId()** (7 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
+- **PackStorageCalculator** (5 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
+- **.directorySizeBytes()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
+- **Long** (4 connections)
+- **.totalUsedBytes()** (4 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
+- **File** (3 connections)
+- **.freeSpaceBytes()** (3 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
+- **String** (2 connections)
+- **Map** (2 connections)
+- **PackStorageCalculator.kt** (1 connections) — `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
+- **Collection** (1 connections)
 
 ## Relationships
 
@@ -17,11 +22,11 @@
 
 ## Source Files
 
-- `.github/PULL_REQUEST_TEMPLATE.md`
+- `feature/packs/src/main/kotlin/ua/stozhar/feature/packs/PackStorageCalculator.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (100%)
+- EXTRACTED: 36 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

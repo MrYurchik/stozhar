@@ -1,22 +1,30 @@
 # LocalAnimationsEnabled.kt
 
-> 1 nodes · cohesion 1.00
+> 9 nodes · cohesion 0.22
 
 ## Key Concepts
 
-- **LocalAnimationsEnabled.kt** (0 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/motion/LocalAnimationsEnabled.kt`
+- **CompassMathTest** (9 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **CompassMathTest.kt** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.normalizeAzimuthWrapsIntoHalfOpenRange()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.normalizeAzimuthOrNullRejectsNonFiniteValues()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.cardinalDirectionMapsAllEightSectorsAndBoundaries()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.shortestAngleDeltaCrossesNorthBoundary()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.smoothAzimuthWrapsSmoothlyAcrossZero()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.formatAzimuthDegreesWrapsRoundingAtThreeSixty()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
+- **.compassAccuracyMapsSensorStatusAndCalibrationFlag()** (1 connections) — `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [RadioDirectoryParserTest](RadioDirectoryParserTest.md) (1 shared connections)
 
 ## Source Files
 
-- `core/ui/src/main/kotlin/ua/stozhar/core/ui/motion/LocalAnimationsEnabled.kt`
+- `feature/tools/src/test/kotlin/ua/stozhar/feature/tools/compass/CompassMathTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 0 (0%)
+- EXTRACTED: 17 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,57 +1,23 @@
 # FakeOnboardingGateway
 
-> 28 nodes · cohesion 0.16
+> 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **FakeOnboardingGateway** (26 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.newViewModel()** (14 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **OnboardingViewModelTest** (13 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.httpEntry()** (7 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **List** (5 connections)
-- **.loadEntries()** (5 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.`refreshed device profile survives subsequent flow emissions`()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.`partial start failure stays on screen without completing onboarding`()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.`mid-loop offline start reports skipped offline packs without completing`()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.observeDownloads()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.observeUpdates()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.startBundleDownload()** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.`selects recommended bundle when storage suffices`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.`ignores selection of bundle exceeding free storage`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.`clears selection and shows message when no bundle fits`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.`offline start shows offline banner without completing`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.`skip completes onboarding even when offline`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.`successful bundle start marks completed and opens packs`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.`illegal state during start reports start failed`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **.`registry load failure recovers on retry`()** (3 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **Boolean** (3 connections)
-- **String** (3 connections)
-- **OnboardingViewModelTest.kt** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- **Flow** (2 connections)
-- **.isOffline()** (2 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
-- *... and 3 more nodes in this community*
+- **build.gradle.kts** (0 connections) — `core/database/build.gradle.kts`
 
 ## Relationships
 
-- [OnboardingViewModel](OnboardingViewModel.md) (4 shared connections)
-- [DownloadRecord](DownloadRecord.md) (2 shared connections)
-- [OnboardingGateway](OnboardingGateway.md) (1 shared connections)
-- [DeviceProfile](DeviceProfile.md) (1 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
-- [SourceRegistryException](SourceRegistryException.md) (1 shared connections)
-- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
-- [PackType](PackType.md) (1 shared connections)
-- [DataSource](DataSource.md) (1 shared connections)
-- [SourceVersion](SourceVersion.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/OnboardingViewModelTest.kt`
+- `core/database/build.gradle.kts`
 
 ## Audit Trail
 
-- EXTRACTED: 132 (99%)
-- INFERRED: 2 (1%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

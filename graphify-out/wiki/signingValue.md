@@ -1,25 +1,30 @@
 # signingValue
 
-> 3 nodes · cohesion 0.67
+> 8 nodes · cohesion 0.29
 
 ## Key Concepts
 
-- **signingValue()** (2 connections) — `app/build.gradle.kts`
-- **build.gradle.kts** (1 connections) — `app/build.gradle.kts`
-- **String** (1 connections)
+- **DeviceProfileTest** (6 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **.profile()** (4 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **.`covers common ram capacities`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **.`accepts optional fields as absent`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **.`rejects inconsistent measurements`()** (2 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **DeviceProfileTest.kt** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
+- **Long** (1 connections)
+- **.`resolves android abi names`()** (1 connections) — `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [.spec](spec.md) (3 shared connections)
 
 ## Source Files
 
-- `app/build.gradle.kts`
+- `core/model/src/test/kotlin/ua/stozhar/core/model/DeviceProfileTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 4 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 16 (84%)
+- INFERRED: 3 (16%)
 - AMBIGUOUS: 0 (0%)
 
 ---

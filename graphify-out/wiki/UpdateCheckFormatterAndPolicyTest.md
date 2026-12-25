@@ -1,54 +1,39 @@
 # UpdateCheckFormatterAndPolicyTest
 
-> 37 nodes · cohesion 0.07
+> 17 nodes · cohesion 0.12
 
 ## Key Concepts
 
-- **UpdateCheckFormatterAndPolicyTest** (9 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckFormatterAndPolicyTest.kt`
-- **UpdateCheckPolicy** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- **UpdateCheckWork** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **resolveUpdateCheckResult()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **UpdateCheckWorkTest** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt`
-- **.periodicRequest()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **.manualRequest()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **.schedulePeriodic()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **.enqueueManual()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **.`resolveUpdateCheckResult retries transient failures up to max attempts`()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt`
-- **UpdateCheckWorker.kt** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **UpdateCheckWorker** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **.doWork()** (3 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **Context** (3 connections)
-- **.`resolveUpdateCheckResult succeeds without retry when offline or healthy`()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt`
-- **CoroutineWorker** (2 connections)
-- **Boolean** (2 connections)
-- **.cancelPeriodic()** (2 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- **.`default policy disables auto download and checks daily on wifi`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckFormatterAndPolicyTest.kt`
-- **.`policy rejects zero or negative interval`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckFormatterAndPolicyTest.kt`
-- **.`toDownloadSpec returns null when required fields are missing`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckFormatterAndPolicyTest.kt`
-- **.`formatMetaParts handles date, size, both and neither`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckFormatterAndPolicyTest.kt`
-- **.`periodicRequest uses unmetered wifi constraint and policy input data`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt`
-- **.`periodicRequest respects wifiOnly false and includeUninstalled true`()** (2 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt`
-- **Result** (1 connections)
-- *... and 12 more nodes in this community*
+- **AGENTS.md — Stozhar Agent Manual** (11 connections) — `AGENTS.md`
+- **4. Development process** (4 connections) — `AGENTS.md`
+- **8. Graphify + LLM Wiki workflow** (3 connections) — `AGENTS.md`
+- **1. Immutable decisions** (2 connections) — `AGENTS.md`
+- **Module boundaries** (1 connections) — `AGENTS.md`
+- **2. Language policy** (1 connections) — `AGENTS.md`
+- **3. Roles** (1 connections) — `AGENTS.md`
+- **Parallel work** (1 connections) — `AGENTS.md`
+- **Licensing and dependencies** (1 connections) — `AGENTS.md`
+- **Forbidden** (1 connections) — `AGENTS.md`
+- **5. Definition of Done** (1 connections) — `AGENTS.md`
+- **6. Guide content rules** (1 connections) — `AGENTS.md`
+- **7. Owner checkpoints** (1 connections) — `AGENTS.md`
+- **Query before coding** (1 connections) — `AGENTS.md`
+- **Updating the graph and wiki** (1 connections) — `AGENTS.md`
+- **9. Picking up a task** (1 connections) — `AGENTS.md`
+- **10. Repository layout** (1 connections) — `AGENTS.md`
 
 ## Relationships
 
-- [FakePacksGateway](FakePacksGateway.md) (3 shared connections)
-- [PackUpdateInfo](PackUpdateInfo.md) (3 shared connections)
-- [.runDownload](runDownload.md) (1 shared connections)
-- [PackUpdateInfo.kt](PackUpdateInfo.kt.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateInfo.kt`
-- `core/download/src/main/kotlin/ua/stozhar/core/download/UpdateCheckWorker.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckFormatterAndPolicyTest.kt`
-- `core/download/src/test/kotlin/ua/stozhar/core/download/UpdateCheckWorkTest.kt`
+- `AGENTS.md`
 
 ## Audit Trail
 
-- EXTRACTED: 85 (83%)
-- INFERRED: 17 (17%)
+- EXTRACTED: 33 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

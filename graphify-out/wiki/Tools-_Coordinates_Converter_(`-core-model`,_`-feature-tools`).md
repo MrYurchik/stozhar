@@ -4,23 +4,23 @@
 
 ## Key Concepts
 
-- **Tools: Coordinates Converter (`:core:model`, `:feature:tools`)** (5 connections) — `docs/wiki/tools-coordinates.md`
-- **Components** (1 connections) — `docs/wiki/tools-coordinates.md`
-- **Conversion details** (1 connections) — `docs/wiki/tools-coordinates.md`
-- **UI & accessibility** (1 connections) — `docs/wiki/tools-coordinates.md`
-- **See also** (1 connections) — `docs/wiki/tools-coordinates.md`
+- **PackStorageCalculatorTest** (4 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
+- **PackStorageCalculatorTest.kt** (1 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
+- **.`missing directory reports zero bytes`()** (1 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
+- **.`nested files are summed accurately`()** (1 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
+- **.`free space walks up to existing ancestor`()** (1 connections) — `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
 
 ## Relationships
 
-- [index.md](index.md.md) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docs/wiki/tools-coordinates.md`
+- `feature/packs/src/test/kotlin/ua/stozhar/feature/packs/PackStorageCalculatorTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 9 (100%)
+- EXTRACTED: 8 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

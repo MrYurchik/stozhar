@@ -91,13 +91,16 @@
     <string name="map_shelter_status_ready">Укриттів у видимій області: %1$d</string>
     <string name="map_shelter_status_ready_capped">Укриттів у видимій області: %1$d+</string>
     <string name="map_shelter_status_merged">Об’єднано дублікатів: %1$d</string>
+    <string name="map_shelter_status_partial_failure">Не вдалося оновити джерел: %1$d (використовуються кешовані дані)</string>
     <string name="map_shelter_status_error">Не вдалося оновити укриття: %1$s</string>
     <string name="map_shelter_refresh">Оновити дані</string>
     <string name="map_shelter_sources_title">Схвалені джерела (CC BY)</string>
     <string name="map_shelter_source_summary_line">%1$s · %2$s · %3$d</string>
     <string name="map_shelter_source_summary_line_flagged">%1$s · %2$s · %3$d (%4$s)</string>
+    <string name="map_shelter_source_summary_line_error">%1$s · %2$s</string>
     <string name="map_shelter_flag_stale">застарілі дані</string>
     <string name="map_shelter_flag_monitoring">не офіційний реєстр</string>
+    <string name="map_shelter_flag_error">помилка: %1$s</string>
     <string name="map_shelter_nearest_title">Найближчі укриття</string>
     <string name="map_shelter_detail_capacity">Місткість: %1$d осіб</string>
     <string name="map_shelter_detail_area">Площа: %1$d м²</string>

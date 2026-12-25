@@ -1,46 +1,51 @@
 # PackUpdateChecker
 
-> 18 nodes · cohesion 0.24
+> 19 nodes · cohesion 0.12
 
 ## Key Concepts
 
-- **PackUpdateChecker** (13 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
-- **.selectEntries()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
-- **String** (7 connections)
-- **.checkAll()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
-- **.checkEntry()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
-- **.failureSnapshot()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
-- **.checkPack()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
-- **.offlineSnapshot()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
-- **.installedVersion()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
-- **.findInstalledPackIds()** (5 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
-- **.observe()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
-- **.observeAll()** (4 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
-- **List** (3 connections)
-- **Flow** (2 connections)
-- **Collection** (2 connections)
-- **Boolean** (2 connections)
-- **Long** (2 connections)
-- **PackUpdateChecker.kt** (1 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
+- **data-sources.md** (11 connections) — `docs/wiki/data-sources.md`
+- **Data Sources** (7 connections) — `docs/wiki/data-sources.md`
+- **local-ai.md** (7 connections) — `docs/wiki/local-ai.md`
+- **Shelter Data Sources** (6 connections) — `docs/wiki/shelters.md`
+- **shelters.md** (5 connections) — `docs/wiki/shelters.md`
+- **MODELS.md** (3 connections) — `docs/MODELS.md`
+- **SHELTERS.md** (3 connections) — `docs/SHELTERS.md`
+- **SOURCES.md** (3 connections) — `docs/SOURCES.md`
+- **Verified sources** (1 connections) — `docs/wiki/data-sources.md`
+- **Corrections and caveats found by APP-201** (1 connections) — `docs/wiki/data-sources.md`
+- **Rules** (1 connections) — `docs/wiki/data-sources.md`
+- **Device and packs** (1 connections) — `docs/wiki/data-sources.md`
+- **Registry and adapters** (1 connections) — `docs/wiki/data-sources.md`
+- **See also** (1 connections) — `docs/wiki/data-sources.md`
+- **Hard rules** (1 connections) — `docs/wiki/shelters.md`
+- **Verified machine-readable sources (2026-12-23)** (1 connections) — `docs/wiki/shelters.md`
+- **CP-3 options** (1 connections) — `docs/wiki/shelters.md`
+- **Attribution (APP-703)** (1 connections) — `docs/wiki/shelters.md`
+- **See also** (1 connections) — `docs/wiki/shelters.md`
 
 ## Relationships
 
-- [PackUpdateInfo](PackUpdateInfo.md) (6 shared connections)
-- [SourceEntry](SourceEntry.md) (4 shared connections)
-- [PackVersion](PackVersion.md) (3 shared connections)
-- [PauseControl](PauseControl.md) (1 shared connections)
-- [PackUpdateCheckerTest](PackUpdateCheckerTest.md) (1 shared connections)
-- [FakePacksGateway](FakePacksGateway.md) (1 shared connections)
-- [.run](run.md) (1 shared connections)
+- [PackUpdateInfo](PackUpdateInfo.md) (9 shared connections)
+- [GenerationParams](GenerationParams.md) (1 shared connections)
+- [GuideEntity](GuideEntity.md) (1 shared connections)
+- [InMemorySharedPreferences](InMemorySharedPreferences.md) (1 shared connections)
+- [AndroidOnboardingGateway](AndroidOnboardingGateway.md) (1 shared connections)
+- [GuideDetailScreen.kt](GuideDetailScreen.kt.md) (1 shared connections)
 
 ## Source Files
 
-- `core/download/src/main/kotlin/ua/stozhar/core/download/PackUpdateChecker.kt`
+- `docs/MODELS.md`
+- `docs/SHELTERS.md`
+- `docs/SOURCES.md`
+- `docs/wiki/data-sources.md`
+- `docs/wiki/local-ai.md`
+- `docs/wiki/shelters.md`
 
 ## Audit Trail
 
-- EXTRACTED: 89 (98%)
-- INFERRED: 2 (2%)
+- EXTRACTED: 56 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,54 +1,50 @@
 # LibraryScreen.kt
 
-> 33 nodes · cohesion 0.16
+> 29 nodes · cohesion 0.10
 
 ## Key Concepts
 
-- **LibraryScreen.kt** (11 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibraryBrowserContent()** (11 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibraryComponents.kt** (10 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **LibraryScreen()** (10 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibraryCard()** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **LibraryEmptyCard()** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **Modifier** (8 connections)
-- **LibraryArchivesList()** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibraryUiState** (8 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
-- **Modifier** (7 connections)
-- **ArchiveCard()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **addSearchContent()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **addSearchHitGroup()** (7 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **String** (6 connections)
-- **LibraryErrorCard()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **LibraryBookmarksList()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **LibrarySearchResultsList()** (6 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **SearchHitCard()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **BookmarkCard()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **ArchiveFilterChips()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **LibraryLoadingRow()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **LibraryTabBar()** (5 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- **ArchiveMetadataRow()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **formatArchiveSize()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- **LibrarySearchField()** (4 connections) — `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- *... and 8 more nodes in this community*
+- **RollingLogFile** (11 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **RollingLogFileTest** (9 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **AppLog** (8 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.error()** (6 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **String** (5 connections)
+- **.append()** (5 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.recentLines()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.tail()** (4 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **.init()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.info()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.warn()** (3 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **.append()** (2 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **String** (2 connections)
+- **.appendWritesTimestampedSanitizedLine()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.appendKeepsOnlyNewestLines()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.tailHonoursLimit()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.tailReturnsEmptyForMissingFile()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.appendTruncatesLongMessages()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **.rejectsNonPositiveMaxLines()** (2 connections) — `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
+- **AppLog.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- **Context** (1 connections)
+- **Int** (1 connections)
+- **List** (1 connections)
+- **RollingLogFile.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- **Int** (1 connections)
+- *... and 4 more nodes in this community*
 
 ## Relationships
 
-- [ZimLibraryDataSource](ZimLibraryDataSource.md) (5 shared connections)
-- [LibraryReaderScreen.kt](LibraryReaderScreen.kt.md) (5 shared connections)
-- [LibraryViewModel](LibraryViewModel.md) (5 shared connections)
-- [LibraryBookmark](LibraryBookmark.md) (1 shared connections)
-- [StozharNavHost](StozharNavHost.md) (1 shared connections)
+- [PoiFts5SearchTest](PoiFts5SearchTest.md) (1 shared connections)
 
 ## Source Files
 
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryComponents.kt`
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryScreen.kt`
-- `feature/library/src/main/kotlin/ua/stozhar/feature/library/ui/LibraryViewModel.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/AppLog.kt`
+- `app/src/main/kotlin/ua/stozhar/app/report/RollingLogFile.kt`
+- `app/src/test/kotlin/ua/stozhar/app/report/RollingLogFileTest.kt`
 
 ## Audit Trail
 
-- EXTRACTED: 157 (85%)
-- INFERRED: 28 (15%)
+- EXTRACTED: 72 (83%)
+- INFERRED: 15 (17%)
 - AMBIGUOUS: 0 (0%)
 
 ---
