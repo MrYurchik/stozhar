@@ -18,7 +18,7 @@
 
 ## Relationships
 
-- [MapPositionControls.kt](MapPositionControls.kt.md) (1 shared connections)
+- [KinematicModel](KinematicModel.md) (1 shared connections)
 
 ## Source Files
 

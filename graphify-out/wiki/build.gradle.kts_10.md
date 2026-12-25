@@ -34,7 +34,7 @@
 ## Relationships
 
 - [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (9 shared connections)
-- [TopicRouterTest](TopicRouterTest.md) (8 shared connections)
+- [TopicRouter](TopicRouter.md) (8 shared connections)
 - [navAnimationsEnabled](navAnimationsEnabled.md) (5 shared connections)
 - [OnboardingBundleUiModel](OnboardingBundleUiModel.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (2 shared connections)

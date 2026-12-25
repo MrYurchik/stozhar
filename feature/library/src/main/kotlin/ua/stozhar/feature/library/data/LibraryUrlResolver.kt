@@ -34,9 +34,56 @@ object LibraryUrlResolver {
 
     private val IGNORED_SCHEMES = setOf("javascript", "data", "about", "blob")
     private val INLINE_LOCAL_SCHEMES = setOf("data", "about", "blob")
+    private val DOCTYPE_PREFIX_REGEX = Regex("^\\s*<!doctype\\b[^>]*>", RegexOption.IGNORE_CASE)
+    private val HTML_DOCUMENT_REGEX = Regex("<html(\\s[^>]*)?>", RegexOption.IGNORE_CASE)
     private val HEAD_OPEN_REGEX = Regex("<head(\\s[^>]*)?>", RegexOption.IGNORE_CASE)
+    private val HEAD_CLOSE_REGEX = Regex("</head>", RegexOption.IGNORE_CASE)
     private val HTML_TAG_REGEX = Regex("<[^>]+>")
     private val WHITESPACE_REGEX = Regex("\\s+")
+    private val OLED_THEME_STYLE_BLOCK =
+        """
+        <style id="stozhar-oled-theme">
+        :root, html, body {
+            background-color: #000000 !important;
+            color: #FFFFFF !important;
+            line-height: 1.55 !important;
+        }
+        html {
+            min-height: 100%;
+        }
+        body {
+            margin: 0 !important;
+            padding: 16px !important;
+            word-wrap: break-word !important;
+            overflow-wrap: break-word !important;
+        }
+        body.page-list-home #container {
+            position: static !important;
+            height: auto !important;
+            min-height: 100vh !important;
+            overflow: visible !important;
+        }
+        body.page-list-home #content {
+            height: auto !important;
+            overflow: visible !important;
+        }
+        a, a:visited {
+            color: #FFC857 !important;
+        }
+        img, svg, video, table, pre {
+            max-width: 100% !important;
+            height: auto !important;
+        }
+        table, th, td, pre, code, blockquote {
+            background-color: #141414 !important;
+            color: #FFFFFF !important;
+            border-color: #404040 !important;
+        }
+        hr {
+            border-color: #404040 !important;
+        }
+        </style>
+        """.trimIndent()
 
     /**
      * Returns `true` when [url] uses a scheme that WebView renders locally
@@ -137,54 +184,59 @@ object LibraryUrlResolver {
         return normalizePath((parentSegments + decoded.split('/')).joinToString("/"))
     }
 
-    /** Injects a high-contrast pure-black OLED stylesheet into ZIM HTML. */
+    /**
+     * Injects a high-contrast pure-black OLED stylesheet into ZIM HTML.
+     *
+     * Also ensures full HTML documents declare `<!DOCTYPE html>` (standards mode)
+     * and resets Kiwix/mwoffliner's `page-list-home` `#container` wrapper from
+     * `position: absolute; height: 100%; overflow: auto;` to normal document flow.
+     * In Android WebView with `useWideViewPort`/`loadWithOverviewMode`, percentage
+     * heights on that out-of-flow wrapper collapse to `0px` and display a completely
+     * black screen even though all articles and images loaded.
+     */
     fun injectOledThemeCss(html: String): String {
-        val styleBlock =
-            """
-            <style id="stozhar-oled-theme">
-            :root, html, body {
-                background-color: #000000 !important;
-                color: #FFFFFF !important;
-                line-height: 1.55 !important;
+        val normalizedHtml = ensureStandardsModeDoctype(html)
+        val headCloseMatch = HEAD_CLOSE_REGEX.find(normalizedHtml)
+        val headOpenMatch = HEAD_OPEN_REGEX.find(normalizedHtml)
+        return when {
+            headCloseMatch != null -> {
+                insertStyleAt(normalizedHtml, headCloseMatch.range.first, OLED_THEME_STYLE_BLOCK)
             }
-            body {
-                margin: 0 !important;
-                padding: 16px !important;
-                word-wrap: break-word !important;
-                overflow-wrap: break-word !important;
-            }
-            a, a:visited {
-                color: #FFC857 !important;
-            }
-            img, svg, video, table, pre {
-                max-width: 100% !important;
-                height: auto !important;
-            }
-            table, th, td, pre, code, blockquote {
-                background-color: #141414 !important;
-                color: #FFFFFF !important;
-                border-color: #404040 !important;
-            }
-            hr {
-                border-color: #404040 !important;
-            }
-            </style>
-            """.trimIndent()
 
-        val headMatch = HEAD_OPEN_REGEX.find(html)
-        return if (headMatch != null) {
-            val insertAt = headMatch.range.last + 1
-            buildString(html.length + styleBlock.length + 2) {
-                append(html, 0, insertAt)
-                append("\n")
-                append(styleBlock)
-                append("\n")
-                append(html, insertAt, html.length)
+            headOpenMatch != null -> {
+                insertStyleAt(normalizedHtml, headOpenMatch.range.last + 1, OLED_THEME_STYLE_BLOCK)
             }
-        } else {
-            "$styleBlock\n$html"
+
+            else -> {
+                val doctypeMatch = DOCTYPE_PREFIX_REGEX.find(normalizedHtml)
+                if (doctypeMatch != null) {
+                    insertStyleAt(normalizedHtml, doctypeMatch.range.last + 1, OLED_THEME_STYLE_BLOCK)
+                } else {
+                    "$OLED_THEME_STYLE_BLOCK\n$normalizedHtml"
+                }
+            }
         }
     }
+
+    private fun ensureStandardsModeDoctype(html: String): String {
+        if (DOCTYPE_PREFIX_REGEX.containsMatchIn(html)) return html
+        val isFullDocument =
+            HTML_DOCUMENT_REGEX.containsMatchIn(html) || HEAD_OPEN_REGEX.containsMatchIn(html)
+        return if (isFullDocument) "<!DOCTYPE html>\n$html" else html
+    }
+
+    private fun insertStyleAt(
+        html: String,
+        index: Int,
+        styleBlock: String,
+    ): String =
+        buildString(html.length + styleBlock.length + 2) {
+            append(html, 0, index)
+            append("\n")
+            append(styleBlock)
+            append("\n")
+            append(html, index, html.length)
+        }
 
     /** Strips simple HTML tags and common entities from search snippets. */
     fun stripSnippetHtml(snippet: String): String {

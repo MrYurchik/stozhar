@@ -1,4 +1,4 @@
-# TopicRouterTest
+# TopicRouter
 
 > 32 nodes · cohesion 0.10
 

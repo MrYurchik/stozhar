@@ -1,4 +1,4 @@
-# MapPositionControls.kt
+# KinematicModel
 
 > 19 nodes · cohesion 0.11
 
