@@ -49,6 +49,21 @@ object ShelterDefaults {
     const val BROWSER_USER_AGENT: String =
         "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
+    /** Browser-matching Accept header sent alongside [BROWSER_USER_AGENT]. */
+    const val BROWSER_ACCEPT: String = "text/csv,application/json,application/geo+json,*/*;q=0.8"
+
+    /** Browser-matching Accept-Language header sent alongside [BROWSER_USER_AGENT]. */
+    const val BROWSER_ACCEPT_LANGUAGE: String = "uk-UA,uk;q=0.9,en-US;q=0.8,en;q=0.7"
+
+    /** Fetch metadata header matching a browser data request. */
+    const val BROWSER_SEC_FETCH_DEST: String = "empty"
+
+    /** Fetch metadata mode header matching a browser data request. */
+    const val BROWSER_SEC_FETCH_MODE: String = "cors"
+
+    /** Fetch metadata site header matching a browser data request. */
+    const val BROWSER_SEC_FETCH_SITE: String = "same-origin"
+
     /** User-facing kinds offered as filter chips in the shelters panel. */
     val FILTER_KINDS: List<ShelterKind> =
         listOf(
@@ -121,7 +136,20 @@ data class ShelterSourceSummary(
     val recordCount: Int,
     val isStale: Boolean,
     val isMonitoringSnapshot: Boolean,
-)
+    val lastStatus: String? = null,
+) {
+    /** True when the most recent refresh attempt for this source failed. */
+    val isError: Boolean get() = lastStatus?.startsWith(ShelterRepository.STATUS_ERROR_PREFIX) == true
+
+    /** Human-readable error suffix from [lastStatus], or `null` when healthy. */
+    val errorReason: String?
+        get() =
+            lastStatus
+                ?.takeIf { isError }
+                ?.removePrefix(ShelterRepository.STATUS_ERROR_PREFIX)
+                ?.trim()
+                ?.takeIf { it.isNotEmpty() }
+}
 
 /** Immutable state of the shelters layer exposed to the map screen. */
 data class ShelterLayerState(

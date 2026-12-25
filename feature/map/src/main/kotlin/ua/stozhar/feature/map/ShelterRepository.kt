@@ -6,6 +6,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import okhttp3.Response
 import ua.stozhar.core.database.StozharDatabase
 import ua.stozhar.core.database.dao.ShelterDao
 import ua.stozhar.core.database.entity.ShelterSyncStateEntity
@@ -20,11 +23,10 @@ import ua.stozhar.core.model.ShelterSource
 import java.io.ByteArrayOutputStream
 import java.io.IOException
 import java.io.InputStream
-import java.net.HttpURLConnection
-import java.net.URL
 import java.time.ZonedDateTime
 import java.time.format.DateTimeFormatter
 import java.time.format.DateTimeParseException
+import java.util.concurrent.TimeUnit
 
 /** Outcome of loading or updating shelter records. */
 sealed interface ShelterLoadOutcome {
@@ -339,16 +341,20 @@ class ShelterRepository(
         val states = shelterDao.getSyncStates().associateBy { it.sourceId }
         val summaries =
             ShelterSourceRegistry.approvedSources.mapNotNull { source ->
-                val count = states[source.id]?.recordCount ?: shelterDao.countBySource(source.id)
-                if (count <= 0) return@mapNotNull null
+                val state = states[source.id]
+                val count = state?.recordCount ?: shelterDao.countBySource(source.id)
+                val lastStatus = state?.lastStatus
+                val hasError = lastStatus?.startsWith(STATUS_ERROR_PREFIX) == true
+                if (count <= 0 && !hasError) return@mapNotNull null
                 ShelterSourceSummary(
                     sourceId = source.id,
                     name = source.name,
                     publisher = source.publisher,
-                    datasetDate = states[source.id]?.datasetDate ?: source.defaultDatasetDate,
+                    datasetDate = state?.datasetDate ?: source.defaultDatasetDate,
                     recordCount = count,
                     isStale = source.isStale,
                     isMonitoringSnapshot = source.isMonitoringSnapshot,
+                    lastStatus = lastStatus,
                 )
             }
         return ShelterLoadOutcome.Ready(totalCount, mergedDuplicateCount, summaries, note)
@@ -371,13 +377,21 @@ class ShelterRepository(
         const val STATUS_OK = "ok"
         const val STATUS_LOCAL = "local"
         const val STATUS_ERROR_PREFIX = "error:"
-        private const val HTTP_TIMEOUT_MS = 15_000
+        private const val HTTP_TIMEOUT_MS = 15_000L
         private const val HTTP_NOT_MODIFIED = 304
         private const val HTTP_OK_START = 200
         private const val HTTP_OK_END = 299
         private const val ISO_DATE_LENGTH = 10
         private const val READ_BUFFER_BYTES = 8 * 1024
         private val ISO_DATE_PREFIX = Regex("^\\d{4}-\\d{2}-\\d{2}")
+        private val defaultHttpClient: OkHttpClient by lazy {
+            OkHttpClient
+                .Builder()
+                .connectTimeout(HTTP_TIMEOUT_MS, TimeUnit.MILLISECONDS)
+                .readTimeout(HTTP_TIMEOUT_MS, TimeUnit.MILLISECONDS)
+                .followRedirects(true)
+                .build()
+        }
 
         /**
          * Normalizes an HTTP `Last-Modified` (RFC 7231 / RFC 1123) or ISO-8601
@@ -436,47 +450,59 @@ class ShelterRepository(
         private fun defaultHttpFetch(
             source: ShelterSource,
             previous: ShelterSyncStateEntity?,
+        ): ShelterFetchResult = httpFetchWithClient(defaultHttpClient, source, previous)
+
+        internal fun httpFetchWithClient(
+            client: OkHttpClient,
+            source: ShelterSource,
+            previous: ShelterSyncStateEntity?,
+            urlOverride: String? = null,
         ): ShelterFetchResult {
             if (!ShelterSourceRegistry.isApproved(source.id)) {
                 return ShelterFetchResult.Error("Source not in CP-3 allowlist: ${source.id}")
             }
-            var connection: HttpURLConnection? = null
             return try {
-                connection = openConnection(source, previous)
-                when (val code = connection.responseCode) {
-                    HTTP_NOT_MODIFIED -> ShelterFetchResult.NotModified
-                    in HTTP_OK_START..HTTP_OK_END -> readHttpBody(connection)
-                    else -> ShelterFetchResult.Error("HTTP $code")
+                val request = buildRequest(source, previous, urlOverride)
+                client.newCall(request).execute().use { response ->
+                    when (val code = response.code) {
+                        HTTP_NOT_MODIFIED -> ShelterFetchResult.NotModified
+                        in HTTP_OK_START..HTTP_OK_END -> readHttpBody(response)
+                        else -> ShelterFetchResult.Error("HTTP $code")
+                    }
                 }
             } catch (error: IOException) {
                 ShelterFetchResult.Error(error.message ?: error.javaClass.simpleName)
-            } finally {
-                connection?.disconnect()
             }
         }
 
-        private fun openConnection(
+        internal fun buildRequest(
             source: ShelterSource,
             previous: ShelterSyncStateEntity?,
-        ): HttpURLConnection =
-            (URL(source.downloadUrl).openConnection() as HttpURLConnection).apply {
-                connectTimeout = HTTP_TIMEOUT_MS
-                readTimeout = HTTP_TIMEOUT_MS
-                requestMethod = "GET"
-                val userAgent =
+            urlOverride: String? = null,
+        ): Request =
+            Request
+                .Builder()
+                .url(urlOverride ?: source.downloadUrl)
+                .get()
+                .apply {
                     if (source.requiresBrowserUserAgent) {
-                        ShelterDefaults.BROWSER_USER_AGENT
+                        header("User-Agent", ShelterDefaults.BROWSER_USER_AGENT)
+                        header("Accept", ShelterDefaults.BROWSER_ACCEPT)
+                        header("Accept-Language", ShelterDefaults.BROWSER_ACCEPT_LANGUAGE)
+                        header("Sec-Fetch-Dest", ShelterDefaults.BROWSER_SEC_FETCH_DEST)
+                        header("Sec-Fetch-Mode", ShelterDefaults.BROWSER_SEC_FETCH_MODE)
+                        header("Sec-Fetch-Site", ShelterDefaults.BROWSER_SEC_FETCH_SITE)
                     } else {
-                        ShelterDefaults.APP_USER_AGENT
+                        header("User-Agent", ShelterDefaults.APP_USER_AGENT)
                     }
-                setRequestProperty("User-Agent", userAgent)
-                previous?.etag?.let { setRequestProperty("If-None-Match", it) }
-                previous?.lastModified?.let { setRequestProperty("If-Modified-Since", it) }
-            }
+                    previous?.etag?.let { header("If-None-Match", it) }
+                    previous?.lastModified?.let { header("If-Modified-Since", it) }
+                }.build()
 
-        private fun readHttpBody(connection: HttpURLConnection): ShelterFetchResult {
-            val contentType = connection.contentType
-            val declaredLength = connection.contentLengthLong
+        private fun readHttpBody(response: Response): ShelterFetchResult {
+            val contentType = response.header("Content-Type")
+            val body = response.body
+            val declaredLength = body.contentLength()
             return when {
                 ShelterParsers.isHtmlContentType(contentType) -> {
                     ShelterFetchResult.Error("Unexpected HTML response ($contentType)")
@@ -489,11 +515,11 @@ class ShelterRepository(
                 }
 
                 else -> {
-                    val body = connection.inputStream.use { readBoundedUtf8(it, ShelterDefaults.MAX_DOWNLOAD_BYTES) }
+                    val text = body.byteStream().use { readBoundedUtf8(it, ShelterDefaults.MAX_DOWNLOAD_BYTES) }
                     ShelterFetchResult.Downloaded(
-                        body = body,
-                        etag = connection.getHeaderField("ETag"),
-                        lastModified = connection.getHeaderField("Last-Modified"),
+                        body = text,
+                        etag = response.header("ETag"),
+                        lastModified = response.header("Last-Modified"),
                         contentType = contentType,
                     )
                 }
