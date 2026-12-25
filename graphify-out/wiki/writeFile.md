@@ -15,12 +15,12 @@
 - **LlmNativeException** (5 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
 - **.releaseLoadedHandle()** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 - **GenerationEvent** (4 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmModels.kt`
+- **RuntimeException** (4 connections)
 - **Boolean** (3 connections)
 - **String** (3 connections)
 - **.unload()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 - **.beginGeneration()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 - **.isCancelled()** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
-- **RuntimeException** (3 connections)
 - **LlmEngine.kt** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
 - **Long** (2 connections)
 - **.cancel()** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/LlmEngine.kt`
@@ -38,7 +38,7 @@
 - [FtsQueryTest](FtsQueryTest.md) (3 shared connections)
 - [Emergency Guide Policy](Emergency_Guide_Policy.md) (2 shared connections)
 - [ZimArchive](ZimArchive.md) (1 shared connections)
-- [RagChunk](RagChunk.md) (1 shared connections)
+- [GuideDomain](GuideDomain.md) (1 shared connections)
 - [SafeAiGuardrail](SafeAiGuardrail.md) (1 shared connections)
 
 ## Source Files
@@ -48,7 +48,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 107 (86%)
+- EXTRACTED: 108 (86%)
 - INFERRED: 18 (14%)
 - AMBIGUOUS: 0 (0%)
 

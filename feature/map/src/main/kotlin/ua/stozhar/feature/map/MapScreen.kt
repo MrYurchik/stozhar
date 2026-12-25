@@ -48,6 +48,8 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import org.mapsforge.map.android.view.MapView
 import ua.stozhar.core.ui.power.PowerSaveSettings
 import ua.stozhar.core.ui.theme.StozharDimens
@@ -86,6 +88,16 @@ fun MapScreen(
     val shelterRepository = remember(context) { ShelterRepositoryProvider.get(context) }
     val placeSearchController = remember { PlaceSearchController() }
     val placeSearchRepository = remember(context) { PlaceSearchRepositoryProvider.get(context) }
+    val routePackLocator = remember(context) { RoutePackLocator.from(context) }
+    val routingController = remember { RoutingController() }
+    val routeEngine =
+        remember(routePackLocator) {
+            BRouterEngine(
+                segmentDirProvider = routePackLocator::segmentsDir,
+                profilesDirProvider = routePackLocator::profilesDir,
+                tileLocator = routePackLocator,
+            )
+        }
     val resolvedPowerSave = powerSaveSettings ?: remember(context) { PowerSaveSettings.create(context) }
     val powerSaveEnabled by resolvedPowerSave.enabled.collectAsStateWithLifecycle()
     val locationSource = rememberLocationSource(context, positionController, powerSaveEnabled)
@@ -94,6 +106,7 @@ fun MapScreen(
     val poiState by poiController.state.collectAsStateWithLifecycle()
     val shelterState by shelterController.state.collectAsStateWithLifecycle()
     val searchState by placeSearchController.state.collectAsStateWithLifecycle()
+    val routingState by routingController.state.collectAsStateWithLifecycle()
     var poiImportAttempt by remember { mutableIntStateOf(0) }
     var shelterRefreshAttempt by remember { mutableIntStateOf(0) }
     var settlementImportAttempt by remember { mutableIntStateOf(0) }
@@ -137,6 +150,18 @@ fun MapScreen(
         searchState = searchState,
         importAttempt = settlementImportAttempt,
     )
+    RouteLayerEffects(
+        engine = engine,
+        routePackLocator = routePackLocator,
+        routeEngine = routeEngine,
+        routingController = routingController,
+        routingState = routingState,
+        onPrepareAssets = {
+            withContext(Dispatchers.IO) {
+                RoutePackLocator.ensureBundledAssets(context, routePackLocator.profilesDir())
+            }
+        },
+    )
 
     val actions =
         remember(
@@ -148,6 +173,7 @@ fun MapScreen(
             poiController,
             shelterController,
             placeSearchController,
+            routingController,
         ) {
             buildMapScreenActions(
                 engine = engine,
@@ -157,6 +183,7 @@ fun MapScreen(
                 poiController = poiController,
                 shelterController = shelterController,
                 placeSearchController = placeSearchController,
+                routingController = routingController,
                 onRetryPoiImport = { poiImportAttempt += 1 },
                 onRefreshShelters = { shelterRefreshAttempt += 1 },
                 onRetrySettlementImport = { settlementImportAttempt += 1 },
@@ -171,6 +198,7 @@ fun MapScreen(
         poiState = poiState,
         shelterState = shelterState,
         searchState = searchState,
+        routingState = routingState,
         modifier = modifier,
     )
 }
@@ -230,6 +258,7 @@ private fun MapScreenEffects(
     DisposableEffect(engine) {
         onDispose {
             engine.positionOverlay.onMapTapListener = null
+            engine.routeOverlay.onMapTapListener = null
             engine.poiOverlay.onPoiTapListener = null
             engine.shelterOverlay.onShelterTapListener = null
             engine.release()
@@ -250,6 +279,7 @@ internal fun MapScreenContent(
     poiState: PoiLayerState = PoiLayerState(),
     shelterState: ShelterLayerState = ShelterLayerState(),
     searchState: PlaceSearchState = PlaceSearchState(),
+    routingState: RoutingState = RoutingState(),
 ) {
     Box(
         modifier =
@@ -285,6 +315,7 @@ internal fun MapScreenContent(
                     poiState = poiState,
                     shelterState = shelterState,
                     searchState = searchState,
+                    routingState = routingState,
                     actions = actions,
                 )
             }
@@ -413,12 +444,14 @@ private fun MapReadyViewport(
     poiState: PoiLayerState,
     shelterState: ShelterLayerState,
     searchState: PlaceSearchState,
+    routingState: RoutingState,
     actions: MapScreenActions,
 ) {
     var poiPanelExpanded by rememberSaveable { mutableStateOf(false) }
     var shelterPanelExpanded by rememberSaveable { mutableStateOf(false) }
     var searchPanelExpanded by rememberSaveable { mutableStateOf(false) }
-    val anyPanelExpanded = poiPanelExpanded || shelterPanelExpanded || searchPanelExpanded
+    var routePanelExpanded by rememberSaveable { mutableStateOf(false) }
+    val anyPanelExpanded = poiPanelExpanded || shelterPanelExpanded || searchPanelExpanded || routePanelExpanded
     LaunchedEffect(poiState.selectionEvent) {
         if (poiState.selectionEvent > 0L) {
             poiPanelExpanded = false
@@ -427,6 +460,11 @@ private fun MapReadyViewport(
     LaunchedEffect(shelterState.selectionEvent) {
         if (shelterState.selectionEvent > 0L) {
             shelterPanelExpanded = false
+        }
+    }
+    LaunchedEffect(routingState.pickTarget) {
+        if (routingState.pickTarget != null) {
+            routePanelExpanded = false
         }
     }
     BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
@@ -440,6 +478,7 @@ private fun MapReadyViewport(
             poiState = poiState,
             shelterState = shelterState,
             searchState = searchState,
+            routingState = routingState,
             actions = actions,
             poiPanelExpanded = poiPanelExpanded,
             onPoiPanelExpandedChange = { expanded ->
@@ -447,6 +486,7 @@ private fun MapReadyViewport(
                 if (expanded) {
                     shelterPanelExpanded = false
                     searchPanelExpanded = false
+                    routePanelExpanded = false
                 }
             },
             shelterPanelExpanded = shelterPanelExpanded,
@@ -455,6 +495,7 @@ private fun MapReadyViewport(
                 if (expanded) {
                     poiPanelExpanded = false
                     searchPanelExpanded = false
+                    routePanelExpanded = false
                 }
             },
             searchPanelExpanded = searchPanelExpanded,
@@ -463,6 +504,16 @@ private fun MapReadyViewport(
                 if (expanded) {
                     poiPanelExpanded = false
                     shelterPanelExpanded = false
+                    routePanelExpanded = false
+                }
+            },
+            routePanelExpanded = routePanelExpanded,
+            onRoutePanelExpandedChange = { expanded ->
+                routePanelExpanded = expanded
+                if (expanded) {
+                    poiPanelExpanded = false
+                    shelterPanelExpanded = false
+                    searchPanelExpanded = false
                 }
             },
             panelMaxHeight = maxHeight * PANEL_MAX_HEIGHT_FRACTION,
@@ -514,6 +565,7 @@ private fun MapTopOverlays(
     poiState: PoiLayerState,
     shelterState: ShelterLayerState,
     searchState: PlaceSearchState,
+    routingState: RoutingState,
     actions: MapScreenActions,
     poiPanelExpanded: Boolean,
     onPoiPanelExpandedChange: (Boolean) -> Unit,
@@ -521,6 +573,8 @@ private fun MapTopOverlays(
     onShelterPanelExpandedChange: (Boolean) -> Unit,
     searchPanelExpanded: Boolean,
     onSearchPanelExpandedChange: (Boolean) -> Unit,
+    routePanelExpanded: Boolean,
+    onRoutePanelExpandedChange: (Boolean) -> Unit,
     panelMaxHeight: Dp,
     modifier: Modifier = Modifier,
 ) {
@@ -542,6 +596,12 @@ private fun MapTopOverlays(
             ManualPinModeBar(
                 onPinAtCenter = actions.onPinAtCenter,
                 onCancel = actions.onCancelManualPinMode,
+            )
+        }
+        routingState.pickTarget?.let { target ->
+            RoutePickModeBar(
+                target = target,
+                onCancel = actions.onCancelRoutePick,
             )
         }
         PoiControls(
@@ -593,6 +653,26 @@ private fun MapTopOverlays(
                     actions.onSelectSearchResult(result)
                 },
                 onRetryImport = actions.onRetrySettlementImport,
+                panelMaxHeight = panelMaxHeight * (SEARCH_PANEL_MAX_HEIGHT_FRACTION / PANEL_MAX_HEIGHT_FRACTION),
+                modifier = Modifier.weight(1f, fill = false),
+            )
+        }
+        RoutePanelPill(
+            routingState = routingState,
+            expanded = routePanelExpanded,
+            onToggle = { onRoutePanelExpandedChange(!routePanelExpanded) },
+            modifier = Modifier.padding(horizontal = 12.dp),
+        )
+        if (routePanelExpanded) {
+            RoutePanel(
+                routingState = routingState,
+                currentPosition = positionState.effectivePosition,
+                onSelectProfile = actions.onSelectRouteProfile,
+                onPickStartOnMap = actions.onPickRouteStart,
+                onPickEndOnMap = actions.onPickRouteEnd,
+                onUseCurrentPositionAsStart = actions.onUseCurrentPositionAsRouteStart,
+                onSwapEndpoints = actions.onSwapRouteEndpoints,
+                onClearRoute = actions.onClearRoute,
                 panelMaxHeight = panelMaxHeight * (SEARCH_PANEL_MAX_HEIGHT_FRACTION / PANEL_MAX_HEIGHT_FRACTION),
                 modifier = Modifier.weight(1f, fill = false),
             )

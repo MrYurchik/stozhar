@@ -1,6 +1,6 @@
 # FakePacksGateway
 
-> 22 nodes · cohesion 0.14
+> 21 nodes · cohesion 0.14
 
 ## Key Concepts
 
@@ -22,7 +22,6 @@
 - **AppVersion** (1 connections)
 - **PackageInfo** (1 connections)
 - **Uri** (1 connections)
-- **OutputStream** (1 connections)
 - **ReportFormatter.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportFormatter.kt`
 - **String** (1 connections)
 - **ReportSnapshot.kt** (1 connections) — `app/src/main/kotlin/ua/stozhar/app/report/ReportSnapshot.kt`
@@ -39,7 +38,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 62 (95%)
+- EXTRACTED: 61 (95%)
 - INFERRED: 3 (5%)
 - AMBIGUOUS: 0 (0%)
 

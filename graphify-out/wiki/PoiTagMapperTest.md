@@ -25,7 +25,7 @@
 
 ## Relationships
 
-- [PackVersion](PackVersion.md) (6 shared connections)
+- [SourceCheckException](SourceCheckException.md) (6 shared connections)
 - [ReportFormatterTest](ReportFormatterTest.md) (4 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (3 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)

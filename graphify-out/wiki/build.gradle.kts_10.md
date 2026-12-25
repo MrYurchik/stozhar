@@ -5,9 +5,9 @@
 ## Key Concepts
 
 - **PositionStateController** (25 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/PositionStateController.kt`
+- **MapScreen()** (19 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
 - **AndroidGpsLocationSource** (17 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
-- **MapScreen()** (16 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
-- **buildMapScreenActions()** (11 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
+- **buildMapScreenActions()** (12 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionBindings.kt`
 - **MapScreen.kt** (10 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
 - **.startListening()** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/AndroidGpsLocationSource.kt`
 - **MapScreenEffects()** (8 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
@@ -49,8 +49,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 157 (90%)
-- INFERRED: 17 (10%)
+- EXTRACTED: 158 (89%)
+- INFERRED: 20 (11%)
 - AMBIGUOUS: 0 (0%)
 
 ---

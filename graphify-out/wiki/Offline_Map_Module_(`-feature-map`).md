@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **MapScreenContent()** (31 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **MapScreenContent()** (32 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
 - **MapScreenActions** (25 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
 - **PositionState** (23 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/LocationModels.kt`
 - **StozharTheme()** (21 connections) — `core/ui/src/main/kotlin/ua/stozhar/core/ui/theme/StozharTheme.kt`
@@ -45,8 +45,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 85 (47%)
-- INFERRED: 95 (53%)
+- EXTRACTED: 86 (48%)
+- INFERRED: 95 (52%)
 - AMBIGUOUS: 0 (0%)
 
 ---

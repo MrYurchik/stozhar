@@ -6,4 +6,8 @@
     <issue id="OldTargetApi" severity="ignore" />
     <!-- The skeleton stores no persistent data; explicit backup rules land with :core:database (APP-103). -->
     <issue id="DataExtractionRules" severity="ignore" />
+    <!-- Vendored upstream BRouter core (MIT); keep unmodified from upstream v1.7.11. -->
+    <issue id="DefaultLocale">
+        <ignore path="**/src/main/java/btools/**" />
+    </issue>
 </lint>

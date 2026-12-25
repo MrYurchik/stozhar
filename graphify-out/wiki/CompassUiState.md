@@ -17,7 +17,7 @@
 
 ## Relationships
 
-- [PackVersion](PackVersion.md) (3 shared connections)
+- [SourceCheckException](SourceCheckException.md) (3 shared connections)
 - [.query](query.md) (1 shared connections)
 
 ## Source Files

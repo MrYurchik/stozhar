@@ -15,6 +15,7 @@
 - **.putLong()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **.putBoolean()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **.remove()** (6 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
+- **.getBoolean()** (5 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **.putFloat()** (5 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **.applyChanges()** (5 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **.`persists and reloads all snapshot fields across store instances`()** (4 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
@@ -28,12 +29,11 @@
 - **.getStringSet()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **.getInt()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - **.getFloat()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
-- **.getBoolean()** (3 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/SharedPreferencesUpdateCheckStoreTest.kt`
 - *... and 9 more nodes in this community*
 
 ## Relationships
 
-- [PackVersion](PackVersion.md) (9 shared connections)
+- [SourceCheckException](SourceCheckException.md) (9 shared connections)
 - [MapScreenContent](MapScreenContent.md) (2 shared connections)
 - [Shelter Data Sources](Shelter_Data_Sources.md) (2 shared connections)
 - [settings.gradle.kts](settings.gradle.kts.md) (1 shared connections)
@@ -44,8 +44,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 165 (93%)
-- INFERRED: 12 (7%)
+- EXTRACTED: 165 (92%)
+- INFERRED: 14 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

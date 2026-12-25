@@ -1,6 +1,6 @@
 # .onCreate
 
-> 21 nodes · cohesion 0.13
+> 19 nodes · cohesion 0.13
 
 ## Key Concepts
 
@@ -12,16 +12,14 @@
 - **.update()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **.createFillPaint()** (5 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **.updateMarker()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
+- **Layer** (4 connections)
 - **.onTap()** (4 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **MapView** (3 connections)
-- **FixedPixelCircle** (3 connections)
 - **.detach()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **.toLatLong()** (3 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
-- **Layer** (3 connections)
 - **MapPositionOverlayHolder.kt** (2 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionOverlayHolder.kt`
 - **Circle** (2 connections)
 - **Boolean** (2 connections)
-- **AndroidGraphicFactory** (2 connections)
 - **Int** (2 connections)
 - **Unit** (1 connections)
 - **Float** (1 connections)
@@ -37,7 +35,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 89 (100%)
+- EXTRACTED: 85 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
