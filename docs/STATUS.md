@@ -60,7 +60,7 @@ Last updated: 2026-12-25 (APP-505 radio directory in review).
 | APP-305 | Shelter layer | APP-303, APP-304, CP-3 | REVIEW | Approved CP-3 Variant A allowlist, deduplication, Room v7, source/date + warning |
 | APP-306 | Place search | APP-103, APP-301 | REVIEW | Branch `feat/APP-306-place-search`; offline GeoNames UA settlements (Room v8 + `settlements_fts`), POI name-only search (no address search in MVP), WGS84/MGRS coordinate parsing, Ukrainian apostrophe normalization |
 | APP-307 | Routes | APP-302 | REVIEW | Branch `feat/APP-307-brouter-routing`; embedded BRouter v1.7.11 (MIT, offline-only), foot/car profiles, 15 Ukraine `.rd5` tiles, missing-segment errors, route overlay & panel |
-| APP-308 | Markers | APP-103, APP-301 | TODO | Create, edit, GPX import/export |
+| APP-308 | Markers | APP-103, APP-301 | REVIEW | Branch `feat/APP-308-gpx-bookmarks`; Room v10 `bookmarks`, pure Kotlin GPX 1.1 round-trip codec, offline repository, map overlay, Ukrainian CRUD & SAF import/export UI |
 
 ### E4. Knowledge
 

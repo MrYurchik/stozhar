@@ -409,6 +409,51 @@ class StozharDatabaseMigrationTest {
             }
     }
 
+    @Test
+    fun migration9To10CreatesBookmarksTable() {
+        helper.createDatabase(9).apply {
+            execSQL(
+                "INSERT INTO pois (id, name, category, latitude, longitude, sourceId, " +
+                    "address, phone, openingHours, nameSearchText) " +
+                    "VALUES ('node/40', 'Джерело', 'WATER', 50.4501, 30.5234, " +
+                    "'osm_poi_ukraine', NULL, NULL, NULL, 'джерело')",
+            )
+            close()
+        }
+
+        val migrated =
+            helper.runMigrationsAndValidate(
+                StozharDatabase.VERSION,
+                DatabaseMigrations.ALL.toList(),
+            )
+
+        migrated.prepare("SELECT name FROM pois WHERE id = ?").use { statement ->
+            statement.bindText(1, "node/40")
+            assertTrue("Expected the POI row to survive migration", statement.step())
+            assertEquals("Джерело", statement.getText(0))
+        }
+
+        migrated.execSQL(
+            "INSERT INTO bookmarks (id, name, note, latitude, longitude, elevationMeters, category, symbol, " +
+                "colorHex, createdAtEpochMs, updatedAtEpochMs) VALUES (" +
+                "'bm-1', 'Джерело у лісі', 'Питна вода', 50.4501, 30.5234, 185.5, 'water', 'drinking_water', " +
+                "'#29B6F6', 1798180000000, 1798180100000)",
+        )
+
+        migrated
+            .prepare("SELECT name, note, elevationMeters, category, symbol, colorHex FROM bookmarks WHERE id = ?")
+            .use { statement ->
+                statement.bindText(1, "bm-1")
+                assertTrue("Expected the bookmark row to exist", statement.step())
+                assertEquals("Джерело у лісі", statement.getText(0))
+                assertEquals("Питна вода", statement.getText(1))
+                assertEquals(185.5, statement.getDouble(2), 0.0001)
+                assertEquals("water", statement.getText(3))
+                assertEquals("drinking_water", statement.getText(4))
+                assertEquals("#29B6F6", statement.getText(5))
+            }
+    }
+
     private fun androidx.sqlite.SQLiteConnection.queryFirstId(
         match: String,
         expected: (String) -> Boolean,

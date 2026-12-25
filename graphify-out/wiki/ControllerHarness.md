@@ -1,6 +1,6 @@
 # ControllerHarness
 
-> 22 nodes · cohesion 0.21
+> 21 nodes · cohesion 0.21
 
 ## Key Concepts
 
@@ -17,7 +17,6 @@
 - **.fetchChecksum()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
 - **.parseIsoInstant()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
 - **childText()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
-- **Element** (3 connections)
 - **.isAcquisitionLink()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
 - **.resolveUrl()** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
 - **CatalogItem** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/KiwixCatalogAdapter.kt`
@@ -41,8 +40,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 105 (95%)
-- INFERRED: 6 (5%)
+- EXTRACTED: 102 (94%)
+- INFERRED: 6 (6%)
 - AMBIGUOUS: 0 (0%)
 
 ---

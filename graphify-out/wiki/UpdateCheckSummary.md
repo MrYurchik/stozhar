@@ -1,4 +1,4 @@
-# UpdateCheckFormatterAndPolicyTest
+# UpdateCheckSummary
 
 > 17 nodes · cohesion 0.12
 

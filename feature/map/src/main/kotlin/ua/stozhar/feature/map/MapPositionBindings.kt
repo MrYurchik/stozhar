@@ -53,9 +53,14 @@ internal fun buildMapScreenActions(
     shelterController: ShelterLayerController,
     placeSearchController: PlaceSearchController,
     routingController: RoutingController,
+    bookmarkController: BookmarkController,
     onRetryPoiImport: () -> Unit,
     onRefreshShelters: () -> Unit,
     onRetrySettlementImport: () -> Unit,
+    onSaveBookmark: (MapBookmark) -> Unit,
+    onDeleteBookmark: (MapBookmark) -> Unit,
+    onExportBookmarksGpx: () -> Unit,
+    onImportBookmarksGpx: () -> Unit,
 ): MapScreenActions =
     MapScreenActions(
         onRetry = { engine.loadMap(locator.ukraineMapFile()) },
@@ -72,6 +77,7 @@ internal fun buildMapScreenActions(
             val enabled = !positionController.state.value.isManualPinMode
             if (enabled) {
                 routingController.setPickTarget(null)
+                bookmarkController.cancelPickingLocation()
             }
             positionController.setManualPinMode(enabled)
         },
@@ -133,10 +139,12 @@ internal fun buildMapScreenActions(
         onSelectRouteProfile = routingController::setProfile,
         onPickRouteStart = {
             positionController.setManualPinMode(false)
+            bookmarkController.cancelPickingLocation()
             routingController.setPickTarget(RoutePointTarget.START)
         },
         onPickRouteEnd = {
             positionController.setManualPinMode(false)
+            bookmarkController.cancelPickingLocation()
             routingController.setPickTarget(RoutePointTarget.END)
         },
         onCancelRoutePick = { routingController.setPickTarget(null) },
@@ -147,6 +155,39 @@ internal fun buildMapScreenActions(
         },
         onSwapRouteEndpoints = routingController::swapEndpoints,
         onClearRoute = routingController::clearRoute,
+        onAddBookmarkAtCenter = {
+            val center =
+                (engine.state.value as? MapEngineState.Ready)?.position?.center
+                    ?: MapDefaults.UkraineCenter
+            bookmarkController.openCreateEditor(center)
+        },
+        onPickBookmarkLocation = {
+            positionController.setManualPinMode(false)
+            routingController.setPickTarget(null)
+            bookmarkController.startPickingLocation()
+        },
+        onCancelBookmarkPick = bookmarkController::cancelPickingLocation,
+        onSelectBookmark = { bookmark ->
+            poiController.selectPoi(null)
+            shelterController.selectShelter(null)
+            bookmarkController.selectBookmark(bookmark)
+            engine.setCenter(bookmark.point)
+        },
+        onShowBookmarkOnMap = { bookmark ->
+            engine.setCenter(bookmark.point)
+            val zoom =
+                (engine.state.value as? MapEngineState.Ready)?.position?.zoomLevel ?: MapDefaults.DEFAULT_ZOOM
+            if (zoom < PoiDefaults.POI_FOCUS_ZOOM) {
+                engine.setZoom(PoiDefaults.POI_FOCUS_ZOOM)
+            }
+        },
+        onEditBookmark = bookmarkController::openEditEditor,
+        onDeleteBookmark = onDeleteBookmark,
+        onSaveBookmark = onSaveBookmark,
+        onDismissBookmarkEditor = bookmarkController::dismissEditor,
+        onCloseBookmarkDetails = bookmarkController::clearSelection,
+        onExportBookmarksGpx = onExportBookmarksGpx,
+        onImportBookmarksGpx = onImportBookmarksGpx,
         attachMapView = engine::attachMapView,
         detachMapView = engine::detachMapView,
     )

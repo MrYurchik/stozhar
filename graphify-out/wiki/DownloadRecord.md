@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `feature/map/build.gradle.kts`
+- **build.gradle.kts** (0 connections) — `core/rag/build.gradle.kts`
 
 ## Relationships
 
@@ -12,7 +12,7 @@
 
 ## Source Files
 
-- `feature/map/build.gradle.kts`
+- `core/rag/build.gradle.kts`
 
 ## Audit Trail
 

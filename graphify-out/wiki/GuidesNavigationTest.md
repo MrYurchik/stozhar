@@ -21,7 +21,7 @@
 
 ## Relationships
 
-- [SafeAiGuardrailTest](SafeAiGuardrailTest.md) (2 shared connections)
+- [GpxBookmarkCodec.kt](GpxBookmarkCodec.kt.md) (2 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [GenerateGuideAssetsTask](GenerateGuideAssetsTask.md) (1 shared connections)
 - [StozharNavHost](StozharNavHost.md) (1 shared connections)

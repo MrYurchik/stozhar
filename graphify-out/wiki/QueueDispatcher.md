@@ -1,4 +1,4 @@
-# .cancelBeforeNativeGenerateStartsIsNotLost
+# QueueDispatcher
 
 > 29 nodes · cohesion 0.18
 

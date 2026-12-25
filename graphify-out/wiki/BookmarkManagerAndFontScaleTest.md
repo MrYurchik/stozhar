@@ -1,6 +1,6 @@
 # BookmarkManagerAndFontScaleTest
 
-> 14 nodes · cohesion 0.29
+> 13 nodes · cohesion 0.29
 
 ## Key Concepts
 
@@ -16,7 +16,6 @@
 - **BenchmarkReportExporter.kt** (3 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
 - **ExportedBenchmarkReport** (2 connections) — `core/llm/src/main/kotlin/ua/stozhar/core/llm/benchmark/BenchmarkReportExporter.kt`
 - **File** (1 connections)
-- **android** (1 connections)
 - **Uri** (1 connections)
 
 ## Relationships
@@ -30,7 +29,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 55 (100%)
+- EXTRACTED: 54 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -169,6 +169,21 @@ object DatabaseMigrations {
             }
         }
 
+    /**
+     * Version 10 adds the `bookmarks` table for user-saved map bookmarks and
+     * GPX import/export (APP-308). Existing tables are untouched.
+     */
+    val MIGRATION_9_10: Migration =
+        object : Migration(VERSION_9, VERSION_10) {
+            override fun migrate(connection: SQLiteConnection) {
+                connection.execSQL(CREATE_BOOKMARKS_TABLE)
+            }
+
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(CREATE_BOOKMARKS_TABLE)
+            }
+        }
+
     /** Every migration known to the application, in ascending order. */
     val ALL: Array<Migration> =
         arrayOf(
@@ -180,6 +195,7 @@ object DatabaseMigrations {
             MIGRATION_6_7,
             MIGRATION_7_8,
             MIGRATION_8_9,
+            MIGRATION_9_10,
         )
 
     private const val VERSION_2 = 2
@@ -190,6 +206,22 @@ object DatabaseMigrations {
     private const val VERSION_7 = 7
     private const val VERSION_8 = 8
     private const val VERSION_9 = 9
+    private const val VERSION_10 = 10
+
+    private const val CREATE_BOOKMARKS_TABLE =
+        "CREATE TABLE IF NOT EXISTS `bookmarks` (" +
+            "`id` TEXT NOT NULL, " +
+            "`name` TEXT NOT NULL, " +
+            "`note` TEXT, " +
+            "`latitude` REAL NOT NULL, " +
+            "`longitude` REAL NOT NULL, " +
+            "`elevationMeters` REAL, " +
+            "`category` TEXT NOT NULL, " +
+            "`symbol` TEXT, " +
+            "`colorHex` TEXT, " +
+            "`createdAtEpochMs` INTEGER NOT NULL, " +
+            "`updatedAtEpochMs` INTEGER NOT NULL, " +
+            "PRIMARY KEY(`id`))"
 
     private const val ADD_POIS_NAME_SEARCH_TEXT_COLUMN =
         "ALTER TABLE `pois` ADD COLUMN `nameSearchText` TEXT NOT NULL DEFAULT ''"

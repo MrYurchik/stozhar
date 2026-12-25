@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **MapReadyViewport()** (16 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
+- **MapReadyViewport()** (19 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreen.kt`
 - **MapPositionControls.kt** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
 - **resolvePositionStatusText()** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapPositionControls.kt`
 - **MapScreenActions.kt** (6 connections) — `feature/map/src/main/kotlin/ua/stozhar/feature/map/MapScreenActions.kt`
@@ -28,7 +28,7 @@
 ## Relationships
 
 - [Offline Map Module (`:feature:map`)](Offline_Map_Module_%28%60-feature-map%60%29.md) (7 shared connections)
-- [TopicRouter](TopicRouter.md) (3 shared connections)
+- [TopicRouterTest](TopicRouterTest.md) (3 shared connections)
 - [StozharNavigationTest](StozharNavigationTest.md) (1 shared connections)
 - [build.gradle.kts](build.gradle.kts.md) (1 shared connections)
 - [navAnimationsEnabled](navAnimationsEnabled.md) (1 shared connections)
@@ -42,8 +42,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 78 (85%)
-- INFERRED: 14 (15%)
+- EXTRACTED: 79 (83%)
+- INFERRED: 16 (17%)
 - AMBIGUOUS: 0 (0%)
 
 ---

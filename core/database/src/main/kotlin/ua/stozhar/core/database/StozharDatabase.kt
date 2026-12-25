@@ -6,6 +6,7 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
 import androidx.sqlite.driver.bundled.BundledSQLiteDriver
+import ua.stozhar.core.database.dao.BookmarkDao
 import ua.stozhar.core.database.dao.DownloadDao
 import ua.stozhar.core.database.dao.GuideDao
 import ua.stozhar.core.database.dao.PoiDao
@@ -13,6 +14,7 @@ import ua.stozhar.core.database.dao.RadioFrequencyDao
 import ua.stozhar.core.database.dao.RagChunkDao
 import ua.stozhar.core.database.dao.SettlementDao
 import ua.stozhar.core.database.dao.ShelterDao
+import ua.stozhar.core.database.entity.BookmarkEntity
 import ua.stozhar.core.database.entity.DownloadEntity
 import ua.stozhar.core.database.entity.GuideEntity
 import ua.stozhar.core.database.entity.PoiEntity
@@ -40,6 +42,7 @@ import ua.stozhar.core.database.migration.DatabaseMigrations
  * - version 7: `shelters` and `shelter_sync_state` tables for the shelters map layer.
  * - version 8: `settlements` table and FTS5 search index (`settlements_fts`) for offline place search.
  * - version 9: `nameSearchText` column on `pois` and updated `pois_fts` for apostrophe-insensitive name search.
+ * - version 10: `bookmarks` table for user map bookmarks and GPX import/export.
  *
  * Room has no FTS5 entity annotations, so the virtual tables and triggers are
  * created by [PoiFts5Callback] / [GuideFts5Callback] / [RagChunkFts5Callback] /
@@ -60,6 +63,7 @@ import ua.stozhar.core.database.migration.DatabaseMigrations
         ShelterEntity::class,
         ShelterSyncStateEntity::class,
         SettlementEntity::class,
+        BookmarkEntity::class,
     ],
     version = StozharDatabase.VERSION,
     exportSchema = true,
@@ -80,12 +84,14 @@ abstract class StozharDatabase : RoomDatabase() {
 
     abstract fun settlementDao(): SettlementDao
 
+    abstract fun bookmarkDao(): BookmarkDao
+
     companion object {
         /** Default database file name on the device. */
         const val NAME = "stozhar.db"
 
         /** Current schema version; see the class documentation for the history. */
-        const val VERSION = 9
+        const val VERSION = 10
 
         /**
          * Returns a builder wired with the bundled SQLite driver, every known

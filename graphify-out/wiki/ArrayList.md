@@ -1,10 +1,10 @@
-# RoomDownloadStore
+# ArrayList
 
 > 1 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **build.gradle.kts** (0 connections) — `core/rag/build.gradle.kts`
+- **build.gradle.kts** (0 connections) — `feature/packs/build.gradle.kts`
 
 ## Relationships
 
@@ -12,7 +12,7 @@
 
 ## Source Files
 
-- `core/rag/build.gradle.kts`
+- `feature/packs/build.gradle.kts`
 
 ## Audit Trail
 
