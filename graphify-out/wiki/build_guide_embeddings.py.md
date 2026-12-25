@@ -31,7 +31,7 @@
 
 ## Relationships
 
-- [ShelterParsers](ShelterParsers.md) (7 shared connections)
+- [ShelterSource](ShelterSource.md) (7 shared connections)
 - [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (6 shared connections)
 - [BenchmarkMetrics](BenchmarkMetrics.md) (5 shared connections)
 - [create](create.md) (5 shared connections)

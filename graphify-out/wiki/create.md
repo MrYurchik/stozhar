@@ -36,7 +36,7 @@
 - [ReportFormatterTest](ReportFormatterTest.md) (8 shared connections)
 - [PoiFts5Schema](PoiFts5Schema.md) (7 shared connections)
 - [build_guide_embeddings.py](build_guide_embeddings.py.md) (5 shared connections)
-- [SourceVersion](SourceVersion.md) (3 shared connections)
+- [PackVersion](PackVersion.md) (3 shared connections)
 - [Task statuses](Task_statuses.md) (2 shared connections)
 - [SensitiveDataFilterTest](SensitiveDataFilterTest.md) (1 shared connections)
 - [RollingLogFile](RollingLogFile.md) (1 shared connections)

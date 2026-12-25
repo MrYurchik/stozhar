@@ -27,7 +27,7 @@
 
 - [ShelterOverlayLayer](ShelterOverlayLayer.md) (1 shared connections)
 - [RadioDirectoryViewModel](RadioDirectoryViewModel.md) (1 shared connections)
-- [ShelterParsers](ShelterParsers.md) (1 shared connections)
+- [ShelterSource](ShelterSource.md) (1 shared connections)
 - [build_guide_embeddings.py](build_guide_embeddings.py.md) (1 shared connections)
 
 ## Source Files

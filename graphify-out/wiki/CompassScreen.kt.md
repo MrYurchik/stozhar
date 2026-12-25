@@ -34,7 +34,7 @@
 ## Relationships
 
 - [ZimArchive](ZimArchive.md) (6 shared connections)
-- [SourceEntry](SourceEntry.md) (5 shared connections)
+- [.writeFile](writeFile.md) (5 shared connections)
 - [StozharDarkRenderTheme](StozharDarkRenderTheme.md) (5 shared connections)
 - [FtsQueryTest](FtsQueryTest.md) (4 shared connections)
 - [formatAppVersion](formatAppVersion.md) (1 shared connections)

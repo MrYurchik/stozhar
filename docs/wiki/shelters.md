@@ -26,6 +26,14 @@ agent-facing summary.
 - **Only sources approved at CP-3** may appear in APP-305. Every record shown
   must carry its source dataset, publisher, dataset date and the warning
   "Check availability beforehand" (PLAN APP-305).
+- **Refresh transport and partial failure UX:** `ShelterRepository` fetches
+  allowlisted sources with OkHttp (matching the project stack) and sends
+  browser-compatible `User-Agent`, `Accept`, `Accept-Language` and
+  `Sec-Fetch-*` headers for portals that require them (Lviv/Kyiv). When a
+  source fails during a refresh while others succeed, the expanded shelters
+  panel surfaces a partial-failure count and per-source error status without
+  discarding cached records. Expanded map panels reserve bottom clearance
+  above the OSM attribution badge so scrolled rows never overlap attribution.
 
 ## Verified machine-readable sources (2026-12-23)
 

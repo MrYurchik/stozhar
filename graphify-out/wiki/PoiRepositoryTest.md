@@ -1,6 +1,6 @@
 # PoiRepositoryTest
 
-> 92 nodes · cohesion 0.06
+> 91 nodes · cohesion 0.06
 
 ## Key Concepts
 
@@ -29,7 +29,7 @@
 - **AttemptOutcome** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.prepare()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
 - **.partSize()** (8 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadEngine.kt`
-- *... and 67 more nodes in this community*
+- *... and 66 more nodes in this community*
 
 ## Relationships
 
@@ -51,7 +51,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 557 (99%)
+- EXTRACTED: 556 (99%)
 - INFERRED: 7 (1%)
 - AMBIGUOUS: 0 (0%)
 

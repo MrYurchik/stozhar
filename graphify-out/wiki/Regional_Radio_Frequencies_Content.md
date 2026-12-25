@@ -1,6 +1,6 @@
 # Regional Radio Frequencies Content
 
-> 11 nodes · cohesion 0.24
+> 10 nodes · cohesion 0.24
 
 ## Key Concepts
 
@@ -9,10 +9,9 @@
 - **.check()** (4 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
 - **SourceAdaptersTest** (4 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
 - **SourceAdapters** (3 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
-- **OkHttpClient** (3 connections)
-- **.`rejects a blank app version for bundled entries`()** (3 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
 - **SourceAdapters.kt** (2 connections) — `core/sources/src/main/kotlin/ua/stozhar/core/sources/SourceAdapters.kt`
 - **.`dispatches bundled entries to the app version adapter`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
+- **.`rejects a blank app version for bundled entries`()** (2 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
 - **String** (1 connections)
 - **SourceAdaptersTest.kt** (1 connections) — `core/sources/src/test/kotlin/ua/stozhar/core/sources/SourceAdaptersTest.kt`
 
@@ -24,7 +23,6 @@
 - [RagSourceDocument](RagSourceDocument.md) (1 shared connections)
 - [ControllerHarness](ControllerHarness.md) (1 shared connections)
 - [DownloadSpec](DownloadSpec.md) (1 shared connections)
-- [AndroidCompassSensorSource](AndroidCompassSensorSource.md) (1 shared connections)
 - [create](create.md) (1 shared connections)
 
 ## Source Files
@@ -34,8 +32,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 28 (76%)
-- INFERRED: 9 (24%)
+- EXTRACTED: 27 (82%)
+- INFERRED: 6 (18%)
 - AMBIGUOUS: 0 (0%)
 
 ---

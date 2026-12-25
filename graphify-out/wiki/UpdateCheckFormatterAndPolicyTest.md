@@ -16,7 +16,7 @@
 
 ## Relationships
 
-- [HybridRagRetriever](HybridRagRetriever.md) (1 shared connections)
+- [VerifiedGuideReference](VerifiedGuideReference.md) (1 shared connections)
 
 ## Source Files
 

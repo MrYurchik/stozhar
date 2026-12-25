@@ -1,4 +1,4 @@
-# GuideDomain
+# RagChunk
 
 > 11 nodes · cohesion 0.35
 
@@ -20,7 +20,7 @@
 
 - [ReportFormatterTest](ReportFormatterTest.md) (4 shared connections)
 - [PoiFts5Schema](PoiFts5Schema.md) (2 shared connections)
-- [SourceEntry](SourceEntry.md) (1 shared connections)
+- [.writeFile](writeFile.md) (1 shared connections)
 - [AGENTS.md — Stozhar Agent Manual](AGENTS.md_%E2%80%94_Stozhar_Agent_Manual.md) (1 shared connections)
 - [Shared Domain Contracts](Shared_Domain_Contracts.md) (1 shared connections)
 

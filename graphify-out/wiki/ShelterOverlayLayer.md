@@ -34,8 +34,8 @@
 ## Relationships
 
 - [owner-build.sh](owner-build.sh.md) (2 shared connections)
-- [HybridRagRetriever](HybridRagRetriever.md) (1 shared connections)
-- [ShelterParsers](ShelterParsers.md) (1 shared connections)
+- [VerifiedGuideReference](VerifiedGuideReference.md) (1 shared connections)
+- [ShelterSource](ShelterSource.md) (1 shared connections)
 - [PackLabels](PackLabels.md) (1 shared connections)
 
 ## Source Files

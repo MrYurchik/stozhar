@@ -1,4 +1,4 @@
-# RadioFrequencyEntity
+# RadioDirectoryModels.kt
 
 > 2 nodes · cohesion 1.00
 

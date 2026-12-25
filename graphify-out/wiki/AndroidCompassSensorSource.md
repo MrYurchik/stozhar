@@ -9,7 +9,7 @@
 - **DownloadCoordinator** (11 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadCoordinator.kt`
 - **.spec()** (11 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
 - **DownloadSpecTest** (9 connections) — `core/download/src/test/kotlin/ua/stozhar/core/download/DownloadSpecTest.kt`
-- **.resumesAfterProcessDeathWithRealRoomStoreAndInstallsVerifiedFile()** (8 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
+- **.resumesAfterProcessDeathWithRealRoomStoreAndInstallsVerifiedFile()** (7 connections) — `core/download/src/androidTest/kotlin/ua/stozhar/core/download/DownloadResumeInstrumentedTest.kt`
 - **.partFile()** (7 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
 - **.packDir()** (6 connections) — `core/download/src/main/kotlin/ua/stozhar/core/download/DownloadStorage.kt`
 - **String** (5 connections)
@@ -37,10 +37,9 @@
 - [OnboardingGateway](OnboardingGateway.md) (4 shared connections)
 - [build_guide_embeddings.py](build_guide_embeddings.py.md) (4 shared connections)
 - [PoiRepositoryTest](PoiRepositoryTest.md) (3 shared connections)
-- [ShelterParsers](ShelterParsers.md) (2 shared connections)
+- [ShelterSource](ShelterSource.md) (2 shared connections)
 - [__init__.py](__init__.py.md) (2 shared connections)
 - [OnboardingViewModel](OnboardingViewModel.md) (2 shared connections)
-- [Regional Radio Frequencies Content](Regional_Radio_Frequencies_Content.md) (1 shared connections)
 - [StozharDestinationTest](StozharDestinationTest.md) (1 shared connections)
 - [StozharBottomBar](StozharBottomBar.md) (1 shared connections)
 
@@ -56,8 +55,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 210 (95%)
-- INFERRED: 10 (5%)
+- EXTRACTED: 210 (96%)
+- INFERRED: 9 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

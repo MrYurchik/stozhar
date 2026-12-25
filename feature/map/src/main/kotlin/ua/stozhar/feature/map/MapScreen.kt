@@ -58,6 +58,9 @@ private const val PANEL_MAX_HEIGHT_FRACTION = 0.7f
 /** Share of the map viewport the expanded search panel may occupy below stacked pills. */
 private const val SEARCH_PANEL_MAX_HEIGHT_FRACTION = 0.48f
 
+/** Bottom padding keeping expanded top panels strictly above the OSM attribution badge. */
+private val ATTRIBUTION_CLEARANCE = 56.dp
+
 /**
  * Top-level Map tab screen hosting the offline Mapsforge engine behind
  * [MapEngine], platform-only GPS positioning (no Google Play Services), and
@@ -463,7 +466,11 @@ private fun MapReadyViewport(
                 }
             },
             panelMaxHeight = maxHeight * PANEL_MAX_HEIGHT_FRACTION,
-            modifier = Modifier.align(Alignment.TopCenter).fillMaxWidth(),
+            modifier =
+                Modifier
+                    .align(Alignment.TopCenter)
+                    .fillMaxWidth()
+                    .padding(bottom = ATTRIBUTION_CLEARANCE),
         )
         if (!anyPanelExpanded) {
             MapZoomControls(
@@ -549,6 +556,7 @@ private fun MapTopOverlays(
             },
             onRetryImport = actions.onRetryPoiImport,
             panelMaxHeight = panelMaxHeight,
+            modifier = if (poiPanelExpanded) Modifier.weight(1f, fill = false) else Modifier,
         )
         ShelterPanelPill(
             shelterState = shelterState,
@@ -567,6 +575,7 @@ private fun MapTopOverlays(
                 },
                 onRefresh = actions.onRefreshShelters,
                 panelMaxHeight = panelMaxHeight,
+                modifier = Modifier.weight(1f, fill = false),
             )
         }
         PlaceSearchPill(
@@ -585,6 +594,7 @@ private fun MapTopOverlays(
                 },
                 onRetryImport = actions.onRetrySettlementImport,
                 panelMaxHeight = panelMaxHeight * (SEARCH_PANEL_MAX_HEIGHT_FRACTION / PANEL_MAX_HEIGHT_FRACTION),
+                modifier = Modifier.weight(1f, fill = false),
             )
         }
     }

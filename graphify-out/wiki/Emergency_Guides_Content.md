@@ -1,4 +1,4 @@
-# Graphify and the Knowledge Graph
+# Emergency Guides Content
 
 > 4 nodes · cohesion 0.50
 

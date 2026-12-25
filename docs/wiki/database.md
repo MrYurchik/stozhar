@@ -88,11 +88,16 @@ CREATE VIRTUAL TABLE IF NOT EXISTS pois_fts USING fts5(
   must go through `PoiDao.upsert` (`@Upsert` issues an `UPDATE`), which fires
   the update trigger.
 
-The same DDL runs in two places:
+The DDL runs in three places:
 
-1. `PoiFts5Callback.onCreate` on a fresh database file.
-2. `DatabaseMigrations.MIGRATION_1_2` on upgrade, followed by an FTS5
-   `'rebuild'` command that indexes rows written before the trigger existed.
+1. `PoiFts5Callback.onCreate` on a fresh database file (v9+ schema).
+2. `DatabaseMigrations.MIGRATION_1_2` calls `PoiFts5Schema.createLegacy()` on
+   upgrade from version 1 (legacy `name`/`address` schema), followed by an
+   FTS5 `'rebuild'` command that indexes rows written before the trigger
+   existed.
+3. `DatabaseMigrations.MIGRATION_8_9` calls `PoiFts5Schema.recreateAndRebuild()`
+   to replace the legacy virtual table and triggers with the v9+ schema
+   including `nameSearchText`, then rebuilds the index.
 
 ## Search
 

@@ -1,4 +1,4 @@
-# guides-policy.md
+# Emergency Guide Content and Dual Verification (APP-404)
 
 > 7 nodes · cohesion 0.43
 
